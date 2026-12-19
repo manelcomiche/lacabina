@@ -1,7 +1,7 @@
 import { CatalanPrevails } from "@/components/legal/CatalanPrevails";
 import Link from "@/components/LocalLink";
 import { BackLink, Panel } from "@/components/ui";
-import { LEGAL_UPDATED_IN, OWNER } from "@/lib/legal";
+import { GOVERNANCE_DOCS, LEGAL_UPDATED_IN, OWNER } from "@/lib/legal";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
@@ -132,12 +132,26 @@ export default function AiTransparency() {
           Procurement programme.
         </li>
         <li>
-          <b>Assessment:</b> the project has a data protection impact assessment, a preventive analysis under the AI Act and a full transparency sheet, available to
-          Citilab and to any public body that asks for them. They are reviewed with every relevant change and at least once a year.
+          <b>Assessment:</b> the project has a data protection impact assessment, a preventive analysis under the AI Act and a full transparency sheet. They are
+          reviewed with every relevant change and at least once a year, and you can read them here, as PDFs in Catalan:
+          <ul>
+            {GOVERNANCE_DOCS.map((doc) => (
+              <li key={doc.file}>
+                <a href={`/documents/${doc.file}`} hrefLang="ca">
+                  {doc.title.en}
+                </a>{" "}
+                (PDF, in Catalan)
+              </li>
+            ))}
+          </ul>
         </li>
         <li>
           <b>Changes:</b> any new feature that changes who sees the results, what they are used for, what data is used or which AI provider is involved goes through a
-          new assessment under the AI Act and the GDPR first.
+          new assessment under the AI Act and the GDPR first. Every change is recorded in the{" "}
+          <a href="/documents/registre-de-canvis.pdf" hrefLang="ca">
+            change log
+          </a>{" "}
+          (in Catalan).
         </li>
       </ul>
 

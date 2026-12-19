@@ -1,6 +1,6 @@
 import Link from "@/components/LocalLink";
 import { BackLink, Panel } from "@/components/ui";
-import { LEGAL_UPDATED, OWNER } from "@/lib/legal";
+import { GOVERNANCE_DOCS, LEGAL_UPDATED, OWNER } from "@/lib/legal";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
@@ -127,11 +127,18 @@ export default function TransparenciaIA() {
         </li>
         <li>
           <b>Avaluació:</b> el projecte té una avaluació d&apos;impacte relativa a la protecció de dades, una anàlisi preventiva respecte al Reglament d&apos;IA i una fitxa de
-          transparència completa, a disposició de Citilab i de qualsevol ens públic que ho demani. Es revisen amb cada canvi rellevant i com a mínim un cop l&apos;any.
+          transparència completa. Es revisen amb cada canvi rellevant i com a mínim un cop l&apos;any, i es poden llegir aquí, en PDF:
+          <ul>
+            {GOVERNANCE_DOCS.map((doc) => (
+              <li key={doc.file}>
+                <a href={`/documents/${doc.file}`}>{doc.title.ca}</a> (PDF)
+              </li>
+            ))}
+          </ul>
         </li>
         <li>
           <b>Canvis:</b> qualsevol funció nova que canviï qui veu els resultats, per a què serveixen, quines dades es fan servir o quin proveïdor d&apos;IA hi intervé passa
-          abans per una nova avaluació del Reglament d&apos;IA i del RGPD.
+          abans per una nova avaluació del Reglament d&apos;IA i del RGPD. Cada canvi queda al <a href="/documents/registre-de-canvis.pdf">registre de canvis</a>.
         </li>
       </ul>
 

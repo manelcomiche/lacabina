@@ -1,0 +1,164 @@
+/* Taller de pilotatge (/taller): cases, the instruction, its review and the comparison. Built on the shared design tokens (styles/tokens.css). */
+
+.result {
+  margin: 0 6px 4px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  line-height: 1.55;
+}
+
+.instruction {
+  margin: 4px 0 0;
+  padding: 8px 10px;
+  border: 1px solid #e9b99c;
+  background: var(--card-solid);
+  border-radius: 8px;
+  font-size: 0.84rem;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.counter {
+  display: block;
+  text-align: right;
+  font-size: 0.72rem;
+  color: var(--ink-soft);
+  margin-top: 2px;
+}
+
+.checks {
+  list-style: none;
+  margin: 6px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+}
+
+.check {
+  display: grid;
+  grid-template-columns: 22px 1fr;
+  gap: 8px;
+  align-items: start;
+  padding: 8px 10px;
+  border-radius: 12px;
+  border: 1.5px solid var(--line);
+  background: var(--card-solid);
+  font-size: 0.84rem;
+}
+
+.check p {
+  margin: 2px 0 0;
+  color: var(--ink-soft);
+}
+
+.check.present {
+  border-color: var(--teal);
+}
+
+.status {
+  font-family: var(--font-mono), monospace;
+  font-size: 0.62rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-left: 6px;
+  color: var(--ink-soft);
+}
+
+.present .status {
+  color: var(--teal-ink);
+}
+
+.icon {
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--paper-2);
+  color: var(--ink);
+}
+
+.present .icon {
+  background: var(--teal);
+  color: #fff;
+}
+
+.auto {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 0.84rem;
+}
+
+.auto li + li {
+  margin-top: 3px;
+}
+
+.compare {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 6px;
+}
+
+.compare > div {
+  min-width: 0;
+  border: 1.5px solid var(--line);
+  border-radius: 12px;
+  padding: 8px 10px;
+  background: var(--card-solid);
+}
+
+.compare h3 {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+.compare .result {
+  margin: 6px 0 0;
+  font-family: var(--font-mono), monospace;
+  font-size: 0.74rem;
+}
+
+@media (max-width: 559px) {
+  .compare {
+    grid-template-columns: 1fr;
+  }
+}
+
+.cases {
+  display: grid;
+  gap: 8px;
+}
+
+.case {
+  width: 100%;
+}
+
+.family {
+  font-family: var(--font-mono), monospace;
+  font-size: 0.6rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--orange-ink);
+}
+
+/* Spacing of the parts around the cases, the documents and the feedback. */
+.label {
+  display: block;
+}
+
+.notes {
+  margin-top: 8px;
+}
+
+.flush {
+  margin: 0;
+}
+
+.autoScope {
+  margin: 6px 0 0;
+}
+
+.another {
+  margin: 8px 0 0;
+}

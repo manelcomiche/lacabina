@@ -1,0 +1,137 @@
+/* Element defaults, focus styles and small utility classes. */
+
+* {
+  box-sizing: border-box;
+}
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow: hidden;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body), system-ui, sans-serif;
+  font-size: var(--fs);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+}
+button {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+a {
+  color: inherit;
+}
+:focus-visible {
+  outline: 3px solid var(--orange);
+  outline-offset: 2px;
+}
+
+/* The skip link and route changes move focus to <main>; it needs no ring of its own. */
+main:focus {
+  outline: none;
+}
+
+/* Headings that receive focus by script (route change, new step) are not controls:
+   a quiet marker instead of the orange ring of buttons and links. */
+h1[tabindex="-1"]:focus-visible {
+  outline: 2px dashed var(--line-strong);
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+
+/* Disclosure triangles drawn in CSS, the same in every browser. */
+details > summary {
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+details > summary::-webkit-details-marker {
+  display: none;
+}
+details > summary::before {
+  content: "";
+  flex: none;
+  width: 8px;
+  height: 8px;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: rotate(-45deg);
+  margin: 0 4px 0 2px;
+  transition: transform 0.15s ease;
+}
+details[open] > summary::before {
+  transform: rotate(45deg);
+}
+
+.mono {
+  font-family: var(--font-mono), monospace;
+}
+.row {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.stack {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* WCAG 2.4.1: first stop of the tab order, visible only when focused. */
+.skip-link {
+  position: fixed;
+  z-index: 100;
+  top: 8px;
+  left: 8px;
+  padding: 10px 16px;
+  border-radius: 10px;
+  background: var(--ink);
+  color: var(--paper);
+  font-weight: 600;
+  text-decoration: none;
+  transform: translateY(-160%);
+}
+.skip-link:focus {
+  transform: none;
+}
+
+/* Long and short label of one button: display:none keeps the hidden one out of the accessible name. */
+.lbl-s {
+  display: none;
+}
+
+@media (max-width: 520px) {
+  /* Hidden on screen only: the words still name icon-only links for screen readers. */
+  .hide-xs {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  .lbl-l {
+    display: none;
+  }
+  .lbl-s {
+    display: inline;
+  }
+}

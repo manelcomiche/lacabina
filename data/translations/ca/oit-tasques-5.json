@@ -1,0 +1,1100 @@
+{
+ "_meta": {
+  "estat": "Traducció pròpia, no oficial, pendent de revisió lingüística.",
+  "metode": "Esborrany fet per lots amb assistència d'un model de llenguatge i el glossari comú (glossari.json); revisió d'una mostra de 20 tasques per lot. Les traduccions ja publicades a src/lib/instruments.ts es mantenen.",
+  "font": "OIT WP140, Final_Scores_ISCO08_Gmyrek_et_al_2025.xlsx, commit ce5fc25",
+  "data": "2026-11-24"
+ },
+ "5111-1": {
+  "en": "Greeting passengers entering aircraft or ships, checking tickets or boarding passes, and directing them to their seats or berths",
+  "ca": "Rebre els passatgers i passatgeres que pugen a l'avió o al vaixell, comprovar-ne els bitllets o les targetes d'embarcament i indicar-los el seient o la llitera"
+ },
+ "5111-2": {
+  "en": "Announcing, explaining and demonstrating safety and emergency procedures, such as the use of oxygen masks, seat belts, and life jackets",
+  "ca": "Anunciar, explicar i demostrar els procediments de seguretat i d'emergència, com ara l'ús de les màscares d'oxigen, els cinturons de seguretat i les armilles salvavides"
+ },
+ "5111-3": {
+  "en": "Assembling and serving pre-prepared meals and beverages",
+  "ca": "Disposar i servir àpats i begudes preparats prèviament"
+ },
+ "5111-4": {
+  "en": "Selling duty-free and other goods",
+  "ca": "Vendre productes lliures d'impostos i altres articles"
+ },
+ "5111-5": {
+  "en": "Taking care of general needs and comfort of passengers, answering inquiries, and keeping cabins clean and tidy",
+  "ca": "Atendre les necessitats generals i la comoditat del passatge, respondre consultes i mantenir les cabines netes i endreçades"
+ },
+ "5111-6": {
+  "en": "Directing and assisting passengers and following prescribed procedures in the event of an emergency, such as evacuating an aircraft following an emergency landing",
+  "ca": "Guiar i ajudar el passatge i seguir els procediments establerts en cas d'emergència, com ara evacuar un avió després d'un aterratge d'emergència"
+ },
+ "5111-7": {
+  "en": "Verifying that first aid kits and other emergency equipment are in working order",
+  "ca": "Verificar que les farmacioles i altres equips d'emergència funcionen correctament"
+ },
+ "5111-8": {
+  "en": "Administering first aid to passengers in distress",
+  "ca": "Fer primers auxilis al passatge que es troba malament"
+ },
+ "5111-9": {
+  "en": "Attending pre-flight briefings concerning weather, altitudes, routes, emergency procedures, crew coordination, lengths of flights, food and beverage services offered, and numbers of passengers",
+  "ca": "Assistir a les reunions informatives prèvies al vol sobre la meteorologia, les altituds, les rutes, els procediments d'emergència, la coordinació de la tripulació, la durada dels vols, els serveis de menjar i begudes que s'ofereixen i el nombre de persones que hi viatgen"
+ },
+ "5111-10": {
+  "en": "Preparing passengers and aircraft for take-off and landing",
+  "ca": "Preparar el passatge i l'avió per a l'enlairament i l'aterratge"
+ },
+ "5111-11": {
+  "en": "Determining special assistance needs of passengers such as small children, the elderly, or disabled persons",
+  "ca": "Determinar les necessitats d'assistència especial del passatge, com ara infants petits, gent gran o persones amb discapacitat"
+ },
+ "5112-1": {
+  "en": "Collecting and issuing tickets, passes or fares, and checking the validity of tickets issued previously",
+  "ca": "Cobrar i expedir bitllets, abonaments o tarifes, i comprovar la validesa dels bitllets expedits anteriorment"
+ },
+ "5112-2": {
+  "en": "Attending to sleeping-cars and their occupants on passenger trains",
+  "ca": "Atendre els cotxes llit i els seus ocupants als trens de passatgers"
+ },
+ "5112-3": {
+  "en": "Providing assistance with boarding, seating and luggage as required, especially to elderly, sick, or injured people",
+  "ca": "Ajudar a pujar, a seure i amb l'equipatge, segons calgui, especialment a les persones grans, malaltes o ferides"
+ },
+ "5112-4": {
+  "en": "Opening and closing doors for passengers",
+  "ca": "Obrir i tancar les portes per al passatge"
+ },
+ "5112-5": {
+  "en": "Performing equipment safety checks prior to departure",
+  "ca": "Fer comprovacions de seguretat dels equips abans de la sortida"
+ },
+ "5112-6": {
+  "en": "Signalling to drivers to stop or proceed",
+  "ca": "Fer senyals al personal de conducció perquè s'aturi o continuï"
+ },
+ "5112-7": {
+  "en": "Greeting passengers boarding transportation equipment, and announcing routes and stops",
+  "ca": "Rebre els passatgers i passatgeres que pugen al mitjà de transport i anunciar els itineraris i les parades"
+ },
+ "5112-8": {
+  "en": "Ensuring that safety regulations are respected",
+  "ca": "Vetllar pel compliment de la normativa de seguretat"
+ },
+ "5112-9": {
+  "en": "Responding to passengers requests and complaints and providing information about stops and connections",
+  "ca": "Respondre les peticions i les queixes del passatge i donar informació sobre parades i enllaços"
+ },
+ "5112-10": {
+  "en": "Taking appropriate action in case of emergencies or accidents",
+  "ca": "Prendre les mesures adequades en cas d'emergència o d'accident"
+ },
+ "5113-1": {
+  "en": "Escorting and guiding tourists on cruises and sightseeing tours",
+  "ca": "Acompanyar i guiar turistes en creuers i visites turístiques"
+ },
+ "5113-2": {
+  "en": "Escorting visitors through places of interest such as museums, exhibitions, theme parks, factories and other industrial establishments",
+  "ca": "Acompanyar visitants per llocs d'interès, com ara museus, exposicions, parcs temàtics, fàbriques i altres establiments industrials"
+ },
+ "5113-3": {
+  "en": "Describing and providing information on points of interest and exhibits and responding to questions",
+  "ca": "Descriure els llocs d'interès i les peces exposades, donar-ne informació i respondre preguntes"
+ },
+ "5113-4": {
+  "en": "Conducting educational activities for school children",
+  "ca": "Fer activitats educatives per a escolars"
+ },
+ "5113-5": {
+  "en": "Monitoring visitors' activities to ensure compliance with establishment or tour regulations and safety practices",
+  "ca": "Vigilar les activitats de les persones visitants per vetllar pel compliment de les normes de l'establiment o de la visita i de les pràctiques de seguretat"
+ },
+ "5113-6": {
+  "en": "Greeting and registering visitors and tour participants, and issuing any required identification badges or safety devices",
+  "ca": "Rebre i registrar les persones visitants i participants en les visites, i lliurar-los les acreditacions o els dispositius de seguretat necessaris"
+ },
+ "5113-7": {
+  "en": "Distributing brochures, showing audiovisual presentations, and explaining procedures and operations at tour sites",
+  "ca": "Repartir fullets, projectar presentacions audiovisuals i explicar els procediments i les operacions dels llocs que es visiten"
+ },
+ "5113-8": {
+  "en": "Providing for physical safety of groups, and performing activities such as providing first aid and directing emergency evacuations",
+  "ca": "Garantir la seguretat física dels grups i fer tasques com ara prestar primers auxilis i dirigir evacuacions d'emergència"
+ },
+ "5113-9": {
+  "en": "Resolving any problems with tour itineraries, service, or accommodation",
+  "ca": "Resoldre qualsevol problema amb els itineraris, el servei o l'allotjament de les visites"
+ },
+ "5120-1": {
+  "en": "Planning meals, preparing and cooking foodstuffs",
+  "ca": "Planificar els àpats i preparar i cuinar aliments"
+ },
+ "5120-2": {
+  "en": "Planning, supervising and coordinating the work of kitchen helpers",
+  "ca": "Planificar, supervisar i coordinar la feina dels ajudants de cuina"
+ },
+ "5120-3": {
+  "en": "Checking the quality of food",
+  "ca": "Comprovar la qualitat dels aliments"
+ },
+ "5120-4": {
+  "en": "Weighing, measuring and mixing ingredients according to recipes and personal judgement",
+  "ca": "Pesar, mesurar i barrejar ingredients segons les receptes i el propi criteri"
+ },
+ "5120-5": {
+  "en": "Regulating the temperature of ovens, grills, roasters and other cooking equipment",
+  "ca": "Regular la temperatura de forns, graelles, rostidors i altres equips de cocció"
+ },
+ "5120-6": {
+  "en": "Inspecting and cleaning the kitchen, kitchen equipment and serving areas, to ensure safe and sanitary food handling practices",
+  "ca": "Inspeccionar i netejar la cuina, els equips de cuina i les zones de servei, per garantir una manipulació dels aliments segura i higiènica"
+ },
+ "5120-7": {
+  "en": "Operating large-volume cooking equipment such as grills, deep-fat fryers or griddles",
+  "ca": "Fer funcionar equips de cocció de gran capacitat, com ara graelles, fregidores o planxes"
+ },
+ "5131-1": {
+  "en": "Setting tables with clean linen, cutlery, crockery and glassware",
+  "ca": "Parar taula amb estovalles netes, coberts, vaixella i cristalleria"
+ },
+ "5131-2": {
+  "en": "Greeting customers and presenting them with menus and beverage lists",
+  "ca": "Rebre la clientela i presentar-li la carta de menjars i la de begudes"
+ },
+ "5131-3": {
+  "en": "Advising on food and beverage choices",
+  "ca": "Aconsellar sobre l'elecció de menjars i begudes"
+ },
+ "5131-4": {
+  "en": "Taking orders for food and drinks and passing order to kitchen or bar staff",
+  "ca": "Prendre nota de les comandes de menjar i beguda i passar-les al personal de cuina o de barra"
+ },
+ "5131-5": {
+  "en": "Serving food and beverages to clients at tables",
+  "ca": "Servir menjar i begudes a la clientela a taula"
+ },
+ "5131-6": {
+  "en": "Clearing tables and returning dishes and cutlery to kitchen",
+  "ca": "Desparar les taules i tornar els plats i els coberts a la cuina"
+ },
+ "5131-7": {
+  "en": "Presenting bills, accepting payment and operating point of sales machines and cash registers",
+  "ca": "Presentar el compte, cobrar i fer funcionar terminals de punt de venda i caixes registradores"
+ },
+ "5132-1": {
+  "en": "Taking beverage orders from serving staff or directly from patrons",
+  "ca": "Prendre nota de les comandes de begudes del personal de sala o directament de la clientela"
+ },
+ "5132-2": {
+  "en": "Preparing and serving alcoholic and non-alcoholic drinks at a bar",
+  "ca": "Preparar i servir begudes alcohòliques i sense alcohol a la barra"
+ },
+ "5132-3": {
+  "en": "Washing used glassware, cleaning and maintaining bar service areas, tea and coffee-making areas and equipment such as espresso machines",
+  "ca": "Rentar la cristalleria usada, i netejar i mantenir la zona de barra, les zones de preparació de te i cafè i els equips, com ara les màquines d'espresso"
+ },
+ "5132-4": {
+  "en": "Collecting payment for sales, operating cash registers and balancing cash receipts",
+  "ca": "Cobrar les vendes, fer funcionar caixes registradores i quadrar la caixa"
+ },
+ "5132-5": {
+  "en": "Tapping kegs and attaching supply lines",
+  "ca": "Punxar els barrils i connectar-hi les línies de subministrament"
+ },
+ "5132-6": {
+  "en": "Assisting in keeping bar properly stocked and arranging bottles and glasses",
+  "ca": "Ajudar a mantenir la barra ben proveïda i a col·locar les ampolles i els gots"
+ },
+ "5132-7": {
+  "en": "Checking identification of customers to verify age requirements for purchase of alcohol",
+  "ca": "Comprovar la identificació de la clientela per verificar que té l'edat requerida per comprar alcohol"
+ },
+ "5132-8": {
+  "en": "Taking steps to limit problems related to excessive drinking such, as persuading customers to stop drinking, declining further service and ordering transportation",
+  "ca": "Prendre mesures per limitar els problemes derivats del consum excessiu d'alcohol, com ara convèncer la clientela perquè deixi de beure, negar-se a servir-li més begudes i demanar-li un mitjà de transport"
+ },
+ "5132-9": {
+  "en": "Mixing ingredients to prepare cocktails and other drinks",
+  "ca": "Barrejar ingredients per preparar còctels i altres begudes"
+ },
+ "5132-10": {
+  "en": "Serving snacks or other food items to customers at the bar",
+  "ca": "Servir aperitius o altres menjars a la clientela a la barra"
+ },
+ "5141-1": {
+  "en": "Cutting, washing, tinting and waving hair",
+  "ca": "Tallar, rentar, tenyir i ondular els cabells"
+ },
+ "5141-2": {
+  "en": "Shaving or trimming beards and moustaches",
+  "ca": "Afaitar o retallar barbes i bigotis"
+ },
+ "5141-3": {
+  "en": "Giving scalp treatment",
+  "ca": "Aplicar tractaments al cuir cabellut"
+ },
+ "5141-4": {
+  "en": "Fitting wigs according to customers’ requirements",
+  "ca": "Ajustar perruques segons les necessitats de la clientela"
+ },
+ "5141-5": {
+  "en": "Providing advice on hair care, beauty products and hairstyles",
+  "ca": "Assessorar sobre la cura dels cabells, els productes de bellesa i els pentinats"
+ },
+ "5141-6": {
+  "en": "Styling hair into dreadlocks and braids and adding hair extensions",
+  "ca": "Fer rastes i trenes i posar extensions de cabells"
+ },
+ "5141-7": {
+  "en": "Arranging appointments and collecting payments",
+  "ca": "Donar cites i cobrar"
+ },
+ "5141-8": {
+  "en": "Cleaning work areas and sanitizing instruments",
+  "ca": "Netejar les zones de treball i desinfectar els instruments"
+ },
+ "5142-1": {
+  "en": "Cleaning and applying creams, lotions and related products to face and other parts of the body",
+  "ca": "Netejar la cara i altres parts del cos i aplicar-hi cremes, locions i productes semblants"
+ },
+ "5142-2": {
+  "en": "Giving facial and body massage",
+  "ca": "Fer massatges facials i corporals"
+ },
+ "5142-3": {
+  "en": "Applying make-up to clients of a beauty parlour or to actors and other performers",
+  "ca": "Maquillar la clientela d'un saló de bellesa o actors, actrius i altres artistes"
+ },
+ "5142-4": {
+  "en": "Cleaning, shaping and polishing finger- and toe-nails and treating ailments of the human foot such as corns, calluses or deformed toe-nails",
+  "ca": "Netejar, donar forma i polir les ungles de les mans i dels peus, i tractar afeccions del peu com ara ulls de poll, durícies o ungles deformades"
+ },
+ "5142-5": {
+  "en": "Attending to clients taking baths and administering elementary massage",
+  "ca": "Atendre la clientela que pren banys i fer massatges senzills"
+ },
+ "5142-6": {
+  "en": "Using waxing, sugaring and depilation techniques to remove unwanted bodily hair",
+  "ca": "Fer servir tècniques de depilació amb cera, amb pasta de sucre i altres per eliminar el pèl corporal no desitjat"
+ },
+ "5142-7": {
+  "en": "Advising clients on diet and exercise to assist in weight loss and slimming",
+  "ca": "Assessorar la clientela sobre la dieta i l'exercici per ajudar-la a perdre pes i aprimar-se"
+ },
+ "5142-8": {
+  "en": "Arranging appointments and collecting payments",
+  "ca": "Donar cites i cobrar"
+ },
+ "5151-1": {
+  "en": "Engaging, training, discharging, organizing and supervising helpers, cleaners and other housekeeping staff",
+  "ca": "Contractar, formar, acomiadar, organitzar i supervisar ajudants, personal de neteja i altre personal de pisos"
+ },
+ "5151-2": {
+  "en": "Purchasing or controlling the purchase of supplies",
+  "ca": "Comprar els subministraments o controlar-ne la compra"
+ },
+ "5151-3": {
+  "en": "Controlling storage and issue of supplies",
+  "ca": "Controlar l'emmagatzematge i la distribució dels subministraments"
+ },
+ "5151-4": {
+  "en": "Supervising general welfare and conduct of individuals in institutions",
+  "ca": "Supervisar el benestar general i la conducta de les persones residents en institucions"
+ },
+ "5151-5": {
+  "en": "Sweeping or vacuum-cleaning, washing and polishing floors, furniture and other fixtures",
+  "ca": "Escombrar o passar l'aspiradora, fregar i enllustrar terres, mobles i altres elements fixos"
+ },
+ "5151-6": {
+  "en": "Making beds, cleaning bathrooms and supplying towels, soap and related items",
+  "ca": "Fer els llits, netejar els banys i reposar tovalloles, sabó i altres articles semblants"
+ },
+ "5151-7": {
+  "en": "Cleaning kitchens and generally helping with kitchen work, including dishwashing",
+  "ca": "Netejar cuines i ajudar en general a les tasques de cuina, inclòs rentar els plats"
+ },
+ "5151-8": {
+  "en": "Restocking mini-bars and replenishing items such as drinking glasses and writing equipment",
+  "ca": "Reposar els minibars i articles com ara gots i material d'escriptura"
+ },
+ "5152-1": {
+  "en": "Supervising workers employed in households as domestic staff",
+  "ca": "Supervisar el personal contractat com a servei domèstic a les llars"
+ },
+ "5152-2": {
+  "en": "Purchasing or controlling the purchase of supplies",
+  "ca": "Comprar els subministraments o controlar-ne la compra"
+ },
+ "5152-3": {
+  "en": "Controlling storage and issue of supplies",
+  "ca": "Controlar l'emmagatzematge i la distribució dels subministraments"
+ },
+ "5152-4": {
+  "en": "Assisting in cases of minor injury or illness by performing tasks such as taking temperature, giving medicine, putting on bandages",
+  "ca": "Ajudar en casos de lesions o malalties lleus amb tasques com ara prendre la temperatura, donar medicaments o posar benes"
+ },
+ "5152-5": {
+  "en": "Sweeping or vacuum-cleaning, washing and polishing floors, furniture and other fixtures",
+  "ca": "Escombrar o passar l'aspiradora, fregar i enllustrar terres, mobles i altres elements fixos"
+ },
+ "5152-6": {
+  "en": "Making beds, cleaning bathrooms, supplying towels, soap and related items",
+  "ca": "Fer els llits, netejar els banys i reposar tovalloles, sabó i altres articles semblants"
+ },
+ "5152-7": {
+  "en": "Taking care of household pets and plants, receiving visitors, answering telephones, delivering messages and shopping for groceries",
+  "ca": "Tenir cura dels animals de companyia i de les plantes de la casa, rebre visites, atendre el telèfon, donar missatges i comprar queviures"
+ },
+ "5152-8": {
+  "en": "Preparing and cooking meals, setting and clearing tables and serving food and beverages",
+  "ca": "Preparar i cuinar àpats, parar i desparar taula i servir menjar i begudes"
+ },
+ "5152-9": {
+  "en": "Cleaning kitchens and generally helping with kitchen work, including dishwashing",
+  "ca": "Netejar cuines i ajudar en general a les tasques de cuina, inclòs rentar els plats"
+ },
+ "5153-1": {
+  "en": "Supervising the work of cleaning, housekeeping and building maintenance staff and contractors",
+  "ca": "Supervisar la feina del personal de neteja, de pisos i de manteniment de l'edifici i de les empreses contractades"
+ },
+ "5153-2": {
+  "en": "Participating in cleaning, simple repairs and maintenance of building interiors",
+  "ca": "Participar en la neteja, les reparacions senzilles i el manteniment de l'interior dels edificis"
+ },
+ "5153-3": {
+  "en": "Tending furnaces and boilers to ensure provision of heat and hot water",
+  "ca": "Vigilar els forns i les calderes per garantir el subministrament de calefacció i d'aigua calenta"
+ },
+ "5153-4": {
+  "en": "Regulating conduct of tenants and visitors in such matters as noise abatement or misuse of property",
+  "ca": "Regular la conducta de les persones llogateres i visitants en qüestions com ara la reducció del soroll o el mal ús de la propietat"
+ },
+ "5153-5": {
+  "en": "Providing small services to absent tenants such as accepting deliveries on their behalf or providing requested information to callers",
+  "ca": "Fer petits serveis a les persones llogateres absents, com ara recollir lliuraments en nom seu o donar la informació que demanen les persones que truquen"
+ },
+ "5153-6": {
+  "en": "Notifying management and owners of buildings of the need for major repairs",
+  "ca": "Avisar l'administració i la propietat dels edificis quan calen reparacions importants"
+ },
+ "5153-7": {
+  "en": "Patrolling buildings to ensure security is maintained",
+  "ca": "Patrullar pels edificis per mantenir-ne la seguretat"
+ },
+ "5153-8": {
+  "en": "Filling out registration forms and providing tenants with copies of rules",
+  "ca": "Omplir formularis de registre i lliurar a les persones llogateres còpies de les normes"
+ },
+ "5161-1": {
+  "en": "Casting horoscopes of individuals at birth or later to recount past and forecast future events and conditions of their lives",
+  "ca": "Fer horòscops de persones des del naixement o més endavant per explicar fets passats i predir els fets i les circumstàncies futurs de la seva vida"
+ },
+ "5161-2": {
+  "en": "Interpreting characteristics of clients’ palms, samples of playing cards, position of tea leaves or coffee remnants in a cup, shapes and patterns of bones of dead animals, etc",
+  "ca": "Interpretar les característiques de les mans de la clientela, cartes de joc, la posició de les fulles de te o els pòsits de cafè en una tassa, les formes i els dibuixos d'ossos d'animals morts, etc."
+ },
+ "5161-3": {
+  "en": "Forecasting future events on the basis of these interpretations",
+  "ca": "Predir fets futurs a partir d'aquestes interpretacions"
+ },
+ "5161-4": {
+  "en": "Determining auspicious times for various human activities such as inaugurations, marriages, journeys and religious and other ceremonies",
+  "ca": "Determinar els moments propicis per a diverses activitats humanes, com ara inauguracions, casaments, viatges i cerimònies religioses i d'altres tipus"
+ },
+ "5161-5": {
+  "en": "Giving warnings and advice on possible courses of action",
+  "ca": "Fer advertiments i donar consells sobre les possibles maneres d'actuar"
+ },
+ "5161-6": {
+  "en": "Advising individuals on precautions to be taken to avoid evil influences",
+  "ca": "Aconsellar les persones sobre les precaucions que han de prendre per evitar les males influències"
+ },
+ "5162-1": {
+  "en": "Providing companionship to employer by accompanying him/her to various places, reading, conversing and participating in activities such as sports",
+  "ca": "Fer companyia a la persona contractant acompanyant-la a diversos llocs, llegint, conversant i participant en activitats com ara esports"
+ },
+ "5162-2": {
+  "en": "Assisting in entertaining visitors in employer's home",
+  "ca": "Ajudar a atendre les visites a la casa de la persona contractant"
+ },
+ "5162-3": {
+  "en": "Keeping wardrobe and personal effects of the employer in good order",
+  "ca": "Mantenir en bon estat el vestuari i els efectes personals de la persona contractant"
+ },
+ "5163-1": {
+  "en": "Making arrangements for, and conducting, funerals, cremations and burials",
+  "ca": "Organitzar i dirigir funerals, cremacions i enterraments"
+ },
+ "5163-2": {
+  "en": "Embalming human bodies to retard or arrest the process of decay",
+  "ca": "Embalsamar cossos humans per retardar o aturar el procés de descomposició"
+ },
+ "5163-3": {
+  "en": "Conforming to health and sanitation and ensuring that legal requirements concerning embalming are met",
+  "ca": "Complir les normes sanitàries i d'higiene i vetllar pel compliment dels requisits legals sobre l'embalsamament"
+ },
+ "5163-4": {
+  "en": "Incising and closing incisions on various parts of the body and reshaping or reconstructing disfigured or maimed bodies when necessary",
+  "ca": "Fer incisions i tancar-les en diverses parts del cos, i remodelar o reconstruir els cossos desfigurats o mutilats quan calgui"
+ },
+ "5163-5": {
+  "en": "Dressing bodies and placing them in caskets",
+  "ca": "Vestir els cossos i posar-los als taüts"
+ },
+ "5163-6": {
+  "en": "Conducting interviews to arrange for preparation of obituary notices, to assist with the selection of caskets or urns, and to determine the location and time of burials or cremations",
+  "ca": "Fer entrevistes per preparar les esqueles, ajudar a triar els taüts o les urnes i fixar el lloc i l'hora dels enterraments o les cremacions"
+ },
+ "5164-1": {
+  "en": "Bathing and feeding animals",
+  "ca": "Banyar i alimentar els animals"
+ },
+ "5164-2": {
+  "en": "Leading or carrying animals to treatment room and holding them during treatment",
+  "ca": "Conduir o portar en braços els animals a la sala de tractament i subjectar-los durant el tractament"
+ },
+ "5164-3": {
+  "en": "Cleaning and sterilising veterinary surgical instruments",
+  "ca": "Netejar i esterilitzar l'instrumental quirúrgic veterinari"
+ },
+ "5164-4": {
+  "en": "Labelling drugs, chemicals and other pharmaceutical preparations and replenishing stock",
+  "ca": "Etiquetar medicaments, productes químics i altres preparats farmacèutics i reposar-ne les existències"
+ },
+ "5164-5": {
+  "en": "Sterilising bottles, beakers and other equipment",
+  "ca": "Esterilitzar ampolles, vasos de precipitats i altres equips"
+ },
+ "5164-6": {
+  "en": "Cleaning, organizing, and disinfecting animal quarters such as pens, stables, cages and yards, and animal equipment such as saddles and bridles",
+  "ca": "Netejar, endreçar i desinfectar els allotjaments dels animals, com ara corrals, estables, gàbies i patis, i l'equip dels animals, com ara selles i brides"
+ },
+ "5164-7": {
+  "en": "Collecting and recording animal information such as weight, size, physical condition, treatments received, medications given and food intake",
+  "ca": "Recollir i registrar informació sobre els animals, com ara el pes, la mida, l'estat físic, els tractaments rebuts, els medicaments administrats i la ingesta d'aliment"
+ },
+ "5164-8": {
+  "en": "Training animals to develop and maintain desired behaviours for competition, entertainment, obedience, security, riding and other activities",
+  "ca": "Ensinistrar animals perquè adquireixin i mantinguin els comportaments desitjats per a competicions, espectacles, obediència, seguretat, monta i altres activitats"
+ },
+ "5164-9": {
+  "en": "Grooming animals by performing tasks such as washing, brushing, clipping, and trimming coats, cutting nails and cleaning ears",
+  "ca": "Fer la toaleta dels animals amb tasques com ara rentar, raspallar, esquilar i retallar el pelatge, tallar les ungles i netejar les orelles"
+ },
+ "5165-1": {
+  "en": "Instructing students under actual driving conditions, and explaining and demonstrating the operation of brakes, clutch, gear selection, automatic transmission, signals and lights",
+  "ca": "Instruir l'alumnat en condicions reals de conducció, i explicar i demostrar el funcionament dels frens, l'embragatge, el canvi de marxes, la transmissió automàtica, els intermitents i els llums"
+ },
+ "5165-2": {
+  "en": "Teaching road traffic regulations",
+  "ca": "Ensenyar les normes de circulació"
+ },
+ "5165-3": {
+  "en": "Teaching road craft and road safety",
+  "ca": "Ensenyar tècniques de conducció i seguretat viària"
+ },
+ "5165-4": {
+  "en": "Advising students when they are ready to undergo driving examination",
+  "ca": "Indicar a l'alumnat quan està preparat per fer l'examen de conduir"
+ },
+ "5165-5": {
+  "en": "Advising on and teaching advanced driving techniques required for emergency situations",
+  "ca": "Assessorar sobre les tècniques de conducció avançada necessàries en situacions d'emergència i ensenyar-les"
+ },
+ "5165-6": {
+  "en": "Illustrating and explaining handling and mechanical operation of motor vehicles and driving techniques using blackboard diagrams and audiovisual aids",
+  "ca": "Il·lustrar i explicar el maneig i el funcionament mecànic dels vehicles de motor i les tècniques de conducció amb diagrames a la pissarra i mitjans audiovisuals"
+ },
+ "5169-1": {
+  "en": "Accompanying clients to restaurants and other outings",
+  "ca": "Acompanyar la clientela a restaurants i altres sortides"
+ },
+ "5169-2": {
+  "en": "Acting as a dancing partner",
+  "ca": "Fer de parella de ball"
+ },
+ "5169-3": {
+  "en": "Welcoming clients to a night-club and ensuring that they are entertained well",
+  "ca": "Rebre la clientela en un local nocturn i vetllar perquè s'ho passi bé"
+ },
+ "5211-1": {
+  "en": "Obtaining permission to set up a stand at a particular place in streets, markets or other open spaces",
+  "ca": "Obtenir permís per instal·lar una parada en un lloc concret del carrer, de mercats o d'altres espais oberts"
+ },
+ "5211-2": {
+  "en": "Determining product mix, stock and price levels for goods to be sold",
+  "ca": "Determinar l'assortiment de productes, les existències i els preus de les mercaderies que es vendran"
+ },
+ "5211-3": {
+  "en": "Buying or contracting a regular supply of goods to be sold from wholesale suppliers or directly from producers",
+  "ca": "Comprar a majoristes o directament a productors les mercaderies que es vendran, o contractar-ne un subministrament regular"
+ },
+ "5211-4": {
+  "en": "Erecting and dismantling stalls and stands, and transporting, storing, loading and unloading goods for sale",
+  "ca": "Muntar i desmuntar parades i estands, i transportar, emmagatzemar, carregar i descarregar les mercaderies per vendre"
+ },
+ "5211-5": {
+  "en": "Demonstrating and selling goods and accepting payment",
+  "ca": "Mostrar i vendre mercaderies i cobrar"
+ },
+ "5211-6": {
+  "en": "Stacking and displaying goods for sale, and wrapping and packing goods sold",
+  "ca": "Apilar i exposar les mercaderies per vendre, i embolicar i empaquetar les mercaderies venudes"
+ },
+ "5211-7": {
+  "en": "Keeping accounts and maintaining a record of stock levels",
+  "ca": "Portar els comptes i un registre de les existències"
+ },
+ "5212-1": {
+  "en": "Obtaining permission or a licence, where required, to sell food and drinks on the street or in a public place",
+  "ca": "Obtenir el permís o la llicència necessaris, quan calgui, per vendre menjar i begudes al carrer o en un espai públic"
+ },
+ "5212-2": {
+  "en": "Obtaining food and drinks for sale",
+  "ca": "Proveir-se de menjar i begudes per vendre"
+ },
+ "5212-3": {
+  "en": "Preparing, either beforehand or on the spot, food and drinks for sale",
+  "ca": "Preparar, prèviament o al moment, el menjar i les begudes per vendre"
+ },
+ "5212-4": {
+  "en": "Loading and unloading, pushing, pedalling or carrying handcarts, trucks, trays or baskets to bring food and drinks to the desired place in the street, or to public places such as stations or cinemas",
+  "ca": "Carregar i descarregar, empènyer, pedalar o portar carretons de mà, carros, safates o cistells per dur el menjar i les begudes al lloc desitjat del carrer o a espais públics com ara estacions o cinemes"
+ },
+ "5212-5": {
+  "en": "Displaying and selling food and drinks and accepting payment",
+  "ca": "Exposar i vendre menjar i begudes i cobrar"
+ },
+ "5221-1": {
+  "en": "Determining product mix, stock and price levels for goods to be sold",
+  "ca": "Determinar l'assortiment de productes, les existències i els preus de les mercaderies que es vendran"
+ },
+ "5221-2": {
+  "en": "Purchasing and ordering goods for sale from markets, wholesalers and other suppliers",
+  "ca": "Comprar i encarregar mercaderies per vendre a mercats, majoristes i altres proveïdors"
+ },
+ "5221-3": {
+  "en": "Budgeting and maintaining records of stock levels and financial transactions",
+  "ca": "Elaborar pressupostos i portar registres de les existències i de les operacions financeres"
+ },
+ "5221-4": {
+  "en": "Determining prices and displaying goods for sale",
+  "ca": "Fixar els preus i exposar les mercaderies per vendre"
+ },
+ "5221-5": {
+  "en": "Selling goods to customers and advising them on product use",
+  "ca": "Vendre mercaderies a la clientela i assessorar-la sobre l'ús dels productes"
+ },
+ "5221-6": {
+  "en": "Examining returned goods and deciding on appropriate action",
+  "ca": "Examinar les mercaderies retornades i decidir què se n'ha de fer"
+ },
+ "5221-7": {
+  "en": "Taking inventory of goods in stock",
+  "ca": "Fer l'inventari de les mercaderies en estoc"
+ },
+ "5222-1": {
+  "en": "Planning and preparing work schedules and assigning staff to specific duties",
+  "ca": "Planificar i preparar els horaris de treball i assignar tasques concretes al personal"
+ },
+ "5222-2": {
+  "en": "Instructing staff on sales procedures, including how to handle difficult or complex cases",
+  "ca": "Instruir el personal sobre els procediments de venda, inclosa la manera de gestionar els casos difícils o complexos"
+ },
+ "5222-3": {
+  "en": "Ensuring that customers receive prompt service",
+  "ca": "Vetllar perquè la clientela sigui atesa amb rapidesa"
+ },
+ "5222-4": {
+  "en": "Participating in and providing advice to managers on interviewing, hiring, training, evaluating, promoting and dismissing staff, and resolving staff grievances",
+  "ca": "Participar en les entrevistes, la contractació, la formació, l'avaluació, la promoció i l'acomiadament del personal i assessorar-hi la direcció, i resoldre les queixes del personal"
+ },
+ "5222-5": {
+  "en": "Examining returned goods and deciding on appropriate action",
+  "ca": "Examinar les mercaderies retornades i decidir què se n'ha de fer"
+ },
+ "5222-6": {
+  "en": "Taking inventory of goods for sale and ordering new stock",
+  "ca": "Fer l'inventari de les mercaderies per vendre i encarregar existències noves"
+ },
+ "5222-7": {
+  "en": "Ensuring that goods and services are correctly priced and displayed",
+  "ca": "Vetllar perquè les mercaderies i els serveis tinguin el preu correcte i estiguin ben exposats"
+ },
+ "5222-8": {
+  "en": "Ensuring that safety procedures are enforced",
+  "ca": "Vetllar perquè s'apliquin els procediments de seguretat"
+ },
+ "5223-1": {
+  "en": "Determining customer requirements and advising on product range, price, delivery, warranties and product use and care",
+  "ca": "Determinar les necessitats de la clientela i assessorar-la sobre la gamma de productes, el preu, el lliurament, les garanties i l'ús i el manteniment dels productes"
+ },
+ "5223-2": {
+  "en": "Demonstrating and explaining to customers the establishment's goods and services",
+  "ca": "Mostrar i explicar a la clientela els productes i els serveis de l'establiment"
+ },
+ "5223-3": {
+  "en": "Selling goods and services, accepting payment by a variety of payment methods, preparing sales invoices and recording sales using cash registers",
+  "ca": "Vendre productes i serveis, cobrar amb diverses formes de pagament, preparar les factures de venda i registrar les vendes a la caixa registradora"
+ },
+ "5223-4": {
+  "en": "Assisting with the ongoing management of stock such as product inventories and participating in stock takes",
+  "ca": "Ajudar en la gestió habitual de les existències, com ara els inventaris de productes, i participar en els recomptes d'estoc"
+ },
+ "5223-5": {
+  "en": "Stacking and displaying goods for sale, and wrapping and packing goods sold",
+  "ca": "Apilar i exposar les mercaderies per vendre, i embolicar i empaquetar les mercaderies venudes"
+ },
+ "5230-1": {
+  "en": "Receiving and verifying payment by cash, cheque, credit card or automatic debit in stores, ticket offices or similar establishments",
+  "ca": "Rebre i verificar els pagaments en efectiu, amb xec, amb targeta de crèdit o per domiciliació en botigues, taquilles o establiments semblants"
+ },
+ "5230-2": {
+  "en": "Giving change and issuing receipts",
+  "ca": "Tornar el canvi i lliurar tiquets de compra"
+ },
+ "5230-3": {
+  "en": "Issuing tickets for attendance at sporting and cultural events",
+  "ca": "Expedir entrades per a esdeveniments esportius i culturals"
+ },
+ "5230-4": {
+  "en": "Counting and recording money received or paid out and balancing against cash register sales records",
+  "ca": "Comptar i registrar els diners cobrats o pagats i quadrar-los amb els registres de vendes de la caixa registradora"
+ },
+ "5230-5": {
+  "en": "Receiving incoming cash, checking it against sales slips and other documents, and preparing it for deposit at financial institute",
+  "ca": "Rebre l'efectiu que entra, comprovar-lo amb els tiquets de venda i altres documents, i preparar-lo per ingressar-lo en una entitat financera"
+ },
+ "5230-6": {
+  "en": "Operating cash register to calculate total to be paid from or to clients",
+  "ca": "Fer funcionar la caixa registradora per calcular l'import total que ha de pagar la clientela o que se li ha de pagar"
+ },
+ "5230-7": {
+  "en": "Scanning, weighing and recording prices of goods",
+  "ca": "Escanejar, pesar i registrar el preu dels productes"
+ },
+ "5230-8": {
+  "en": "Wrapping and placing merchandise in bags",
+  "ca": "Embolicar la mercaderia i posar-la en bosses"
+ },
+ "5241-1": {
+  "en": "Dressing in sample apparel of new or current styles or of type wanted by customer",
+  "ca": "Vestir peces de mostra d'estils nous o actuals, o del tipus que vol la clientela"
+ },
+ "5241-2": {
+  "en": "Walking, turning and posing to demonstrate, to best advantage, style and characteristics of garments, fashion accessories and other merchandise",
+  "ca": "Caminar, girar-se i posar per mostrar, de la manera més favorable, l'estil i les característiques de peces de roba, complements de moda i altres articles"
+ },
+ "5241-3": {
+  "en": "Posing as subject for sculpture, painting and other types of visual art",
+  "ca": "Posar com a model per a escultures, pintures i altres tipus d'arts visuals"
+ },
+ "5241-4": {
+  "en": "Posing for still photography for magazines and other advertising media",
+  "ca": "Posar per a fotografies de revistes i altres mitjans publicitaris"
+ },
+ "5241-5": {
+  "en": "Posing for television, video and cinema commercials and other productions",
+  "ca": "Posar per a anuncis de televisió, vídeo i cinema i altres produccions"
+ },
+ "5242-1": {
+  "en": "Setting up displays and demonstrating articles for sale to inform customers about their characteristics and mode of use, as well as to stimulate buying interest",
+  "ca": "Muntar expositors i fer demostracions d'articles en venda per informar la clientela sobre les seves característiques i la manera d'utilitzar-los, i també per despertar-ne l'interès de compra"
+ },
+ "5242-2": {
+  "en": "Answering questions and offering advice on the use of goods",
+  "ca": "Respondre preguntes i assessorar sobre l'ús dels productes"
+ },
+ "5242-3": {
+  "en": "Selling goods or directing customers to sales staff",
+  "ca": "Vendre productes o adreçar la clientela al personal de vendes"
+ },
+ "5242-4": {
+  "en": "Taking orders and making arrangements for payment, delivery and collection of goods",
+  "ca": "Prendre comandes i organitzar el pagament, el lliurament i la recollida dels productes"
+ },
+ "5242-5": {
+  "en": "Offering sample goods and distributing catalogues and advertising material",
+  "ca": "Oferir mostres de productes i repartir catàlegs i material publicitari"
+ },
+ "5243-1": {
+  "en": "Giving details of various goods or services and of terms of sale by visiting clients and potential clients in private homes",
+  "ca": "Explicar els detalls de diversos productes o serveis i les condicions de venda visitant clients i clients potencials als seus domicilis"
+ },
+ "5243-2": {
+  "en": "Demonstrating or describing goods or services on offer",
+  "ca": "Fer demostracions o descripcions dels productes o serveis que s'ofereixen"
+ },
+ "5243-3": {
+  "en": "Recording orders and transactions and placing orders received with suppliers",
+  "ca": "Registrar les comandes i les operacions i passar les comandes rebudes als proveïdors"
+ },
+ "5243-4": {
+  "en": "Preparing invoices and sales contracts and accepting payment",
+  "ca": "Preparar factures i contractes de venda i cobrar"
+ },
+ "5243-5": {
+  "en": "Distributing letters, information sheets and other documents to clients",
+  "ca": "Repartir cartes, fulls informatius i altres documents a la clientela"
+ },
+ "5243-6": {
+  "en": "Compiling lists of prospective clients and calling on them to obtain new business",
+  "ca": "Elaborar llistes de clients potencials i visitar-los per aconseguir negoci nou"
+ },
+ "5243-7": {
+  "en": "Travelling between sales areas and clients and transporting samples or goods for sale",
+  "ca": "Desplaçar-se entre les zones de venda i la clientela i transportar mostres o mercaderies per vendre"
+ },
+ "5244-1": {
+  "en": "Promoting goods and services by telephone or electronic mail, following scripts and working from lists of contacts",
+  "ca": "Promocionar productes i serveis per telèfon o correu electrònic, seguint guions i treballant amb llistes de contactes"
+ },
+ "5244-2": {
+  "en": "Creating interest in goods and services, and seeking a sale or agreement to see sales representatives",
+  "ca": "Despertar l'interès pels productes i serveis, i intentar aconseguir una venda o una cita amb el personal comercial"
+ },
+ "5244-3": {
+  "en": "Arranging processing and despatch of goods and services, information kits and brochures to customers",
+  "ca": "Organitzar la tramitació i l'enviament de productes i serveis, dossiers informatius i fullets a la clientela"
+ },
+ "5244-4": {
+  "en": "Arranging appointments for sales representatives",
+  "ca": "Concertar cites per al personal comercial"
+ },
+ "5244-5": {
+  "en": "Recording notes for follow-up action and updating marketing databases to reflect changes to the status of each customer",
+  "ca": "Anotar el seguiment pendent i actualitzar les bases de dades de màrqueting per reflectir els canvis en la situació de cada client"
+ },
+ "5244-6": {
+  "en": "Reporting competitor activities and issues raised by contacts for attention by managers",
+  "ca": "Informar la direcció de les activitats de la competència i de les qüestions plantejades pels contactes perquè les tingui en compte"
+ },
+ "5244-7": {
+  "en": "Maintaining statistics of calls made and successes achieved",
+  "ca": "Portar estadístiques de les trucades fetes i dels èxits aconseguits"
+ },
+ "5244-8": {
+  "en": "Submitting periodic reports on telemarketing activities and results",
+  "ca": "Presentar informes periòdics sobre les activitats i els resultats del telemàrqueting"
+ },
+ "5245-1": {
+  "en": "Filling fuel tanks and containers to level specified by customer",
+  "ca": "Omplir dipòsits i recipients de combustible fins al nivell que indica la clientela"
+ },
+ "5245-2": {
+  "en": "Checking and replenishing air pressure in vehicle tyres, and oil and other vehicle fluid levels",
+  "ca": "Comprovar i ajustar la pressió dels pneumàtics dels vehicles i els nivells d'oli i d'altres líquids"
+ },
+ "5245-3": {
+  "en": "Washing vehicle windscreens and windows",
+  "ca": "Rentar els parabrises i les finestres dels vehicles"
+ },
+ "5245-4": {
+  "en": "Performing minor repair work to vehicles such as replacing tyres, light bulbs and windscreen wiper blades",
+  "ca": "Fer petites reparacions als vehicles, com ara canviar pneumàtics, bombetes i escobilles d'eixugaparabrises"
+ },
+ "5245-5": {
+  "en": "Maintaining and operating automatic car wash facilities",
+  "ca": "Mantenir i fer funcionar les instal·lacions de rentat automàtic de cotxes"
+ },
+ "5245-6": {
+  "en": "Collecting payments from customers for purchases",
+  "ca": "Cobrar les compres a la clientela"
+ },
+ "5245-7": {
+  "en": "Cleaning petrol pumps and surrounding driveway, shop and facilities",
+  "ca": "Netejar els sortidors de combustible i la zona del voltant, la botiga i les instal·lacions"
+ },
+ "5245-8": {
+  "en": "Undertaking stock control and preparing reports on fuel, oil, accessories and other items sold",
+  "ca": "Controlar les existències i preparar informes sobre el combustible, l'oli, els accessoris i altres articles venuts"
+ },
+ "5246-1": {
+  "en": "Serving food to customers at counters",
+  "ca": "Servir menjar a la clientela al taulell"
+ },
+ "5246-2": {
+  "en": "Ascertaining the products desired by the customer, assisting them in making choices and taking orders",
+  "ca": "Esbrinar quins productes vol la clientela, ajudar-la a triar i prendre nota de les comandes"
+ },
+ "5246-3": {
+  "en": "Cleaning, peeling, slicing and trimming foodstuffs using manual and electric appliances",
+  "ca": "Netejar, pelar, tallar a rodanxes i retallar aliments amb estris manuals i elèctrics"
+ },
+ "5246-4": {
+  "en": "Preparing simple food items and reheating prepared meals",
+  "ca": "Preparar menjars senzills i escalfar plats preparats"
+ },
+ "5246-5": {
+  "en": "Portioning and wrapping food or placing it directly on plates for service to patrons",
+  "ca": "Fer porcions i embolicar el menjar o posar-lo directament als plats per servir-lo a la clientela"
+ },
+ "5246-6": {
+  "en": "Packaging takeaway food",
+  "ca": "Envasar menjar per emportar"
+ },
+ "5246-7": {
+  "en": "Stocking refrigerators, salad, buffet bars and keeping records of the quantities of food used",
+  "ca": "Proveir les neveres, els bufets i les barres d'amanides i portar el registre de les quantitats d'aliments utilitzades"
+ },
+ "5246-8": {
+  "en": "Receiving payment for food items purchased",
+  "ca": "Cobrar els productes alimentaris comprats"
+ },
+ "5311-1": {
+  "en": "Assisting children to wash, dress and feed themselves",
+  "ca": "Ajudar els infants a rentar-se, vestir-se i menjar sols"
+ },
+ "5311-2": {
+  "en": "Taking children to and from school or outdoors for recreation",
+  "ca": "Acompanyar els infants a l'escola i de tornada, o a l'aire lliure per fer activitats d'esbarjo"
+ },
+ "5311-3": {
+  "en": "Playing games with children, or entertaining them by reading or storytelling",
+  "ca": "Jugar amb els infants, o entretenir-los llegint o explicant contes"
+ },
+ "5311-4": {
+  "en": "Assisting in the preparation of materials and equipment for children's education and recreational activities",
+  "ca": "Ajudar a preparar els materials i els equips per a les activitats educatives i d'esbarjo dels infants"
+ },
+ "5311-5": {
+  "en": "Managing children's behaviour and guiding their social development",
+  "ca": "Gestionar el comportament dels infants i orientar-ne el desenvolupament social"
+ },
+ "5311-6": {
+  "en": "Disciplining children and recommending or initiating other measures to control behaviour, such as caring for own clothing and picking up toys and books",
+  "ca": "Posar disciplina als infants i recomanar o aplicar altres mesures per regular-ne el comportament, com ara tenir cura de la pròpia roba i recollir les joguines i els llibres"
+ },
+ "5311-7": {
+  "en": "Observing and monitoring children's play activities",
+  "ca": "Observar i vigilar els infants mentre juguen"
+ },
+ "5311-8": {
+  "en": "Keeping records on individual children, including daily observations and information about activities, meals served, and medications administered",
+  "ca": "Portar registres de cada infant, amb les observacions diàries i informació sobre les activitats, els àpats servits i els medicaments administrats"
+ },
+ "5312-1": {
+  "en": "Demonstrating, supervising and participating in activities that enhance the physical, social, emotional and intellectual development of children in schools and pre-schools",
+  "ca": "Fer demostracions, supervisar i participar en activitats que afavoreixen el desenvolupament físic, social, emocional i intel·lectual dels infants a les escoles i escoles bressol"
+ },
+ "5312-2": {
+  "en": "Preparing indoor and outdoor areas for learning and recreational activities",
+  "ca": "Preparar els espais interiors i exteriors per a les activitats d'aprenentatge i d'esbarjo"
+ },
+ "5312-3": {
+  "en": "Assisting children with intellectual, physical, behavioural and other learning difficulties with their studies",
+  "ca": "Ajudar en els estudis els infants amb dificultats d'aprenentatge intel·lectuals, físiques, de conducta o d'altres tipus"
+ },
+ "5312-4": {
+  "en": "Assisting children individually to learn social skills",
+  "ca": "Ajudar individualment els infants a aprendre habilitats socials"
+ },
+ "5312-5": {
+  "en": "Assisting with preparing teaching materials, and copying and collating written and printed material",
+  "ca": "Ajudar a preparar materials didàctics, i copiar i ordenar material escrit i imprès"
+ },
+ "5312-6": {
+  "en": "Operating audio-visual equipment, computers and other teaching aides",
+  "ca": "Fer funcionar equips audiovisuals, ordinadors i altres recursos didàctics"
+ },
+ "5312-7": {
+  "en": "Distributing and collecting lesson material",
+  "ca": "Repartir i recollir el material de classe"
+ },
+ "5321-1": {
+  "en": "Providing care, support and treatment to patients and residents of medical, rehabilitative and residential care facilities according to treatment plans established by medical, nursing and other health professionals",
+  "ca": "Proporcionar atenció, suport i tractament als pacients i residents de centres mèdics, de rehabilitació i residencials, d'acord amb els plans de tractament establerts pel personal mèdic, d'infermeria i altres professionals de la salut"
+ },
+ "5321-2": {
+  "en": "Assisting patients with personal and therapeutic care needs such as personal hygiene, feeding, dressing, physical mobility and exercise, communication, taking oral medications and changing dressings",
+  "ca": "Ajudar els pacients en les necessitats de cura personal i terapèutica, com ara la higiene personal, l'alimentació, vestir-se, la mobilitat física i l'exercici, la comunicació, la presa de medicació oral i el canvi d'apòsits"
+ },
+ "5321-3": {
+  "en": "Positioning, lifting and turning patients and transporting them in wheelchairs or on movable beds",
+  "ca": "Col·locar, aixecar i girar els pacients, i traslladar-los en cadira de rodes o en llits mòbils"
+ },
+ "5321-4": {
+  "en": "Maintaining patients' environmental hygiene standards, such as cleaning patient rooms and changing bed linen",
+  "ca": "Mantenir les condicions d'higiene de l'entorn dels pacients, per exemple netejant les habitacions i canviant la roba de llit"
+ },
+ "5321-5": {
+  "en": "Providing massage and other non-pharmacological pain relief measures, such as during pregnancy and labour",
+  "ca": "Fer massatges i aplicar altres mesures no farmacològiques per alleujar el dolor, com ara durant l'embaràs i el part"
+ },
+ "5321-6": {
+  "en": "Observing patients’ condition, responses and behaviour and reporting changes to a health professional",
+  "ca": "Observar l'estat, les reaccions i el comportament dels pacients i comunicar els canvis a un o una professional de la salut"
+ },
+ "5322-1": {
+  "en": "Assisting clients with personal and therapeutic care needs such as personal hygiene, feeding, dressing, physical mobility and exercise, communication, taking oral medications and changing dressings, usually as per care plans established by a health professional",
+  "ca": "Ajudar les persones ateses en les necessitats de cura personal i terapèutica, com ara la higiene personal, l'alimentació, vestir-se, la mobilitat física i l'exercici, la comunicació, la presa de medicació oral i el canvi d'apòsits, normalment d'acord amb els plans de cures establerts per un o una professional de la salut"
+ },
+ "5322-2": {
+  "en": "Maintaining records of client care, changes in condition and responses to care and treatment, and reporting concerns or providing referrals to a health or social services professional",
+  "ca": "Portar registres de l'atenció a les persones ateses, dels canvis en el seu estat i de les reaccions a les cures i al tractament, i comunicar les incidències o derivar-les a un o una professional de la salut o dels serveis socials"
+ },
+ "5322-3": {
+  "en": "Positioning and lifting clients with physical mobility challenges, and helping transport them in wheelchairs and motor vehicles",
+  "ca": "Col·locar i aixecar les persones ateses amb dificultats de mobilitat física, i ajudar a traslladar-les en cadira de rodes i en vehicles de motor"
+ },
+ "5322-4": {
+  "en": "Providing clients and families with emotional support and information and advice on topics such as nutrition, hygiene, exercise, caring for infants or adapting to disability or illness",
+  "ca": "Donar suport emocional, informació i consells a les persones ateses i a les seves famílies sobre temes com ara la nutrició, la higiene, l'exercici, la cura dels nadons o l'adaptació a la discapacitat o la malaltia"
+ },
+ "5322-5": {
+  "en": "Maintaining clients' environmental hygiene standards, such as changing bed linen, washing clothes and dishes, and cleaning living quarters",
+  "ca": "Mantenir les condicions d'higiene de l'entorn de les persones ateses, per exemple canviant la roba de llit, rentant la roba i els plats i netejant l'habitatge"
+ },
+ "5322-6": {
+  "en": "Providing psychological support to clients such as through conversation or reading aloud",
+  "ca": "Donar suport psicològic a les persones ateses, per exemple conversant o llegint en veu alta"
+ },
+ "5322-7": {
+  "en": "Planning, purchasing, preparing, or serving meals to meet nutritional requirements and prescribed diets",
+  "ca": "Planificar, comprar, preparar o servir àpats d'acord amb les necessitats nutricionals i les dietes prescrites"
+ },
+ "5322-8": {
+  "en": "Providing support to parents and care for newborns during the postpartum period",
+  "ca": "Donar suport a les mares i els pares i tenir cura dels nadons durant el postpart"
+ },
+ "5322-9": {
+  "en": "Scheduling and accompanying clients for appointments with medical doctors and other health professionals or performing other errands",
+  "ca": "Programar les visites amb el personal mèdic i altres professionals de la salut i acompanyar-hi les persones ateses, o fer altres encàrrecs"
+ },
+ "5329-1": {
+  "en": "Cleaning and sterilizing surgical, dental and pharmaceutical instruments, bottles, beakers and other equipment",
+  "ca": "Netejar i esterilitzar instrumental quirúrgic, dental i farmacèutic, ampolles, vasos de precipitats i altres equips"
+ },
+ "5329-2": {
+  "en": "Labelling drugs, chemicals and other pharmaceutical preparations and replenishing stock on shelves",
+  "ca": "Etiquetar medicaments, productes químics i altres preparats farmacèutics i reposar-ne les existències als prestatges"
+ },
+ "5329-3": {
+  "en": "Lifting, turning and moving patients and transporting them in wheelchairs or on moveable beds",
+  "ca": "Aixecar, girar i moure els pacients i traslladar-los en cadira de rodes o en llits mòbils"
+ },
+ "5329-4": {
+  "en": "Preparing patients for examination or treatment",
+  "ca": "Preparar els pacients per a exploracions o tractaments"
+ },
+ "5329-5": {
+  "en": "Setting up instrument trays, preparing materials, and assisting dentists or radiographers during procedures",
+  "ca": "Preparar les safates d'instrumental i els materials, i assistir el personal d'odontologia o de radiologia durant les intervencions"
+ },
+ "5329-6": {
+  "en": "Exposing diagnostic X-rays",
+  "ca": "Fer radiografies diagnòstiques"
+ },
+ "5411-1": {
+  "en": "Responding to fire alarms and other calls for assistance, such as automobile and industrial accidents, bomb threats and other emergencies",
+  "ca": "Respondre a alarmes d'incendi i altres peticions d'ajuda, com ara accidents de trànsit i industrials, amenaces de bomba i altres emergències"
+ },
+ "5411-2": {
+  "en": "Controlling and extinguishing fires using manual and power equipment and fire-fighting chemicals",
+  "ca": "Controlar i extingir incendis amb equips manuals i mecànics i productes químics d'extinció"
+ },
+ "5411-3": {
+  "en": "Fighting special types of fires and using special equipment in industrial establishments",
+  "ca": "Combatre tipus especials d'incendis i fer servir equips especials en establiments industrials"
+ },
+ "5411-4": {
+  "en": "Rescuing people from burning buildings and accident sites and those trapped in dangerous situations",
+  "ca": "Rescatar persones d'edificis en flames i de llocs d'accidents, i les que han quedat atrapades en situacions perilloses"
+ },
+ "5411-5": {
+  "en": "Preventing or limiting the spread of dangerous substances in case of fires or accidents",
+  "ca": "Evitar o limitar la propagació de substàncies perilloses en cas d'incendi o d'accident"
+ },
+ "5411-6": {
+  "en": "Informing the public about fire prevention",
+  "ca": "Informar la ciutadania sobre la prevenció d'incendis"
+ },
+ "5412-1": {
+  "en": "Patrolling a specific area to maintain public order, responding to emergencies, protecting people and property and enforcing laws and regulations",
+  "ca": "Patrullar una zona determinada per mantenir l'ordre públic, respondre a emergències, protegir les persones i els béns i fer complir les lleis i la normativa"
+ },
+ "5412-2": {
+  "en": "Identifying, pursuing and arresting suspects and perpetrators of criminal acts",
+  "ca": "Identificar, perseguir i detenir persones sospitoses i autores d'actes delictius"
+ },
+ "5412-3": {
+  "en": "Directing traffic and assuming authority in the event of accidents",
+  "ca": "Dirigir el trànsit i assumir el comandament en cas d'accident"
+ },
+ "5412-4": {
+  "en": "Providing emergency assistance to victims of accidents, crimes and natural disasters",
+  "ca": "Prestar assistència d'emergència a les víctimes d'accidents, delictes i desastres naturals"
+ },
+ "5413-1": {
+  "en": "Searching arriving prisoners, putting their valuables in safekeeping, escorting prisoners to cells and locking them in",
+  "ca": "Escorcollar les persones internes que ingressen, guardar-ne els objectes de valor, acompanyar-les a les cel·les i tancar-les-hi"
+ },
+ "5413-2": {
+  "en": "Making periodic inspection tours of cells and inspecting and maintaining the security of locks, windows, doors and gates",
+  "ca": "Fer rondes d'inspecció periòdiques per les cel·les i inspeccionar i mantenir la seguretat dels panys, les finestres, les portes i les reixes"
+ },
+ "5413-3": {
+  "en": "Supervising prisoners at work and meals, and during recreation periods",
+  "ca": "Vigilar les persones internes durant la feina, els àpats i els períodes d'esbarjo"
+ },
+ "5413-4": {
+  "en": "Observing the conduct and behaviour of prisoners to prevent disturbances and escapes",
+  "ca": "Observar la conducta i el comportament de les persones internes per evitar aldarulls i fugues"
+ },
+ "5413-5": {
+  "en": "Patrolling prison areas to prevent escapes",
+  "ca": "Patrullar les zones de la presó per evitar fugues"
+ },
+ "5413-6": {
+  "en": "Assisting with the implementation of rehabilitation programmes",
+  "ca": "Ajudar a aplicar programes de rehabilitació"
+ },
+ "5413-7": {
+  "en": "Escorting prisoners in transit and during temporary leave",
+  "ca": "Escortar les persones internes durant els trasllats i els permisos temporals"
+ },
+ "5414-1": {
+  "en": "Patrolling premises and checking doors, windows and gates to prevent and detect signs of unauthorised entry",
+  "ca": "Patrullar les instal·lacions i revisar portes, finestres i reixes per evitar i detectar indicis d'entrades no autoritzades"
+ },
+ "5414-2": {
+  "en": "Controlling access to establishments, monitoring and authorizing the entrance or departure of employees and visitors, checking identification and issuing security passes",
+  "ca": "Controlar l'accés als establiments, vigilar i autoritzar l'entrada i la sortida del personal i de les persones visitants, comprovar-ne la identificació i lliurar acreditacions de seguretat"
+ },
+ "5414-3": {
+  "en": "Circulating among visitors, patrons, or employees to preserve order, protect property from theft or vandalism and enforce the regulations of the establishment",
+  "ca": "Circular entre visitants, clientela o personal per mantenir l'ordre, protegir els béns de robatoris o actes vandàlics i fer complir la normativa de l'establiment"
+ },
+ "5414-4": {
+  "en": "Responding to alarms, investigating disturbances and contacting superiors, police or fire fighters as appropriate",
+  "ca": "Respondre a alarmes, investigar alteracions de l'ordre i avisar els seus responsables, la policia o els bombers, segons correspongui"
+ },
+ "5414-5": {
+  "en": "Performing security checks of passengers and luggage at airports",
+  "ca": "Fer controls de seguretat del passatge i de l'equipatge als aeroports"
+ },
+ "5414-6": {
+  "en": "Picking up and ensuring the safe delivery of cash and valuables to banks, automated teller machines and retail establishments",
+  "ca": "Recollir efectiu i objectes de valor i garantir-ne el lliurament segur a bancs, caixers automàtics i establiments comercials"
+ },
+ "5419-1": {
+  "en": "Patrolling beaches and swimming pools to prevent accidents and to rescue bathers from drowning",
+  "ca": "Patrullar platges i piscines per evitar accidents i rescatar banyistes que s'ofeguen"
+ },
+ "5419-2": {
+  "en": "Monitoring traffic flow to locate safe gaps through which pedestrians can cross streets",
+  "ca": "Controlar el flux del trànsit per trobar moments segurs perquè els vianants puguin travessar el carrer"
+ },
+ "5419-3": {
+  "en": "Responding to citizen complaints concerning stray domestic animals, livestock and wildlife, issuing warnings and citations to owners and impounding lost, homeless and dangerous animals",
+  "ca": "Atendre les queixes de la ciutadania sobre animals domèstics, bestiar i fauna salvatge errants, fer advertiments i imposar sancions a les persones propietàries i recollir els animals perduts, abandonats i perillosos"
+ },
+ "5419-4": {
+  "en": "Patrolling an assigned area to enforce parking regulations",
+  "ca": "Patrullar una zona assignada per fer complir la normativa d'estacionament"
+ },
+ "5419-5": {
+  "en": "Directing traffic",
+  "ca": "Dirigir el trànsit"
+ }
+}

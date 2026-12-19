@@ -1,0 +1,1676 @@
+{
+ "_meta": {
+  "estat": "Traducció pròpia, no oficial, pendent de revisió lingüística.",
+  "metode": "Títols de les ocupacions ESCO de cada grup ISCO-08 (ca) i formes per a la cerca (cerca). Esborrany fet per lots amb assistència d'un model de llenguatge, amb el glossari comú (glossari.json) i l'etiqueta castellana oficial d'ESCO com a context; revisió d'una mostra de 20-25 entrades per lot i validació automàtica.",
+  "font": "ESCO v1.2.1 (API pública, selectedVersion=v1.2.1)",
+  "data": "2026-11-24"
+ },
+ "95f56fc4-99f9-49da-b942-1dfbc857e933": {
+  "en": "cabin crew manager",
+  "es": "sobrecargo",
+  "ca": "sobrecàrrec",
+  "cerca": [
+   "cap de cabina"
+  ]
+ },
+ "f20d3ae6-baeb-482c-b68d-c2fb115e5dde": {
+  "en": "flight attendant",
+  "es": "tripulante de cabina de pasajeros",
+  "ca": "auxiliar de vol",
+  "cerca": [
+   "tripulant de cabina",
+   "hostessa"
+  ]
+ },
+ "6a2270bc-3f69-4cfd-b99b-fdc2c70d1779": {
+  "en": "ship steward/ship stewardess",
+  "es": "azafato de barco/azafata de barco",
+  "ca": "auxiliar de passatge de vaixell",
+  "cerca": [
+   "hostessa de vaixell"
+  ]
+ },
+ "58ff0ec2-08ba-4b21-b765-babb6d76ca36": {
+  "en": "steward/stewardess",
+  "es": "azafato/azafata",
+  "ca": "auxiliar de passatge",
+  "cerca": [
+   "hostessa"
+  ]
+ },
+ "fa1aef45-49a4-4446-94b4-e2b563d9d025": {
+  "en": "train attendant",
+  "es": "auxiliar de tren de pasajeros",
+  "ca": "auxiliar de tren"
+ },
+ "9cee6106-04cf-401a-ae4c-b4b8652d6915": {
+  "en": "chief conductor",
+  "es": "revisor jefe/revisora jefe",
+  "ca": "interventor o interventora en cap",
+  "cerca": [
+   "interventor en cap",
+   "interventora en cap"
+  ]
+ },
+ "7720f392-6ea0-4455-a805-7b7eef38a709": {
+  "en": "passenger fare controller",
+  "es": "revisor/revisora",
+  "ca": "revisor o revisora",
+  "cerca": [
+   "revisor",
+   "revisora",
+   "interventor",
+   "interventora"
+  ]
+ },
+ "9653fb92-ad48-4865-a471-f270302fa93b": {
+  "en": "railway passenger service agent",
+  "es": "empleado de servicio de atención al viajero de tren/empleada de servicio de atención al viajero de tren",
+  "ca": "agent d'atenció al passatge ferroviari"
+ },
+ "ea034d66-0d35-4891-b82c-6434cad2c76f": {
+  "en": "train conductor",
+  "es": "interventor de ferrocarril/interventora de ferrocarril",
+  "ca": "interventor o interventora de tren",
+  "cerca": [
+   "interventor de tren",
+   "interventora de tren",
+   "revisor",
+   "revisora"
+  ]
+ },
+ "1185cfe1-49a7-44a7-8dee-45b2f36727f9": {
+  "en": "environmental education officer",
+  "es": "agente de educación medioambiental",
+  "ca": "educador o educadora ambiental",
+  "cerca": [
+   "educador ambiental",
+   "educadora ambiental"
+  ]
+ },
+ "26105840-8abb-4f91-a888-1211cb798b0b": {
+  "en": "park guide",
+  "es": "guía de parque natural",
+  "ca": "guia de parc natural"
+ },
+ "b476f45f-2c79-44d5-a4d7-fa357aa83074": {
+  "en": "tourist guide",
+  "es": "guía de turísmo",
+  "ca": "guia de turisme",
+  "cerca": [
+   "guia turístic",
+   "guia turística"
+  ]
+ },
+ "7c5e4ca1-e8be-4297-9014-509d5ba57210": {
+  "en": "zoo educator",
+  "es": "monitor de zoológico/monitora de zoológico",
+  "ca": "educador o educadora de zoològic",
+  "cerca": [
+   "educador de zoològic",
+   "educadora de zoològic"
+  ]
+ },
+ "90f75f67-495d-49fa-ab57-2f320e251d7e": {
+  "en": "cook",
+  "es": "cocinero/cocinera",
+  "ca": "cuiner o cuinera",
+  "cerca": [
+   "cuiner",
+   "cuinera"
+  ]
+ },
+ "9ab80ce6-504f-474f-bb91-98163e9d45fd": {
+  "en": "diet cook",
+  "es": "cocinero nutricionista/cocinera nutricionista",
+  "ca": "cuiner o cuinera de dietètica",
+  "cerca": [
+   "cuiner de dietètica",
+   "cuinera de dietètica"
+  ]
+ },
+ "b9de6d8b-1cf6-4722-bf8c-d73aad03bf87": {
+  "en": "fish cook",
+  "es": "cocinero especializado en pescados y mariscos/cocinera especializada en pescados y mariscos",
+  "ca": "cuiner o cuinera de peix i marisc",
+  "cerca": [
+   "cuiner de peix i marisc",
+   "cuinera de peix i marisc"
+  ]
+ },
+ "bbaa1444-2c0a-4f76-8375-d72e3ea968fd": {
+  "en": "grill cook",
+  "es": "cocinero especializado en parrilla/cocinera especializada en parrilla",
+  "ca": "cuiner o cuinera de brasa",
+  "cerca": [
+   "cuiner de brasa",
+   "cuinera de brasa"
+  ]
+ },
+ "11e6d39e-1295-40e7-8eea-3eb042bc7e34": {
+  "en": "industrial cook",
+  "es": "cocinero especializado en cocina industrial/cocinera especializada en cocina industrial",
+  "ca": "cuiner o cuinera de cuina industrial",
+  "cerca": [
+   "cuiner de cuina industrial",
+   "cuinera de cuina industrial",
+   "cuiner de col·lectivitats",
+   "cuinera de col·lectivitats"
+  ]
+ },
+ "985400a7-362f-4f91-941a-2e149d94ac2a": {
+  "en": "beer sommelier",
+  "es": "sumiller de cerveza",
+  "ca": "sommelier de cervesa"
+ },
+ "a20e4b15-a128-49b9-a06a-e790e3bd5c68": {
+  "en": "head sommelier",
+  "es": "sumiller jefe",
+  "ca": "sommelier en cap"
+ },
+ "53ed8787-3423-4843-8c63-7be1877d29e2": {
+  "en": "head waiter/head waitress",
+  "es": "jefe de sala/jefa de sala",
+  "ca": "cap de sala",
+  "cerca": [
+   "maître"
+  ]
+ },
+ "a1b86a8b-ad91-4192-b386-bbf89bb11699": {
+  "en": "restaurant host/restaurant hostess",
+  "es": "recepcionista de restaurante",
+  "ca": "recepcionista de restaurant",
+  "cerca": [
+   "hostessa de restaurant"
+  ]
+ },
+ "499f80e3-860c-48ef-8286-be929a93e254": {
+  "en": "sommelier",
+  "es": "sumiller/sumillera",
+  "ca": "sommelier",
+  "cerca": [
+   "sumiller"
+  ]
+ },
+ "d5db9d5c-2ebf-4a54-a79a-1b7e7ff70471": {
+  "en": "waiter/waitress",
+  "es": "camarero/camarera",
+  "ca": "cambrer o cambrera",
+  "cerca": [
+   "cambrer",
+   "cambrera"
+  ]
+ },
+ "2d92f7f5-d2b1-4223-92c4-23c33f8604fc": {
+  "en": "wine sommelier",
+  "es": "sumiller de vino",
+  "ca": "sommelier de vi"
+ },
+ "bf7d8b16-4e2c-48ef-b44e-dc25b2d0ab61": {
+  "en": "barista",
+  "es": "barista",
+  "ca": "barista"
+ },
+ "2f5e38a0-6578-4665-bdbd-e2ab505be140": {
+  "en": "bartender",
+  "es": "barman",
+  "ca": "bàrman",
+  "cerca": [
+   "cambrer de barra",
+   "cambrera de barra"
+  ]
+ },
+ "e20816a9-51d0-410b-b2c6-cbc22c1c4256": {
+  "en": "cocktail bartender",
+  "es": "coctelero/coctelera",
+  "ca": "cocteler o coctelera",
+  "cerca": [
+   "cocteler",
+   "coctelera"
+  ]
+ },
+ "4e0c14d6-b170-40f1-bcdc-703c0b92109b": {
+  "en": "barber",
+  "es": "barbero/barbera",
+  "ca": "barber o barbera",
+  "cerca": [
+   "barber",
+   "barbera"
+  ]
+ },
+ "82dea303-26e1-4bbc-a07c-cff3cac6b50e": {
+  "en": "hair stylist",
+  "es": "estilista capilar",
+  "ca": "estilista capil·lar"
+ },
+ "099c6bb0-22d3-4c5d-8bf5-70910af381ef": {
+  "en": "hairdresser",
+  "es": "peluquero/peluquera",
+  "ca": "perruquer o perruquera",
+  "cerca": [
+   "perruquer",
+   "perruquera"
+  ]
+ },
+ "55f6380c-7511-4c33-8fc4-c74f10f524fa": {
+  "en": "hairdresser assistant",
+  "es": "ayudante de peluquería",
+  "ca": "auxiliar de perruqueria"
+ },
+ "f60dc59b-7681-45d4-8114-b3a646e02ab2": {
+  "en": "performance hairdresser",
+  "es": "peluquero escénico/peluquera escénica",
+  "ca": "perruquer o perruquera d'espectacles",
+  "cerca": [
+   "perruquer d'espectacles",
+   "perruquera d'espectacles"
+  ]
+ },
+ "a1e1a788-2352-4172-8fcf-1f985a6968b0": {
+  "en": "aesthetician",
+  "es": "esteticista",
+  "ca": "esteticista"
+ },
+ "d3fd0898-51f7-42a3-8f44-09408fc796f6": {
+  "en": "beauty salon attendant",
+  "es": "empleado de salón de belleza/empleada de salón de belleza",
+  "ca": "empleat o empleada de saló de bellesa",
+  "cerca": [
+   "empleat de saló de bellesa",
+   "empleada de saló de bellesa",
+   "auxiliar d'estètica"
+  ]
+ },
+ "72413d91-f212-4ad6-bf95-8b78a37c041a": {
+  "en": "hair removal technician",
+  "es": "especialista en tratamientos de depilación",
+  "ca": "especialista en depilació"
+ },
+ "5dd01019-3999-4d90-bc8a-7a04b0b208b0": {
+  "en": "make-up and hair designer",
+  "es": "diseñador capilar y de maquillaje/diseñadora capilar y de maquillaje",
+  "ca": "dissenyador o dissenyadora de maquillatge i perruqueria",
+  "cerca": [
+   "dissenyador de maquillatge i perruqueria",
+   "dissenyadora de maquillatge i perruqueria",
+   "caracteritzador",
+   "caracteritzadora"
+  ]
+ },
+ "49713da4-4e97-4f82-bd1c-16ce7f9179b7": {
+  "en": "make-up artist",
+  "es": "maquillador/maquilladora",
+  "ca": "maquillador o maquilladora",
+  "cerca": [
+   "maquillador",
+   "maquilladora"
+  ]
+ },
+ "bced9b86-d4e7-42f8-bb47-acb2001b9bd0": {
+  "en": "manicurist",
+  "es": "manicuro/manicura",
+  "ca": "manicur o manicura",
+  "cerca": [
+   "manicur",
+   "manicura"
+  ]
+ },
+ "1978c6ff-37b4-48f1-9aa6-88b9c568f74f": {
+  "en": "masseur/masseuse",
+  "es": "masajista",
+  "ca": "massatgista"
+ },
+ "489b9a38-89a2-425c-95b9-79cec66379e1": {
+  "en": "pedicurist",
+  "es": "pedicuro/pedicura",
+  "ca": "pedicur o pedicura",
+  "cerca": [
+   "pedicur",
+   "pedicura"
+  ]
+ },
+ "d5ce0c23-6f8a-459f-9bf9-a7cb9768740a": {
+  "en": "personal stylist",
+  "es": "estilista personal",
+  "ca": "estilista personal",
+  "cerca": [
+   "assessor d'imatge",
+   "assessora d'imatge"
+  ]
+ },
+ "2d5a50c6-0bf4-45c3-805c-44d1bf1e3d12": {
+  "en": "spa attendant",
+  "es": "empleado de centro termal/empleada de centro termal",
+  "ca": "empleat o empleada de balneari",
+  "cerca": [
+   "empleat de balneari",
+   "empleada de balneari",
+   "auxiliar d'spa"
+  ]
+ },
+ "be375e11-9a70-47cb-8091-711c94ed0c13": {
+  "en": "tanning consultant",
+  "es": "especialista de centro de bronceado",
+  "ca": "especialista en bronzejat"
+ },
+ "763f82c2-81e3-48d2-9cdf-f532b5016a1f": {
+  "en": "weight loss consultant",
+  "es": "especialista en tratamientos de adelgazamiento",
+  "ca": "especialista en tractaments d'aprimament"
+ },
+ "e65a9b0e-7347-4f6e-945e-aaeee976ef6e": {
+  "en": "hotel butler",
+  "es": "mayordomo de hostelería/gobernanta de hostelería",
+  "ca": "majordom o majordoma d'hotel",
+  "cerca": [
+   "majordom d'hotel",
+   "majordoma d'hotel"
+  ]
+ },
+ "fae51298-03a8-4df4-829a-685dddc1580e": {
+  "en": "housekeeping supervisor",
+  "es": "supervisor de servicio de limpieza/supervisora de servicio de limpieza",
+  "ca": "supervisor o supervisora del servei de neteja",
+  "cerca": [
+   "supervisor del servei de neteja",
+   "supervisora del servei de neteja",
+   "governanta"
+  ]
+ },
+ "2171a849-4065-411c-8390-835b7782ed8b": {
+  "en": "bed and breakfast operator",
+  "es": "gerente de bed and breakfast",
+  "ca": "gerent de casa d'hostes",
+  "cerca": [
+   "bed and breakfast"
+  ]
+ },
+ "74cbe6fb-336f-4f3f-8c8f-7645b279a231": {
+  "en": "domestic butler",
+  "es": "mayordomo del servicio doméstico",
+  "ca": "majordom o majordoma de casa particular",
+  "cerca": [
+   "majordom de casa particular",
+   "majordoma de casa particular"
+  ]
+ },
+ "6d50f735-dca9-4a02-96dc-e4310ed98ae2": {
+  "en": "domestic housekeeper",
+  "es": "empleado del hogar/empleada del hogar",
+  "ca": "empleat o empleada de la llar",
+  "cerca": [
+   "empleat de la llar",
+   "empleada de la llar",
+   "treballador de la llar",
+   "treballadora de la llar"
+  ]
+ },
+ "1822bfc2-e735-449f-ba00-ca71eb5c062b": {
+  "en": "building caretaker",
+  "es": "conserje de edificio",
+  "ca": "conserge d'edifici",
+  "cerca": [
+   "porter",
+   "portera"
+  ]
+ },
+ "96430121-2757-4e96-9d6f-7517b25db4f7": {
+  "en": "house sitter",
+  "es": "vigilante de casas",
+  "ca": "cuidador o cuidadora de cases",
+  "cerca": [
+   "cuidador de cases",
+   "cuidadora de cases"
+  ]
+ },
+ "589efb6c-9080-40b2-ab6a-144955675967": {
+  "en": "verger",
+  "es": "sacristán/sacristana",
+  "ca": "sagristà o sagristana",
+  "cerca": [
+   "sagristà",
+   "sagristana"
+  ]
+ },
+ "6b0ad7c0-a37f-45c6-a486-ee943a11429e": {
+  "en": "astrologer",
+  "es": "astrólogo/astróloga",
+  "ca": "astròleg o astròloga",
+  "cerca": [
+   "astròleg",
+   "astròloga"
+  ]
+ },
+ "a1d0eb6b-20ac-4a2c-a7c1-9b016ea92b24": {
+  "en": "fortune teller",
+  "es": "adivino/adivina",
+  "ca": "endeví o endevina",
+  "cerca": [
+   "endeví",
+   "endevina",
+   "vident"
+  ]
+ },
+ "31d0e6b8-64ae-4b04-b988-dbee03a4aaa9": {
+  "en": "medium",
+  "es": "médium",
+  "ca": "mèdium"
+ },
+ "fd8b68c0-7341-44bb-855d-9b1254eade33": {
+  "en": "psychic",
+  "es": "parapsicólogo/parapsicóloga",
+  "ca": "vident",
+  "cerca": [
+   "parapsicòleg",
+   "parapsicòloga"
+  ]
+ },
+ "d5954a2b-a525-45b7-b6d9-b62efafc6c78": {
+  "en": "companion",
+  "es": "cuidador/cuidadora",
+  "ca": "cuidador o cuidadora de companyia",
+  "cerca": [
+   "cuidador de companyia",
+   "cuidadora de companyia",
+   "acompanyant"
+  ]
+ },
+ "aac0c510-f238-4dbe-beeb-1d7b73f4552c": {
+  "en": "cemetery attendant",
+  "es": "trabajador de cementerio/trabajadora de cementerio",
+  "ca": "treballador o treballadora de cementiri",
+  "cerca": [
+   "treballador de cementiri",
+   "treballadora de cementiri",
+   "enterrador",
+   "enterradora"
+  ]
+ },
+ "dc34c345-caf9-4ab7-b496-e18a572194ba": {
+  "en": "embalmer",
+  "es": "tanatopráctico/tanatopráctica",
+  "ca": "embalsamador o embalsamadora",
+  "cerca": [
+   "embalsamador",
+   "embalsamadora",
+   "tanatopractor",
+   "tanatopractora"
+  ]
+ },
+ "d7607255-746f-4ad4-bb4e-812e73d24983": {
+  "en": "funeral attendant",
+  "es": "empleado de pompas fúnebres/empleada de pompas fúnebres",
+  "ca": "empleat o empleada de pompes fúnebres",
+  "cerca": [
+   "empleat de pompes fúnebres",
+   "empleada de pompes fúnebres"
+  ]
+ },
+ "857ed740-f4ae-43d0-8295-d6181f1d7eed": {
+  "en": "funeral services director",
+  "es": "director de pompas fúnebres/directora de pompas fúnebres",
+  "ca": "director o directora de pompes fúnebres",
+  "cerca": [
+   "director de pompes fúnebres",
+   "directora de pompes fúnebres"
+  ]
+ },
+ "0b14d5d7-1bbe-4403-b9e6-7b0f37fc44fc": {
+  "en": "animal care attendant",
+  "es": "asistente de cuidado de animales/asistenta de cuidado de animales",
+  "ca": "auxiliar de cura d'animals"
+ },
+ "5a940ae0-3fa4-40f9-8ca4-17bf792da243": {
+  "en": "animal groomer",
+  "es": "peluquero de animales/peluquera de animales",
+  "ca": "perruquer o perruquera d'animals",
+  "cerca": [
+   "perruquer d'animals",
+   "perruquera d'animals",
+   "perruquer caní",
+   "perruquera canina"
+  ]
+ },
+ "1ee1b792-4d5f-4555-be4e-ce7e4c05d1a9": {
+  "en": "animal handler",
+  "es": "cuidador de animales/cuidadora de animales",
+  "ca": "cuidador o cuidadora d'animals",
+  "cerca": [
+   "cuidador d'animals",
+   "cuidadora d'animals"
+  ]
+ },
+ "7ceb2340-339c-4367-bc4e-e08f57c992f6": {
+  "en": "animal shelter worker",
+  "es": "trabajador de refugio de animales/trabajadora de refugio de animales",
+  "ca": "treballador o treballadora de refugi d'animals",
+  "cerca": [
+   "treballador de refugi d'animals",
+   "treballadora de refugi d'animals"
+  ]
+ },
+ "fc1da244-880f-407d-bfa7-789a2f468ea0": {
+  "en": "animal trainer",
+  "es": "entrenador de animales/entrenadora de animales",
+  "ca": "ensinistrador o ensinistradora d'animals",
+  "cerca": [
+   "ensinistrador d'animals",
+   "ensinistradora d'animals"
+  ]
+ },
+ "701f9161-72e4-4ff3-a9e8-8e6352664ef0": {
+  "en": "cattle pedicure",
+  "es": "recortador de pezuñas/recortadora de pezuñas",
+  "ca": "retallador o retalladora de peülles",
+  "cerca": [
+   "retallador de peülles",
+   "retalladora de peülles"
+  ]
+ },
+ "2b292d4d-1905-45ec-a7c0-1ca7b45a4162": {
+  "en": "dog breeder",
+  "es": "criador de perros/criadora de perros",
+  "ca": "criador o criadora de gossos",
+  "cerca": [
+   "criador de gossos",
+   "criadora de gossos"
+  ]
+ },
+ "2662ed6c-a705-4895-8e9d-0a85c08ad908": {
+  "en": "dog trainer",
+  "es": "adiestrador de perros/adiestradora de perros",
+  "ca": "ensinistrador o ensinistradora de gossos",
+  "cerca": [
+   "ensinistrador de gossos",
+   "ensinistradora de gossos",
+   "educador caní",
+   "educadora canina"
+  ]
+ },
+ "65a9366c-d4d3-484d-a577-c63d335987da": {
+  "en": "guide dog instructor",
+  "es": "instructor de perros guía/instructora de perros guía",
+  "ca": "instructor o instructora de gossos pigall",
+  "cerca": [
+   "instructor de gossos pigall",
+   "instructora de gossos pigall"
+  ]
+ },
+ "4ac3c3a0-eb56-491f-8d21-1e5539a05b54": {
+  "en": "horse trainer",
+  "es": "domador de caballos/domadora de caballos",
+  "ca": "domador o domadora de cavalls",
+  "cerca": [
+   "domador de cavalls",
+   "domadora de cavalls",
+   "ensinistrador de cavalls",
+   "ensinistradora de cavalls"
+  ]
+ },
+ "bc1748c7-29d6-43d5-a304-6b74f317ac26": {
+  "en": "kennel supervisor",
+  "es": "supervisor de perrera/supervisora de perrera",
+  "ca": "supervisor o supervisora de gossera",
+  "cerca": [
+   "supervisor de gossera",
+   "supervisora de gossera"
+  ]
+ },
+ "15dfabf5-71e0-400e-af48-4c6f92ef4392": {
+  "en": "kennel worker",
+  "es": "empleado de perrera/empleada de perrera",
+  "ca": "treballador o treballadora de gossera",
+  "cerca": [
+   "treballador de gossera",
+   "treballadora de gossera"
+  ]
+ },
+ "84cdc2ef-ee7c-42b1-be19-5e1c6b537f8f": {
+  "en": "pet sitter",
+  "es": "cuidador de mascotas/cuidadora de mascotas",
+  "ca": "cuidador o cuidadora de mascotes",
+  "cerca": [
+   "cuidador de mascotes",
+   "cuidadora de mascotes"
+  ]
+ },
+ "62204bd8-98b5-418f-b189-7333904cbde7": {
+  "en": "zoo section leader",
+  "es": "responsable de sección de zoológico",
+  "ca": "responsable de secció de zoològic"
+ },
+ "f7066fc0-5f2f-43a9-bd35-a99e6119490d": {
+  "en": "zookeeper",
+  "es": "cuidador de animales de parque zoológico/cuidadora de animales de parque zoológico",
+  "ca": "cuidador o cuidadora d'animals de zoològic",
+  "cerca": [
+   "cuidador d'animals de zoològic",
+   "cuidadora d'animals de zoològic"
+  ]
+ },
+ "4666cccf-cfbc-4296-95b5-67dad2f620d2": {
+  "en": "bus driving instructor",
+  "es": "instructor de autoescuela para la conducción de autobuses/instructora de autoescuela para la conducción de autobuses",
+  "ca": "professor o professora de conducció d'autobusos",
+  "cerca": [
+   "professor de conducció d'autobusos",
+   "professora de conducció d'autobusos"
+  ]
+ },
+ "834aab9b-2246-4c3e-ab4a-cf3de1267e1a": {
+  "en": "car driving instructor",
+  "es": "instructor de autoescuela para coches/instructora de autoescuela para coches",
+  "ca": "professor o professora de conducció de cotxes",
+  "cerca": [
+   "professor de conducció de cotxes",
+   "professora de conducció de cotxes"
+  ]
+ },
+ "bca2528a-5a87-4576-a3b5-1edbbce40a9f": {
+  "en": "driving instructor",
+  "es": "instructor de autoescuela/instructora de autoescuela",
+  "ca": "professor o professora d'autoescola",
+  "cerca": [
+   "professor d'autoescola",
+   "professora d'autoescola",
+   "instructor de conducció",
+   "instructora de conducció"
+  ]
+ },
+ "259d9967-2189-4b98-be32-9d3169b02e1b": {
+  "en": "motorcycle instructor",
+  "es": "instructor de autoescuela para motocicletas/instructora de autoescuela para motocicletas",
+  "ca": "professor o professora de conducció de motocicletes",
+  "cerca": [
+   "professor de conducció de motocicletes",
+   "professora de conducció de motocicletes"
+  ]
+ },
+ "c29f1a42-25cb-4192-9bc1-cc7560c00590": {
+  "en": "truck driving instructor",
+  "es": "instructor de autoescuela para camiones/instructora de autoescuela para camiones",
+  "ca": "professor o professora de conducció de camions",
+  "cerca": [
+   "professor de conducció de camions",
+   "professora de conducció de camions"
+  ]
+ },
+ "2c027db0-d2a6-43f0-9c4a-caff27c7c54a": {
+  "en": "vessel steering instructor",
+  "es": "instructor de navegación marítima/instructora de navegación marítima",
+  "ca": "instructor o instructora de navegació",
+  "cerca": [
+   "instructor de navegació",
+   "instructora de navegació"
+  ]
+ },
+ "d1fc31d2-38e1-4000-85b7-3f82d2fbed9e": {
+  "en": "club host/club hostess",
+  "es": "recepcionista de club",
+  "ca": "amfitrió o amfitriona de club",
+  "cerca": [
+   "amfitrió de club",
+   "amfitriona de club",
+   "relacions públiques"
+  ]
+ },
+ "f84aae41-28cc-4aa0-a0df-e7c3030516fd": {
+  "en": "dating service consultant",
+  "es": "asesor del servicio de contactos personales/asesora del servicio de contactos personales",
+  "ca": "assessor o assessora d'agència de cites",
+  "cerca": [
+   "assessor d'agència de cites",
+   "assessora d'agència de cites"
+  ]
+ },
+ "db20c08e-819e-4410-91e2-6ac06add4e27": {
+  "en": "escort",
+  "es": "acompañante remunerado/acompañante remunerada",
+  "ca": "acompanyant remunerat o remunerada",
+  "cerca": [
+   "acompanyant remunerat",
+   "acompanyant remunerada"
+  ]
+ },
+ "c822ca35-6c36-4eab-97fa-90f2775091c3": {
+  "en": "market vendor",
+  "es": "vendedor de puesto de mercado/vendedora de puesto de mercado",
+  "ca": "venedor o venedora de mercat",
+  "cerca": [
+   "venedor de mercat",
+   "venedora de mercat",
+   "paradista"
+  ]
+ },
+ "e982a28b-9de2-460c-b85d-0f65ea0aa3ca": {
+  "en": "street food vendor",
+  "es": "vendedor de comida callejera/vendedora de comida callejera",
+  "ca": "venedor o venedora de menjar al carrer",
+  "cerca": [
+   "venedor de menjar al carrer",
+   "venedora de menjar al carrer"
+  ]
+ },
+ "bf89925d-00a1-4f94-ab3b-2148c887af33": {
+  "en": "retail entrepreneur",
+  "es": "comerciante propietario de tienda/comerciante propietaria de tienda",
+  "ca": "comerciant detallista",
+  "cerca": [
+   "botiguer",
+   "botiguera"
+  ]
+ },
+ "c76dda38-938c-404e-8a6d-78c8705eebc0": {
+  "en": "checkout supervisor",
+  "es": "supervisor de cajas/supervisora de cajas",
+  "ca": "supervisor o supervisora de caixes",
+  "cerca": [
+   "supervisor de caixes",
+   "supervisora de caixes"
+  ]
+ },
+ "bdfb48e0-79dc-4b63-8470-db2e03b37326": {
+  "en": "shop supervisor",
+  "es": "supervisor de tienda/supervisora de tienda",
+  "ca": "supervisor o supervisora de botiga",
+  "cerca": [
+   "supervisor de botiga",
+   "supervisora de botiga",
+   "encarregat de botiga",
+   "encarregada de botiga"
+  ]
+ },
+ "0d9eed6b-4908-4112-bf37-ae08e2f0f326": {
+  "en": "ammunition specialised seller",
+  "es": "vendedor especializado en municiones/vendedora especializada en municiones",
+  "ca": "venedor o venedora especialista en municions",
+  "cerca": [
+   "venedor especialista en municions",
+   "venedora especialista en municions",
+   "armer",
+   "armera"
+  ]
+ },
+ "a10222e7-1940-4ca3-86c1-99b115535969": {
+  "en": "audio and video equipment specialised seller",
+  "es": "vendedor especializado en equipos de audio y vídeo/vendedora especializada en equipos de audio y vídeo",
+  "ca": "venedor o venedora especialista en equips d'àudio i vídeo",
+  "cerca": [
+   "venedor especialista en equips d'àudio i vídeo",
+   "venedora especialista en equips d'àudio i vídeo"
+  ]
+ },
+ "3a17bd32-8a00-47cb-82aa-2b5660cf1192": {
+  "en": "audiology equipment specialised seller",
+  "es": "especialista en venta de audioprótesis",
+  "ca": "especialista en venda d'audiòfons"
+ },
+ "2e9c9404-0d86-453c-9001-3a0cd1d1323b": {
+  "en": "bakery specialised seller",
+  "es": "vendedor especializado en panadería o pastelería/vendedora especializada en panadería o pastelería",
+  "ca": "venedor o venedora especialista en fleca i pastisseria",
+  "cerca": [
+   "venedor especialista en fleca i pastisseria",
+   "venedora especialista en fleca i pastisseria",
+   "forner",
+   "fornera",
+   "dependent de forn"
+  ]
+ },
+ "63d99701-1a6c-4c57-87c8-4b0d5c0b4408": {
+  "en": "beverages specialised seller",
+  "es": "vendedor especializado en bebidas/vendedora especializada en bebidas",
+  "ca": "venedor o venedora especialista en begudes",
+  "cerca": [
+   "venedor especialista en begudes",
+   "venedora especialista en begudes"
+  ]
+ },
+ "1246764a-ce7c-45e8-9675-e445d145e818": {
+  "en": "bookshop specialised seller",
+  "es": "vendedor de libros/vendedora de libros",
+  "ca": "venedor o venedora especialista en llibres",
+  "cerca": [
+   "venedor especialista en llibres",
+   "venedora especialista en llibres",
+   "llibreter",
+   "llibretera"
+  ]
+ },
+ "71bac871-7594-4d86-a19f-592079bd8154": {
+  "en": "building materials specialised seller",
+  "es": "vendedor especializado en materiales de construcción/vendedora especializada en materiales de construcción",
+  "ca": "venedor o venedora especialista en materials de construcció",
+  "cerca": [
+   "venedor especialista en materials de construcció",
+   "venedora especialista en materials de construcció"
+  ]
+ },
+ "38395ab3-766c-4c6c-8d96-430eff19ec8d": {
+  "en": "car leasing agent",
+  "es": "agente de alquiler de coches con opción a compra",
+  "ca": "agent de lloguer de cotxes",
+  "cerca": [
+   "agent de rènting"
+  ]
+ },
+ "13da27aa-ca6a-476d-ab2c-efc9e5bd97b2": {
+  "en": "clothing specialised seller",
+  "es": "vendedor especializado en ropa/vendedora especializada en ropa",
+  "ca": "venedor o venedora especialista en roba",
+  "cerca": [
+   "venedor especialista en roba",
+   "venedora especialista en roba",
+   "dependent de botiga de roba",
+   "dependenta de botiga de roba"
+  ]
+ },
+ "4dc6e03f-bfb0-4078-a453-01bd1cb735aa": {
+  "en": "computer and accessories specialised seller",
+  "es": "vendedor especializado en ordenadores y periféricos/vendedora especializada en ordenadores y periféricos",
+  "ca": "venedor o venedora especialista en ordinadors i accessoris",
+  "cerca": [
+   "venedor especialista en ordinadors i accessoris",
+   "venedora especialista en ordinadors i accessoris"
+  ]
+ },
+ "3ff2fdf4-af54-4517-873d-73e9353f112e": {
+  "en": "computer games, multimedia and software specialised seller",
+  "es": "vendedor especializado en juegos de ordenador, multimedia y software/vendedora especializada en juegos de ordenador, multimedia y software",
+  "ca": "venedor o venedora especialista en jocs d'ordinador, multimèdia i programari",
+  "cerca": [
+   "venedor especialista en jocs d'ordinador, multimèdia i programari",
+   "venedora especialista en jocs d'ordinador, multimèdia i programari",
+   "venedor de videojocs",
+   "venedora de videojocs"
+  ]
+ },
+ "268565be-d94f-4983-a33f-2b7dabc61f24": {
+  "en": "confectionery specialised seller",
+  "es": "vendedor especializado en confitería y golosinas/vendedora especializada en confitería y golosinas",
+  "ca": "venedor o venedora especialista en confiteria i llaminadures",
+  "cerca": [
+   "venedor especialista en confiteria i llaminadures",
+   "venedora especialista en confiteria i llaminadures",
+   "confiter",
+   "confitera"
+  ]
+ },
+ "773753ad-c4f7-4052-b3b4-440435199d6b": {
+  "en": "cosmetics and perfume specialised seller",
+  "es": "vendedor especializado en cosmética y perfumería/vendedora especializada en cosmética y perfumería",
+  "ca": "venedor o venedora especialista en cosmètica i perfumeria",
+  "cerca": [
+   "venedor especialista en cosmètica i perfumeria",
+   "venedora especialista en cosmètica i perfumeria",
+   "dependent de perfumeria",
+   "dependenta de perfumeria"
+  ]
+ },
+ "e11e5be4-49e7-48ac-8e0d-6d3ffd3dbcd0": {
+  "en": "delicatessen specialised seller",
+  "es": "vendedor especializado en delicatesen/vendedora especializada en delicatesen",
+  "ca": "venedor o venedora especialista en delicatessen",
+  "cerca": [
+   "venedor especialista en delicatessen",
+   "venedora especialista en delicatessen"
+  ]
+ },
+ "8712c91f-defb-4483-9e99-d9f896664a11": {
+  "en": "domestic appliances specialised seller",
+  "es": "vendedor de electrodomésticos/vendedora de electrodomésticos",
+  "ca": "venedor o venedora especialista en electrodomèstics",
+  "cerca": [
+   "venedor especialista en electrodomèstics",
+   "venedora especialista en electrodomèstics"
+  ]
+ },
+ "56a535ff-189b-45da-97d4-775f78744f83": {
+  "en": "eyewear and optical equipment specialised seller",
+  "es": "vendedor especializado en gafas y equipos de óptica/vendedora especializada en gafas y equipos de óptica",
+  "ca": "venedor o venedora especialista en ulleres i equips d'òptica",
+  "cerca": [
+   "venedor especialista en ulleres i equips d'òptica",
+   "venedora especialista en ulleres i equips d'òptica"
+  ]
+ },
+ "062d666b-8b5f-4ff2-9047-113831eb3e9f": {
+  "en": "fish and seafood specialised seller",
+  "es": "vendedor especializado en pescado y mariscos/vendedora especializada en pescado y mariscos",
+  "ca": "venedor o venedora especialista en peix i marisc",
+  "cerca": [
+   "venedor especialista en peix i marisc",
+   "venedora especialista en peix i marisc",
+   "peixater",
+   "peixatera"
+  ]
+ },
+ "d9fb82d0-9b07-4c38-b8e2-d146ff8850b9": {
+  "en": "floor and wall coverings specialised seller",
+  "es": "vendedor especializado en revestimientos de suelos y paredes/vendedora especializada en revestimientos de suelos y paredes",
+  "ca": "venedor o venedora especialista en revestiments de terres i parets",
+  "cerca": [
+   "venedor especialista en revestiments de terres i parets",
+   "venedora especialista en revestiments de terres i parets"
+  ]
+ },
+ "c0768628-46ad-4077-aee0-66ab6d7711df": {
+  "en": "flower and garden specialised seller",
+  "es": "vendedor especializado en floristería y jardinería/vendedora especializada en floristería y jardinería",
+  "ca": "venedor o venedora especialista en floristeria i jardineria",
+  "cerca": [
+   "venedor especialista en floristeria i jardineria",
+   "venedora especialista en floristeria i jardineria",
+   "florista"
+  ]
+ },
+ "51ca3c6e-1c9b-49e4-aa09-9e77d1a59547": {
+  "en": "fruit and vegetables specialised seller",
+  "es": "vendedor especializado en frutas y verduras/vendedora especializada en frutas y verduras",
+  "ca": "venedor o venedora especialista en fruita i verdura",
+  "cerca": [
+   "venedor especialista en fruita i verdura",
+   "venedora especialista en fruita i verdura",
+   "fruiter",
+   "fruitera"
+  ]
+ },
+ "4b1b1c9c-579c-45c8-8a34-db39f544c031": {
+  "en": "furniture specialised seller",
+  "es": "vendedor especializado en muebles/vendedora especializada en muebles",
+  "ca": "venedor o venedora especialista en mobles",
+  "cerca": [
+   "venedor especialista en mobles",
+   "venedora especialista en mobles"
+  ]
+ },
+ "03b9d7c4-9590-4e0d-97a7-470254e165d4": {
+  "en": "hardware and paint specialised seller",
+  "es": "vendedor especializado en ferretería y pintura/vendedora especializada en ferretería y pintura",
+  "ca": "venedor o venedora especialista en ferreteria i pintura",
+  "cerca": [
+   "venedor especialista en ferreteria i pintura",
+   "venedora especialista en ferreteria i pintura",
+   "ferreter",
+   "ferretera"
+  ]
+ },
+ "80fe3002-3ae4-4d3b-8969-0f2ce1049d7d": {
+  "en": "jewellery and watches specialised seller",
+  "es": "vendedor especializado en joyería y relojería/vendedora especializada en joyería y relojería",
+  "ca": "venedor o venedora especialista en joieria i rellotgeria",
+  "cerca": [
+   "venedor especialista en joieria i rellotgeria",
+   "venedora especialista en joieria i rellotgeria",
+   "joier",
+   "joiera",
+   "rellotger"
+  ]
+ },
+ "974494ee-5f32-4eec-9950-9d431e902dc1": {
+  "en": "meat and meat products specialised seller",
+  "es": "vendedor especializado en carnicería y productos cárnicos/vendedora especializada en carnicería y productos cárnicos",
+  "ca": "venedor o venedora especialista en carn i productes carnis",
+  "cerca": [
+   "venedor especialista en carn i productes carnis",
+   "venedora especialista en carn i productes carnis",
+   "carnisser",
+   "carnissera",
+   "xarcuter"
+  ]
+ },
+ "aa9c6416-6a17-4e2f-a7c4-6d47c205d480": {
+  "en": "medical goods specialised seller",
+  "es": "vendedor especializado en medicamentos y productos médicos/vendedora especializada en medicamentos y productos médicos",
+  "ca": "venedor o venedora especialista en productes mèdics",
+  "cerca": [
+   "venedor especialista en productes mèdics",
+   "venedora especialista en productes mèdics"
+  ]
+ },
+ "099a901f-91a7-4d26-af2e-f385247dcf20": {
+  "en": "motor vehicles parts advisor",
+  "es": "vendedor de piezas de repuesto de automóviles/vendedora de piezas de repuesto de automóviles",
+  "ca": "assessor o assessora de recanvis d'automòbil",
+  "cerca": [
+   "assessor de recanvis d'automòbil",
+   "assessora de recanvis d'automòbil",
+   "recanvista"
+  ]
+ },
+ "6a163fef-dee8-4583-82b0-13b76d8a27b2": {
+  "en": "motor vehicles specialised seller",
+  "es": "vendedor especializado en vehículos de motor/vendedora especializada en vehículos de motor",
+  "ca": "venedor o venedora especialista en vehicles de motor",
+  "cerca": [
+   "venedor especialista en vehicles de motor",
+   "venedora especialista en vehicles de motor",
+   "venedor de cotxes",
+   "venedora de cotxes"
+  ]
+ },
+ "e02d7c8a-1e38-4a67-a6e1-f580e550238f": {
+  "en": "music and video shop specialised seller",
+  "es": "vendedor especializado en música y vídeo/vendedora especializada en música y vídeo",
+  "ca": "venedor o venedora especialista en música i vídeo",
+  "cerca": [
+   "venedor especialista en música i vídeo",
+   "venedora especialista en música i vídeo"
+  ]
+ },
+ "8f8455a9-d2ac-4f1c-ac83-4f4aa82b1eb7": {
+  "en": "orthopaedic supplies specialised seller",
+  "es": "vendedor especializado en productos ortopédicos/vendedora especializada en productos ortopédicos",
+  "ca": "venedor o venedora especialista en productes ortopèdics",
+  "cerca": [
+   "venedor especialista en productes ortopèdics",
+   "venedora especialista en productes ortopèdics"
+  ]
+ },
+ "f8da6546-0c8a-4bd0-a952-6f3c253c9aba": {
+  "en": "personal shopper",
+  "es": "asistente de compras personales",
+  "ca": "assessor o assessora de compres personals",
+  "cerca": [
+   "assessor de compres personals",
+   "assessora de compres personals",
+   "personal shopper"
+  ]
+ },
+ "399afb40-d58b-4f4a-aa52-a0378fccaf65": {
+  "en": "pet and pet food specialised seller",
+  "es": "vendedor especializado en mascotas y comida para mascotas/vendedora especializada en mascotas y comida para mascotas",
+  "ca": "venedor o venedora especialista en animals de companyia i menjar per a mascotes",
+  "cerca": [
+   "venedor especialista en animals de companyia i menjar per a mascotes",
+   "venedora especialista en animals de companyia i menjar per a mascotes"
+  ]
+ },
+ "ccf0becd-247d-4497-9ee7-25a46c1ffb7a": {
+  "en": "press and stationery specialised seller",
+  "es": "vendedor especializado en prensa y papelería/vendedora especializada en prensa y papelería",
+  "ca": "venedor o venedora especialista en premsa i papereria",
+  "cerca": [
+   "venedor especialista en premsa i papereria",
+   "venedora especialista en premsa i papereria",
+   "quiosquer",
+   "quiosquera"
+  ]
+ },
+ "9ba74e8a-c40c-4228-9998-eb3c7a5c11df": {
+  "en": "sales assistant",
+  "es": "vendedor/vendedora",
+  "ca": "dependent o dependenta",
+  "cerca": [
+   "dependent",
+   "dependenta",
+   "venedor",
+   "venedora"
+  ]
+ },
+ "73357956-f607-4baa-9ce6-03beb9b39da2": {
+  "en": "sales processor",
+  "es": "operador de ventas/operadora de ventas",
+  "ca": "tramitador o tramitadora de vendes",
+  "cerca": [
+   "tramitador de vendes",
+   "tramitadora de vendes"
+  ]
+ },
+ "4ae3ad16-2d33-406c-8497-c66f7d61b914": {
+  "en": "second-hand goods specialised seller",
+  "es": "vendedor especializado en artículos de segunda mano/vendedora especializada en artículos de segunda mano",
+  "ca": "venedor o venedora especialista en articles de segona mà",
+  "cerca": [
+   "venedor especialista en articles de segona mà",
+   "venedora especialista en articles de segona mà",
+   "brocanter",
+   "brocantera"
+  ]
+ },
+ "72149e37-f4f4-4570-8c17-27444160aa16": {
+  "en": "shoe and leather accessories specialised seller",
+  "es": "vendedor especializado en zapatería y marroquinería/vendedora especializada en zapatería y marroquinería",
+  "ca": "venedor o venedora especialista en calçat i articles de pell",
+  "cerca": [
+   "venedor especialista en calçat i articles de pell",
+   "venedora especialista en calçat i articles de pell",
+   "sabater",
+   "sabatera"
+  ]
+ },
+ "0b15375e-dfdd-4047-9efb-096e0aaee7d2": {
+  "en": "shop assistant",
+  "es": "asistente de tienda",
+  "ca": "dependent o dependenta de botiga",
+  "cerca": [
+   "dependent de botiga",
+   "dependenta de botiga",
+   "botiguer",
+   "botiguera"
+  ]
+ },
+ "f8304b4c-1220-4979-b2dd-47d2a2f0734a": {
+  "en": "specialised antique dealer",
+  "es": "vendedor especializado en antigüedades/vendedora especializada en antigüedades",
+  "ca": "antiquari o antiquària",
+  "cerca": [
+   "antiquari",
+   "antiquària"
+  ]
+ },
+ "547b304b-9a72-4717-9b24-b7046df5f64e": {
+  "en": "specialised seller",
+  "es": "vendedor especializado/vendedora especializada",
+  "ca": "venedor especialitzat o venedora especialitzada",
+  "cerca": [
+   "venedor especialitzat",
+   "venedora especialitzada"
+  ]
+ },
+ "11103139-4555-4696-b331-1ee581ff9a38": {
+  "en": "sporting accessories specialised seller",
+  "es": "vendedor especializado en artículos deportivos/vendedora especializada en artículos deportivos",
+  "ca": "venedor o venedora especialista en articles esportius",
+  "cerca": [
+   "venedor especialista en articles esportius",
+   "venedora especialista en articles esportius"
+  ]
+ },
+ "f4b4fb1d-0224-4e6b-b7c9-84bcf133be00": {
+  "en": "telecommunications equipment specialised seller",
+  "es": "vendedor especializado en telefonía y comunicaciones/vendedora especializada en telefonía y comunicaciones",
+  "ca": "venedor o venedora especialista en equips de telecomunicacions",
+  "cerca": [
+   "venedor especialista en equips de telecomunicacions",
+   "venedora especialista en equips de telecomunicacions",
+   "venedor de telefonia",
+   "venedora de telefonia"
+  ]
+ },
+ "528f90ed-e250-48bd-aacc-ffb7b1de5654": {
+  "en": "textile specialised seller",
+  "es": "vendedor especializado en tejidos/vendedora especializada en tejidos",
+  "ca": "venedor o venedora especialista en teixits",
+  "cerca": [
+   "venedor especialista en teixits",
+   "venedora especialista en teixits",
+   "draper",
+   "drapera"
+  ]
+ },
+ "b674a89a-4439-4ad5-822d-518036415503": {
+  "en": "tobacco specialised seller",
+  "es": "vendedor especializado en tabaco y artículos de tabaquería/vendedora especializada en tabaco y artículos de tabaquería",
+  "ca": "venedor o venedora especialista en tabac i articles de fumador",
+  "cerca": [
+   "venedor especialista en tabac i articles de fumador",
+   "venedora especialista en tabac i articles de fumador",
+   "estanquer",
+   "estanquera"
+  ]
+ },
+ "8269720b-49c7-4185-ad7e-05d8d31ac041": {
+  "en": "toys and games specialised seller",
+  "es": "vendedor especializado en juegos y juguetes/vendedora especializada en juegos y juguetes",
+  "ca": "venedor o venedora especialista en jocs i joguines",
+  "cerca": [
+   "venedor especialista en jocs i joguines",
+   "venedora especialista en jocs i joguines"
+  ]
+ },
+ "2b871272-bd61-4206-bd1a-0b96d7023098": {
+  "en": "cashier",
+  "es": "cajero/cajera",
+  "ca": "caixer o caixera",
+  "cerca": [
+   "caixer",
+   "caixera"
+  ]
+ },
+ "3f32394b-f1b1-48ef-96ee-74405fb7c6b6": {
+  "en": "lottery cashier",
+  "es": "vendedor de lotería/vendedora de lotería",
+  "ca": "venedor o venedora de loteria",
+  "cerca": [
+   "venedor de loteria",
+   "venedora de loteria"
+  ]
+ },
+ "612430b3-dd43-4786-b823-0466c4953f66": {
+  "en": "ticket issuing clerk",
+  "es": "empleado de servicio de venta de entradas/empleada de servicio de venta de entradas",
+  "ca": "taquiller o taquillera",
+  "cerca": [
+   "taquiller",
+   "taquillera",
+   "venedor d'entrades",
+   "venedora d'entrades"
+  ]
+ },
+ "d0341f2c-f797-4306-b847-411dee1058a9": {
+  "en": "art model",
+  "es": "modelo de bellas artes",
+  "ca": "model de belles arts"
+ },
+ "9af5fd79-d76e-4343-bc13-ff2d172aec62": {
+  "en": "fashion model",
+  "es": "modelo de moda",
+  "ca": "model de moda",
+  "cerca": [
+   "model"
+  ]
+ },
+ "056f1849-7ff8-4d6f-9b8a-176a610bba44": {
+  "en": "promotions demonstrator",
+  "es": "demostrador de promociones/demostradora de promociones",
+  "ca": "demostrador o demostradora de promocions",
+  "cerca": [
+   "demostrador de promocions",
+   "demostradora de promocions",
+   "promotor",
+   "promotora"
+  ]
+ },
+ "ae73f0dc-05a7-4e23-a234-9bb7e6d86975": {
+  "en": "door to door seller",
+  "es": "vendedor a domicilio",
+  "ca": "venedor o venedora a domicili",
+  "cerca": [
+   "venedor a domicili",
+   "venedora a domicili",
+   "venedor porta a porta",
+   "venedora porta a porta"
+  ]
+ },
+ "0ededdc2-050a-4ec3-8e70-6295105fcd19": {
+  "en": "call centre agent",
+  "es": "teleoperador/teleoperadora",
+  "ca": "teleoperador o teleoperadora",
+  "cerca": [
+   "teleoperador",
+   "teleoperadora"
+  ]
+ },
+ "41beead9-98ad-4c89-b6e0-a14149f4eeab": {
+  "en": "fuel station specialised seller",
+  "es": "vendedor de gasolinera/vendedora de gasolinera",
+  "ca": "venedor o venedora de benzinera",
+  "cerca": [
+   "venedor de benzinera",
+   "venedora de benzinera",
+   "expenedor de benzinera",
+   "expenedora de benzinera"
+  ]
+ },
+ "b4bff870-5c8f-4c33-b07f-f04d79830633": {
+  "en": "food service worker",
+  "es": "trabajador de servicio de restauración/trabajadora de servicio de restauración",
+  "ca": "treballador o treballadora de restauració",
+  "cerca": [
+   "treballador de restauració",
+   "treballadora de restauració"
+  ]
+ },
+ "4a1125ee-5728-4b1f-b655-7b8eb2e27660": {
+  "en": "quick service restaurant team leader",
+  "es": "coordinador de restaurante de comida rápida/coordinadora de restaurante de comida rápida",
+  "ca": "coordinador o coordinadora de restaurant de menjar ràpid",
+  "cerca": [
+   "coordinador de restaurant de menjar ràpid",
+   "coordinadora de restaurant de menjar ràpid"
+  ]
+ },
+ "f219f643-4df1-4a9a-b6c5-dc2f48c22806": {
+  "en": "au pair",
+  "es": "au pair",
+  "ca": "au pair"
+ },
+ "c4a81f47-6ed8-4a17-ab4a-21a2e67fa1d9": {
+  "en": "babysitter",
+  "es": "cuidador infantil por horas/cuidadora infantil por horas",
+  "ca": "cangur",
+  "cerca": [
+   "cuidador infantil",
+   "cuidadora infantil"
+  ]
+ },
+ "3413f234-6230-47a8-8cc7-2691fd54ce3a": {
+  "en": "child care worker",
+  "es": "cuidador infantil/cuidadora infantil",
+  "ca": "cuidador o cuidadora d'infants",
+  "cerca": [
+   "cuidador d'infants",
+   "cuidadora d'infants"
+  ]
+ },
+ "3f74aad8-2d60-4be2-b059-8dba5568d530": {
+  "en": "child day care worker",
+  "es": "cuidador infantil de día/cuidadora infantil de día",
+  "ca": "cuidador o cuidadora de llar d'infants",
+  "cerca": [
+   "cuidador de llar d'infants",
+   "cuidadora de llar d'infants"
+  ]
+ },
+ "0a5356bc-7f81-4e40-971d-c1dc789c5fb4": {
+  "en": "nanny",
+  "es": "niñero/niñera",
+  "ca": "mainader o mainadera",
+  "cerca": [
+   "mainader",
+   "mainadera"
+  ]
+ },
+ "78eacaf8-06d6-4b78-920f-edece2e41464": {
+  "en": "school bus attendant",
+  "es": "auxiliar de transporte escolar",
+  "ca": "auxiliar de transport escolar",
+  "cerca": [
+   "monitor de transport escolar",
+   "monitora de transport escolar"
+  ]
+ },
+ "4d27152a-a8ee-4f5a-9f93-a2fb4fb2b2e3": {
+  "en": "early years teaching assistant",
+  "es": "auxiliar de educación infantil",
+  "ca": "auxiliar d'educació infantil",
+  "cerca": [
+   "tècnic d'educació infantil",
+   "tècnica d'educació infantil"
+  ]
+ },
+ "00674f21-2f8f-4a41-9896-133f7cbe2a6e": {
+  "en": "primary school teaching assistant",
+  "es": "asistente en educación primaria",
+  "ca": "auxiliar d'educació primària"
+ },
+ "79c2e54e-26e8-4cdc-a7f1-908e000bfb83": {
+  "en": "secondary school teaching assistant",
+  "es": "asistente en educación secundaria",
+  "ca": "auxiliar d'educació secundària"
+ },
+ "1f137f0b-7097-4583-9d1b-b69e57369319": {
+  "en": "special educational needs assistant",
+  "es": "asistente en educación especial",
+  "ca": "auxiliar d'educació especial",
+  "cerca": [
+   "vetllador",
+   "vetlladora"
+  ]
+ },
+ "d38c2107-98f2-47b7-8bb4-f69750d51082": {
+  "en": "healthcare assistant",
+  "es": "técnico de atención sociosanitaria/técnica de atención sociosanitaria",
+  "ca": "tècnic o tècnica d'atenció sociosanitària",
+  "cerca": [
+   "tècnic d'atenció sociosanitària",
+   "tècnica d'atenció sociosanitària",
+   "gerocultor",
+   "gerocultora",
+   "auxiliar sociosanitari"
+  ]
+ },
+ "87d0795a-d41f-47ee-979f-0ab7d73836e7": {
+  "en": "nurse assistant",
+  "es": "auxiliar de enfermería",
+  "ca": "auxiliar d'infermeria",
+  "cerca": [
+   "TCAI"
+  ]
+ },
+ "1391bdf9-bd61-4fb5-91ca-c29036ab2b60": {
+  "en": "home care aide",
+  "es": "técnico de atención sociosanitaria a personas en el domicilio/técnica de atención sociosanitaria a personas en el domicilio",
+  "ca": "tècnic o tècnica d'atenció sociosanitària a domicili",
+  "cerca": [
+   "tècnic d'atenció sociosanitària a domicili",
+   "tècnica d'atenció sociosanitària a domicili",
+   "treballador familiar",
+   "treballadora familiar",
+   "auxiliar de la llar"
+  ]
+ },
+ "a30734bb-2f10-4747-a94c-75f5ec3c63a4": {
+  "en": "hospital porter",
+  "es": "celador sanitario/celadora sanitaria",
+  "ca": "zelador o zeladora",
+  "cerca": [
+   "zelador",
+   "zeladora",
+   "portalliteres"
+  ]
+ },
+ "5ee264b2-9bc5-40f6-9db3-c87143af6b2d": {
+  "en": "phlebotomist",
+  "es": "enfermero/enfermera",
+  "ca": "flebotomista",
+  "cerca": [
+   "extraccionista"
+  ]
+ },
+ "7005c266-d1a9-42ac-8c36-b42d5d755463": {
+  "en": "sterile services technician",
+  "es": "técnico de cuidados auxiliares de enfermería /técnica de cuidados auxiliares de enfermería",
+  "ca": "tècnic o tècnica d'esterilització",
+  "cerca": [
+   "tècnic d'esterilització",
+   "tècnica d'esterilització"
+  ]
+ },
+ "88721b6c-d2ce-41c6-8878-73c0d3aacf39": {
+  "en": "firefighter",
+  "es": "bombero/bombera",
+  "ca": "bomber o bombera",
+  "cerca": [
+   "bomber",
+   "bombera"
+  ]
+ },
+ "1cd93859-d796-4559-90c4-4b4597cd6e54": {
+  "en": "industrial firefighter",
+  "es": "bombero industrial/bombera industrial",
+  "ca": "bomber o bombera industrial",
+  "cerca": [
+   "bomber industrial",
+   "bombera industrial"
+  ]
+ },
+ "9c3cdf9a-f62f-4d73-bb8d-4cfc85c2d271": {
+  "en": "marine firefighter",
+  "es": "bombero de brigada acuática/bombera de brigada acuática",
+  "ca": "bomber marítim o bombera marítima",
+  "cerca": [
+   "bomber marítim",
+   "bombera marítima"
+  ]
+ },
+ "d4ccb6d4-ea97-47e5-a319-b72cffbf0631": {
+  "en": "mine rescue officer",
+  "es": "bombero de brigada de rescate minero/bombera de brigada de rescate minero",
+  "ca": "rescatador o rescatadora de mines",
+  "cerca": [
+   "rescatador de mines",
+   "rescatadora de mines"
+  ]
+ },
+ "7c320679-131d-4828-87ed-94886614b7ed": {
+  "en": "pump operator",
+  "es": "bombero especializado en el manejo de la bomba de propulsión/bombera especializada en el manejo de la bomba de propulsión",
+  "ca": "operador o operadora de bomba contra incendis",
+  "cerca": [
+   "operador de bomba contra incendis",
+   "operadora de bomba contra incendis"
+  ]
+ },
+ "5793c124-c037-47b2-85b6-dd4a705968dc": {
+  "en": "police officer",
+  "es": "agente de policía",
+  "ca": "agent de policia",
+  "cerca": [
+   "policia",
+   "mosso d'esquadra",
+   "mossa d'esquadra",
+   "guàrdia urbà"
+  ]
+ },
+ "6e36bf67-9df2-4d68-8f78-fca1d34acc0b": {
+  "en": "juvenile correctional officer",
+  "es": "vigilante de centro de menores",
+  "ca": "educador o educadora de centre de justícia juvenil",
+  "cerca": [
+   "educador de centre de justícia juvenil",
+   "educadora de centre de justícia juvenil",
+   "vigilant de centre de menors"
+  ]
+ },
+ "3327a087-cd36-4b02-ac1b-6455f59f9312": {
+  "en": "prison officer",
+  "es": "funcionario de prisiones/funcionaria de prisiones",
+  "ca": "funcionari o funcionària de presons",
+  "cerca": [
+   "funcionari de presons",
+   "funcionària de presons"
+  ]
+ },
+ "b00e9e89-fd8d-4655-b6a2-f58b17629473": {
+  "en": "airport security officer",
+  "es": "vigilante de seguridad aeroportuaria",
+  "ca": "vigilant de seguretat aeroportuària"
+ },
+ "ffa4dd5d-702b-4828-ad85-17ec50db6656": {
+  "en": "armoured car guard",
+  "es": "guardia de furgón blindado",
+  "ca": "vigilant de transport de fons",
+  "cerca": [
+   "vigilant de furgó blindat"
+  ]
+ },
+ "f8e435dd-7aa9-4d7a-97c3-b3b5789b6b25": {
+  "en": "bodyguard",
+  "es": "escolta",
+  "ca": "escorta",
+  "cerca": [
+   "guardaespatlles"
+  ]
+ },
+ "7e17f4ea-9565-41e0-b408-b52b5c9492a3": {
+  "en": "door supervisor",
+  "es": "portero de discoteca/portera de discoteca",
+  "ca": "porter o portera de discoteca",
+  "cerca": [
+   "porter de discoteca",
+   "portera de discoteca"
+  ]
+ },
+ "842d4d83-7e18-493a-a4a6-3f2a36504b18": {
+  "en": "gate guard",
+  "es": "vigilante de accesos",
+  "ca": "vigilant d'accessos"
+ },
+ "ebb4061a-906f-45fe-b4c0-a871c11f6fab": {
+  "en": "hospitality establishment security officer",
+  "es": "responsable de seguridad en establecimiento de hostelería",
+  "ca": "vigilant de seguretat d'establiment d'hostaleria"
+ },
+ "9c61bba4-56b7-4846-9f4e-b1f2decf3e7e": {
+  "en": "security alarm investigator",
+  "es": "técnico de servicio de respuesta a señales de sistemas de alarma/técnica de servicio de respuesta a señales de sistemas de alarma",
+  "ca": "tècnic o tècnica de resposta a alarmes",
+  "cerca": [
+   "tècnic de resposta a alarmes",
+   "tècnica de resposta a alarmes"
+  ]
+ },
+ "c66b4569-09aa-4d8d-93d9-ac9b9176655d": {
+  "en": "security consultant",
+  "es": "asesor de seguridad/asesora de seguridad",
+  "ca": "assessor o assessora de seguretat",
+  "cerca": [
+   "assessor de seguretat",
+   "assessora de seguretat"
+  ]
+ },
+ "31808988-fc0a-4bc3-9e47-27216d6759f5": {
+  "en": "security guard",
+  "es": "vigilante de seguridad",
+  "ca": "vigilant de seguretat",
+  "cerca": [
+   "guarda de seguretat"
+  ]
+ },
+ "37442765-f7bb-4ccd-9de1-4790296f3d37": {
+  "en": "security guard supervisor",
+  "es": "jefe de equipo de seguridad/jefa de equipo de seguridad",
+  "ca": "cap d'equip de seguretat",
+  "cerca": [
+   "cap de vigilants"
+  ]
+ },
+ "7f7d2bfe-f038-436f-95ff-29bc90726430": {
+  "en": "aircraft marshaller",
+  "es": "señalero aeroportuario/señalera aeroportuaria",
+  "ca": "senyalista d'aeroport"
+ },
+ "2de007c6-3223-4cd1-9561-e8a2e16e049d": {
+  "en": "animal welfare inspector",
+  "es": "inspector de bienestar animal/inspectora de bienestar animal",
+  "ca": "inspector o inspectora de benestar animal",
+  "cerca": [
+   "inspector de benestar animal",
+   "inspectora de benestar animal"
+  ]
+ },
+ "b8b98b65-7db2-43f8-8ac4-2f1903984e7b": {
+  "en": "civil enforcement officer",
+  "es": "policía municipal",
+  "ca": "agent de control d'aparcament",
+  "cerca": [
+   "agent cívic",
+   "policia local"
+  ]
+ },
+ "bd1cd902-1fb1-40b1-abce-bb9ef60805b4": {
+  "en": "coastguard watch officer",
+  "es": "agente de guardacostas",
+  "ca": "agent de guardacostes"
+ },
+ "12da0bb1-26c8-46eb-9476-797f4f1c441e": {
+  "en": "crossing guard",
+  "es": "agente de movilidad",
+  "ca": "agent de mobilitat"
+ },
+ "8fc3d559-d61c-418c-ad4a-bf4c6b2909e3": {
+  "en": "crowd controller",
+  "es": "vigilante de seguridad en espectáculos públicos y eventos deportivos",
+  "ca": "vigilant de control d'accés en espectacles i esdeveniments"
+ },
+ "ea4c9aa1-cb9d-4037-a748-ac1305af7129": {
+  "en": "emergency response worker",
+  "es": "agente de protección civil",
+  "ca": "agent de protecció civil"
+ },
+ "a491c5c1-e126-4414-9ac9-3625a4a79513": {
+  "en": "game keeper",
+  "es": "guarda de coto de caza",
+  "ca": "guarda de vedat de caça",
+  "cerca": [
+   "guarda de caça"
+  ]
+ },
+ "3025dea4-1752-40a9-9431-fd874420386f": {
+  "en": "life guard",
+  "es": "socorrista",
+  "ca": "socorrista"
+ },
+ "4cbe5a17-056c-489a-9f10-f9d816905000": {
+  "en": "street warden",
+  "es": "guardia urbano/guardia urbana",
+  "ca": "guàrdia urbà o urbana",
+  "cerca": [
+   "guàrdia urbà",
+   "guàrdia urbana",
+   "policia local"
+  ]
+ }
+}

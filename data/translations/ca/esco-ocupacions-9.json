@@ -1,0 +1,807 @@
+{
+ "_meta": {
+  "estat": "Traducció pròpia, no oficial, pendent de revisió lingüística.",
+  "metode": "Títols de les ocupacions ESCO de cada grup ISCO-08 (ca) i formes per a la cerca (cerca). Esborrany fet per lots amb assistència d'un model de llenguatge, amb el glossari comú (glossari.json) i l'etiqueta castellana oficial d'ESCO com a context; revisió d'una mostra de 20-25 entrades per lot i validació automàtica.",
+  "font": "ESCO v1.2.1 (API pública, selectedVersion=v1.2.1)",
+  "data": "2026-11-24"
+ },
+ "cbad55a4-c7cf-4ab6-9540-eac72b26729b": {
+  "en": "domestic cleaner",
+  "es": "limpiador doméstico/limpiadora doméstica",
+  "ca": "netejador domèstic o netejadora domèstica",
+  "cerca": [
+   "netejador domèstic",
+   "netejadora domèstica",
+   "treballador de la llar",
+   "treballadora de la llar",
+   "dona de fer feines"
+  ]
+ },
+ "69e4e877-9d7a-4df0-973b-34defd318e26": {
+  "en": "aircraft groomer",
+  "es": "operario de limpieza de aviones/operaria de limpieza de aviones",
+  "ca": "operari o operària de neteja d'avions",
+  "cerca": [
+   "operari de neteja d'avions",
+   "operària de neteja d'avions"
+  ]
+ },
+ "303a1e34-cb16-4054-b323-81e5eec17397": {
+  "en": "building cleaner",
+  "es": "operario de limpieza de edificios/operaria de limpieza de edificios",
+  "ca": "operari o operària de neteja d'edificis",
+  "cerca": [
+   "operari de neteja d'edificis",
+   "operària de neteja d'edificis",
+   "netejador",
+   "netejadora"
+  ]
+ },
+ "23be4cb6-c5e7-449e-8d76-8edfe9a00478": {
+  "en": "furniture cleaner",
+  "es": "operario de limpieza de muebles/operaria de limpieza de muebles",
+  "ca": "operari o operària de neteja de mobles",
+  "cerca": [
+   "operari de neteja de mobles",
+   "operària de neteja de mobles"
+  ]
+ },
+ "731ecac4-06e8-4ec2-a559-101fecbd9183": {
+  "en": "room attendant",
+  "es": "camarero de pisos/camarera de pisos",
+  "ca": "cambrer o cambrera de pisos",
+  "cerca": [
+   "cambrer de pisos",
+   "cambrera de pisos",
+   "cambrera d'habitacions",
+   "cambrer d'habitacions"
+  ]
+ },
+ "1a8bda86-307e-4cc0-a945-ceb678ff1471": {
+  "en": "toilet attendant",
+  "es": "operario de limpieza de aseos/operaria de limpieza de aseos",
+  "ca": "operari o operària de neteja de lavabos",
+  "cerca": [
+   "operari de neteja de lavabos",
+   "operària de neteja de lavabos"
+  ]
+ },
+ "cb932c74-c13b-47e9-9a85-318bd8eb2f96": {
+  "en": "train cleaner",
+  "es": "operario de limpieza de trenes/operaria de limpieza de trenes",
+  "ca": "operari o operària de neteja de trens",
+  "cerca": [
+   "operari de neteja de trens",
+   "operària de neteja de trens"
+  ]
+ },
+ "15ab8475-549d-48a7-9d4a-5bb310015312": {
+  "en": "linen room attendant",
+  "es": "lencero/lencera",
+  "ca": "encarregat o encarregada de llenceria",
+  "cerca": [
+   "encarregat de llenceria",
+   "encarregada de llenceria",
+   "llencer",
+   "llencera"
+  ]
+ },
+ "2edd910a-e53e-44ee-b8c2-09e9f9d0395b": {
+  "en": "wearing apparel presser",
+  "es": "operador de máquina planchadora de confección industrial/operadora de máquina planchadora de confección industrial",
+  "ca": "planxador o planxadora de roba industrial",
+  "cerca": [
+   "planxador de roba industrial",
+   "planxadora de roba industrial",
+   "planxador",
+   "planxadora"
+  ]
+ },
+ "7cb71c5f-c310-481c-b46b-d0044328758c": {
+  "en": "vehicle cleaner",
+  "es": "operario de limpieza de vehículos/operaria de limpieza de vehículos",
+  "ca": "netejador o netejadora de vehicles",
+  "cerca": [
+   "netejador de vehicles",
+   "netejadora de vehicles",
+   "rentador de cotxes",
+   "rentadora de cotxes"
+  ]
+ },
+ "92cba6b4-8fca-49bb-b68c-45c5096fedc9": {
+  "en": "window cleaner",
+  "es": "operario de limpieza de ventanas/operaria de limpieza de ventanas",
+  "ca": "netejador o netejadora de vidres",
+  "cerca": [
+   "netejador de vidres",
+   "netejadora de vidres",
+   "netejavidres"
+  ]
+ },
+ "38eb308f-0075-451e-9c1a-c557fd173022": {
+  "en": "amusement park cleaner",
+  "es": "encargado de limpieza de parque de atracciones/encargada de limpieza de parque de atracciones",
+  "ca": "netejador o netejadora de parc d'atraccions",
+  "cerca": [
+   "netejador de parc d'atraccions",
+   "netejadora de parc d'atraccions"
+  ]
+ },
+ "f8438d21-c726-4534-8d7c-1c5aa9ef05ef": {
+  "en": "drapery and carpet cleaner",
+  "es": "operario de limpieza de cortinas y alfombras/operaria de limpieza de cortinas y alfombras",
+  "ca": "netejador o netejadora de cortines i catifes",
+  "cerca": [
+   "netejador de cortines i catifes",
+   "netejadora de cortines i catifes"
+  ]
+ },
+ "1f31c047-3d72-45fe-83ff-91bd826913c6": {
+  "en": "sewerage cleaner",
+  "es": "operario de limpieza de alcantarillado/operaria de limpieza de alcantarillado",
+  "ca": "operari o operària de neteja de clavegueram",
+  "cerca": [
+   "operari de neteja de clavegueram",
+   "operària de neteja de clavegueram",
+   "netejador de clavegueres",
+   "netejadora de clavegueres"
+  ]
+ },
+ "4779055b-f769-4c6d-8e0e-088bb74cfce9": {
+  "en": "swimming facility attendant",
+  "es": "encargado de mantenimiento de instalaciones de natación/encargada de mantenimiento de instalaciones de natación",
+  "ca": "encarregat o encarregada d'instal·lacions de natació",
+  "cerca": [
+   "encarregat d'instal·lacions de natació",
+   "encarregada d'instal·lacions de natació",
+   "operari de piscines",
+   "operària de piscines"
+  ]
+ },
+ "373db468-bd25-4b67-a6e0-4ac79d9a9e85": {
+  "en": "fruit and vegetable picker",
+  "es": "recolector de frutas y verduras/recolectora de frutas y verduras",
+  "ca": "collidor o collidora de fruita i verdura",
+  "cerca": [
+   "collidor de fruita i verdura",
+   "collidora de fruita i verdura",
+   "temporer",
+   "temporera",
+   "recol·lector"
+  ]
+ },
+ "e5e3ea36-4ed9-4c57-987c-9974385551a8": {
+  "en": "vineyard worker",
+  "es": "operario de viñedos/operaria de viñedos",
+  "ca": "treballador o treballadora de vinya",
+  "cerca": [
+   "treballador de vinya",
+   "treballadora de vinya",
+   "vinyater",
+   "vinyatera",
+   "veremador"
+  ]
+ },
+ "a1acd539-c359-4af3-8a4a-07f1b611e368": {
+  "en": "catcher",
+  "es": "capturador avícola/capturadora avícola",
+  "ca": "capturador o capturadora d'aviram",
+  "cerca": [
+   "capturador d'aviram",
+   "capturadora d'aviram"
+  ]
+ },
+ "6630d23f-4c8e-4855-abb0-8ca1e72c74ba": {
+  "en": "equine worker",
+  "es": "operario ecuestre/operaria ecuestre",
+  "ca": "treballador o treballadora d'equins",
+  "cerca": [
+   "treballador d'equins",
+   "treballadora d'equins",
+   "mosso de quadra",
+   "mossa de quadra"
+  ]
+ },
+ "beedd3c0-d3e2-4efe-8f39-381df669ee35": {
+  "en": "groom",
+  "es": "mozo de cuadra/moza de cuadra",
+  "ca": "mosso o mossa de quadra",
+  "cerca": [
+   "mosso de quadra",
+   "mossa de quadra",
+   "palafrener",
+   "palafrenera",
+   "cavallerís"
+  ]
+ },
+ "65bd2342-f7de-4932-9164-eb480e35a791": {
+  "en": "livestock worker",
+  "es": "operario de explotación ganadera/operaria de explotación ganadera",
+  "ca": "treballador o treballadora d'explotació ramadera",
+  "cerca": [
+   "treballador d'explotació ramadera",
+   "treballadora d'explotació ramadera",
+   "ramader",
+   "ramadera",
+   "peó ramader"
+  ]
+ },
+ "c9191f7f-28b5-4df8-991d-804c53009b83": {
+  "en": "crop production worker",
+  "es": "operario agrícola/operaria agrícola",
+  "ca": "treballador o treballadora agrícola",
+  "cerca": [
+   "treballador agrícola",
+   "treballadora agrícola",
+   "peó agrícola",
+   "peona agrícola",
+   "pagès"
+  ]
+ },
+ "a10eb17a-3c78-4f7a-a1da-8f31146339d3": {
+  "en": "garden labourer",
+  "es": "peón de jardinería/peona de jardinería",
+  "ca": "peó o peona de jardineria",
+  "cerca": [
+   "peó de jardineria",
+   "peona de jardineria",
+   "jardiner",
+   "jardinera"
+  ]
+ },
+ "1a9d99ba-4c08-4864-8f6a-1b0f2b4cf883": {
+  "en": "horticulture worker",
+  "es": "operario de horticultura/operaria de horticultura",
+  "ca": "treballador o treballadora d'horticultura",
+  "cerca": [
+   "treballador d'horticultura",
+   "treballadora d'horticultura",
+   "horticultor",
+   "horticultora",
+   "hortolà"
+  ]
+ },
+ "773cf1de-50a4-42e7-bab1-e68dcbae3f54": {
+  "en": "forest worker",
+  "es": "operario forestal/operaria forestal",
+  "ca": "treballador o treballadora forestal",
+  "cerca": [
+   "treballador forestal",
+   "treballadora forestal",
+   "peó forestal",
+   "peona forestal",
+   "bosquerol"
+  ]
+ },
+ "2e4b41dd-b63d-403d-a0ad-dd323cd3ddac": {
+  "en": "aquaculture cage mooring worker",
+  "es": "operario de sistemas de amarre para jaulas de acuicultura/operaria de sistemas de amarre para jaulas de acuicultura",
+  "ca": "operari o operària d'amarratge de gàbies d'aqüicultura",
+  "cerca": [
+   "operari d'amarratge de gàbies d'aqüicultura",
+   "operària d'amarratge de gàbies d'aqüicultura"
+  ]
+ },
+ "fbf23c18-d9a3-4349-83dc-2bc39948bdf7": {
+  "en": "aquaculture harvesting worker",
+  "es": "operador de cosecha acuícola/operadora de cosecha acuícola",
+  "ca": "operari o operària de collita aqüícola",
+  "cerca": [
+   "operari de collita aqüícola",
+   "operària de collita aqüícola"
+  ]
+ },
+ "207d5c25-46fe-401c-b32f-551684e9a8ea": {
+  "en": "on foot aquatic resources collector",
+  "es": "mariscador/mariscadora",
+  "ca": "mariscador o mariscadora a peu",
+  "cerca": [
+   "mariscador a peu",
+   "mariscadora a peu",
+   "mariscador",
+   "mariscadora",
+   "recol·lector de marisc"
+  ]
+ },
+ "aa0fd823-2f45-41c8-a3c6-97d97885e455": {
+  "en": "water-based aquaculture worker",
+  "es": "operario de acuicultura con base en el agua/operaria de acuicultura con base en el agua",
+  "ca": "operari o operària d'aqüicultura en aigua",
+  "cerca": [
+   "operari d'aqüicultura en aigua",
+   "operària d'aqüicultura en aigua",
+   "piscicultor",
+   "piscicultora"
+  ]
+ },
+ "efd5d3cb-3716-43b7-b21b-98e17f00e9eb": {
+  "en": "mining assistant",
+  "es": "peón de minas/peona de minas",
+  "ca": "peó o peona de mines",
+  "cerca": [
+   "peó de mines",
+   "peona de mines",
+   "ajudant de mina",
+   "ajudanta de mina"
+  ]
+ },
+ "47300afa-5496-484c-8f65-14247a98b2b8": {
+  "en": "civil engineering worker",
+  "es": "obrero de construcción civil/obrera de construcción civil",
+  "ca": "peó o peona d'obra civil",
+  "cerca": [
+   "peó d'obra civil",
+   "peona d'obra civil",
+   "obrer d'obra civil",
+   "obrera d'obra civil"
+  ]
+ },
+ "fb18dfef-2b90-4219-8b39-a5fcddb8f238": {
+  "en": "drainage worker",
+  "es": "operador de sistemas de drenaje y alcantarillado/operadora de sistemas de drenaje y alcantarillado",
+  "ca": "operari o operària de drenatge i clavegueram",
+  "cerca": [
+   "operari de drenatge i clavegueram",
+   "operària de drenatge i clavegueram"
+  ]
+ },
+ "d97fd1e8-4c61-459b-82cd-1bd0e792c568": {
+  "en": "rail layer",
+  "es": "técnico en construcción de vías férreas/técnica en construcción de vías férreas",
+  "ca": "operari o operària de construcció de vies fèrries",
+  "cerca": [
+   "operari de construcció de vies fèrries",
+   "operària de construcció de vies fèrries",
+   "peó de via",
+   "peona de via"
+  ]
+ },
+ "f272a521-1a38-4d34-a78e-3adeca95b977": {
+  "en": "road maintenance worker",
+  "es": "trabajador de mantenimiento de carreteras/trabajadora de mantenimiento de carreteras",
+  "ca": "operari o operària de manteniment de carreteres",
+  "cerca": [
+   "operari de manteniment de carreteres",
+   "operària de manteniment de carreteres",
+   "caminer",
+   "caminera"
+  ]
+ },
+ "79082f76-4b11-4594-8437-2db567331f41": {
+  "en": "road marker",
+  "es": "operario de señalización vial horizontal/operaria de señalización vial horizontal",
+  "ca": "operari o operària de senyalització horitzontal",
+  "cerca": [
+   "operari de senyalització horitzontal",
+   "operària de senyalització horitzontal",
+   "pintor de carreteres",
+   "pintora de carreteres"
+  ]
+ },
+ "6eaf90cb-144d-486c-86e7-3d2bf4242525": {
+  "en": "road sign installer",
+  "es": "operario de señalización vial/operaria de señalización vial",
+  "ca": "instal·lador o instal·ladora de senyals de trànsit",
+  "cerca": [
+   "instal·lador de senyals de trànsit",
+   "instal·ladora de senyals de trànsit",
+   "operari de senyalització viària",
+   "operària de senyalització viària"
+  ]
+ },
+ "21fe7141-68fa-4db7-9ee2-53097cef541a": {
+  "en": "waterway construction labourer",
+  "es": "operario de construcción de canales y diques/operaria de construcción de canales y diques",
+  "ca": "peó o peona de construcció de canals i dics",
+  "cerca": [
+   "peó de construcció de canals i dics",
+   "peona de construcció de canals i dics"
+  ]
+ },
+ "fb7e2f4f-1545-42f1-972e-94082e49c6dc": {
+  "en": "building construction worker",
+  "es": "obrero de la construcción/obrera de la construcción",
+  "ca": "peó o peona de la construcció",
+  "cerca": [
+   "peó de la construcció",
+   "peona de la construcció",
+   "obrer de la construcció",
+   "obrera de la construcció",
+   "paleta"
+  ]
+ },
+ "87afe3f0-c891-45de-a498-ad2608471c86": {
+  "en": "clothing finisher",
+  "es": "responsable de acabado y empaquetado de ropa",
+  "ca": "operari o operària d'acabat i embalatge de roba",
+  "cerca": [
+   "operari d'acabat i embalatge de roba",
+   "operària d'acabat i embalatge de roba"
+  ]
+ },
+ "f5cb9901-86fc-48d0-9cde-667fbe8cef3a": {
+  "en": "hand packer",
+  "es": "responsable de empaquetado manual",
+  "ca": "embalador o embaladora manual",
+  "cerca": [
+   "embalador manual",
+   "embaladora manual",
+   "empaquetador",
+   "empaquetadora",
+   "envasador"
+  ]
+ },
+ "245be6d1-fe9a-4ac8-9f81-122a687e4724": {
+  "en": "factory hand",
+  "es": "trabajador de fábrica/trabajadora de fábrica",
+  "ca": "operari o operària de fàbrica",
+  "cerca": [
+   "operari de fàbrica",
+   "operària de fàbrica",
+   "peó de fàbrica",
+   "peona de fàbrica",
+   "treballador de fàbrica"
+  ]
+ },
+ "a4e96a0c-3a49-4cd3-a45c-ff081c28405d": {
+  "en": "wood caulker",
+  "es": "calafateador/calafateadora",
+  "ca": "calafat o calafata",
+  "cerca": [
+   "calafat",
+   "calafata",
+   "calafatador",
+   "calafatadora"
+  ]
+ },
+ "3a959644-beed-4afc-8e57-d5068ae6a43e": {
+  "en": "bicycle courier",
+  "es": "mensajero en bicicleta/mensajera en bicicleta",
+  "ca": "missatger o missatgera en bicicleta",
+  "cerca": [
+   "missatger en bicicleta",
+   "missatgera en bicicleta",
+   "repartidor en bicicleta",
+   "repartidora en bicicleta",
+   "ciclomissatger"
+  ]
+ },
+ "2c90a752-43f0-483d-8f64-3ce5e4535aa8": {
+  "en": "carriage driver",
+  "es": "conductor de carruajes/conductora de carruajes",
+  "ca": "conductor o conductora de carruatges",
+  "cerca": [
+   "conductor de carruatges",
+   "conductora de carruatges",
+   "cotxer",
+   "cotxera"
+  ]
+ },
+ "3d974e0c-8ed9-47a7-aec2-ebdb34391c87": {
+  "en": "airport baggage handler",
+  "es": "mozo de equipaje aeroportuario/moza de equipaje aeroportuario",
+  "ca": "manipulador o manipuladora d'equipatges d'aeroport",
+  "cerca": [
+   "manipulador d'equipatges d'aeroport",
+   "manipuladora d'equipatges d'aeroport",
+   "mosso d'equipatges",
+   "mossa d'equipatges"
+  ]
+ },
+ "e4f33b45-ee95-48b5-b2f8-e397aa14ed41": {
+  "en": "distribution centre dispatcher",
+  "es": "gerente de distribución",
+  "ca": "expedidor o expedidora de centre de distribució",
+  "cerca": [
+   "expedidor de centre de distribució",
+   "expedidora de centre de distribució"
+  ]
+ },
+ "808becc8-5a4e-4e71-a043-c2ea32b56ae3": {
+  "en": "materials handler",
+  "es": "operario de logística de almacén/operaria de logística de almacén",
+  "ca": "manipulador o manipuladora de materials",
+  "cerca": [
+   "manipulador de materials",
+   "manipuladora de materials",
+   "mosso de magatzem",
+   "mossa de magatzem"
+  ]
+ },
+ "c84a055d-00fe-4789-a054-f4a62914ff6e": {
+  "en": "mover",
+  "es": "mozo de almacén/moza de almacén",
+  "ca": "mosso o mossa de càrrega i descàrrega",
+  "cerca": [
+   "mosso de càrrega i descàrrega",
+   "mossa de càrrega i descàrrega",
+   "mosso de mudances",
+   "mossa de mudances"
+  ]
+ },
+ "92371348-ef8f-41ce-9666-c903b57cc8b4": {
+  "en": "rail intermodal equipment operator",
+  "es": "operador de equipo ferroviario intermodal/operadora de equipo ferroviario intermodal",
+  "ca": "operador o operadora d'equips ferroviaris intermodals",
+  "cerca": [
+   "operador d'equips ferroviaris intermodals",
+   "operadora d'equips ferroviaris intermodals"
+  ]
+ },
+ "b567a979-c556-49fa-8b36-8af6cfe97624": {
+  "en": "stevedore",
+  "es": "estibador/estibadora",
+  "ca": "estibador o estibadora",
+  "cerca": [
+   "estibador",
+   "estibadora",
+   "portuari",
+   "portuària"
+  ]
+ },
+ "dddf9385-2939-4395-951a-70ef8a36cabe": {
+  "en": "stevedore superintendent",
+  "es": "jefe de estibadores/jefa de estibadores",
+  "ca": "cap d'estibadors",
+  "cerca": [
+   "capatàs d'estiba",
+   "capatassa d'estiba"
+  ]
+ },
+ "cd94def5-3442-4c2e-ae3d-0761a3008bcb": {
+  "en": "warehouse order picker",
+  "es": "responsable de pedidos de almacén",
+  "ca": "preparador o preparadora de comandes de magatzem",
+  "cerca": [
+   "preparador de comandes de magatzem",
+   "preparadora de comandes de magatzem",
+   "preparador de comandes",
+   "preparadora de comandes"
+  ]
+ },
+ "bea705fe-06ac-4147-b8e0-6e8ac1208d8f": {
+  "en": "warehouse worker",
+  "es": "mozo de almacén/moza de almacén",
+  "ca": "mosso o mossa de magatzem",
+  "cerca": [
+   "mosso de magatzem",
+   "mossa de magatzem",
+   "magatzemer",
+   "magatzemera",
+   "operari de magatzem"
+  ]
+ },
+ "d35f9e79-5778-43b4-8667-0e3ba1fcb19a": {
+  "en": "shelf filler",
+  "es": "reponedor/reponedora",
+  "ca": "reposador o reposadora",
+  "cerca": [
+   "reposador",
+   "reposadora",
+   "reposador de prestatgeries",
+   "reposadora de prestatgeries"
+  ]
+ },
+ "a02a1117-212f-4a49-b21a-d3b971e00e48": {
+  "en": "pizzaiolo",
+  "es": "pizzero/pizzera",
+  "ca": "pizzer o pizzera",
+  "cerca": [
+   "pizzer",
+   "pizzera",
+   "pizzaiolo"
+  ]
+ },
+ "96a0d8d3-d4a6-473d-80d6-b5dbadde940a": {
+  "en": "quick service restaurant crew member",
+  "es": "empleado de restaurantes de comida rápida/empleada de restaurantes de comida rápida",
+  "ca": "empleat o empleada de restaurant de menjar ràpid",
+  "cerca": [
+   "empleat de restaurant de menjar ràpid",
+   "empleada de restaurant de menjar ràpid",
+   "dependent de menjar ràpid",
+   "dependenta de menjar ràpid"
+  ]
+ },
+ "e1cf6897-158d-4b48-a39e-2a3a8cac216c": {
+  "en": "kitchen assistant",
+  "es": "ayudante de cocina",
+  "ca": "ajudant de cuina",
+  "cerca": [
+   "pinxe",
+   "marmiton"
+  ]
+ },
+ "f756fdab-7726-4c48-bfcc-94ff8810fc08": {
+  "en": "kitchen porter",
+  "es": "auxiliar de cocina",
+  "ca": "auxiliar de cuina",
+  "cerca": [
+   "rentaplats",
+   "marmitó"
+  ]
+ },
+ "5ff100c2-00cd-4c64-82ae-8feab6712557": {
+  "en": "leaflet distributor",
+  "es": "repartidor de folletos/repartidora de folletos",
+  "ca": "repartidor o repartidora de fullets",
+  "cerca": [
+   "repartidor de fullets",
+   "repartidora de fullets",
+   "bustiador",
+   "bustiadora",
+   "repartidor de publicitat"
+  ]
+ },
+ "b059d331-2dd9-4d7d-923e-1dd029d2e58c": {
+  "en": "hawker",
+  "es": "vendedor ambulante/vendedora ambulante",
+  "ca": "venedor o venedora ambulant",
+  "cerca": [
+   "venedor ambulant",
+   "venedora ambulant",
+   "marxant",
+   "firaire"
+  ]
+ },
+ "e54683ca-1fc9-468d-b880-6544ff6b7d0b": {
+  "en": "refuse collector",
+  "es": "basurero/basurera",
+  "ca": "recollidor o recollidora d'escombraries",
+  "cerca": [
+   "recollidor d'escombraries",
+   "recollidora d'escombraries",
+   "escombriaire"
+  ]
+ },
+ "4ed9ce62-75d4-4b05-80d4-e86528fecdcd": {
+  "en": "recycling worker",
+  "es": "operario de reciclado/operaria de reciclado",
+  "ca": "operari o operària de reciclatge",
+  "cerca": [
+   "operari de reciclatge",
+   "operària de reciclatge"
+  ]
+ },
+ "ff8d4065-db44-47c7-a4bd-51b3c306ef70": {
+  "en": "sorter labourer",
+  "es": "encargado de la separación de residuos/encargada de la separación de residuos",
+  "ca": "classificador o classificadora de residus",
+  "cerca": [
+   "classificador de residus",
+   "classificadora de residus",
+   "triador de residus",
+   "triadora de residus"
+  ]
+ },
+ "503ea267-93e9-4b8c-ae5e-817fe7e4a245": {
+  "en": "street sweeper",
+  "es": "barrendero/barrendera",
+  "ca": "escombriaire",
+  "cerca": [
+   "agranador de carrers",
+   "agranadora de carrers"
+  ]
+ },
+ "43ee9c1a-59c2-48ee-afcd-c384dca92162": {
+  "en": "doorman/doorwoman",
+  "es": "portero de hotel/portera de hotel",
+  "ca": "porter o portera d'hotel",
+  "cerca": [
+   "porter d'hotel",
+   "portera d'hotel",
+   "porter",
+   "portera"
+  ]
+ },
+ "3cc51201-cd20-47f8-92ad-4d5861f963cf": {
+  "en": "hotel porter",
+  "es": "mozo de equipaje/moza de equipaje",
+  "ca": "mosso o mossa d'equipatges d'hotel",
+  "cerca": [
+   "mosso d'equipatges d'hotel",
+   "mossa d'equipatges d'hotel",
+   "grum",
+   "botons"
+  ]
+ },
+ "f4a25243-b06a-42a9-9c69-246853df63ad": {
+  "en": "handyperson",
+  "es": "mantenedor/mantenedora",
+  "ca": "operari o operària de manteniment general",
+  "cerca": [
+   "operari de manteniment general",
+   "operària de manteniment general",
+   "manetes",
+   "persona de manteniment"
+  ]
+ },
+ "2bdf0696-776c-47e6-9259-6460af224dac": {
+  "en": "meter reader",
+  "es": "lector de contadores/lectora de contadores",
+  "ca": "lector o lectora de comptadors",
+  "cerca": [
+   "lector de comptadors",
+   "lectora de comptadors"
+  ]
+ },
+ "9ab02537-920a-4549-9711-fd999fd40c28": {
+  "en": "vending machine operator",
+  "es": "operario de máquina expendedora/operaria de máquina expendedora",
+  "ca": "operari o operària de màquines expenedores",
+  "cerca": [
+   "operari de màquines expenedores",
+   "operària de màquines expenedores",
+   "reposador de màquines expenedores",
+   "reposadora de màquines expenedores"
+  ]
+ },
+ "c28cb56b-003e-499a-8dbf-b654864e7867": {
+  "en": "advertising installer",
+  "es": "instalador de publicidad/instaladora de publicidad",
+  "ca": "instal·lador o instal·ladora de publicitat",
+  "cerca": [
+   "instal·lador de publicitat",
+   "instal·ladora de publicitat",
+   "enganxador de cartells",
+   "enganxadora de cartells"
+  ]
+ },
+ "e31c83ac-cb74-4936-88f1-90ed0997b29b": {
+  "en": "amusement and recreation attendant",
+  "es": "encargado de entretenimiento y recreo/encargada de entretenimiento y recreo",
+  "ca": "monitor o monitora d'atraccions i lleure",
+  "cerca": [
+   "monitor d'atraccions i lleure",
+   "monitora d'atraccions i lleure",
+   "animador",
+   "animadora"
+  ]
+ },
+ "39a59c5c-4338-4480-bdc8-96328a491907": {
+  "en": "attraction operator",
+  "es": "operador de atracciones/operadora de atracciones",
+  "ca": "operador o operadora d'atraccions",
+  "cerca": [
+   "operador d'atraccions",
+   "operadora d'atraccions",
+   "firaire"
+  ]
+ },
+ "26087cc4-6226-41b0-9f97-9564ebe90dce": {
+  "en": "cloak room attendant",
+  "es": "empleado de guardarropa/empleada de guardarropa",
+  "ca": "encarregat o encarregada de guarda-roba",
+  "cerca": [
+   "encarregat de guarda-roba",
+   "encarregada de guarda-roba"
+  ]
+ },
+ "e16e4cb0-6f7d-4bf9-8f90-d1d866ad229b": {
+  "en": "laundromat attendant",
+  "es": "empleado de lavandería/empleada de lavandería",
+  "ca": "encarregat o encarregada de bugaderia d'autoservei",
+  "cerca": [
+   "encarregat de bugaderia d'autoservei",
+   "encarregada de bugaderia d'autoservei"
+  ]
+ },
+ "1f1a45a8-8f5c-4b66-a8a1-e02490addc55": {
+  "en": "locker room attendant",
+  "es": "encargado de vestuarios/encargada de vestuarios",
+  "ca": "encarregat o encarregada de vestidors",
+  "cerca": [
+   "encarregat de vestidors",
+   "encarregada de vestidors"
+  ]
+ },
+ "7f346896-a4fb-47a1-9572-13398bc297a6": {
+  "en": "usher",
+  "es": "acomodador/acomodadora",
+  "ca": "acomodador o acomodadora",
+  "cerca": [
+   "acomodador",
+   "acomodadora"
+  ]
+ }
+}

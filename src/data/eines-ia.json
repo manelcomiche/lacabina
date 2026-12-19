@@ -1,0 +1,300 @@
+{
+  "verified": "2026-12-18",
+  "tools": [
+    {
+      "id": "microsoft-copilot-feina",
+      "name": "Microsoft Copilot, amb el compte de la feina",
+      "company": "Microsoft",
+      "url": "https://www.microsoft.com/es-es/microsoft-365-copilot",
+      "kind": "suite",
+      "free": false,
+      "freeNote": "Copilot Chat ve inclòs en molts plans de Microsoft 365 per a empreses. Copilot dins de Word, Excel, PowerPoint i Teams és una llicència de pagament que compra l'empresa.",
+      "account": "El de la feina o del centre d'estudis (Microsoft 365).",
+      "catalan": "Sí: el català és a la llista d'idiomes de Copilot per a la feina. Les funcions noves hi poden arribar més tard.",
+      "tasks": ["escriure", "documents", "reunions", "fulls", "presentacions", "imatges"],
+      "workNote": "L'empresa decideix si el pots fer servir. Copilot Chat sol estar activat; el Copilot complet dins dels programes i a les reunions de Teams demana la llicència de pagament.",
+      "how": {
+        "escriure": "A Word i a Outlook, esborranys i textos refets. Amb Copilot Chat, enganxant-hi el text.",
+        "documents": "Resums i preguntes sobre un document, a Copilot Chat (hi pots pujar el fitxer) o dins de Word.",
+        "reunions": "A Teams, resum i acords de la reunió. Demana la llicència de Copilot (el resum intel·ligent també ve amb Teams Premium).",
+        "fulls": "A Excel, fórmules, anàlisi de dades i gràfics, amb la llicència de pagament.",
+        "presentacions": "A PowerPoint, una presentació a partir d'un document, amb la llicència de pagament.",
+        "imatges": "Imatges senzilles des del xat de Copilot."
+      },
+      "privacy": "Amb el compte de la feina, Microsoft diu que el que escrius no serveix per entrenar els seus models i que les dades es queden a la UE (frontera de dades de la UE).",
+      "en": {
+        "name": "Microsoft Copilot, with your work account",
+        "freeNote": "Copilot Chat is included in many Microsoft 365 business plans. Copilot inside Word, Excel, PowerPoint and Teams is a paid licence that the company buys.",
+        "account": "Your work or school account (Microsoft 365).",
+        "catalan": "Yes: Catalan is on the list of languages of Copilot for work. New features may reach it later.",
+        "workNote": "Your company decides whether you can use it. Copilot Chat is usually switched on; the full Copilot inside the programs and in Teams meetings needs the paid licence.",
+        "how": {
+          "escriure": "In Word and Outlook, drafts and rewritten texts. With Copilot Chat, by pasting the text in.",
+          "documents": "Summaries of a document and questions about it, in Copilot Chat (you can upload the file) or inside Word.",
+          "reunions": "In Teams, a summary and the decisions of the meeting. It needs the Copilot licence (the intelligent recap also comes with Teams Premium).",
+          "fulls": "In Excel, formulas, data analysis and charts, with the paid licence.",
+          "presentacions": "In PowerPoint, a presentation from a document, with the paid licence.",
+          "imatges": "Simple images from the Copilot chat."
+        },
+        "privacy": "With a work account, Microsoft says that what you type is not used to train its models and that the data stays in the EU (EU Data Boundary)."
+      },
+      "verified": "2026-12-18"
+    },
+    {
+      "id": "gemini-workspace",
+      "name": "Gemini a Google Workspace",
+      "company": "Google",
+      "url": "https://workspace.google.com/solutions/ai/",
+      "kind": "suite",
+      "free": false,
+      "freeNote": "Va inclòs als plans de pagament de Google Workspace. A Docs, Sheets, Slides i Meet demana el pla Business Standard o superior; el pla Starter només el porta a Gmail.",
+      "account": "El de la feina (Google Workspace).",
+      "catalan": "Depèn de la funció: el panell de Gemini a Gmail, Docs, Sheets i Slides funciona en català; l'ajuda per escriure i les actes de Meet, encara no.",
+      "tasks": ["escriure", "documents", "reunions", "fulls", "presentacions", "imatges", "traduir"],
+      "workNote": "Ve activat per defecte i l'administrador el pot apagar servei per servei. Per a les actes de Meet, qui organitza la reunió ha de tenir un pla que les inclogui.",
+      "how": {
+        "escriure": "A Gmail i a Docs, esborranys i textos refets (des del panell de Gemini, en català).",
+        "documents": "Resums i preguntes sobre els teus fitxers, des del panell lateral de Gemini.",
+        "reunions": "A Meet, la funció que pren notes fa l'acta. Encara no funciona en català.",
+        "fulls": "A Sheets, fórmules i anàlisi de dades des del panell de Gemini.",
+        "presentacions": "A Slides, diapositives a partir d'un text.",
+        "imatges": "Imatges dins de Docs i de Slides.",
+        "traduir": "A Meet, traducció de la veu durant la reunió (el català hi és)."
+      },
+      "privacy": "Google diu que les dades de Workspace no serveixen per entrenar Gemini ni per fer publicitat.",
+      "en": {
+        "name": "Gemini in Google Workspace",
+        "freeNote": "It is included in the paid Google Workspace plans. In Docs, Sheets, Slides and Meet it needs the Business Standard plan or higher; the Starter plan only has it in Gmail.",
+        "account": "Your work account (Google Workspace).",
+        "catalan": "It depends on the feature: the Gemini panel in Gmail, Docs, Sheets and Slides works in Catalan; the writing help and the Meet minutes do not yet.",
+        "workNote": "It is switched on by default and the administrator can turn it off service by service. For Meet minutes, the person who organises the meeting needs a plan that includes them.",
+        "how": {
+          "escriure": "In Gmail and Docs, drafts and rewritten texts (from the Gemini panel, in Catalan too).",
+          "documents": "Summaries of your files and questions about them, from the Gemini side panel.",
+          "reunions": "In Meet, the note-taking feature writes the minutes. It does not work in Catalan yet.",
+          "fulls": "In Sheets, formulas and data analysis from the Gemini panel.",
+          "presentacions": "In Slides, slides from a text.",
+          "imatges": "Images inside Docs and Slides.",
+          "traduir": "In Meet, speech translation during the meeting (Catalan is included)."
+        },
+        "privacy": "Google says that Workspace data is not used to train Gemini or for advertising."
+      },
+      "verified": "2026-12-18"
+    },
+    {
+      "id": "chatgpt",
+      "name": "ChatGPT",
+      "company": "OpenAI",
+      "url": "https://chatgpt.com/overview",
+      "kind": "assistant",
+      "free": true,
+      "freeNote": "Hi ha versió gratuïta, amb límits per pujar fitxers i fer imatges. Els plans de pagament els amplien.",
+      "account": "Per xatejar no cal. Per desar converses, pujar fitxers o fer imatges, un compte gratuït.",
+      "catalan": "Sí: té els menús en català i hi pots parlar en català.",
+      "minAge": "13 anys; per sota dels 18, amb permís de la família.",
+      "tasks": ["escriure", "documents", "reunions", "fulls", "presentacions", "imatges", "traduir"],
+      "how": {
+        "reunions": "A partir de les teves notes o d'una transcripció, et fa un esborrany d'acta. Gravar la reunió només és als plans de pagament i a l'app de Mac.",
+        "fulls": "Hi pots pujar un full i demanar-li fórmules o un gràfic (amb límits a la versió gratuïta).",
+        "traduir": "Té un traductor propi (chatgpt.com/translate) que inclou el català."
+      },
+      "privacy": "A la versió gratuïta, per defecte les converses poden servir per entrenar els models. Ho pots desactivar a Configuració, a Controls de dades.",
+      "en": {
+        "freeNote": "There is a free version, with limits on uploading files and making images. The paid plans raise them.",
+        "account": "You do not need one to chat. To save conversations, upload files or make images, a free account.",
+        "catalan": "Yes: its menus are in Catalan and you can talk to it in Catalan.",
+        "minAge": "13; under 18, with permission from your family.",
+        "how": {
+          "reunions": "From your notes or a transcript, it drafts the minutes. Recording the meeting is only in the paid plans and the Mac app.",
+          "fulls": "You can upload a spreadsheet and ask it for formulas or a chart (with limits in the free version).",
+          "traduir": "It has its own translator (chatgpt.com/translate), which includes Catalan."
+        },
+        "privacy": "In the free version, by default your conversations may be used to train the models. You can turn this off in Settings, under Data controls."
+      },
+      "verified": "2026-12-18"
+    },
+    {
+      "id": "claude",
+      "name": "Claude",
+      "company": "Anthropic",
+      "url": "https://claude.com/product/overview",
+      "kind": "assistant",
+      "free": true,
+      "freeNote": "Hi ha versió gratuïta, amb un límit d'ús cada poques hores. Els plans de pagament l'amplien.",
+      "account": "Sí, i cal verificar-lo amb un número de mòbil.",
+      "catalan": "Els menús no són en català. Respon en l'idioma en què li escrius, però la seva ajuda no esmenta el català.",
+      "minAge": "18 anys.",
+      "tasks": ["escriure", "documents", "reunions", "fulls", "presentacions", "traduir"],
+      "how": {
+        "reunions": "A partir de les teves notes o d'una transcripció, et fa un esborrany d'acta.",
+        "fulls": "Pot crear fulls de càlcul i treballar-hi (amb límits a la versió gratuïta).",
+        "presentacions": "Pot crear presentacions (amb límits a la versió gratuïta)."
+      },
+      "privacy": "En registrar-te tries si les converses poden servir per entrenar els models. Ho pots canviar a Configuració, a Privacitat.",
+      "en": {
+        "freeNote": "There is a free version, with a usage limit every few hours. The paid plans raise it.",
+        "account": "Yes, and it has to be verified with a mobile phone number.",
+        "catalan": "The menus are not in Catalan. It answers in the language you write to it in, but its help pages do not mention Catalan.",
+        "minAge": "18.",
+        "how": {
+          "reunions": "From your notes or a transcript, it drafts the minutes.",
+          "fulls": "It can create spreadsheets and work on them (with limits in the free version).",
+          "presentacions": "It can create presentations (with limits in the free version)."
+        },
+        "privacy": "When you sign up, you choose whether your conversations may be used to train the models. You can change it in Settings, under Privacy."
+      },
+      "verified": "2026-12-18"
+    },
+    {
+      "id": "gemini-app",
+      "name": "Gemini",
+      "company": "Google",
+      "url": "https://gemini.google.com/",
+      "kind": "assistant",
+      "free": true,
+      "freeNote": "Gratuït amb un compte de Google, amb límits que es renoven cada 5 hores. Els plans de pagament de Google AI els amplien.",
+      "account": "Compte personal de Google.",
+      "catalan": "Sí: el català és a la llista d'idiomes de Gemini.",
+      "minAge": "13 anys (18 amb el compte de la feina).",
+      "tasks": ["escriure", "documents", "reunions", "imatges"],
+      "how": {
+        "reunions": "A partir de les teves notes o d'una transcripció, et fa un esborrany d'acta.",
+        "imatges": "Fa imatges i les edita, també a la versió gratuïta."
+      },
+      "privacy": "Per defecte, les converses poden servir per entrenar els models i una part les revisen persones. Ho pots desactivar a l'historial de Gemini.",
+      "en": {
+        "freeNote": "Free with a Google account, with limits that reset every 5 hours. The paid Google AI plans raise them.",
+        "account": "A personal Google account.",
+        "catalan": "Yes: Catalan is on Gemini's list of languages.",
+        "minAge": "13 (18 with a work account).",
+        "how": {
+          "reunions": "From your notes or a transcript, it drafts the minutes.",
+          "imatges": "It makes and edits images, also in the free version."
+        },
+        "privacy": "By default, your conversations may be used to train the models and some of them are reviewed by people. You can turn this off in your Gemini history."
+      },
+      "verified": "2026-12-18"
+    },
+    {
+      "id": "microsoft-copilot-personal",
+      "name": "Microsoft Copilot, amb un compte personal",
+      "company": "Microsoft",
+      "url": "https://copilot.com/",
+      "kind": "assistant",
+      "free": true,
+      "freeNote": "Gratuït amb un compte de Microsoft, amb límits. Les subscripcions Microsoft 365 Personal o Família hi afegeixen Copilot a Word, Excel i PowerPoint.",
+      "account": "Compte personal de Microsoft.",
+      "catalan": "Hi pots parlar en català, també amb la veu. Si els menús són en català, no consta.",
+      "minAge": "13 anys (més en alguns països).",
+      "tasks": ["escriure", "documents", "reunions", "fulls", "presentacions", "imatges"],
+      "how": {
+        "reunions": "A partir de les teves notes o d'una transcripció, et fa un esborrany d'acta.",
+        "fulls": "Dins d'Excel, amb Microsoft 365 Personal o Família (de pagament).",
+        "presentacions": "Dins de PowerPoint, amb Microsoft 365 Personal o Família (de pagament)."
+      },
+      "privacy": "Per a l'app actual (agost del 2026), la web de Microsoft no diu clarament si les converses serveixen per entrenar els models: mira-ho a la configuració de privacitat.",
+      "en": {
+        "name": "Microsoft Copilot, with a personal account",
+        "freeNote": "Free with a Microsoft account, with limits. The Microsoft 365 Personal or Family subscriptions add Copilot to Word, Excel and PowerPoint.",
+        "account": "A personal Microsoft account.",
+        "catalan": "You can talk to it in Catalan, also by voice. Whether the menus are in Catalan is not stated.",
+        "minAge": "13 (older in some countries).",
+        "how": {
+          "reunions": "From your notes or a transcript, it drafts the minutes.",
+          "fulls": "Inside Excel, with Microsoft 365 Personal or Family (paid).",
+          "presentacions": "Inside PowerPoint, with Microsoft 365 Personal or Family (paid)."
+        },
+        "privacy": "For the current app (August 2026), Microsoft's website does not say clearly whether conversations are used to train the models: check its privacy settings."
+      },
+      "verified": "2026-12-18"
+    },
+    {
+      "id": "mistral-vibe",
+      "name": "Mistral Vibe (abans Le Chat)",
+      "company": "Mistral AI",
+      "url": "https://mistral.ai/products/vibe",
+      "kind": "assistant",
+      "free": true,
+      "freeNote": "Hi ha versió gratuïta, amb límits de missatges i de documents. Els plans de pagament els amplien.",
+      "account": "No consta a les pàgines consultades.",
+      "catalan": "Si els menús són en català, no consta. La documentació tècnica diu que els seus models funcionen bé en català.",
+      "minAge": "13 anys; els menors, amb permís de la família.",
+      "tasks": ["escriure", "documents", "reunions", "fulls", "imatges"],
+      "how": {
+        "reunions": "A partir de les teves notes o d'una transcripció, et fa un esborrany d'acta.",
+        "imatges": "Imatges senzilles, també a la versió gratuïta."
+      },
+      "privacy": "Per defecte, les converses poden servir per entrenar els models; ho pots desactivar a la configuració. Guarda les dades a la UE per defecte.",
+      "en": {
+        "name": "Mistral Vibe (formerly Le Chat)",
+        "freeNote": "There is a free version, with limits on messages and documents. The paid plans raise them.",
+        "account": "Not stated on the pages we checked.",
+        "catalan": "Whether the menus are in Catalan is not stated. The technical documentation says its models work well in Catalan.",
+        "minAge": "13; minors need permission from their family.",
+        "how": {
+          "reunions": "From your notes or a transcript, it drafts the minutes.",
+          "imatges": "Simple images, also in the free version."
+        },
+        "privacy": "By default, your conversations may be used to train the models; you can turn this off in the settings. It keeps data in the EU by default."
+      },
+      "verified": "2026-12-18"
+    },
+    {
+      "id": "gemini-notebook",
+      "name": "Gemini Notebook (abans NotebookLM)",
+      "company": "Google",
+      "url": "https://notebook.google/",
+      "kind": "documents",
+      "free": true,
+      "freeNote": "Gratuït amb un compte de Google: fins a 100 quaderns i 50 documents per quadern.",
+      "account": "Compte personal de Google, o el de la feina si l'administrador l'ha activat.",
+      "catalan": "Sí: pot respondre en català.",
+      "minAge": "L'edat mínima del teu país; algunes funcions, 18 anys.",
+      "tasks": ["documents"],
+      "how": {
+        "documents": "Respon només a partir dels documents que hi puges (PDF, webs, vídeos) i diu d'on treu cada resposta."
+      },
+      "privacy": "Amb un compte personal, Google diu que els teus documents no serveixen per entrenar els models si no li envies comentaris.",
+      "en": {
+        "name": "Gemini Notebook (formerly NotebookLM)",
+        "freeNote": "Free with a Google account: up to 100 notebooks and 50 documents per notebook.",
+        "account": "A personal Google account, or your work account if the administrator has switched it on.",
+        "catalan": "Yes: it can answer in Catalan.",
+        "minAge": "The minimum age in your country; some features, 18.",
+        "how": {
+          "documents": "It answers only from the documents you upload (PDFs, websites, videos) and says where each answer comes from."
+        },
+        "privacy": "With a personal account, Google says your documents are not used to train the models unless you send it feedback."
+      },
+      "verified": "2026-12-18"
+    },
+    {
+      "id": "softcatala",
+      "name": "Traductor i corrector de Softcatalà",
+      "company": "Softcatalà, associació sense ànim de lucre",
+      "url": "https://www.softcatala.org/traductor/",
+      "kind": "translation",
+      "free": true,
+      "freeNote": "No demana pagar ni registrar-se.",
+      "account": "No cal. Per traduir un fitxer, et demana un correu per enviar-te'l.",
+      "catalan": "Tot és en català.",
+      "tasks": ["traduir"],
+      "how": {
+        "traduir": "Tradueix entre el català i el castellà, l'anglès, el francès i altres llengües. El corrector (softcatala.org/corrector) revisa l'ortografia, la gramàtica i l'estil. Totes dues pàgines recomanen revisar-ne el resultat."
+      },
+      "privacy": "No guarda els textos: només dades d'ús per fer estadístiques.",
+      "en": {
+        "name": "Softcatalà translator and proofreader",
+        "company": "Softcatalà, a non-profit association",
+        "freeNote": "No payment or sign-up needed.",
+        "account": "Not needed. To translate a file, it asks for an email address to send it to you.",
+        "catalan": "Everything is in Catalan.",
+        "how": {
+          "traduir": "It translates between Catalan and Spanish, English, French and other languages. The proofreader (softcatala.org/corrector) checks spelling, grammar and style. Both pages recommend checking the result."
+        },
+        "privacy": "It does not keep the texts: only usage data for statistics."
+      },
+      "verified": "2026-12-18"
+    }
+  ]
+}

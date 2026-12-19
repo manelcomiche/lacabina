@@ -1,0 +1,504 @@
+/* Step «Simulador» (/vol), its extra exercises and the workshop (/taller). */
+
+/* Flight picker. */
+.flight-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+.flight-card {
+  border: 1.5px solid var(--line);
+  background: var(--card-solid);
+  border-radius: 14px;
+  padding: 10px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  position: relative;
+  font-size: 0.9rem;
+}
+.flight-card b {
+  font-family: var(--font-display), serif;
+  font-size: 0.98rem;
+}
+.flight-card[aria-pressed="true"] {
+  border-color: var(--ink);
+  box-shadow: inset 0 0 0 1px var(--ink);
+  background: #fff;
+}
+.flight-card .badge {
+  color: var(--teal-ink);
+  font-family: var(--font-body), system-ui, sans-serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0;
+  text-transform: none;
+}
+.flight-card .done-mark {
+  position: absolute;
+  top: 6px;
+  right: 8px;
+}
+
+/* Time picker. */
+.timer {
+  display: flex;
+  gap: 8px;
+}
+.timer button {
+  flex: 1;
+  border: 1.5px solid var(--line);
+  background: var(--card-solid);
+  border-radius: 12px;
+  padding: 7px;
+  text-align: center;
+  min-height: 48px;
+}
+.timer button[aria-pressed="true"] {
+  border-color: var(--ink);
+  box-shadow: inset 0 0 0 1px var(--ink);
+}
+.timer b {
+  display: block;
+  font-family: var(--font-display), serif;
+  font-size: 1.15rem;
+}
+.timer small {
+  color: var(--ink-soft);
+  font-size: 0.7rem;
+}
+
+/* The draft and the notes, side by side when the panel is wide. */
+.vol-instr {
+  margin: 0 0 8px;
+}
+.vol-grid {
+  display: grid;
+  gap: 8px;
+  align-items: start;
+}
+.vol-grid .doc {
+  margin-top: 0;
+}
+
+.doc {
+  background: #fffef9;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 14px 12px 10px;
+  box-shadow: 0 10px 22px -16px rgba(31, 42, 68, 0.5);
+  position: relative;
+  margin-top: 10px;
+  font-family: var(--font-body), system-ui, sans-serif;
+  font-size: 0.98rem;
+  background-image: none;
+}
+.doc-title {
+  font-weight: 600;
+  margin: 0 0 6px 6px;
+  padding-right: 120px;
+  font-family: var(--font-mono), monospace;
+  font-size: 0.85rem;
+}
+.doc .ai-tag {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+}
+.doc .line {
+  display: block;
+  width: 100%;
+  text-align: left;
+  background: none;
+  border: none;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: inherit;
+  line-height: 1.45;
+  padding: 6px 8px;
+  min-height: 44px;
+}
+.doc .line:hover {
+  background: rgba(224, 102, 43, 0.08);
+}
+
+/* Marked lines: a tint with a thin ring all round, and a wavy underline (a proofreader's mark)
+   so a marked line does not depend on colour. */
+.doc .line.flag {
+  background: rgba(224, 102, 43, 0.18);
+  box-shadow: inset 0 0 0 1.5px rgba(224, 102, 43, 0.75);
+  text-decoration: underline wavy var(--orange-strong);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+.doc .line.missed {
+  background: rgba(181, 72, 58, 0.12);
+  box-shadow: inset 0 0 0 1.5px rgba(181, 72, 58, 0.7);
+}
+.doc .line.ok-flag {
+  background: rgba(46, 125, 116, 0.15);
+  box-shadow: inset 0 0 0 1.5px rgba(46, 125, 116, 0.7);
+  text-decoration: underline wavy var(--teal-ink);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+.explain {
+  font-family: var(--font-body), sans-serif;
+  color: var(--ink-soft);
+  margin: 0 6px 6px 10px;
+  display: block;
+  font-size: 0.92rem;
+}
+
+.notes {
+  background: #fdf4d9;
+  border: 1px solid #ead9a6;
+  border-radius: 10px;
+  padding: 8px 12px;
+  font-size: 0.95rem;
+}
+.notes ul {
+  margin: 6px 0 0;
+  padding-left: 18px;
+}
+.notes summary {
+  cursor: pointer;
+  font-family: var(--font-body), system-ui, sans-serif;
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+/* Phones: the notes are the source of truth, so they stay reachable while reading the draft. */
+.shell[data-layout="band"] .vol-grid .notes {
+  position: sticky;
+  top: -2px;
+  z-index: 2;
+  box-shadow: 0 6px 12px -10px rgba(31, 42, 68, 0.5);
+}
+.shell[data-layout="band"] .vol-grid .notes[open] ul {
+  max-height: 32dvh;
+  overflow-y: auto;
+}
+
+.tip {
+  display: flex;
+  gap: 10px;
+  background: var(--teal-soft);
+  border-radius: 12px;
+  padding: 10px 12px;
+  font-size: 0.84rem;
+  margin-top: 10px;
+}
+
+/* Exercise picker. */
+.hub {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+.cart {
+  position: relative;
+  display: grid;
+  grid-template-columns: 38px 1fr;
+  gap: 4px 10px;
+  align-items: start;
+  text-align: left;
+  text-decoration: none;
+  border: 1.5px solid var(--line);
+  border-radius: 14px;
+  background: var(--card-solid);
+  padding: 10px 12px;
+  min-height: 96px;
+}
+.cart:hover {
+  border-color: var(--ink);
+}
+.cart .ico {
+  grid-row: span 3;
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  background: var(--ink);
+  color: var(--paper);
+}
+.cart b {
+  font-family: var(--font-display), serif;
+  font-size: 0.98rem;
+  line-height: 1.2;
+}
+.cart small {
+  font-size: 0.76rem;
+  color: var(--ink-soft);
+  line-height: 1.35;
+}
+.cart .meta {
+  color: var(--teal-ink);
+}
+.cart .done-mark {
+  position: absolute;
+  top: 4px;
+  right: 6px;
+}
+
+/* «Control de seguretat» (components/games/SecurityGame.tsx): the data you should not give an AI. */
+.game {
+  margin-top: 4px;
+}
+.mail {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: #fff;
+  margin-top: 10px;
+  font-size: 0.88rem;
+  line-height: 1.75;
+  overflow: hidden;
+}
+.mail-head {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+  font-family: var(--font-mono), monospace;
+  font-size: 0.64rem;
+  letter-spacing: 0.04em;
+  color: var(--ink-soft);
+  background: var(--paper-2);
+  padding: 6px 12px;
+}
+.mail p {
+  margin: 0;
+  padding: 10px 12px;
+}
+.mail.safe {
+  background: #f7fbf9;
+}
+.mail mark {
+  background: var(--teal);
+  color: #fff;
+  border-radius: 4px;
+  padding: 0 4px;
+  font-family: var(--font-mono), monospace;
+  font-size: 0.78rem;
+}
+.seg {
+  border: none;
+  background: none;
+  padding: 0 1px;
+  font: inherit;
+  line-height: inherit;
+  border-bottom: 1.5px dashed #c9b48a;
+  border-radius: 0;
+  cursor: pointer;
+}
+.seg:hover {
+  background: rgba(224, 102, 43, 0.08);
+}
+.seg.on {
+  background: var(--ink);
+  color: var(--paper);
+  border-radius: 4px;
+  border-bottom-color: transparent;
+}
+.seg.ok {
+  background: var(--teal);
+  color: #fff;
+  border-radius: 4px;
+}
+.seg.miss {
+  background: #f6e3df;
+  color: var(--red);
+  border-bottom: 2px solid var(--red);
+}
+.seg.extra {
+  background: var(--mustard-soft);
+  border-radius: 4px;
+}
+.why-list {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0 0;
+  display: grid;
+  gap: 6px;
+  font-size: 0.82rem;
+}
+.why-list li {
+  border: 1px solid #9cc8bd;
+  background: var(--teal-soft);
+  border-radius: 8px;
+  padding: 6px 10px;
+}
+.why-list li.miss {
+  border-color: #dfaea6;
+  background: #f6e3df;
+}
+.why-list li.extra {
+  border-color: #e2c77f;
+  background: var(--mustard-soft);
+}
+
+/* «Torre de control»: what to delegate. */
+.strip {
+  border-radius: 10px;
+  background: #fdf4d9;
+  border: 1px solid #ead9a6;
+  padding: 10px 12px;
+}
+.strip-k {
+  display: block;
+  color: var(--orange-ink);
+}
+.strip b {
+  font-family: var(--font-display), serif;
+  font-size: 1.05rem;
+}
+.tower-progress {
+  display: flex;
+  gap: 4px;
+  margin-bottom: 8px;
+}
+.tower-progress span {
+  flex: 1;
+  height: 5px;
+  border-radius: 999px;
+  background: var(--paper-2);
+}
+.tower-progress span.d {
+  background: var(--teal);
+}
+.tower-progress span.n {
+  background: var(--orange);
+}
+.lanes {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-top: 10px;
+}
+.lane {
+  position: relative;
+  border: 1.5px solid var(--line);
+  border-radius: 12px;
+  background: var(--card-solid);
+  padding: 10px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.lane b {
+  font-size: 0.86rem;
+}
+.lane small {
+  font-size: 0.72rem;
+  color: var(--ink-soft);
+}
+.lane:disabled {
+  cursor: default;
+  opacity: 0.6;
+}
+.lane.mine {
+  opacity: 1;
+  border-color: var(--ink);
+  box-shadow: inset 0 0 0 1px var(--ink);
+}
+.lane.tower {
+  opacity: 1;
+  background: var(--teal-soft);
+  border-color: var(--teal);
+}
+.lane-tag {
+  position: absolute;
+  top: -8px;
+  right: 8px;
+  background: var(--teal);
+  color: #fff;
+  border-radius: 4px;
+  padding: 1px 6px;
+}
+
+/* «Instruccions de vol»: choosing the best instruction. */
+.prompt-opt {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 2px 8px;
+  text-align: left;
+  border: 1.5px solid var(--line);
+  border-radius: 12px;
+  background: var(--card-solid);
+  padding: 10px 12px;
+  font-size: 0.86rem;
+}
+.prompt-opt .q {
+  color: var(--orange-ink);
+  font-size: 1.2rem;
+  line-height: 1;
+}
+.prompt-opt small {
+  grid-column: 2;
+  font-size: 0.78rem;
+  color: var(--ink-soft);
+  margin-top: 4px;
+}
+.prompt-opt.best {
+  border-color: var(--teal);
+  background: var(--teal-soft);
+}
+.prompt-opt.weak {
+  border-color: var(--red);
+  background: #f6e3df;
+}
+.prompt-opt.dim {
+  opacity: 0.55;
+}
+.prompt-opt:disabled {
+  cursor: default;
+  color: inherit;
+}
+.card-list {
+  margin: 8px 0 12px;
+  padding: 10px 12px 10px 30px;
+  border: 1.5px solid var(--ink);
+  border-radius: 12px;
+  background: #fffdf6;
+  box-shadow: 3px 3px 0 var(--ink);
+  font-size: 0.88rem;
+}
+.card-list li {
+  padding: 2px 0;
+}
+
+@media (max-width: 1100px) {
+  .flight-cards {
+    grid-template-columns: 1fr 1fr;
+  }
+  .flight-card:has(.done-mark) {
+    padding-right: 44px;
+  }
+}
+
+@media (max-width: 520px) {
+  .hub,
+  .lanes {
+    grid-template-columns: 1fr;
+  }
+  .cart {
+    min-height: 0;
+  }
+}
+
+@container (min-width: 640px) {
+  .vol-grid {
+    grid-template-columns: minmax(220px, 0.8fr) minmax(0, 1.4fr);
+  }
+  .vol-grid .notes {
+    position: sticky;
+    top: 0;
+  }
+  .hub {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

@@ -1,0 +1,30 @@
+/* User preferences: reduced motion, the in-app animation switch and Windows high contrast. */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* The in-app «Animació» switch does the same. */
+html[data-motion="0"] *,
+html[data-motion="0"] *::before,
+html[data-motion="0"] *::after {
+  animation: none !important;
+  transition: none !important;
+}
+
+@media (forced-colors: active) {
+  /* Windows high contrast: keep the custom controls visible. */
+  .switch-row input,
+  .mission .dot,
+  .btn {
+    border: 1px solid CanvasText;
+  }
+  .skip-link {
+    border: 2px solid CanvasText;
+  }
+}

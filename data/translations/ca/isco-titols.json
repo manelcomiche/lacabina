@@ -1,0 +1,1716 @@
+{
+ "_meta": {
+  "estat": "Traducció pròpia, no oficial, pendent de revisió lingüística.",
+  "metode": "Esborrany fet per lots amb assistència d'un model de llenguatge i el glossari comú (glossari.json); revisió d'una mostra de 20 tasques per lot. Les traduccions ja publicades a src/lib/instruments.ts es mantenen.",
+  "font": "OIT WP140, Final_Scores_ISCO08_Gmyrek_et_al_2025.xlsx, commit ce5fc25",
+  "data": "2026-11-24"
+ },
+ "1111": {
+  "en": "Legislators",
+  "ca": "Legisladors i legisladores"
+ },
+ "1112": {
+  "en": "Senior Government Officials",
+  "ca": "Alts càrrecs de l'Administració pública"
+ },
+ "1113": {
+  "en": "Traditional Chiefs and Heads of Villages",
+  "ca": "Caps tradicionals i caps de poble"
+ },
+ "1114": {
+  "en": "Senior Officials of Special-interest Organizations",
+  "ca": "Dirigents d'organitzacions d'interès especial"
+ },
+ "1120": {
+  "en": "Managing Directors and Chief Executives",
+  "ca": "Directors i directores generals i consellers i conselleres delegats"
+ },
+ "1211": {
+  "en": "Finance Managers",
+  "ca": "Directors i directores financers"
+ },
+ "1212": {
+  "en": "Human Resource Managers",
+  "ca": "Directors i directores de recursos humans"
+ },
+ "1213": {
+  "en": "Policy and Planning Managers",
+  "ca": "Directors i directores de polítiques i planificació"
+ },
+ "1219": {
+  "en": "Business Services and Administration Managers Not Elsewhere Classified",
+  "ca": "Directors i directores de serveis empresarials i d'administració no classificats en altres epígrafs"
+ },
+ "1221": {
+  "en": "Sales and Marketing Managers",
+  "ca": "Directors i directores de vendes i de màrqueting"
+ },
+ "1222": {
+  "en": "Advertising and Public Relations Managers",
+  "ca": "Directors i directores de publicitat i relacions públiques"
+ },
+ "1223": {
+  "en": "Research and Development Managers",
+  "ca": "Directors i directores de recerca i desenvolupament"
+ },
+ "1311": {
+  "en": "Agricultural and Forestry Production Managers",
+  "ca": "Directors i directores de producció agrària i silvícola"
+ },
+ "1312": {
+  "en": "Aquaculture and Fisheries Production Managers",
+  "ca": "Directors i directores de producció aqüícola i pesquera"
+ },
+ "1321": {
+  "en": "Manufacturing Managers",
+  "ca": "Directors i directores d'indústries manufactureres"
+ },
+ "1322": {
+  "en": "Mining Managers",
+  "ca": "Directors i directores d'explotacions mineres"
+ },
+ "1323": {
+  "en": "Construction Managers",
+  "ca": "Directors i directores d'empreses de construcció"
+ },
+ "1324": {
+  "en": "Supply, Distribution and Related Managers",
+  "ca": "Directors i directores d'empreses de subministrament, distribució i afins"
+ },
+ "1330": {
+  "en": "Information and Communications Technology Service Managers",
+  "ca": "Directors i directores de serveis de tecnologies de la informació i la comunicació"
+ },
+ "1341": {
+  "en": "Child Care Service Managers",
+  "ca": "Directors i directores de serveis d'atenció a la infància"
+ },
+ "1342": {
+  "en": "Health Service Managers",
+  "ca": "Directors i directores de serveis de salut"
+ },
+ "1343": {
+  "en": "Aged Care Service Managers",
+  "ca": "Directors i directores de serveis d'atenció a la gent gran"
+ },
+ "1344": {
+  "en": "Social Welfare Managers",
+  "ca": "Directors i directores de serveis de benestar social"
+ },
+ "1345": {
+  "en": "Education Managers",
+  "ca": "Directors i directores de serveis d'educació"
+ },
+ "1346": {
+  "en": "Financial and Insurance Services Branch managers",
+  "ca": "Directors i directores de sucursals de serveis financers i d'assegurances"
+ },
+ "1349": {
+  "en": "Professional Services Managers Not Elsewhere Classified",
+  "ca": "Directors i directores de serveis professionals no classificats en altres epígrafs"
+ },
+ "1411": {
+  "en": "Hotel Managers",
+  "ca": "Directors i directores d'hotels"
+ },
+ "1412": {
+  "en": "Restaurant Managers",
+  "ca": "Directors i directores de restaurants"
+ },
+ "1420": {
+  "en": "Retail and Wholesale Trade Managers",
+  "ca": "Directors i directores de comerç al detall i a l'engròs"
+ },
+ "1431": {
+  "en": "Sports, Recreation and Cultural Centre Managers",
+  "ca": "Directors i directores de centres esportius, d'esbarjo i culturals"
+ },
+ "2111": {
+  "en": "Physicists and Astronomers",
+  "ca": "Físics i físiques i astrònoms i astrònomes"
+ },
+ "2112": {
+  "en": "Meteorologists",
+  "ca": "Meteoròlegs i meteoròlogues"
+ },
+ "2113": {
+  "en": "Chemists",
+  "ca": "Químics i químiques"
+ },
+ "2114": {
+  "en": "Geologists and geophysicists",
+  "ca": "Geòlegs i geòlogues i geofísics i geofísiques"
+ },
+ "2120": {
+  "en": "Mathematicians, Actuaries and Statisticians",
+  "ca": "Matemàtics i matemàtiques, actuaris i actuàries i estadístics i estadístiques"
+ },
+ "2131": {
+  "en": "Biologists, Botanists, Zoologists and Related Professionals",
+  "ca": "Biòlegs i biòlogues, botànics i botàniques, zoòlegs i zoòlogues i professionals afins"
+ },
+ "2132": {
+  "en": "Farming, Forestry and Fisheries Advisers",
+  "ca": "Assessors i assessores agraris, forestals i pesquers"
+ },
+ "2133": {
+  "en": "Environmental Protection Professionals",
+  "ca": "Professionals de la protecció del medi ambient"
+ },
+ "2141": {
+  "en": "Industrial and Production Engineers",
+  "ca": "Enginyers i enginyeres industrials i de producció"
+ },
+ "2142": {
+  "en": "Civil Engineers",
+  "ca": "Enginyers i enginyeres civils"
+ },
+ "2143": {
+  "en": "Environmental Engineers",
+  "ca": "Enginyers i enginyeres ambientals"
+ },
+ "2144": {
+  "en": "Mechanical Engineers",
+  "ca": "Enginyers mecànics i enginyeres mecàniques"
+ },
+ "2145": {
+  "en": "Chemical Engineers",
+  "ca": "Enginyers químics i enginyeres químiques"
+ },
+ "2146": {
+  "en": "Mining Engineers, Metallurgists and Related Professionals",
+  "ca": "Enginyers i enginyeres de mines, metal·lúrgics i metal·lúrgiques i professionals afins"
+ },
+ "2149": {
+  "en": "Engineering Professionals Not Elsewhere Classified",
+  "ca": "Professionals de l'enginyeria no classificats en altres epígrafs"
+ },
+ "2151": {
+  "en": "Electrical Engineers",
+  "ca": "Enginyers i enginyeres electricistes"
+ },
+ "2152": {
+  "en": "Electronics Engineers",
+  "ca": "Enginyers i enginyeres electrònics"
+ },
+ "2153": {
+  "en": "Telecommunications Engineers",
+  "ca": "Enginyers i enginyeres de telecomunicacions"
+ },
+ "2161": {
+  "en": "Building Architects",
+  "ca": "Arquitectes d'edificació"
+ },
+ "2162": {
+  "en": "Landscape Architects",
+  "ca": "Arquitectes paisatgistes"
+ },
+ "2163": {
+  "en": "Product and Garment Designers",
+  "ca": "Dissenyadors i dissenyadores de productes i de peces de vestir"
+ },
+ "2164": {
+  "en": "Town and Traffic Planners",
+  "ca": "Urbanistes i enginyers i enginyeres de trànsit"
+ },
+ "2165": {
+  "en": "Cartographers and Surveyors",
+  "ca": "Cartògrafs i cartògrafes i topògrafs i topògrafes"
+ },
+ "2166": {
+  "en": "Graphic and Multimedia Designers",
+  "ca": "Dissenyadors i dissenyadores gràfics i multimèdia"
+ },
+ "2211": {
+  "en": "Generalist Medical Practitioners",
+  "ca": "Metges i metgesses generalistes"
+ },
+ "2212": {
+  "en": "Specialist Medical Practitioners",
+  "ca": "Metges i metgesses especialistes"
+ },
+ "2221": {
+  "en": "Nursing Professionals",
+  "ca": "Professionals d'infermeria"
+ },
+ "2222": {
+  "en": "Midwifery Professionals",
+  "ca": "Professionals de llevadoria"
+ },
+ "2230": {
+  "en": "Traditional and Complementary Medicine Professionals",
+  "ca": "Professionals de la medicina tradicional i complementària"
+ },
+ "2240": {
+  "en": "Paramedical Practitioners",
+  "ca": "Professionals paramèdics"
+ },
+ "2250": {
+  "en": "Veterinarians",
+  "ca": "Veterinaris i veterinàries"
+ },
+ "2261": {
+  "en": "Dentists",
+  "ca": "Dentistes"
+ },
+ "2262": {
+  "en": "Pharmacists",
+  "ca": "Farmacèutics i farmacèutiques"
+ },
+ "2263": {
+  "en": "Environmental and Occupational Health and Hygiene Professionals",
+  "ca": "Professionals de la salut i la higiene ambientals i laborals"
+ },
+ "2264": {
+  "en": "Physiotherapists",
+  "ca": "Fisioterapeutes"
+ },
+ "2265": {
+  "en": "Dieticians and Nutritionists",
+  "ca": "Dietistes i nutricionistes"
+ },
+ "2266": {
+  "en": "Audiologists and Speech Therapists",
+  "ca": "Audiòlegs i audiòlogues i logopedes"
+ },
+ "2267": {
+  "en": "Optometrists and Ophthalmic Opticians",
+  "ca": "Optometristes i òptics i òptiques oftàlmics"
+ },
+ "2269": {
+  "en": "Health Professionals Not Elsewhere Classified",
+  "ca": "Professionals de la salut no classificats en altres epígrafs"
+ },
+ "2310": {
+  "en": "University and Higher Education Teachers",
+  "ca": "Professors i professores d'universitat i d'ensenyament superior"
+ },
+ "2320": {
+  "en": "Vocational Education Teachers",
+  "ca": "Professors i professores de formació professional"
+ },
+ "2330": {
+  "en": "Secondary Education Teachers",
+  "ca": "Professors i professores d'educació secundària"
+ },
+ "2341": {
+  "en": "Primary School Teachers",
+  "ca": "Mestres d'educació primària"
+ },
+ "2342": {
+  "en": "Early Childhood Educators",
+  "ca": "Educadors i educadores d'educació infantil"
+ },
+ "2351": {
+  "en": "Education Methods Specialists",
+  "ca": "Especialistes en mètodes pedagògics"
+ },
+ "2352": {
+  "en": "Special Needs Teachers",
+  "ca": "Docents d'educació especial"
+ },
+ "2353": {
+  "en": "Other Language Teachers",
+  "ca": "Altres professors i professores d'idiomes"
+ },
+ "2354": {
+  "en": "Other Music Teachers",
+  "ca": "Altres professors i professores de música"
+ },
+ "2355": {
+  "en": "Other Arts Teachers",
+  "ca": "Altres professors i professores d'arts"
+ },
+ "2356": {
+  "en": "Information Technology Trainers",
+  "ca": "Formadors i formadores en tecnologies de la informació"
+ },
+ "2359": {
+  "en": "Teaching Professionals Not Elsewhere Classified",
+  "ca": "Professionals de l'ensenyament no classificats en altres epígrafs"
+ },
+ "2411": {
+  "en": "Accountants",
+  "ca": "Comptables"
+ },
+ "2412": {
+  "en": "Financial and Investment Advisers",
+  "ca": "Assessors i assessores financers i d'inversions"
+ },
+ "2413": {
+  "en": "Financial Analysts",
+  "ca": "Analistes financers i financeres"
+ },
+ "2421": {
+  "en": "Management and Organization Analysts",
+  "ca": "Analistes de gestió i organització"
+ },
+ "2422": {
+  "en": "Policy Administration Professionals",
+  "ca": "Professionals de l'administració de polítiques"
+ },
+ "2423": {
+  "en": "Personnel and Careers Professionals",
+  "ca": "Professionals de la gestió de personal i l'orientació professional"
+ },
+ "2424": {
+  "en": "Training and Staff Development Professionals",
+  "ca": "Professionals de la formació i el desenvolupament del personal"
+ },
+ "2431": {
+  "en": "Advertising and Marketing Professionals",
+  "ca": "Professionals de la publicitat i el màrqueting"
+ },
+ "2432": {
+  "en": "Public Relations Professionals",
+  "ca": "Professionals de les relacions públiques"
+ },
+ "2433": {
+  "en": "Technical and Medical Sales Professionals (excluding ICT)",
+  "ca": "Professionals de vendes tècniques i mèdiques (excepte TIC)"
+ },
+ "2434": {
+  "en": "Information and Communications Technology Sales Professionals",
+  "ca": "Professionals de vendes de tecnologies de la informació i la comunicació"
+ },
+ "2511": {
+  "en": "Systems Analysts",
+  "ca": "Analistes de sistemes"
+ },
+ "2512": {
+  "en": "Software Developers",
+  "ca": "Desenvolupadors i desenvolupadores de programari"
+ },
+ "2513": {
+  "en": "Web and Multimedia Developers",
+  "ca": "Desenvolupadors i desenvolupadores web i multimèdia"
+ },
+ "2514": {
+  "en": "Applications Programmers",
+  "ca": "Programadors i programadores d'aplicacions"
+ },
+ "2519": {
+  "en": "Software and Applications Developers and Analysts Not Elsewhere Classified",
+  "ca": "Desenvolupadors i desenvolupadores i analistes de programari i aplicacions no classificats en altres epígrafs"
+ },
+ "2521": {
+  "en": "Database Designers and Administrators",
+  "ca": "Dissenyadors i dissenyadores i administradors i administradores de bases de dades"
+ },
+ "2522": {
+  "en": "Systems Aministrators",
+  "ca": "Administradors i administradores de sistemes"
+ },
+ "2523": {
+  "en": "Computer Network Professionals",
+  "ca": "Professionals de xarxes informàtiques"
+ },
+ "2529": {
+  "en": "Database and Network Professionals Not Elsewhere Classified",
+  "ca": "Professionals de bases de dades i xarxes no classificats en altres epígrafs"
+ },
+ "2611": {
+  "en": "Lawyers",
+  "ca": "Advocats i advocades"
+ },
+ "2612": {
+  "en": "Judges",
+  "ca": "Jutges i jutgesses"
+ },
+ "2619": {
+  "en": "Legal Professionals Not Elsewhere Classified",
+  "ca": "Professionals del dret no classificats en altres epígrafs"
+ },
+ "2621": {
+  "en": "Archivists and Curators",
+  "ca": "Arxivers i arxiveres i conservadors i conservadores de museus"
+ },
+ "2622": {
+  "en": "Librarians and Related Information Professionals",
+  "ca": "Bibliotecaris i bibliotecàries i professionals afins de la informació"
+ },
+ "2631": {
+  "en": "Economists",
+  "ca": "Economistes"
+ },
+ "2632": {
+  "en": "Sociologists, Anthropologists and Related Professionals",
+  "ca": "Sociòlegs i sociòlogues, antropòlegs i antropòlogues i professionals afins"
+ },
+ "2633": {
+  "en": "Philosophers, Historians and Political Scientists",
+  "ca": "Filòsofs i filòsofes, historiadors i historiadores i politòlegs i politòlogues"
+ },
+ "2634": {
+  "en": "Psychologists",
+  "ca": "Psicòlegs i psicòlogues"
+ },
+ "2635": {
+  "en": "Social Work and Counselling Professionals",
+  "ca": "Professionals del treball social i l'orientació"
+ },
+ "2636": {
+  "en": "Religious Professionals",
+  "ca": "Professionals de la religió"
+ },
+ "2641": {
+  "en": "Authors and Related Writers",
+  "ca": "Escriptors i escriptores i professionals afins"
+ },
+ "2642": {
+  "en": "Journalists",
+  "ca": "Periodistes"
+ },
+ "2643": {
+  "en": "Translators, Interpreters and Other Linguists",
+  "ca": "Traductors i traductores, intèrprets i altres lingüistes"
+ },
+ "2651": {
+  "en": "Visual Artists",
+  "ca": "Artistes plàstics i plàstiques"
+ },
+ "2652": {
+  "en": "Musicians, Singers and Composers",
+  "ca": "Músics, cantants i compositors i compositores"
+ },
+ "2653": {
+  "en": "Dancers and Choreographers",
+  "ca": "Ballarins i ballarines i coreògrafs i coreògrafes"
+ },
+ "2654": {
+  "en": "Film, Stage and Related Directors and Producers",
+  "ca": "Directors i directores i productors i productores de cinema, teatre i afins"
+ },
+ "2655": {
+  "en": "Actors",
+  "ca": "Actors i actrius"
+ },
+ "2656": {
+  "en": "Announcers on Radio, Television and Other Media",
+  "ca": "Locutors i locutores de ràdio, televisió i altres mitjans"
+ },
+ "2659": {
+  "en": "Creative and Performing Artists Not Elsewhere Classified",
+  "ca": "Artistes creatius i intèrprets no classificats en altres epígrafs"
+ },
+ "3111": {
+  "en": "Chemical and Physical Science Technicians",
+  "ca": "Tècnics i tècniques en ciències químiques i físiques"
+ },
+ "3112": {
+  "en": "Civil Engineering Technicians",
+  "ca": "Tècnics i tècniques en enginyeria civil"
+ },
+ "3113": {
+  "en": "Electrical Engineering Technicians",
+  "ca": "Tècnics i tècniques en enginyeria elèctrica"
+ },
+ "3114": {
+  "en": "Electronics Engineering Technicians",
+  "ca": "Tècnics i tècniques en enginyeria electrònica"
+ },
+ "3115": {
+  "en": "Mechanical Engineering Technicians",
+  "ca": "Tècnics i tècniques en enginyeria mecànica"
+ },
+ "3116": {
+  "en": "Chemical Engineering Technicians",
+  "ca": "Tècnics i tècniques en enginyeria química"
+ },
+ "3117": {
+  "en": "Mining and metallurgical technicians",
+  "ca": "Tècnics i tècniques en mineria i metal·lúrgia"
+ },
+ "3118": {
+  "en": "Draughtspersons",
+  "ca": "Delineants"
+ },
+ "3119": {
+  "en": "Physical and Engineering Science Technicians Not Elsewhere Classified",
+  "ca": "Tècnics i tècniques en ciències físiques i en enginyeria no classificats en altres epígrafs"
+ },
+ "3121": {
+  "en": "Mining Supervisors",
+  "ca": "Supervisors i supervisores de mineria"
+ },
+ "3122": {
+  "en": "Manufacturing Supervisors",
+  "ca": "Supervisors i supervisores d'indústries manufactureres"
+ },
+ "3123": {
+  "en": "Construction Supervisors",
+  "ca": "Supervisors i supervisores de la construcció"
+ },
+ "3131": {
+  "en": "Power Production Plant Operators",
+  "ca": "Operadors i operadores de centrals de producció d'energia"
+ },
+ "3132": {
+  "en": "Incinerator and Water Treatment Plant Operators",
+  "ca": "Operadors i operadores d'incineradores i de plantes de tractament d'aigua"
+ },
+ "3133": {
+  "en": "Chemical Processing Plant Controllers",
+  "ca": "Controladors i controladores de plantes de processament químic"
+ },
+ "3134": {
+  "en": "Petroleum and Natural Gas Refining Plant Operators",
+  "ca": "Operadors i operadores de plantes de refinació de petroli i gas natural"
+ },
+ "3135": {
+  "en": "Metal Production Process Controllers",
+  "ca": "Controladors i controladores de processos de producció de metalls"
+ },
+ "3141": {
+  "en": "Life Science Technicians (excluding Medical)",
+  "ca": "Tècnics i tècniques en ciències de la vida (excepte medicina)"
+ },
+ "3142": {
+  "en": "Agricultural Technicians",
+  "ca": "Tècnics i tècniques agraris"
+ },
+ "3143": {
+  "en": "Forestry Technicians",
+  "ca": "Tècnics i tècniques forestals"
+ },
+ "3151": {
+  "en": "Ships' Engineers",
+  "ca": "Oficials de màquines de vaixells"
+ },
+ "3152": {
+  "en": "Ships' Deck Officers and Pilots",
+  "ca": "Oficials de coberta i pràctics i pràctiques de vaixells"
+ },
+ "3153": {
+  "en": "Aircraft Pilots and Related Associate Professionals",
+  "ca": "Pilots d'aeronaus i tècnics i tècniques afins"
+ },
+ "3154": {
+  "en": "Air Traffic Controllers",
+  "ca": "Controladors i controladores de trànsit aeri"
+ },
+ "3155": {
+  "en": "Air Traffic Safety Electronics Technicians",
+  "ca": "Tècnics i tècniques en electrònica de la seguretat del trànsit aeri"
+ },
+ "3211": {
+  "en": "Medical Imaging and Therapeutic Equipment Technicians",
+  "ca": "Tècnics i tècniques d'equips d'imatge mèdica i terapèutics"
+ },
+ "3212": {
+  "en": "Medical and Pathology Laboratory Technicians",
+  "ca": "Tècnics i tècniques de laboratori clínic i d'anatomia patològica"
+ },
+ "3213": {
+  "en": "Pharmaceutical Technicians and Assistants",
+  "ca": "Tècnics i tècniques i auxiliars de farmàcia"
+ },
+ "3214": {
+  "en": "Medical and Dental Prosthetic Technicians",
+  "ca": "Tècnics i tècniques en pròtesis mèdiques i dentals"
+ },
+ "3221": {
+  "en": "Nursing Associate Professionals",
+  "ca": "Tècnics i tècniques de nivell mitjà d'infermeria"
+ },
+ "3222": {
+  "en": "Midwifery Associate Professionals",
+  "ca": "Tècnics i tècniques de nivell mitjà de llevadoria"
+ },
+ "3230": {
+  "en": "Traditional and Complementary Medicine Associate Professionals",
+  "ca": "Tècnics i tècniques de nivell mitjà de medicina tradicional i complementària"
+ },
+ "3240": {
+  "en": "Veterinary Technicians and Assistants",
+  "ca": "Tècnics i tècniques i auxiliars de veterinària"
+ },
+ "3251": {
+  "en": "Dental Assistants and Therapists",
+  "ca": "Auxiliars i terapeutes dentals"
+ },
+ "3252": {
+  "en": "Medical Records and Health Information Technicians",
+  "ca": "Tècnics i tècniques en documentació sanitària i informació de salut"
+ },
+ "3253": {
+  "en": "Community Health Workers",
+  "ca": "Agents de salut comunitària"
+ },
+ "3254": {
+  "en": "Dispensing Opticians",
+  "ca": "Òptics i òptiques dispensadors"
+ },
+ "3255": {
+  "en": "Physiotherapy Technicians and Assistants",
+  "ca": "Tècnics i tècniques i auxiliars de fisioteràpia"
+ },
+ "3256": {
+  "en": "Medical Assistants",
+  "ca": "Auxiliars de medicina"
+ },
+ "3257": {
+  "en": "Environmental and Occupational Health Inspectors and Associates",
+  "ca": "Inspectors i inspectores de salut ambiental i laboral i personal afí"
+ },
+ "3258": {
+  "en": "Ambulance Workers",
+  "ca": "Personal d'ambulàncies"
+ },
+ "3259": {
+  "en": "Health Associate Professionals Not Elsewhere Classified",
+  "ca": "Tècnics i tècniques de nivell mitjà de la salut no classificats en altres epígrafs"
+ },
+ "3311": {
+  "en": "Securities and Finance Dealers and Brokers",
+  "ca": "Agents de valors i d'intermediació financera"
+ },
+ "3312": {
+  "en": "Credit and Loans Officers",
+  "ca": "Tècnics i tècniques de crèdits i préstecs"
+ },
+ "3313": {
+  "en": "Accounting Associate Professionals",
+  "ca": "Tècnics i tècniques de nivell mitjà en comptabilitat"
+ },
+ "3314": {
+  "en": "Statistical, Mathematical and Related Associate Professionals",
+  "ca": "Tècnics i tècniques de nivell mitjà en estadística, matemàtiques i àmbits afins"
+ },
+ "3315": {
+  "en": "Valuers and Loss Assessors",
+  "ca": "Taxadors i taxadores i perits i perites de sinistres"
+ },
+ "3321": {
+  "en": "Insurance Representatives",
+  "ca": "Agents d'assegurances"
+ },
+ "3322": {
+  "en": "Commercial Sales Representatives",
+  "ca": "Representants comercials"
+ },
+ "3323": {
+  "en": "Buyers",
+  "ca": "Compradors i compradores"
+ },
+ "3324": {
+  "en": "Trade Brokers",
+  "ca": "Intermediaris i intermediàries comercials"
+ },
+ "3331": {
+  "en": "Clearing and Forwarding Aents",
+  "ca": "Agents de duanes i transitaris i transitàries"
+ },
+ "3332": {
+  "en": "Conference and Event Planners",
+  "ca": "Organitzadors i organitzadores de congressos i esdeveniments"
+ },
+ "3333": {
+  "en": "Employment agents and contractors",
+  "ca": "Agents d'ocupació i contractistes de mà d'obra"
+ },
+ "3334": {
+  "en": "Real Estate Agents and Property Managers",
+  "ca": "Agents de la propietat immobiliària i administradors i administradores de finques"
+ },
+ "3339": {
+  "en": "Business Services Agents Not Elsewhere Classified",
+  "ca": "Agents de serveis a les empreses no classificats en altres epígrafs"
+ },
+ "3341": {
+  "en": "Office Supervisors",
+  "ca": "Supervisors i supervisores d'oficina"
+ },
+ "3342": {
+  "en": "Legal Secretaries",
+  "ca": "Secretaris i secretàries de l'àmbit jurídic"
+ },
+ "3343": {
+  "en": "Administrative and Executive Secretaries",
+  "ca": "Secretaris i secretàries d'administració i de direcció"
+ },
+ "3344": {
+  "en": "Medical Secretaries",
+  "ca": "Secretaris i secretàries de l'àmbit mèdic"
+ },
+ "3351": {
+  "en": "Customs and Border Inspectors",
+  "ca": "Inspectors i inspectores de duanes i fronteres"
+ },
+ "3352": {
+  "en": "Government Tax and Excise Officials",
+  "ca": "Funcionaris i funcionàries d'hisenda i d'impostos especials"
+ },
+ "3353": {
+  "en": "Government Social Benefits Officials",
+  "ca": "Funcionaris i funcionàries de prestacions socials"
+ },
+ "3354": {
+  "en": "Government Licensing Officials",
+  "ca": "Funcionaris i funcionàries d'expedició de llicències"
+ },
+ "3355": {
+  "en": "Police Inspectors and Detectives",
+  "ca": "Inspectors i inspectores de policia i detectius"
+ },
+ "3359": {
+  "en": "Government Regulatory AssociatePprofessionals Not Elsewhere Classified",
+  "ca": "Tècnics i tècniques de nivell mitjà de l'Administració en funcions reguladores no classificats en altres epígrafs"
+ },
+ "3411": {
+  "en": "Legal and Related Associate Professionals",
+  "ca": "Tècnics i tècniques de nivell mitjà en l'àmbit jurídic i afins"
+ },
+ "3412": {
+  "en": "Social Work Associate Professionals",
+  "ca": "Tècnics i tècniques de nivell mitjà en treball social"
+ },
+ "3413": {
+  "en": "Religious Associate Professionals",
+  "ca": "Tècnics i tècniques de nivell mitjà d'activitats religioses"
+ },
+ "3421": {
+  "en": "Athletes and Sports Players",
+  "ca": "Atletes i esportistes"
+ },
+ "3422": {
+  "en": "Sports Coaches, Instructors and Officials",
+  "ca": "Entrenadors i entrenadores, instructors i instructores i àrbitres de l'esport"
+ },
+ "3423": {
+  "en": "Fitness and Recreation Instructors and Programme Leaders",
+  "ca": "Monitors i monitores de fitnes i d'activitats recreatives i responsables de programes"
+ },
+ "3431": {
+  "en": "Photographers",
+  "ca": "Fotògrafs i fotògrafes"
+ },
+ "3432": {
+  "en": "Interior Designers and Decorators",
+  "ca": "Interioristes i decoradors i decoradores"
+ },
+ "3433": {
+  "en": "Gallery, Museum and Library Technicians",
+  "ca": "Tècnics i tècniques de galeries, museus i biblioteques"
+ },
+ "3434": {
+  "en": "Chefs",
+  "ca": "Xefs de cuina"
+ },
+ "3511": {
+  "en": "Information and Communications Technology Operations Technicians",
+  "ca": "Tècnics i tècniques d'operacions de tecnologies de la informació i la comunicació"
+ },
+ "3512": {
+  "en": "Information and Communications Technology User Support Technicians",
+  "ca": "Tècnics i tècniques de suport a persones usuàries de tecnologies de la informació i la comunicació"
+ },
+ "3513": {
+  "en": "Computer Network and Systems Technicians",
+  "ca": "Tècnics i tècniques de xarxes i sistemes informàtics"
+ },
+ "3514": {
+  "en": "Web Technicians",
+  "ca": "Tècnics i tècniques web"
+ },
+ "3521": {
+  "en": "Broadcasting and Audio-visual Technicians",
+  "ca": "Tècnics i tècniques de radiodifusió i d'enregistrament audiovisual"
+ },
+ "3522": {
+  "en": "Telecommunications Engineering Technicians",
+  "ca": "Tècnics i tècniques d'enginyeria de telecomunicacions"
+ },
+ "4110": {
+  "en": "General Office Clerks",
+  "ca": "Oficinistes generals"
+ },
+ "4120": {
+  "en": "Secretaries (general)",
+  "ca": "Secretaris i secretàries"
+ },
+ "4131": {
+  "en": "Typists and Word Processing Operators",
+  "ca": "Mecanògrafs i mecanògrafes i operadors i operadores de tractament de textos"
+ },
+ "4132": {
+  "en": "Data Entry Clerks",
+  "ca": "Operadors i operadores d'entrada de dades"
+ },
+ "4211": {
+  "en": "Bank Tellers and Related Clerks",
+  "ca": "Caixers i caixeres de banc i empleats i empleades afins"
+ },
+ "4212": {
+  "en": "Bookmakers, Croupiers and Related Gaming Workers",
+  "ca": "Corredors i corredores d'apostes, crupiers i crupieres i altre personal de jocs d'atzar"
+ },
+ "4213": {
+  "en": "Pawnbrokers and Money-lenders",
+  "ca": "Prestadors i prestadores sobre penyora i prestamistes"
+ },
+ "4214": {
+  "en": "Debt Collectors and Related Workers",
+  "ca": "Cobradors i cobradores de deutes i personal afí"
+ },
+ "4221": {
+  "en": "Travel Consultants and Clerks",
+  "ca": "Assessors i assessores de viatges i empleats i empleades d'agències de viatges"
+ },
+ "4222": {
+  "en": "Contact Centre Information Clerks",
+  "ca": "Empleats i empleades d'informació de centres d'atenció telefònica"
+ },
+ "4223": {
+  "en": "Telephone Switchboard Operators",
+  "ca": "Telefonistes de centraleta"
+ },
+ "4224": {
+  "en": "Hotel Receptionists",
+  "ca": "Recepcionistes d'hotel"
+ },
+ "4225": {
+  "en": "Inquiry Clerks",
+  "ca": "Empleats i empleades d'informació"
+ },
+ "4226": {
+  "en": "Receptionists (general)",
+  "ca": "Recepcionistes"
+ },
+ "4227": {
+  "en": "Survey and Market Research Interviewers",
+  "ca": "Enquestadors i enquestadores i entrevistadors i entrevistadores d'estudis de mercat"
+ },
+ "4229": {
+  "en": "Client Information Workers Not Elsewhere Classified",
+  "ca": "Personal d'informació a la clientela (altres)"
+ },
+ "4311": {
+  "en": "Accounting and Bookkeeping Clerks",
+  "ca": "Auxiliars de comptabilitat"
+ },
+ "4312": {
+  "en": "Statistical, Finance and Insurance Clerks",
+  "ca": "Empleats i empleades de serveis estadístics, financers i d'assegurances"
+ },
+ "4313": {
+  "en": "Payroll Clerks",
+  "ca": "Auxiliars de nòmines"
+ },
+ "4321": {
+  "en": "Stock Clerks",
+  "ca": "Empleats i empleades de control d'existències"
+ },
+ "4322": {
+  "en": "Production Clerks",
+  "ca": "Empleats i empleades administratius de producció"
+ },
+ "4323": {
+  "en": "Transport Clerks",
+  "ca": "Empleats i empleades administratius de transport"
+ },
+ "4411": {
+  "en": "Library Clerks",
+  "ca": "Auxiliars de biblioteca"
+ },
+ "4412": {
+  "en": "Mail Carriers and Sorting Clerks",
+  "ca": "Carters i carteres i empleats i empleades de classificació del correu"
+ },
+ "4413": {
+  "en": "Coding, Proofreading and Related Clerks",
+  "ca": "Codificadors i codificadores, correctors i correctores de proves i empleats i empleades afins"
+ },
+ "4414": {
+  "en": "Scribes and Related Workers",
+  "ca": "Escrivents i personal afí"
+ },
+ "4415": {
+  "en": "Filing and Copying Clerks",
+  "ca": "Empleats i empleades d'arxiu i de reprografia"
+ },
+ "4416": {
+  "en": "Personnel Clerks",
+  "ca": "Empleats i empleades de recursos humans"
+ },
+ "4419": {
+  "en": "Clerical Support Workers Not Elsewhere Classified",
+  "ca": "Empleats i empleades administratius no classificats en altres epígrafs"
+ },
+ "5111": {
+  "en": "Travel Attendants and Travel Stewards",
+  "ca": "Tripulants de cabina i auxiliars de viatge"
+ },
+ "5112": {
+  "en": "Transport Conductors",
+  "ca": "Revisors i revisores de transport"
+ },
+ "5113": {
+  "en": "Travel Guides",
+  "ca": "Guies de turisme"
+ },
+ "5120": {
+  "en": "Cooks",
+  "ca": "Cuiners i cuineres"
+ },
+ "5131": {
+  "en": "Waiters",
+  "ca": "Cambrers i cambreres"
+ },
+ "5132": {
+  "en": "Bartenders",
+  "ca": "Cambrers i cambreres de barra"
+ },
+ "5141": {
+  "en": "Hairdressers",
+  "ca": "Perruquers i perruqueres"
+ },
+ "5142": {
+  "en": "Beauticians and Related Workers",
+  "ca": "Esteticistes i personal afí"
+ },
+ "5151": {
+  "en": "Cleaning and Housekeeping Supervisors in Offices, Hotels and Other Establishments",
+  "ca": "Supervisors i supervisores de neteja i de pisos en oficines, hotels i altres establiments"
+ },
+ "5152": {
+  "en": "Domestic Housekeepers",
+  "ca": "Majordoms i majordomes del servei domèstic"
+ },
+ "5153": {
+  "en": "Building Caretakers",
+  "ca": "Conserges d'edificis"
+ },
+ "5161": {
+  "en": "Astrologers, Fortune-tellers and Related Workers",
+  "ca": "Astròlegs i astròlogues, endevins i endevines i personal afí"
+ },
+ "5162": {
+  "en": "Companions and Valets",
+  "ca": "Acompanyants i ajudes de cambra"
+ },
+ "5163": {
+  "en": "Undertakers and Embalmers",
+  "ca": "Personal de pompes fúnebres i embalsamadors i embalsamadores"
+ },
+ "5164": {
+  "en": "Pet Groomers and Animal Care Workers",
+  "ca": "Perruquers i perruqueres d'animals i cuidadors i cuidadores d'animals"
+ },
+ "5165": {
+  "en": "Driving Instructors",
+  "ca": "Professors i professores d'autoescola"
+ },
+ "5169": {
+  "en": "Personal Services Workers Not Elsewhere Classified",
+  "ca": "Treballadors i treballadores de serveis personals no classificats en altres epígrafs"
+ },
+ "5211": {
+  "en": "Stall and Market Salespersons",
+  "ca": "Venedors i venedores de parades i mercats"
+ },
+ "5212": {
+  "en": "Street Food Salespersons",
+  "ca": "Venedors i venedores ambulants de menjar"
+ },
+ "5221": {
+  "en": "Shopkeepers",
+  "ca": "Botiguers i botigueres"
+ },
+ "5222": {
+  "en": "Shop Supervisors",
+  "ca": "Supervisors i supervisores de botiga"
+ },
+ "5223": {
+  "en": "Shop Sales Assistants",
+  "ca": "Dependents i dependentes de botiga"
+ },
+ "5230": {
+  "en": "Cashiers and Ticket Clerks",
+  "ca": "Caixers i caixeres i taquillers i taquilleres"
+ },
+ "5241": {
+  "en": "Fashion and Other Models",
+  "ca": "Models de moda i altres models"
+ },
+ "5242": {
+  "en": "Sales Demonstrators",
+  "ca": "Demostradors i demostradores comercials"
+ },
+ "5243": {
+  "en": "Door-to-door Salespersons",
+  "ca": "Venedors i venedores a domicili"
+ },
+ "5244": {
+  "en": "Contact Centre Salespersons",
+  "ca": "Venedors i venedores de centres d'atenció telefònica"
+ },
+ "5245": {
+  "en": "Service Station Attendants",
+  "ca": "Empleats i empleades d'estacions de servei"
+ },
+ "5246": {
+  "en": "Food Service Counter Attendants",
+  "ca": "Dependents i dependentes de taulell de menjar"
+ },
+ "5311": {
+  "en": "Child Care Workers",
+  "ca": "Cuidadors i cuidadores d'infants"
+ },
+ "5312": {
+  "en": "Teachers' Aides",
+  "ca": "Auxiliars docents"
+ },
+ "5321": {
+  "en": "Health Care Assistants",
+  "ca": "Auxiliars d'atenció sanitària"
+ },
+ "5322": {
+  "en": "Home-based Personal Care Workers",
+  "ca": "Treballadors i treballadores de cures personals a domicili"
+ },
+ "5329": {
+  "en": "Personal Care Workers in Health Services Not Elsewhere Classified",
+  "ca": "Treballadors i treballadores de cures personals en serveis de salut no classificats en altres epígrafs"
+ },
+ "5411": {
+  "en": "Fire Fighters",
+  "ca": "Bombers i bomberes"
+ },
+ "5412": {
+  "en": "Police Officers",
+  "ca": "Agents de policia"
+ },
+ "5413": {
+  "en": "Prison Guards",
+  "ca": "Funcionaris i funcionàries de presons"
+ },
+ "5414": {
+  "en": "Security Guards",
+  "ca": "Vigilants de seguretat"
+ },
+ "5419": {
+  "en": "Protective Services Workers Not Elsewhere Classified",
+  "ca": "Treballadors i treballadores de serveis de protecció no classificats en altres epígrafs"
+ },
+ "6111": {
+  "en": "Field Crop and Vegetable Growers",
+  "ca": "Agricultors i agricultores de conreus extensius i d'hortalisses"
+ },
+ "6112": {
+  "en": "Tree and Shrub Crop Growers",
+  "ca": "Agricultors i agricultores de conreus d'arbres i arbusts"
+ },
+ "6113": {
+  "en": "Gardeners, Horticultural and Nursery Growers",
+  "ca": "Jardiners i jardineres, horticultors i horticultores, i viveristes"
+ },
+ "6114": {
+  "en": "Mixed Crop Growers",
+  "ca": "Agricultors i agricultores de conreus mixtos"
+ },
+ "6121": {
+  "en": "Livestock and Dairy Producers",
+  "ca": "Productors i productores de bestiar i de llet"
+ },
+ "6122": {
+  "en": "Poultry Producers",
+  "ca": "Avicultors i avicultores"
+ },
+ "6123": {
+  "en": "Apiarists and Sericulturists",
+  "ca": "Apicultors i apicultores, i sericultors i sericultores"
+ },
+ "6129": {
+  "en": "Animal Producers Not Elsewhere Classified",
+  "ca": "Productors i productores d'animals no classificats en altres epígrafs"
+ },
+ "6130": {
+  "en": "Mixed Crop and Animal Producers",
+  "ca": "Productors i productores d'explotacions agrícoles i ramaderes mixtes"
+ },
+ "6210": {
+  "en": "Forestry and Related Workers",
+  "ca": "Treballadors i treballadores forestals i afins"
+ },
+ "6221": {
+  "en": "Aquaculture Workers",
+  "ca": "Treballadors i treballadores de l'aqüicultura"
+ },
+ "6222": {
+  "en": "Inland and Coastal Waters Fishery Workers",
+  "ca": "Pescadors i pescadores d'aigües continentals i costaneres"
+ },
+ "6223": {
+  "en": "Deep-sea Fishery Workers",
+  "ca": "Pescadors i pescadores d'altura"
+ },
+ "6224": {
+  "en": "Hunters and Trappers",
+  "ca": "Caçadors i caçadores, i paranyers i paranyeres"
+ },
+ "6310": {
+  "en": "Subsistence Crop Farmers",
+  "ca": "Agricultors i agricultores de subsistència"
+ },
+ "6320": {
+  "en": "Subsistence Livestock Farmers",
+  "ca": "Ramaders i ramaderes de subsistència"
+ },
+ "6330": {
+  "en": "Subsistence Mixed Crop and Livestock Farmers",
+  "ca": "Agricultors i agricultores de subsistència amb conreus i bestiar"
+ },
+ "6340": {
+  "en": "Subsistence Fishers, Hunters, Trappers and Gatherers",
+  "ca": "Pescadors i pescadores, caçadors i caçadores, paranyers i paranyeres, i recol·lectors i recol·lectores de subsistència"
+ },
+ "7111": {
+  "en": "House Builders",
+  "ca": "Constructors i constructores de cases"
+ },
+ "7112": {
+  "en": "Bricklayers and Related Workers",
+  "ca": "Paletes i treballadors i treballadores afins"
+ },
+ "7113": {
+  "en": "Stonemasons, Stone Cutters, Splitters and Carvers",
+  "ca": "Picapedrers i picapedreres, tallistes, partidors i partidores i escultors i escultores de pedra"
+ },
+ "7114": {
+  "en": "Concrete Placers, Concrete Finishers and Related Workers",
+  "ca": "Formigoners i formigoneres, acabadors i acabadores de formigó i treballadors i treballadores afins"
+ },
+ "7115": {
+  "en": "Carpenters and Joiners",
+  "ca": "Fusters i fusteres d'obra i d'armar"
+ },
+ "7119": {
+  "en": "Building Frame and Related Trades Workers Not Elsewhere Classified",
+  "ca": "Treballadors i treballadores d'oficis d'estructures de construcció i afins no classificats en altres epígrafs"
+ },
+ "7121": {
+  "en": "Roofers",
+  "ca": "Teuladers i teuladeres"
+ },
+ "7122": {
+  "en": "Floor Layers and Tile Setters",
+  "ca": "Enrajoladors i enrajoladores i col·locadors i col·locadores de paviments"
+ },
+ "7123": {
+  "en": "Plasterers",
+  "ca": "Enguixadors i enguixadores"
+ },
+ "7124": {
+  "en": "Insulation Workers",
+  "ca": "Aïlladors i aïlladores"
+ },
+ "7125": {
+  "en": "Glaziers",
+  "ca": "Vidriers i vidrieres d'obra"
+ },
+ "7126": {
+  "en": "Plumbers and Pipe Fitters",
+  "ca": "Lampistes i instal·ladors i instal·ladores de canonades"
+ },
+ "7127": {
+  "en": "Air Conditioning and Refrigeration Mechanics",
+  "ca": "Mecànics i mecàniques d'aire condicionat i refrigeració"
+ },
+ "7131": {
+  "en": "Painters and Related Workers",
+  "ca": "Pintors i pintores i treballadors i treballadores afins"
+ },
+ "7132": {
+  "en": "Spray Painters and Varnishers",
+  "ca": "Pintors i pintores a pistola i envernissadors i envernissadores"
+ },
+ "7133": {
+  "en": "Building Structure Cleaners",
+  "ca": "Netejadors i netejadores de façanes i estructures d'edificis"
+ },
+ "7211": {
+  "en": "Metal Moulders and Coremakers",
+  "ca": "Emmotlladors i emmotlladores i fabricants de mascles per a foneria"
+ },
+ "7212": {
+  "en": "Welders and Flame Cutters",
+  "ca": "Soldadors i soldadores i oxitalladors i oxitalladores"
+ },
+ "7213": {
+  "en": "Sheet Metal Workers",
+  "ca": "Xapistes i calderers i caldereres"
+ },
+ "7214": {
+  "en": "Structural Metal Preparers and Erectors",
+  "ca": "Preparadors i preparadores i muntadors i muntadores d'estructures metàl·liques"
+ },
+ "7215": {
+  "en": "Riggers and Cable Splicers",
+  "ca": "Aparelladors i aparelladores d'hissat i empalmadors i empalmadores de cables"
+ },
+ "7221": {
+  "en": "Blacksmiths, Hammersmiths and Forging Press Workers",
+  "ca": "Ferrers i ferreres, martinetaires i operadors i operadores de premses de forja"
+ },
+ "7222": {
+  "en": "Toolmakers and Related Workers",
+  "ca": "Matricers i matriceres i treballadors i treballadores afins"
+ },
+ "7223": {
+  "en": "Metal Working Machine Tool Setters and  Operators",
+  "ca": "Preparadors i preparadores i operadors i operadores de màquines eina per treballar el metall"
+ },
+ "7224": {
+  "en": "Metal Polishers, Wheel Grinders and Tool Sharpeners",
+  "ca": "Polidors i polidores de metalls, rectificadors i rectificadores i esmoladors i esmoladores d'eines"
+ },
+ "7231": {
+  "en": "Motor Vehicle Mechanics and Repairers",
+  "ca": "Mecànics i mecàniques i reparadors i reparadores de vehicles de motor"
+ },
+ "7232": {
+  "en": "Aircraft Engine Mechanics and Repairers",
+  "ca": "Mecànics i mecàniques i reparadors i reparadores de motors d'aeronaus"
+ },
+ "7233": {
+  "en": "Agricultural and Industrial Machinery Mechanics and Repairers",
+  "ca": "Mecànics i mecàniques i reparadors i reparadores de maquinària agrícola i industrial"
+ },
+ "7234": {
+  "en": "Bicycle and Related Repairers",
+  "ca": "Reparadors i reparadores de bicicletes i afins"
+ },
+ "7311": {
+  "en": "Precision-instrument Makers and Repairers",
+  "ca": "Fabricants i reparadors i reparadores d'instruments de precisió"
+ },
+ "7312": {
+  "en": "Musical Instrument Makers and Tuners",
+  "ca": "Fabricants i afinadors i afinadores d'instruments musicals"
+ },
+ "7313": {
+  "en": "Jewellery and Precious Metal Workers",
+  "ca": "Joiers i joieres i treballadors i treballadores de metalls preciosos"
+ },
+ "7314": {
+  "en": "Potters and Related Workers",
+  "ca": "Terrissers i terrisseres i treballadors i treballadores afins"
+ },
+ "7315": {
+  "en": "Glass Makers, Cutters, Grinders and Finishers",
+  "ca": "Vidriers i vidrieres, tallistes, polidors i polidores i acabadors i acabadores de vidre"
+ },
+ "7316": {
+  "en": "Sign Writers, Decorative Painters, Engravers and Etchers",
+  "ca": "Retolistes, pintors i pintores decoratius, gravadors i gravadores i aiguafortistes"
+ },
+ "7317": {
+  "en": "Handicraft Workers in Wood, Basketry and Related Materials",
+  "ca": "Artesans i artesanes de la fusta, la cistelleria i materials afins"
+ },
+ "7318": {
+  "en": "Handicraft Workers in Textile, Leather and Related Materials",
+  "ca": "Artesans i artesanes dels teixits, el cuir i materials afins"
+ },
+ "7321": {
+  "en": "Pre-press Technicians",
+  "ca": "Tècnics i tècniques de preimpressió"
+ },
+ "7322": {
+  "en": "Printers",
+  "ca": "Impressors i impressores"
+ },
+ "7323": {
+  "en": "Print Finishing and Binding Workers",
+  "ca": "Treballadors i treballadores d'acabats d'impressió i enquadernació"
+ },
+ "7411": {
+  "en": "Building and Related Electricians",
+  "ca": "Electricistes de la construcció i afins"
+ },
+ "7412": {
+  "en": "Electrical Mechanics and Fitters",
+  "ca": "Mecànics i mecàniques i ajustadors i ajustadores electricistes"
+ },
+ "7413": {
+  "en": "Electrical Line Installers and Repairers",
+  "ca": "Instal·ladors i instal·ladores i reparadors i reparadores de línies elèctriques"
+ },
+ "7421": {
+  "en": "Electronics Mechanics and Servicers",
+  "ca": "Mecànics i mecàniques i reparadors i reparadores d'equips electrònics"
+ },
+ "7422": {
+  "en": "Information and Communications Technology Installers and Servicers",
+  "ca": "Instal·ladors i instal·ladores i reparadors i reparadores de tecnologies de la informació i les comunicacions"
+ },
+ "7511": {
+  "en": "Butchers, Fishmongers and Related Food Preparers",
+  "ca": "Carnissers i carnisseres, peixaters i peixateres i preparadors i preparadores d'aliments afins"
+ },
+ "7512": {
+  "en": "Bakers, Pastry-cooks and Confectionery Makers",
+  "ca": "Forners i forneres, pastissers i pastisseres i confiters i confiteres"
+ },
+ "7513": {
+  "en": "Dairy Products Makers",
+  "ca": "Elaboradors i elaboradores de productes lactis"
+ },
+ "7514": {
+  "en": "Fruit, Vegetable and Related Preservers",
+  "ca": "Conservers i conserveres de fruites, hortalisses i productes afins"
+ },
+ "7515": {
+  "en": "Food and Beverage Tasters and Graders",
+  "ca": "Tastadors i tastadores i classificadors i classificadores d'aliments i begudes"
+ },
+ "7516": {
+  "en": "Tobacco Preparers and Tobacco Products Makers",
+  "ca": "Preparadors i preparadores de tabac i elaboradors i elaboradores de productes del tabac"
+ },
+ "7521": {
+  "en": "Wood Treaters",
+  "ca": "Treballadors i treballadores del tractament de la fusta"
+ },
+ "7522": {
+  "en": "Cabinet-makers and Related Workers",
+  "ca": "Ebenistes i treballadors i treballadores afins"
+ },
+ "7523": {
+  "en": "Woodworking Machine Tool Setters and Operators",
+  "ca": "Preparadors i preparadores i operadors i operadores de màquines eina per treballar la fusta"
+ },
+ "7531": {
+  "en": "Tailors, Dressmakers, Furriers and Hatters",
+  "ca": "Sastres, modistes, pelleters i pelleteres i barreters i barreteres"
+ },
+ "7532": {
+  "en": "Garment and Related Patternmakers and Cutters",
+  "ca": "Patronistes i talladors i talladores de roba i afins"
+ },
+ "7533": {
+  "en": "Sewing, Embroidery and Related Workers",
+  "ca": "Cosidors i cosidores, brodadors i brodadores i treballadors i treballadores afins"
+ },
+ "7534": {
+  "en": "Upholsterers and Related Workers",
+  "ca": "Tapissers i tapisseres i treballadors i treballadores afins"
+ },
+ "7535": {
+  "en": "Pelt Dressers, Tanners and Fellmongers",
+  "ca": "Pellaires, adobadors i adobadores i preparadors i preparadores de pells"
+ },
+ "7536": {
+  "en": "Shoemakers and Related Workers",
+  "ca": "Sabaters i sabateres i treballadors i treballadores afins"
+ },
+ "7541": {
+  "en": "Underwater Divers",
+  "ca": "Bussejadors i bussejadores professionals"
+ },
+ "7542": {
+  "en": "Shotfirers and Blasters",
+  "ca": "Artificiers i artificieres i barrinaires"
+ },
+ "7543": {
+  "en": "Product Graders and Testers (except Foods and Beverages)",
+  "ca": "Classificadors i classificadores i provadors i provadores de productes (excepte aliments i begudes)"
+ },
+ "7544": {
+  "en": "Fumigators and Other Pest and Weed Controllers",
+  "ca": "Fumigadors i fumigadores i altres controladors i controladores de plagues i males herbes"
+ },
+ "7549": {
+  "en": "Craft and Related Workers not Elsewhere Classified",
+  "ca": "Treballadors i treballadores d'oficis artesanals i afins no classificats en altres epígrafs"
+ },
+ "8111": {
+  "en": "Miners and Quarriers",
+  "ca": "Miners i mineres i treballadors i treballadores de pedreres"
+ },
+ "8112": {
+  "en": "Mineral and Stone Processing Plant Operators",
+  "ca": "Operadors i operadores d'instal·lacions de tractament de minerals i pedra"
+ },
+ "8113": {
+  "en": "Well Drillers and Borers and Related Workers",
+  "ca": "Perforadors i perforadores de pous, sondistes i treballadors i treballadores afins"
+ },
+ "8114": {
+  "en": "Cement, Stone and Other Mineral Products Machine Operators",
+  "ca": "Operadors i operadores de màquines de productes de ciment, pedra i altres minerals"
+ },
+ "8121": {
+  "en": "Metal Processing Plant Operators",
+  "ca": "Operadors i operadores d'instal·lacions de transformació de metalls"
+ },
+ "8122": {
+  "en": "Metal Finishing, Plating and Coating Machine Operators",
+  "ca": "Operadors i operadores de màquines d'acabat, xapat i recobriment de metalls"
+ },
+ "8131": {
+  "en": "Chemical Products Plant and Machine Operators",
+  "ca": "Operadors i operadores d'instal·lacions i màquines de productes químics"
+ },
+ "8132": {
+  "en": "Photographic Products Machine Operators",
+  "ca": "Operadors i operadores de màquines de productes fotogràfics"
+ },
+ "8141": {
+  "en": "Rubber Products Machine Operators",
+  "ca": "Operadors i operadores de màquines de productes de cautxú"
+ },
+ "8142": {
+  "en": "Plastic Products Machine Operators",
+  "ca": "Operadors i operadores de màquines de productes de plàstic"
+ },
+ "8143": {
+  "en": "Paper Products Machine Operators",
+  "ca": "Operadors i operadores de màquines de productes de paper"
+ },
+ "8151": {
+  "en": "Fibre Preparing, Spinning and Winding Machine Operators",
+  "ca": "Operadors i operadores de màquines de preparació de fibres, filatura i bobinatge"
+ },
+ "8152": {
+  "en": "Weaving and Knitting Machine Operators",
+  "ca": "Operadors i operadores de màquines de teixir i de gènere de punt"
+ },
+ "8153": {
+  "en": "Sewing Machine Operators",
+  "ca": "Operadors i operadores de màquines de cosir"
+ },
+ "8154": {
+  "en": "Bleaching, Dyeing and Fabric Cleaning Machine Operators",
+  "ca": "Operadors i operadores de màquines de blanqueig, tintura i neteja de teixits"
+ },
+ "8155": {
+  "en": "Fur and Leather Preparing Machine Operators",
+  "ca": "Operadors i operadores de màquines de preparació de pells i cuir"
+ },
+ "8156": {
+  "en": "Shoemaking and Related Machine Operators",
+  "ca": "Operadors i operadores de màquines de fabricació de calçat i afins"
+ },
+ "8157": {
+  "en": "Laundry Machine Operators",
+  "ca": "Operadors i operadores de màquines de bugaderia"
+ },
+ "8159": {
+  "en": "Textile, Fur and Leather Products Machine Operators Not Elsewhere Classified",
+  "ca": "Operadors i operadores de màquines de productes tèxtils, de pell i de cuir no classificats en altres epígrafs"
+ },
+ "8160": {
+  "en": "Food and Related Products Machine Operators",
+  "ca": "Operadors i operadores de màquines d'aliments i productes afins"
+ },
+ "8171": {
+  "en": "Pulp and Papermaking Plant Operators",
+  "ca": "Operadors i operadores d'instal·lacions de fabricació de pasta de paper i de paper"
+ },
+ "8172": {
+  "en": "Wood Processing Plant Operators",
+  "ca": "Operadors i operadores d'instal·lacions de tractament de la fusta"
+ },
+ "8181": {
+  "en": "Glass and Ceramics Plant Operators",
+  "ca": "Operadors i operadores d'instal·lacions de vidre i ceràmica"
+ },
+ "8182": {
+  "en": "Steam Engine and Boiler Operators",
+  "ca": "Operadors i operadores de màquines de vapor i calderes"
+ },
+ "8183": {
+  "en": "Packing, Bottling and Labelling Machine Operators",
+  "ca": "Operadors i operadores de màquines d'embalatge, embotellament i etiquetatge"
+ },
+ "8211": {
+  "en": "Mechanical Machinery Assemblers",
+  "ca": "Muntadors i muntadores de maquinària mecànica"
+ },
+ "8212": {
+  "en": "Electrical and Electronic Equipment Assemblers",
+  "ca": "Muntadors i muntadores d'equips elèctrics i electrònics"
+ },
+ "8219": {
+  "en": "Assemblers Not Elsewhere Classified",
+  "ca": "Muntadors i muntadores no classificats en altres epígrafs"
+ },
+ "8311": {
+  "en": "Locomotive Engine Drivers",
+  "ca": "Maquinistes de locomotores"
+ },
+ "8312": {
+  "en": "Railway Brake, Signal and Switch Operators",
+  "ca": "Guardafrens, guardaagulles i operadors i operadores de senyals de ferrocarril"
+ },
+ "8321": {
+  "en": "Motorcycle Drivers",
+  "ca": "Conductors i conductores de motocicletes"
+ },
+ "8322": {
+  "en": "Car, Taxi and Van Drivers",
+  "ca": "Conductors i conductores d'automòbils, taxis i furgonetes"
+ },
+ "8331": {
+  "en": "Bus and Tram Drivers",
+  "ca": "Conductors i conductores d'autobusos i tramvies"
+ },
+ "8332": {
+  "en": "Heavy Truck and Lorry Drivers",
+  "ca": "Conductors i conductores de camions pesants"
+ },
+ "8341": {
+  "en": "Mobile Farm and Forestry Plant Operators",
+  "ca": "Operadors i operadores de maquinària agrícola i forestal mòbil"
+ },
+ "8342": {
+  "en": "Earthmoving and Related Plant Operators",
+  "ca": "Operadors i operadores de maquinària de moviment de terres i afins"
+ },
+ "8343": {
+  "en": "Crane, hoist and related plant operators",
+  "ca": "Operadors i operadores de grues, aparells d'elevació i equips afins"
+ },
+ "8344": {
+  "en": "Lifting Truck Operators",
+  "ca": "Operadors i operadores de carretons elevadors"
+ },
+ "8350": {
+  "en": "Ships' Deck Crews and Related Workers",
+  "ca": "Mariners i marineres de coberta i treballadors i treballadores afins"
+ },
+ "9111": {
+  "en": "Domestic Cleaners and Helpers",
+  "ca": "Personal de neteja i ajudants de la llar"
+ },
+ "9112": {
+  "en": "Cleaners and Helpers in Offices, Hotels and Other Establishments",
+  "ca": "Personal de neteja i ajudants d'oficines, hotels i altres establiments"
+ },
+ "9121": {
+  "en": "Hand Launderers and Pressers",
+  "ca": "Bugaders i bugaderes, i planxadors i planxadores a mà"
+ },
+ "9122": {
+  "en": "Vehicle Cleaners",
+  "ca": "Netejadors i netejadores de vehicles"
+ },
+ "9123": {
+  "en": "Window Cleaners",
+  "ca": "Netejadors i netejadores de vidres"
+ },
+ "9129": {
+  "en": "Other Cleaning Workers",
+  "ca": "Altre personal de neteja"
+ },
+ "9211": {
+  "en": "Crop Farm Labourers",
+  "ca": "Peons i peones d'explotacions agrícoles"
+ },
+ "9212": {
+  "en": "Livestock Farm Labourers",
+  "ca": "Peons i peones d'explotacions ramaderes"
+ },
+ "9213": {
+  "en": "Mixed Crop and Livestock Farm Labourers",
+  "ca": "Peons i peones d'explotacions agrícoles i ramaderes mixtes"
+ },
+ "9214": {
+  "en": "Garden and Horticultural Labourers",
+  "ca": "Peons i peones de jardineria i horticultura"
+ },
+ "9215": {
+  "en": "Forestry Labourers",
+  "ca": "Peons i peones forestals"
+ },
+ "9216": {
+  "en": "Fishery and Aquaculture Labourers",
+  "ca": "Peons i peones de la pesca i l'aqüicultura"
+ },
+ "9311": {
+  "en": "Mining and Quarrying Labourers",
+  "ca": "Peons i peones de la mineria i les pedreres"
+ },
+ "9312": {
+  "en": "Civil Engineering Labourers",
+  "ca": "Peons i peones d'obres públiques"
+ },
+ "9313": {
+  "en": "Building Construction Labourers",
+  "ca": "Peons i peones de la construcció d'edificis"
+ },
+ "9321": {
+  "en": "Hand Packers",
+  "ca": "Embaladors i embaladores manuals"
+ },
+ "9329": {
+  "en": "Manufacturing Labourers Not Elsewhere Classified",
+  "ca": "Peons i peones de la indústria manufacturera no classificats en altres epígrafs"
+ },
+ "9331": {
+  "en": "Hand and Pedal Vehicle Drivers",
+  "ca": "Conductors i conductores de vehicles d'accionament manual o de pedals"
+ },
+ "9332": {
+  "en": "Drivers of Animal-drawn Vehicles and Machinery",
+  "ca": "Conductors i conductores de vehicles i maquinària de tracció animal"
+ },
+ "9333": {
+  "en": "Freight Handlers",
+  "ca": "Manipuladors i manipuladores de mercaderies"
+ },
+ "9334": {
+  "en": "Shelf Fillers",
+  "ca": "Reposadors i reposadores"
+ },
+ "9411": {
+  "en": "Fast Food Preparers",
+  "ca": "Preparadors i preparadores de menjar ràpid"
+ },
+ "9412": {
+  "en": "Kitchen Helpers",
+  "ca": "Ajudants de cuina"
+ },
+ "9510": {
+  "en": "Street and Related Service Workers",
+  "ca": "Treballadors i treballadores de serveis al carrer i afins"
+ },
+ "9520": {
+  "en": "Street Vendors (excluding Food)",
+  "ca": "Venedors i venedores ambulants (excepte d'aliments)"
+ },
+ "9611": {
+  "en": "Garbage and Recycling Collectors",
+  "ca": "Recollidors i recollidores de residus i materials reciclables"
+ },
+ "9612": {
+  "en": "Refuse Sorters",
+  "ca": "Classificadors i classificadores de residus"
+ },
+ "9613": {
+  "en": "Sweepers and Related Labourers",
+  "ca": "Escombriaires i peons i peones afins"
+ },
+ "9621": {
+  "en": "Messengers, Package Deliverers and Luggage Porters",
+  "ca": "Missatgers i missatgeres, repartidors i repartidores de paquets, i mossos i mosses d'equipatge"
+ },
+ "9622": {
+  "en": "Odd Job Persons",
+  "ca": "Persones que fan treballs diversos"
+ },
+ "9623": {
+  "en": "Meter Readers and Vending-machine Collectors",
+  "ca": "Lectors i lectores de comptadors, i recaptadors i recaptadores de màquines expenedores"
+ },
+ "9624": {
+  "en": "Water and Firewood Collectors",
+  "ca": "Recollidors i recollidores d'aigua i de llenya"
+ },
+ "9629": {
+  "en": "Elementary Workers Not Elsewhere Classified",
+  "ca": "Treballadors i treballadores d'ocupacions elementals no classificats en altres epígrafs"
+ }
+}

@@ -1,0 +1,73 @@
+# Continuous integration of the public repository, whose root is this folder. It only runs
+# there: in the private repository this folder is prototype/, and GitHub only reads the
+# workflows of the root .github/ folder.
+#
+#   checks   lint, typecheck, production build and the offline data checks
+#   browser  a production build served locally, walked end to end in Catalan (phone) and
+#            English (laptop) with Playwright and the runner's Google Chrome
+#
+# No secrets: the copilot runs in demo mode and the metrics endpoint stores nothing.
+
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  NEXT_TELEMETRY_DISABLED: 1
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run typecheck
+      - run: npm run build
+      - run: npm run check:flights
+      - run: npm run check:occupations
+
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - name: Start the production server
+        run: |
+          npm start > server.log 2>&1 &
+          for _ in $(seq 1 30); do
+            curl -fs http://localhost:3000/api/health > /dev/null && exit 0
+            sleep 1
+          done
+          cat server.log
+          exit 1
+      - name: Walk the journey in Catalan (390 × 844)
+        run: npm run qa:flow -- http://localhost:3000 390 844
+      - name: Walk the journey in English (1440 × 900)
+        run: npm run qa:flow -- http://localhost:3000 1440 900 - en

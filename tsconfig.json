@@ -1,0 +1,33 @@
+{
+  "compilerOptions": {
+    "target": "ES2017",
+    "lib": ["dom", "dom.iterable", "esnext"],
+    "allowJs": true,
+    "skipLibCheck": true,
+    "strict": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    // The scripts import some app modules as they are (Node 26 strips the types): the flights, the
+    // games, the gate rules of the copilot, the plain-data files of lib/data/, the occupation search.
+    // Node resolves neither the @/ alias nor extensionless paths, so in those modules (and in what
+    // they import) every runtime relative import names its .ts file: "../i18n.ts". Type-only imports
+    // (`import type`) are erased and need nothing. A script fails to start if one is missed.
+    "allowImportingTsExtensions": true,
+    "jsx": "preserve",
+    "incremental": true,
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ],
+    "paths": {
+      "@/*": ["./src/*"]
+    }
+  },
+  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts"],
+  "exclude": ["node_modules"]
+}

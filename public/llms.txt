@@ -1,0 +1,70 @@
+# LaCabina
+
+> LaCabina (https://lacabina.cat) és una eina web gratuïta, en català, que ajuda les persones treballadores a entendre com la intel·ligència artificial canvia les tasques que fan cada dia, a posar en valor les competències que ja tenen i a practicar amb un copilot d'IA. Lema: "La IA fa de copilot. Tu portes els comandaments."
+
+Fets clau:
+
+- Públic: persones treballadores de qualsevol sector, sense coneixements tècnics.
+- Ocupacions: les 427 ocupacions de quatre xifres de la classificació ISCO-08 que puntua l'OIT. L'ocupació pilot (ISCO-08 4110, oficinistes generals) té un mode detallat, amb un catàleg de tasques propi i rutes fetes a mà.
+- Idioma: català i anglès; en anglès es mostren les etiquetes originals en anglès de l'OIT i ESCO. Les traduccions al català de les ocupacions, les tasques i les competències són pròpies, no oficials i pendents de revisió.
+- Preu: gratuïta, sense compte ni registre. Les dades es desen només al navegador de la persona.
+- No prediu si algú perdrà la feina, no posa notes ni rànquings i no recomana una ruta per sobre d'una altra.
+- Fonts de les lectures per tasca: Working Paper 140 de l'OIT (2025) per a totes les ocupacions, competències d'ESCO (Comissió Europea), classificació ISCO-08 i, per a l'ocupació pilot, Eloundou et al. (2024). Les rutes cap a altres ocupacions surten de les competències essencials d'ESCO que comparteixen. La IA no calcula aquestes xifres: entén el text, explica i redacta.
+- Abans d'enviar text al proveïdor d'IA s'amaguen noms, correus, telèfons, DNI i IBAN. Els models s'executen en servidors de la Unió Europea (Munito AI), que no conserven el text ni el fan servir per entrenar. Disseny alineat amb el Reglament europeu d'IA (UE 2024/1689) i el RGPD.
+- Projecte de la Compra Pública Innovadora 2026 de Citilab (Cornellà de Llobregat), amb el suport de Citilab. Autor: Manel Comiche.
+
+## Recorregut
+
+Sis passos, uns 20 minuts, des de la [portada](https://lacabina.cat/), on la persona busca la seva ocupació:
+
+1. [La teva feina](https://lacabina.cat/punt-de-partida): explica amb les seves paraules què va fer ahir a la feina (amb botons d'idees fets amb les tasques de la seva ocupació), el copilot proposa tasques i ella les corregeix, o les tria d'una llista sense IA.
+2. Cabina: per a cada tasca, què hi pot fer la IA i què continua sent de la persona, amb la lectura de l'OIT i la font a la vista.
+3. Competències: les competències d'ESCO que ja fa servir i no consten al currículum.
+4. [Rutes](https://lacabina.cat/destinacio): on vol anar i un mapa amb els camins que surten de la seva feina, en ordre alfabètic, amb cursos amb data del SOC i del Consorci per a la Formació Contínua, recursos públics comprovats a mà i el servei d'ocupació del seu municipi.
+5. [Simulador](https://lacabina.cat/vol): un vol de pràctica per trobar els errors amagats en una tasca feta per la IA, amb situacions de 13 famílies d'ocupacions.
+6. Passaport: un perfil professional privat en PDF, amb un pla de vol per a les setmanes següents.
+
+Opcionals: més exercicis (dades que no s'han de donar a una IA, què delegar i com donar bones instruccions) i el [taller de pilotatge](https://lacabina.cat/taller), per escriure instruccions a un model d'IA real.
+
+- [Quina IA faig servir?](https://lacabina.cat/eines-ia): per a cada tasca de la feina (actes de reunions, correus, documents llargs, fulls de càlcul, presentacions, traduccions, imatges), quines eines d'IA ho fan, sense rànquing: primer les dels programes d'oficina que la persona potser ja té a la feina, després les generals en ordre alfabètic. Comprovat a les webs oficials.
+- [Recursos i cursos](https://lacabina.cat/recursos): cursos amb data de les dades obertes de la Generalitat, cursos, orientació i acreditacions públiques comprovats a mà, i el servei d'ocupació de cada municipi de l'Àrea Metropolitana de Barcelona.
+
+## Transparència
+
+- [Manual de vol: com funciona](https://lacabina.cat/manual): què fa i què no fa la IA, d'on surt cada dada i què passa amb el que s'escriu.
+- [Per a professionals](https://lacabina.cat/professionals): com fer-la servir en orientació laboral, ajuntaments i sindicats, garanties de privacitat i guia en PDF.
+
+## Blog
+
+- [Blog de LaCabina](https://lacabina.cat/blog): articles en català sobre la IA i la feina, amb la font de cada dada. Feed RSS: https://lacabina.cat/blog/feed.xml
+- [Què diu l'OIT de la feina administrativa?](https://lacabina.cat/blog/que-diu-loit-de-la-feina-administrativa): les vuit tasques dels oficinistes generals (ISCO-08 4110) i la seva puntuació d'exposició a la IA generativa segons el Working Paper 140 de l'OIT (2025), i com llegir-la.
+- [Per què el copilot s'equivoca (i com detectar-ho)](https://lacabina.cat/blog/per-que-el-copilot-sequivoca): els set tipus d'error dels vols de pràctica, amb exemples reals, i com revisar un text fet amb IA.
+- [Què no fa LaCabina](https://lacabina.cat/blog/que-no-fa-lacabina): sense comptes ni rànquings, el recorregut al dispositiu, cap xifra calculada per una IA i el text del copilot processat a l'Espai Econòmic Europeu.
+
+## Informació legal
+
+- [Avís legal](https://lacabina.cat/avis-legal)
+- [Política de privacitat](https://lacabina.cat/privacitat)
+- [Ús de la IA](https://lacabina.cat/transparencia-ia): transparència d'acord amb el Reglament (UE) 2024/1689.
+
+## Optional
+
+- Les pàgines de cabina, competències i passaport mostren només les dades de cada persona i no s'indexen.
+
+## English
+
+LaCabina also has an English version at https://lacabina.cat/en, with the same six-step journey (about 20 minutes), data and privacy guarantees. In English, occupations, tasks and skills are shown with the ILO's and ESCO's original English labels. The Catalan legal pages are the binding ones.
+
+- [Boarding](https://lacabina.cat/en): introduction and checklist before you start.
+- [Check-in](https://lacabina.cat/en/check-in): find your occupation, describe what you did at work yesterday (with idea buttons made from your occupation's tasks) and get a list of tasks to review.
+- [Routes](https://lacabina.cat/en/destination): where you want to go and a map of the paths that start from your job, in alphabetical order, with dated courses from the SOC and the Consorci per a la Formació Contínua, public resources checked by hand and your municipality's employment service.
+- [Simulator](https://lacabina.cat/en/simulator): practice flights to check texts written with AI, spot mistakes, protect data and give good instructions.
+- [Resources](https://lacabina.cat/en/resources): dated courses from the Government of Catalonia's open data (titles as published, in Catalan or Spanish), public courses, guidance and accreditations checked by hand, and the employment service of each municipality in the Barcelona Metropolitan Area.
+- [Which AI should I use?](https://lacabina.cat/en/ai-tools): for each kind of work task (meeting minutes, emails, long documents, spreadsheets, presentations, translations, images), which AI tools do it, with no ranking: first the ones built into the office programs the person may already have at work, then general assistants in alphabetical order, then tools made for that one job. Each record checked by hand on the official website and dated; not a recommendation.
+- [Flight manual](https://lacabina.cat/en/manual): what AI does and does not do, where each figure comes from and what happens to what you write.
+- [For professionals](https://lacabina.cat/en/professionals): using LaCabina in career guidance, municipal employment services and trade unions (PDF guide in Catalan).
+- [Privacy policy](https://lacabina.cat/en/privacy), [Legal notice](https://lacabina.cat/en/legal-notice), [AI transparency](https://lacabina.cat/en/ai-transparency).
+- [LaCabina blog](https://lacabina.cat/en/blog): articles on AI and work, with the source of every figure. RSS feed: https://lacabina.cat/en/blog/feed.xml
+- [What does the ILO say about office work?](https://lacabina.cat/en/blog/what-the-ilo-says-about-office-work): the eight tasks of general office clerks (ISCO-08 4110) and their generative AI exposure scores according to ILO Working Paper 140 (2025), and how to read them.
+- [Why the copilot gets things wrong (and how to spot it)](https://lacabina.cat/en/blog/why-the-copilot-gets-things-wrong): the seven types of mistake in the practice flights, with real examples, and how to check a text written with AI.
+- [What LaCabina does not do](https://lacabina.cat/en/blog/what-lacabina-does-not-do): no accounts or rankings, the journey stays on your device, no figure calculated by an AI and the copilot's text processed in the European Economic Area.

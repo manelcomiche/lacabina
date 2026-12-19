@@ -1,0 +1,856 @@
+{
+ "_meta": {
+  "estat": "Traducció pròpia, no oficial, pendent de revisió lingüística.",
+  "metode": "Esborrany fet per lots amb assistència d'un model de llenguatge i el glossari comú (glossari.json); revisió d'una mostra de 20 tasques per lot. Les traduccions ja publicades a src/lib/instruments.ts es mantenen.",
+  "font": "OIT WP140, Final_Scores_ISCO08_Gmyrek_et_al_2025.xlsx, commit ce5fc25",
+  "data": "2026-11-24"
+ },
+ "9111-1": {
+  "en": "Sweeping, vacuum cleaning, polishing and washing floors and furniture, or washing windows and other fixtures",
+  "ca": "Escombrar, passar l'aspiradora, polir i rentar terres i mobles, o rentar finestres i altres elements fixos"
+ },
+ "9111-2": {
+  "en": "Washing, ironing and mending linen and other textiles",
+  "ca": "Rentar, planxar i adobar la roba de llit i de taula i altres tèxtils"
+ },
+ "9111-3": {
+  "en": "Washing dishes",
+  "ca": "Rentar els plats"
+ },
+ "9111-4": {
+  "en": "Helping with preparation, cooking and serving of meals and refreshments",
+  "ca": "Ajudar a preparar, cuinar i servir àpats i refrigeris"
+ },
+ "9111-5": {
+  "en": "Purchasing food and various other household supplies",
+  "ca": "Comprar aliments i altres productes per a la llar"
+ },
+ "9111-6": {
+  "en": "Cleaning, disinfecting and deodorising kitchens, bathrooms and toilets",
+  "ca": "Netejar, desinfectar i desodoritzar cuines, banys i lavabos"
+ },
+ "9111-7": {
+  "en": "Cleaning windows and other glass surfaces",
+  "ca": "Netejar finestres i altres superfícies de vidre"
+ },
+ "9112-1": {
+  "en": "Sweeping or vacuum cleaning, washing and polishing floors, furniture and other fixtures in buildings, coaches, buses, trams, trains and aircraft",
+  "ca": "Escombrar o passar l'aspiradora, rentar i polir terres, mobles i altres elements fixos d'edificis, autocars, autobusos, tramvies, trens i avions"
+ },
+ "9112-2": {
+  "en": "Making beds, cleaning bathrooms, supplying towels, soap and related items",
+  "ca": "Fer els llits, netejar els banys i reposar tovalloles, sabó i articles semblants"
+ },
+ "9112-3": {
+  "en": "Cleaning kitchens and generally helping with kitchen work, including dishwashing",
+  "ca": "Netejar cuines i ajudar en general en les tasques de cuina, inclòs rentar els plats"
+ },
+ "9112-4": {
+  "en": "Picking up rubbish, emptying garbage containers and taking contents to waste areas to removal",
+  "ca": "Recollir les deixalles, buidar els contenidors d'escombraries i portar-ne el contingut a les zones de residus perquè el retirin"
+ },
+ "9121-1": {
+  "en": "Laundering and pressing linen, clothing, fabrics and similar articles by hand in a laundry or other establishment",
+  "ca": "Rentar i planxar a mà roba de llit i de taula, peces de vestir, teixits i articles semblants en una bugaderia o un altre establiment"
+ },
+ "9121-2": {
+  "en": "Cleaning, by hand and with chemical solutions, clothing, fabrics, leather goods and similar articles, in a dry-cleaning or other establishment",
+  "ca": "Netejar a mà i amb solucions químiques peces de vestir, teixits, articles de pell i articles semblants en una tintoreria o un altre establiment"
+ },
+ "9121-3": {
+  "en": "Replacing buttons and making minor repairs",
+  "ca": "Canviar botons i fer petits arranjaments"
+ },
+ "9121-4": {
+  "en": "Placing articles on shelves and hanging articles for delivery and collection",
+  "ca": "Col·locar articles als prestatges i penjar-los per al lliurament i la recollida"
+ },
+ "9122-1": {
+  "en": "Cleaning, washing and polishing cars and other vehicles, by hand or using hand-held power tools",
+  "ca": "Netejar, rentar i polir cotxes i altres vehicles, a mà o amb eines elèctriques portàtils"
+ },
+ "9122-2": {
+  "en": "Vacuuming vehicle interiors and dry-cleaning carpets and upholstery",
+  "ca": "Aspirar l'interior dels vehicles i netejar en sec les catifes i la tapisseria"
+ },
+ "9122-3": {
+  "en": "Applying cleaning agents to remove stains from vehicle exteriors and interiors",
+  "ca": "Aplicar productes de neteja per treure taques de l'exterior i l'interior dels vehicles"
+ },
+ "9122-4": {
+  "en": "Washing tyres and wheel arches and blackening tyres",
+  "ca": "Rentar els pneumàtics i els passos de roda, i ennegrir els pneumàtics"
+ },
+ "9122-5": {
+  "en": "Washing and polishing vehicle windows",
+  "ca": "Rentar i polir els vidres dels vehicles"
+ },
+ "9122-6": {
+  "en": "Emptying and cleaning compartments in vehicles",
+  "ca": "Buidar i netejar els compartiments dels vehicles"
+ },
+ "9123-1": {
+  "en": "Washing windows or other glass surfaces with water or various solutions, drying and polishing them",
+  "ca": "Rentar finestres o altres superfícies de vidre amb aigua o diverses solucions, i assecar-les i polir-les"
+ },
+ "9123-2": {
+  "en": "Using ladders, swinging scaffolds, bosun¬¥s chairs, hydraulic bucket trucks and other equipment to reach and clean windows in multistorey buildings",
+  "ca": "Fer servir escales, bastides penjants, guindoles, camions cistella hidràulics i altres equips per arribar a les finestres d'edificis de diverses plantes i netejar-les"
+ },
+ "9123-3": {
+  "en": "Selecting appropriate cleaning or polishing implement",
+  "ca": "Seleccionar l'estri de neteja o de poliment adequat"
+ },
+ "9129-1": {
+  "en": "Cleaning carpets and upholstered furniture using cleaning machines and their attachments",
+  "ca": "Netejar catifes i mobles entapissats amb màquines de neteja i els seus accessoris"
+ },
+ "9129-2": {
+  "en": "Selecting and applying cleaning agents to remove stains from carpets",
+  "ca": "Seleccionar i aplicar productes de neteja per treure taques de les catifes"
+ },
+ "9129-3": {
+  "en": "Treating carpets with soil-repellent chemicals and deodorants, and treating for pests",
+  "ca": "Tractar les catifes amb productes químics antibrutícia i desodorants, i aplicar-hi tractaments contra plagues"
+ },
+ "9129-4": {
+  "en": "Cleaning stone walls, metal surfaces and fascias using high pressure water cleaners and solvents",
+  "ca": "Netejar murs de pedra, superfícies metàl·liques i façanes amb hidronetejadores d'alta pressió i dissolvents"
+ },
+ "9129-5": {
+  "en": "Applying chemicals and high-pressure cleaning methods to remove micro-organisms from water and filtration systems",
+  "ca": "Aplicar productes químics i mètodes de neteja a alta pressió per eliminar microorganismes dels sistemes d'aigua i de filtració"
+ },
+ "9129-6": {
+  "en": "Using wet vacuums and other suction equipment to remove scale, accumulated dirt and other deposits from swimming pools, cooling tower components and drains",
+  "ca": "Fer servir aspiradores d'aigua i altres equips de succió per eliminar incrustacions, brutícia acumulada i altres dipòsits de piscines, components de torres de refrigeració i desguassos"
+ },
+ "9211-1": {
+  "en": "Digging and shovelling to clear ditches or for other purposes",
+  "ca": "Cavar i treballar amb pala per netejar rases o per a altres finalitats"
+ },
+ "9211-2": {
+  "en": "Loading and unloading supplies, produce and other materials",
+  "ca": "Carregar i descarregar subministraments, productes agrícoles i altres materials"
+ },
+ "9211-3": {
+  "en": "Raking, pitching and stacking straw, hay and similar material",
+  "ca": "Rastellar, moure amb forca i apilar palla, fenc i materials semblants"
+ },
+ "9211-4": {
+  "en": "Watering, thinning, and weeding crops by hand or using hand tools",
+  "ca": "Regar, aclarir i desherbar els conreus a mà o amb eines manuals"
+ },
+ "9211-5": {
+  "en": "Picking fruit, nuts, vegetables and other crops",
+  "ca": "Collir fruita, fruits secs, hortalisses i altres conreus"
+ },
+ "9211-6": {
+  "en": "Planting and harvesting field crops, such as rice, by hand",
+  "ca": "Plantar i collir a mà conreus extensius, com ara l'arròs"
+ },
+ "9211-7": {
+  "en": "Grading, sorting, bunching and packing produce into containers",
+  "ca": "Classificar, triar, fer manats i envasar la producció en contenidors"
+ },
+ "9211-8": {
+  "en": "Performing minor repairs on fixtures, buildings, equipment and fences",
+  "ca": "Fer petites reparacions en instal·lacions, edificis, equips i tanques"
+ },
+ "9212-1": {
+  "en": "Digging and shovelling to clear ditches or for other purposes",
+  "ca": "Cavar i treballar amb pala per netejar rases o per a altres finalitats"
+ },
+ "9212-2": {
+  "en": "Loading and unloading supplies, produce and other materials",
+  "ca": "Carregar i descarregar subministraments, productes agrícoles i altres materials"
+ },
+ "9212-3": {
+  "en": "Feeding, watering and cleaning animals and keeping their quarters clean",
+  "ca": "Alimentar, abeurar i netejar els animals i mantenir nets els seus allotjaments"
+ },
+ "9212-4": {
+  "en": "Monitoring livestock and reporting on their condition",
+  "ca": "Vigilar el bestiar i informar sobre el seu estat"
+ },
+ "9212-5": {
+  "en": "Assisting with maintaining the health and welfare of livestock",
+  "ca": "Ajudar a mantenir la salut i el benestar del bestiar"
+ },
+ "9212-6": {
+  "en": "Assisting with herding, droving and separating livestock for milking, shearing, transportation or slaughter and between pastures",
+  "ca": "Ajudar a aplegar, conduir i separar el bestiar per munyir-lo, esquilar-lo, transportar-lo o sacrificar-lo, i per moure'l d'una pastura a una altra"
+ },
+ "9212-7": {
+  "en": "Collecting eggs and placing in incubators",
+  "ca": "Recollir ous i posar-los a les incubadores"
+ },
+ "9212-8": {
+  "en": "Raking, pitching, stacking and storing hay, straw and other types of animal feed and bedding",
+  "ca": "Rastellar, moure amb forca, apilar i emmagatzemar fenc, palla i altres tipus de pinso i de jaç per als animals"
+ },
+ "9212-9": {
+  "en": "Grading, sorting, packing produce into containers",
+  "ca": "Classificar, triar i envasar la producció en contenidors"
+ },
+ "9212-10": {
+  "en": "Performing minor repairs on fixtures, buildings, equipment and fences",
+  "ca": "Fer petites reparacions en instal·lacions, edificis, equips i tanques"
+ },
+ "9213-1": {
+  "en": "Digging and shovelling to clear ditches or for other purposes",
+  "ca": "Cavar i treballar amb pala per netejar rases o per a altres finalitats"
+ },
+ "9213-2": {
+  "en": "Loading and unloading supplies, produce and other materials",
+  "ca": "Carregar i descarregar subministraments, productes agrícoles i altres materials"
+ },
+ "9213-3": {
+  "en": "Raking, pitching and stacking straw, hay and similar material",
+  "ca": "Rastellar, moure amb forca i apilar palla, fenc i materials semblants"
+ },
+ "9213-4": {
+  "en": "Watering, thinning and weeding crops by hand or using hand tools",
+  "ca": "Regar, aclarir i desherbar els conreus a mà o amb eines manuals"
+ },
+ "9213-5": {
+  "en": "Picking fruit, nuts, vegetables and other crops and collecting eggs",
+  "ca": "Collir fruita, fruits secs, hortalisses i altres conreus, i recollir ous"
+ },
+ "9213-6": {
+  "en": "Planting and harvesting field crops, such as rice, by hand",
+  "ca": "Plantar i collir a mà conreus extensius, com ara l'arròs"
+ },
+ "9213-7": {
+  "en": "Feeding, watering, and cleaning animals and keeping their quarters clean",
+  "ca": "Alimentar, abeurar i netejar els animals i mantenir nets els seus allotjaments"
+ },
+ "9213-8": {
+  "en": "Monitoring livestock, reporting on their condition",
+  "ca": "Vigilar el bestiar i informar sobre el seu estat"
+ },
+ "9213-9": {
+  "en": "Assisting with herding, droving and separating livestock for milking, shearing, transportation or slaughter, and between pastures",
+  "ca": "Ajudar a aplegar, conduir i separar el bestiar per munyir-lo, esquilar-lo, transportar-lo o sacrificar-lo, i per moure'l d'una pastura a una altra"
+ },
+ "9213-10": {
+  "en": "Grading, sorting, bunching and packing produce into containers",
+  "ca": "Classificar, triar, fer manats i envasar la producció en contenidors"
+ },
+ "9213-11": {
+  "en": "Performing minor repairs on fixtures, buildings, equipment and fences",
+  "ca": "Fer petites reparacions en instal·lacions, edificis, equips i tanques"
+ },
+ "9214-1": {
+  "en": "Loading, unloading and moving supplies, produce and equipment",
+  "ca": "Carregar, descarregar i traslladar subministraments, productes i equips"
+ },
+ "9214-2": {
+  "en": "Preparing garden sites and plots using hand tools and simple machines",
+  "ca": "Preparar terrenys i parcel·les de jardí amb eines manuals i màquines senzilles"
+ },
+ "9214-3": {
+  "en": "Assisting with planting and transplanting flowers, shrubs, trees and lawns",
+  "ca": "Ajudar a plantar i trasplantar flors, arbusts, arbres i gespa"
+ },
+ "9214-4": {
+  "en": "Maintaining gardens by watering, weeding and mowing lawns",
+  "ca": "Mantenir els jardins regant, desherbant i segant la gespa"
+ },
+ "9214-5": {
+  "en": "Cleaning gardens and removing rubbish",
+  "ca": "Netejar els jardins i retirar-ne les deixalles"
+ },
+ "9214-6": {
+  "en": "Assisting with propagating, planting and potting seeds, bulbs and cuttings",
+  "ca": "Ajudar a propagar, plantar i posar en testos llavors, bulbs i esqueixos"
+ },
+ "9214-7": {
+  "en": "Tending plants by hand watering and weeding",
+  "ca": "Cuidar les plantes regant-les i desherbant-les a mà"
+ },
+ "9214-8": {
+  "en": "Harvesting and packaging plants for sale and transport",
+  "ca": "Collir i envasar plantes per a la venda i el transport"
+ },
+ "9214-9": {
+  "en": "Performing minor repairs on fixtures, buildings, equipment and fences",
+  "ca": "Fer petites reparacions en instal·lacions, edificis, equips i tanques"
+ },
+ "9215-1": {
+  "en": "Digging holes for tree planting",
+  "ca": "Cavar clots per plantar arbres"
+ },
+ "9215-2": {
+  "en": "Stacking and loading logs and timber",
+  "ca": "Apilar i carregar troncs i fusta"
+ },
+ "9215-3": {
+  "en": "Clearing undergrowth in forest stands and thinning young plantations",
+  "ca": "Netejar el sotabosc de les masses forestals i aclarir plantacions joves"
+ },
+ "9215-4": {
+  "en": "Maintaining look-out for fires in forests",
+  "ca": "Vigilar els boscos per detectar incendis"
+ },
+ "9215-5": {
+  "en": "Removing major branches and tree tops, trimming branches and sawing trunks into logs",
+  "ca": "Treure les branques principals i les capçades dels arbres, podar branques i tallar els troncs a trossos"
+ },
+ "9215-6": {
+  "en": "Operating and maintaining manual and hand-held machine saws to fell trees and cut felled trees and branches into logs",
+  "ca": "Fer funcionar i mantenir serres manuals i serres mecàniques portàtils per abatre arbres i tallar a trossos els arbres abatuts i les branques"
+ },
+ "9215-7": {
+  "en": "Collecting seeds, and planting seedlings",
+  "ca": "Recollir llavors i plantar plançons"
+ },
+ "9215-8": {
+  "en": "Performing minor repairs and maintenance of forest roads, buildings, facilities, and equipment",
+  "ca": "Fer petites reparacions i tasques de manteniment de camins forestals, edificis, instal·lacions i equips"
+ },
+ "9216-1": {
+  "en": "Cleaning the sea-bed and feeding fish and molluscs that are being cultivated",
+  "ca": "Netejar el fons marí i alimentar els peixos i els mol·luscs en cultiu"
+ },
+ "9216-2": {
+  "en": "Gathering seaweed, sea mosses, clams and other molluscs",
+  "ca": "Recollir algues, molses marines, cloïsses i altres mol·luscs"
+ },
+ "9216-3": {
+  "en": "Preparing nets, lines and other fishing tackle and other deck equipment",
+  "ca": "Preparar xarxes, lines i altres arts de pesca i altres equips de coberta"
+ },
+ "9216-4": {
+  "en": "Operating fishing gear to catch fish and other marine life",
+  "ca": "Fer funcionar els arts de pesca per capturar peixos i altres organismes marins"
+ },
+ "9216-5": {
+  "en": "Cleaning, sorting and packing fish and seafood in ice and salt, and stowing catch in hold",
+  "ca": "Netejar, triar i envasar peix i marisc amb gel i sal, i estibar les captures a la bodega"
+ },
+ "9216-6": {
+  "en": "Cleaning deck surfaces and fish hold",
+  "ca": "Netejar la coberta i la bodega de peix"
+ },
+ "9216-7": {
+  "en": "Handling mooring lines during docking",
+  "ca": "Manipular els caps d'amarratge durant l'atracada"
+ },
+ "9311-1": {
+  "en": "Assisting miners and quarriers in maintaining machinery, equipment, and mine and quarry installations",
+  "ca": "Ajudar el personal miner i de pedreres a mantenir la maquinària, els equips i les instal·lacions de mines i pedreres"
+ },
+ "9311-2": {
+  "en": "Assembling and dismantling mining equipment",
+  "ca": "Muntar i desmuntar equips miners"
+ },
+ "9311-3": {
+  "en": "Removing tunnel supports from disused workings in mines and quarries",
+  "ca": "Retirar els suports de túnels de les galeries en desús de mines i pedreres"
+ },
+ "9311-4": {
+  "en": "Removing dangerous projections from mine and quarry workings",
+  "ca": "Eliminar els sortints perillosos dels fronts de treball de mines i pedreres"
+ },
+ "9311-5": {
+  "en": "Removing waste and serviceable materials and equipment from work areas after extraction activities have been completed, and clearing rock and mineral spills",
+  "ca": "Retirar dels espais de treball els residus i els materials i equips aprofitables un cop acabades les activitats d'extracció, i netejar els vessaments de roca i de mineral"
+ },
+ "9311-6": {
+  "en": "Cleaning machinery, equipment, tools, roadways and haulage tracks",
+  "ca": "Netejar la maquinària, els equips, les eines, les vies i les pistes de transport"
+ },
+ "9311-7": {
+  "en": "Sorting, loading, unloading, stacking and storing tools, materials and supplies used by other mine workers",
+  "ca": "Triar, carregar, descarregar, apilar i emmagatzemar les eines, els materials i els subministraments que fa servir la resta del personal de la mina"
+ },
+ "9312-1": {
+  "en": "Digging and filling holes and trenches using hand held tools",
+  "ca": "Cavar i omplir forats i rases amb eines manuals"
+ },
+ "9312-2": {
+  "en": "Shovelling and spreading gravel and related materials",
+  "ca": "Treballar amb pala i escampar grava i materials semblants"
+ },
+ "9312-3": {
+  "en": "Trimming and cutting rocks and concrete and bitumen surfaces using jack-hammers",
+  "ca": "Retallar i tallar roques i superfícies de formigó i d'asfalt amb martells pneumàtics"
+ },
+ "9312-4": {
+  "en": "Loading and unloading construction materials, excavated material and equipment and transporting them around construction sites using wheelbarrows and hand trucks",
+  "ca": "Carregar i descarregar materials de construcció, material d'excavació i equips, i transportar-los per l'obra amb carretons de mà i carretons de dues rodes"
+ },
+ "9312-5": {
+  "en": "Cleaning worksites and removing obstructions",
+  "ca": "Netejar els llocs de treball i retirar-ne els obstacles"
+ },
+ "9313-1": {
+  "en": "Cleaning used building bricks and doing other simple work on demolition sites",
+  "ca": "Netejar maons usats i fer altres feines senzilles en obres d'enderrocament"
+ },
+ "9313-2": {
+  "en": "Mixing, pouring and spreading materials such as concrete, plaster and mortar",
+  "ca": "Barrejar, abocar i escampar materials com ara formigó, guix i morter"
+ },
+ "9313-3": {
+  "en": "Digging and filling holes and trenches using hand held tools",
+  "ca": "Cavar i omplir forats i rases amb eines manuals"
+ },
+ "9313-4": {
+  "en": "Spreading sand, soil, gravel and similar materials",
+  "ca": "Escampar sorra, terra, grava i materials semblants"
+ },
+ "9313-5": {
+  "en": "Loading and unloading construction materials, excavated material and equipment and transporting them around construction sites using wheelbarrows, hods and hand trucks",
+  "ca": "Carregar i descarregar materials de construcció, material d'excavació i equips, i transportar-los per l'obra amb carretons de mà, gavetes i carretons de dues rodes"
+ },
+ "9313-6": {
+  "en": "Cleaning work sites and removing obstructions",
+  "ca": "Netejar els llocs de treball i retirar-ne els obstacles"
+ },
+ "9321-1": {
+  "en": "Weighing, wrapping, sealing and packing material and various products by hand",
+  "ca": "Pesar, embolicar, segellar i embalar a mà material i productes diversos"
+ },
+ "9321-2": {
+  "en": "Filling bottles, cans, boxes, bags and other containers with products by hand",
+  "ca": "Omplir a mà ampolles, llaunes, capses, bosses i altres envasos amb productes"
+ },
+ "9321-3": {
+  "en": "Labelling products, packages and various containers by hand",
+  "ca": "Etiquetar a mà productes, paquets i envasos diversos"
+ },
+ "9329-1": {
+  "en": "Conveying goods, material, equipment and other items to work areas, and removing finished pieces",
+  "ca": "Traslladar mercaderies, material, equips i altres articles a les zones de treball, i retirar-ne les peces acabades"
+ },
+ "9329-2": {
+  "en": "Loading and unloading vehicles, trucks and trolleys",
+  "ca": "Carregar i descarregar vehicles, camions i carretons"
+ },
+ "9329-3": {
+  "en": "Clearing machine blockages, cleaning machinery, equipment and tools",
+  "ca": "Desembussar màquines i netejar maquinària, equips i eines"
+ },
+ "9329-4": {
+  "en": "Carrying out manual sorting of products or components",
+  "ca": "Triar a mà productes o components"
+ },
+ "9331-1": {
+  "en": "Loading and unloading goods, or assisting passengers in getting on or off a vehicle",
+  "ca": "Carregar i descarregar mercaderies, o ajudar els passatgers i passatgeres a pujar al vehicle o a baixar-ne"
+ },
+ "9331-2": {
+  "en": "Moving vehicle in the desired direction with due regard to other traffic and traffic regulations",
+  "ca": "Conduir el vehicle en la direcció desitjada tenint en compte la resta del trànsit i les normes de circulació"
+ },
+ "9331-3": {
+  "en": "Inspecting vehicle components to identify wear and damage",
+  "ca": "Inspeccionar els components del vehicle per detectar-hi desgast i danys"
+ },
+ "9331-4": {
+  "en": "Maintaining vehicle, making minor repairs and installing replacement parts",
+  "ca": "Mantenir el vehicle, fer-hi petites reparacions i instal·lar-hi peces de recanvi"
+ },
+ "9331-5": {
+  "en": "Collecting fares or charges",
+  "ca": "Cobrar tarifes o imports"
+ },
+ "9332-1": {
+  "en": "Harnessing animals and hitching them to vehicles or machinery",
+  "ca": "Guarnir els animals i enganxar-los als vehicles o a la maquinària"
+ },
+ "9332-2": {
+  "en": "Loading or unloading goods, or assisting passengers in getting on or off a vehicle",
+  "ca": "Carregar o descarregar mercaderies, o ajudar els passatgers i passatgeres a pujar al vehicle o a baixar-ne"
+ },
+ "9332-3": {
+  "en": "Driving animals in the desired direction with due regard to other traffic and traffic regulations",
+  "ca": "Guiar els animals en la direcció desitjada tenint en compte la resta del trànsit i les normes de circulació"
+ },
+ "9332-4": {
+  "en": "Collecting fares or charges",
+  "ca": "Cobrar tarifes o imports"
+ },
+ "9332-5": {
+  "en": "Driving animals to haul wagons in mines or quarries",
+  "ca": "Guiar animals que arrosseguen vagonetes en mines o pedreres"
+ },
+ "9332-6": {
+  "en": "Driving animals hitched to farm or other machinery",
+  "ca": "Guiar animals enganxats a maquinària agrícola o d'altres tipus"
+ },
+ "9332-7": {
+  "en": "Driving working elephants",
+  "ca": "Conduir elefants de treball"
+ },
+ "9332-8": {
+  "en": "Maintaining vehicle or machinery, making minor repairs and installing replacement parts",
+  "ca": "Mantenir el vehicle o la maquinària, fer-hi petites reparacions i instal·lar-hi peces de recanvi"
+ },
+ "9332-9": {
+  "en": "Grooming and feeding animals",
+  "ca": "Raspallar i alimentar els animals"
+ },
+ "9333-1": {
+  "en": "Packing office or household furniture, machines, appliances and related goods to be transported from one place to another",
+  "ca": "Embalar mobles d'oficina o de la llar, màquines, electrodomèstics i articles relacionats per transportar-los d'un lloc a un altre"
+ },
+ "9333-2": {
+  "en": "Carrying goods to be loaded on or unloaded from vans, trucks, wagons, ships or aircraft",
+  "ca": "Portar mercaderies per carregar-les a furgonetes, camions, vagons, vaixells o avions, o per descarregar-les"
+ },
+ "9333-3": {
+  "en": "Loading and unloading grain, coal, sand, baggage and other items by placing them on conveyor belts, pipes and other conveyances",
+  "ca": "Carregar i descarregar gra, carbó, sorra, equipatges i altres articles col·locant-los en cintes transportadores, canonades i altres mitjans de transport"
+ },
+ "9333-4": {
+  "en": "Connecting hoses between main shore installation pipes and tanks of barges, tankers and other ships to load and unload petroleum, liquefied gases and other liquids",
+  "ca": "Connectar mànegues entre les canonades principals de les instal·lacions de terra i els tancs de gavarres, petroliers i altres vaixells per carregar i descarregar petroli, gasos liquats i altres líquids"
+ },
+ "9333-5": {
+  "en": "Carrying and stacking goods in warehouses and similar establishments",
+  "ca": "Portar i apilar mercaderies en magatzems i establiments semblants"
+ },
+ "9333-6": {
+  "en": "Sorting cargo prior to loading and unloading",
+  "ca": "Classificar la càrrega abans de carregar-la i descarregar-la"
+ },
+ "9334-1": {
+  "en": "Placing goods neatly in bins and on racks, and stacking bulky goods on floors",
+  "ca": "Col·locar mercaderies ordenadament en contenidors i prestatgeries, i apilar a terra les mercaderies voluminoses"
+ },
+ "9334-2": {
+  "en": "Filling shelves with goods ensuring goods with the earliest use-by dates are at the front of shelves",
+  "ca": "Omplir els prestatges de mercaderies i assegurar-se que les que tenen la data de caducitat més propera queden al davant"
+ },
+ "9334-3": {
+  "en": "Removing goods with past due use-by dates",
+  "ca": "Retirar les mercaderies amb la data de caducitat vençuda"
+ },
+ "9334-4": {
+  "en": "Maintaining shelf order by removing stock belonging in a different location",
+  "ca": "Mantenir l'ordre dels prestatges retirant els productes que pertanyen a una altra ubicació"
+ },
+ "9334-5": {
+  "en": "Noting what has been sold and collecting goods needed from the stockroom",
+  "ca": "Anotar què s'ha venut i portar del magatzem les mercaderies necessàries"
+ },
+ "9334-6": {
+  "en": "Obtaining articles for customers from shelf or stockroom",
+  "ca": "Agafar articles del prestatge o del magatzem per a la clientela"
+ },
+ "9334-7": {
+  "en": "Directing customers to location of articles sought",
+  "ca": "Indicar a la clientela on són els articles que busca"
+ },
+ "9334-8": {
+  "en": "Receiving, opening, unpacking, and inspecting for damage merchandise from manufacturer or distributor",
+  "ca": "Rebre, obrir, desembalar i inspeccionar per detectar-hi danys la mercaderia del fabricant o del distribuïdor"
+ },
+ "9411-1": {
+  "en": "Preparing simple or pre-prepared foods and beverages such as sandwiches, hamburgers, pizzas, fish and chips, salads and coffee",
+  "ca": "Preparar menjars i begudes senzills o precuinats, com ara entrepans, hamburgueses, pizzes, peix amb patates fregides, amanides i cafè"
+ },
+ "9411-2": {
+  "en": "Washing, cutting, measuring and mixing foods for cooking",
+  "ca": "Rentar, tallar, mesurar i barrejar aliments per cuinar-los"
+ },
+ "9411-3": {
+  "en": "Operating large-volume single-process cooking equipment such as grills, deep-fat fryers or griddles",
+  "ca": "Fer funcionar equips de cocció de gran volum i d'un sol procés, com ara graelles, fregidores o planxes"
+ },
+ "9411-4": {
+  "en": "Re-heating pre-prepared food",
+  "ca": "Escalfar menjar precuinat"
+ },
+ "9411-5": {
+  "en": "Cleaning food preparation areas, cooking surfaces and utensils",
+  "ca": "Netejar les zones de preparació d'aliments, les superfícies de cocció i els estris"
+ },
+ "9411-6": {
+  "en": "Taking and serving food and beverage orders in eating places that specialize in fast service and carry-out food",
+  "ca": "Prendre nota de les comandes de menjar i beguda i servir-les en establiments especialitzats en servei ràpid i menjar per emportar"
+ },
+ "9411-7": {
+  "en": "Ordering and taking delivery of fast food ingredients",
+  "ca": "Encarregar i rebre els ingredients del menjar ràpid"
+ },
+ "9411-8": {
+  "en": "Maintaining sanitation, health, and safety standards in work areas",
+  "ca": "Vetllar pel compliment de les normes d'higiene, salut i seguretat a les zones de treball"
+ },
+ "9411-9": {
+  "en": "Verifying that prepared food meets requirements for quality and quantity",
+  "ca": "Comprovar que el menjar preparat compleix els requisits de qualitat i quantitat"
+ },
+ "9412-1": {
+  "en": "Cleaning kitchens, food preparation areas and service areas",
+  "ca": "Netejar cuines, zones de preparació d'aliments i zones de servei"
+ },
+ "9412-2": {
+  "en": "Assisting cooks and chefs in preparation of food by washing, peeling, chopping, cutting, measuring and mixing ingredients",
+  "ca": "Ajudar els cuiners, les cuineres i els xefs a preparar el menjar rentant, pelant, trinxant, tallant, mesurant i barrejant ingredients"
+ },
+ "9412-3": {
+  "en": "Assembling dishes for service",
+  "ca": "Muntar els plats per servir-los"
+ },
+ "9412-4": {
+  "en": "Unpacking checking, transferring, weighing and storing supplies in refrigerators, cupboards and other storage areas",
+  "ca": "Desembalar, comprovar, traslladar, pesar i emmagatzemar els subministraments en neveres, armaris i altres zones d'emmagatzematge"
+ },
+ "9412-5": {
+  "en": "Washing dishes and cooking utensils and putting them away",
+  "ca": "Rentar els plats i els estris de cuina i desar-los"
+ },
+ "9412-6": {
+  "en": "Preparing, cooking, toasting and heating simple food items",
+  "ca": "Preparar, cuinar, torrar i escalfar menjars senzills"
+ },
+ "9510-1": {
+  "en": "Obtaining the materials necessary to perform services",
+  "ca": "Obtenir els materials necessaris per prestar els serveis"
+ },
+ "9510-2": {
+  "en": "Approaching people on the street to offer services",
+  "ca": "Abordar persones pel carrer per oferir-los serveis"
+ },
+ "9510-3": {
+  "en": "Cleaning and polishing shoes",
+  "ca": "Netejar i enllustrar sabates"
+ },
+ "9510-4": {
+  "en": "Cleaning and polishing car windows",
+  "ca": "Netejar i polir els vidres dels cotxes"
+ },
+ "9510-5": {
+  "en": "Running errands",
+  "ca": "Fer encàrrecs"
+ },
+ "9510-6": {
+  "en": "Assisting car drivers to find a parking place and ensuring that the car is not damaged during driver’s absence",
+  "ca": "Ajudar les persones que condueixen a trobar lloc per aparcar i vigilar que el cotxe no pateixi cap dany mentre són fora"
+ },
+ "9510-7": {
+  "en": "Handing out leaflets and free newspapers",
+  "ca": "Repartir fullets i diaris gratuïts"
+ },
+ "9510-8": {
+  "en": "Receiving immediate payment",
+  "ca": "Cobrar al moment"
+ },
+ "9520-1": {
+  "en": "Buying or receiving items for sale, or making simple items",
+  "ca": "Comprar o rebre articles per vendre, o fer articles senzills"
+ },
+ "9520-2": {
+  "en": "Loading and unloading baskets, trays, push-carts, bicycles, hand-trucks or other vehicles, to transport goods to the streets or public places such as stations or cinemas",
+  "ca": "Carregar i descarregar cistelles, safates, carretons d'empènyer, bicicletes, carretons de mà o altres vehicles per transportar les mercaderies al carrer o a llocs públics com ara estacions o cinemes"
+ },
+ "9520-3": {
+  "en": "Displaying goods or calling out to attract customer’s attention",
+  "ca": "Exposar les mercaderies o cridar per atreure l'atenció de la clientela"
+ },
+ "9520-4": {
+  "en": "Approaching potential customers on streets, or by going from house to house, to offer goods for sale",
+  "ca": "Abordar la clientela potencial pel carrer, o anar de casa en casa, per oferir-li mercaderies"
+ },
+ "9520-5": {
+  "en": "Receiving immediate payment",
+  "ca": "Cobrar al moment"
+ },
+ "9611-1": {
+  "en": "Collecting rubbish and recyclable materials and locating it into bins and garbage and recycling trucks",
+  "ca": "Recollir escombraries i materials reciclables i posar-los als contenidors i als camions de recollida d'escombraries i de reciclatge"
+ },
+ "9611-2": {
+  "en": "Riding on or in garbage and recycling trucks",
+  "ca": "Viatjar a l'estrep o a la cabina dels camions d'escombraries i de reciclatge"
+ },
+ "9611-3": {
+  "en": "Lifting garbage bins and emptying contents into trucks and larger containers",
+  "ca": "Aixecar els contenidors d'escombraries i buidar-ne el contingut als camions i en contenidors més grans"
+ },
+ "9611-4": {
+  "en": "Unloading garbage and recycling trucks",
+  "ca": "Descarregar els camions d'escombraries i de reciclatge"
+ },
+ "9612-1": {
+  "en": "Searching through refuse and collecting items for recycling from dump sites, domestic, commercial and industrial premises or from public places such as streets",
+  "ca": "Remenar les deixalles i recollir articles per reciclar en abocadors, habitatges, locals comercials i industrials o en espais públics com ara els carrers"
+ },
+ "9612-2": {
+  "en": "Sorting cardboard, paper, glass, plastic, aluminium or other recyclable materials by type",
+  "ca": "Classificar per tipus el cartó, el paper, el vidre, el plàstic, l'alumini o altres materials reciclables"
+ },
+ "9612-3": {
+  "en": "Placing recyclable items and materials in designated compartments and containers for storage or transportation",
+  "ca": "Col·locar els articles i materials reciclables als compartiments i contenidors assignats per emmagatzemar-los o transportar-los"
+ },
+ "9612-4": {
+  "en": "Identifying and setting aside items of furniture, equipment, machinery or components that are suitable for repair or re-use",
+  "ca": "Identificar i apartar mobles, equips, maquinària o components que es poden reparar o reutilitzar"
+ },
+ "9612-5": {
+  "en": "Transporting recyclable items by hand or using non-motorized vehicles",
+  "ca": "Transportar articles reciclables a mà o amb vehicles no motoritzats"
+ },
+ "9612-6": {
+  "en": "Selling recyclable or reusable materials",
+  "ca": "Vendre materials reciclables o reutilitzables"
+ },
+ "9613-1": {
+  "en": "Sweeping streets, parks, airports, stations and similar public places",
+  "ca": "Escombrar carrers, parcs, aeroports, estacions i espais públics semblants"
+ },
+ "9613-2": {
+  "en": "Shovelling snow",
+  "ca": "Treure la neu amb pala"
+ },
+ "9613-3": {
+  "en": "Beating dust out of carpets by using a carpet-beater",
+  "ca": "Espolsar catifes picant-les amb un batedor"
+ },
+ "9613-4": {
+  "en": "Cleaning rubbish, leaves and snow from driveways and grounds",
+  "ca": "Treure deixalles, fulles i neu dels accessos per a vehicles i dels terrenys"
+ },
+ "9621-1": {
+  "en": "Delivering messages, packages and other items within an establishment or between establishments, or elsewhere",
+  "ca": "Lliurar missatges, paquets i altres articles dins d'un establiment, entre establiments o en altres llocs"
+ },
+ "9621-2": {
+  "en": "Delivering various goods to and from enterprises, shops, households and other places",
+  "ca": "Portar mercaderies diverses a empreses, botigues, llars i altres llocs, i recollir-ne d'aquests llocs"
+ },
+ "9621-3": {
+  "en": "Carrying and delivering luggage at hotels, stations, airports, and elsewhere",
+  "ca": "Portar i lliurar equipatges en hotels, estacions, aeroports i altres llocs"
+ },
+ "9621-4": {
+  "en": "Receiving and marking baggage by completing and attaching claim checks",
+  "ca": "Rebre i identificar equipatges emplenant i enganxant-hi els resguards"
+ },
+ "9621-5": {
+  "en": "Planning and following the most efficient route",
+  "ca": "Planificar i seguir la ruta més eficient"
+ },
+ "9621-6": {
+  "en": "Sorting items to be delivered according to the delivery route",
+  "ca": "Ordenar els articles que s'han de lliurar segons la ruta de repartiment"
+ },
+ "9622-1": {
+  "en": "Repairing broken windows, screens, doors, fences, barbecues, picnic tables, shelves, cupboards and other items",
+  "ca": "Reparar finestres, mosquiteres, portes, tanques, barbacoes, taules de pícnic, prestatges, armaris i altres elements trencats"
+ },
+ "9622-2": {
+  "en": "Replacing defective items such as light bulbs",
+  "ca": "Substituir elements defectuosos, com ara bombetes"
+ },
+ "9622-3": {
+  "en": "Repairing and painting interior and exterior surfaces such as walls, ceilings and fences",
+  "ca": "Reparar i pintar superfícies interiors i exteriors, com ara parets, sostres i tanques"
+ },
+ "9622-4": {
+  "en": "Adjusting doors and windows",
+  "ca": "Ajustar portes i finestres"
+ },
+ "9622-5": {
+  "en": "Replacing tap washers",
+  "ca": "Canviar les juntes de les aixetes"
+ },
+ "9622-6": {
+  "en": "Putting up handrails and grab rails",
+  "ca": "Instal·lar passamans i agafadors"
+ },
+ "9622-7": {
+  "en": "Unloading coal or wood and putting it into cellars of private households or establishments",
+  "ca": "Descarregar carbó o llenya i desar-los als soterranis de domicilis particulars o d'establiments"
+ },
+ "9623-1": {
+  "en": "Filling storage areas of vending machines and collecting money from their containers",
+  "ca": "Reposar els dipòsits de les màquines expenedores i recollir els diners dels seus calaixos"
+ },
+ "9623-2": {
+  "en": "Collecting money from parking meters and similar coinboxes",
+  "ca": "Recollir els diners dels parquímetres i d'altres aparells de monedes semblants"
+ },
+ "9623-3": {
+  "en": "Reading electricity, gas or water meters and recording consumption",
+  "ca": "Llegir comptadors d'electricitat, gas o aigua i registrar-ne el consum"
+ },
+ "9623-4": {
+  "en": "Keeping records of merchandise distributed and money collected",
+  "ca": "Portar registres de la mercaderia distribuïda i dels diners recaptats"
+ },
+ "9623-5": {
+  "en": "Proceeding along established routes to take readings of meter dials",
+  "ca": "Seguir les rutes establertes per prendre la lectura dels comptadors"
+ },
+ "9623-6": {
+  "en": "Verifying readings in cases where consumption appears to be abnormal, and record possible reasons for fluctuations",
+  "ca": "Verificar les lectures quan el consum sembla anòmal i registrar els possibles motius de les variacions"
+ },
+ "9623-7": {
+  "en": "Inspecting meters for unauthorized connections, defects and damage such as broken seals",
+  "ca": "Inspeccionar els comptadors per detectar connexions no autoritzades, defectes i danys, com ara precintes trencats"
+ },
+ "9624-1": {
+  "en": "Cutting and collecting wood from forests for sale in market or as fuel or for own consumption",
+  "ca": "Tallar i recollir llenya dels boscos per vendre-la al mercat, com a combustible o per al consum propi"
+ },
+ "9624-2": {
+  "en": "Visiting forests or fields to pick pieces of dried wood from ground and arranging them in heaps",
+  "ca": "Anar als boscos o als camps a recollir del terra trossos de fusta seca i fer-ne munts"
+ },
+ "9624-3": {
+  "en": "Cutting decayed branches and trunks of trees using axes and hand-saws",
+  "ca": "Tallar branques i troncs d'arbres podrits amb destrals i serres de mà"
+ },
+ "9624-4": {
+  "en": "Tying collected wood into small faggots and carrying them or transporting them on a cart to the market for sale or to village or household for use",
+  "ca": "Lligar la llenya recollida en petits feixos i portar-los a coll o transportar-los en un carro al mercat per vendre'ls o al poble o a la llar per fer-los servir"
+ },
+ "9624-5": {
+  "en": "Drawing water from wells, rivers or ponds, etc. for domestic use",
+  "ca": "Treure aigua de pous, rius, basses, etc. per a ús domèstic"
+ },
+ "9624-6": {
+  "en": "Collecting water in leather bags, buckets or other containers from taps, rivers, ponds or wells, and delivering the water to work sites, the houses of clients or to own household for drinking, cleaning of drains or storage in tanks",
+  "ca": "Recollir aigua d'aixetes, rius, basses o pous en bosses de cuir, galledes o altres recipients, i portar-la als llocs de treball, a les cases de la clientela o a la pròpia llar per beure, netejar desguassos o emmagatzemar-la en dipòsits"
+ },
+ "9629-1": {
+  "en": "Selling admission tickets and passes to patrons at entertainment events or collecting tickets, passes and tags from patrons",
+  "ca": "Vendre entrades i abonaments al públic en espectacles o recollir entrades, abonaments i acreditacions del públic"
+ },
+ "9629-2": {
+  "en": "Examining tickets or passes to verify authenticity, using criteria such as colour and date issued",
+  "ca": "Examinar les entrades o els abonaments per verificar-ne l'autenticitat, amb criteris com ara el color i la data d'emissió"
+ },
+ "9629-3": {
+  "en": "Guiding patrons to exits or providing other instructions or assistance in case of emergency",
+  "ca": "Guiar el públic cap a les sortides o donar altres instruccions o assistència en cas d'emergència"
+ },
+ "9629-4": {
+  "en": "Directing patrons to restrooms, concession stands and telephones",
+  "ca": "Indicar al públic on són els lavabos, els punts de venda i els telèfons"
+ },
+ "9629-5": {
+  "en": "Directing vehicle drivers to parking spaces",
+  "ca": "Indicar a les persones que condueixen on són les places d'aparcament"
+ },
+ "9629-6": {
+  "en": "Patrolling parking areas in order to prevent vehicle damage and vehicle property thefts",
+  "ca": "Patrullar les zones d'aparcament per evitar danys als vehicles i robatoris d'objectes dels vehicles"
+ },
+ "9629-7": {
+  "en": "Calculating parking charges and collecting fees from customers",
+  "ca": "Calcular les tarifes d'aparcament i cobrar-les a la clientela"
+ },
+ "9629-8": {
+  "en": "Assigning dressing room facilities, locker space or clothing containers to patrons of athletic or bathing establishments",
+  "ca": "Assignar vestidors, taquilles o cistelles per a la roba a les persones usuàries d'instal·lacions esportives o de banys"
+ }
+}

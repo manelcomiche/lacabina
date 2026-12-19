@@ -1,0 +1,782 @@
+{
+ "_meta": {
+  "estat": "Traducció pròpia, no oficial, pendent de revisió lingüística.",
+  "metode": "Títols de les ocupacions ESCO de cada grup ISCO-08 (ca) i formes per a la cerca (cerca). Esborrany fet per lots amb assistència d'un model de llenguatge, amb el glossari comú (glossari.json) i l'etiqueta castellana oficial d'ESCO com a context; revisió d'una mostra de 20-25 entrades per lot i validació automàtica.",
+  "font": "ESCO v1.2.1 (API pública, selectedVersion=v1.2.1)",
+  "data": "2026-11-24"
+ },
+ "0a3c2d5b-e1f9-4200-9288-62bf3fed3310": {
+  "en": "membership administrator",
+  "es": "administrador de cuentas de socios/administradora de cuentas de socios",
+  "ca": "gestor o gestora d'afiliació",
+  "cerca": [
+   "gestor d'afiliació",
+   "gestora d'afiliació",
+   "administrador de socis",
+   "administradora de socis"
+  ]
+ },
+ "6c999fc7-c6b7-4ef3-a4b9-af124a1783a2": {
+  "en": "office clerk",
+  "es": "empleado de oficina/empleada de oficina",
+  "ca": "empleat o empleada d'oficina",
+  "cerca": [
+   "empleat d'oficina",
+   "empleada d'oficina",
+   "auxiliar administratiu",
+   "auxiliar administrativa",
+   "oficinista"
+  ]
+ },
+ "5ac377d2-e1d0-4911-a299-b4ef2782a0ba": {
+  "en": "secretary",
+  "es": "secretario/secretaria",
+  "ca": "secretari o secretària",
+  "cerca": [
+   "secretari",
+   "secretària"
+  ]
+ },
+ "22f86890-f68b-402f-a711-3e6df4913271": {
+  "en": "typist",
+  "es": "mecanógrafo/mecanógrafa",
+  "ca": "mecanògraf o mecanògrafa",
+  "cerca": [
+   "mecanògraf",
+   "mecanògrafa"
+  ]
+ },
+ "6353b3e8-e8f2-4ecb-b230-186927139892": {
+  "en": "data entry clerk",
+  "es": "grabador de datos/grabadora de datos",
+  "ca": "gravador o gravadora de dades",
+  "cerca": [
+   "gravador de dades",
+   "gravadora de dades",
+   "operador d'entrada de dades",
+   "operadora d'entrada de dades"
+  ]
+ },
+ "2ff9e53c-6e7f-42af-8d71-b5dd7f283089": {
+  "en": "bank teller",
+  "es": "empleado bancario/empleada bancaria",
+  "ca": "caixer o caixera de banc",
+  "cerca": [
+   "caixer de banc",
+   "caixera de banc",
+   "empleat de banca",
+   "empleada de banca"
+  ]
+ },
+ "6a6e174e-cffa-49a9-9f2f-aa39c81cdee5": {
+  "en": "post office counter clerk",
+  "es": "empleado de mostrador de oficina postal/empleada de mostrador de oficina postal",
+  "ca": "empleat o empleada de finestreta d'oficina de correus",
+  "cerca": [
+   "empleat de finestreta d'oficina de correus",
+   "empleada de finestreta d'oficina de correus"
+  ]
+ },
+ "2f7f5c84-b9b3-41ea-aa5f-5997d0873141": {
+  "en": "bingo caller",
+  "es": "cantador de bingo/cantadora de bingo",
+  "ca": "cantador o cantadora de bingo",
+  "cerca": [
+   "cantador de bingo",
+   "cantadora de bingo"
+  ]
+ },
+ "264e1a4a-5074-47e2-a6d9-d225d48e8a9a": {
+  "en": "bookmaker",
+  "es": "corredor de apuestas/corredora de apuestas",
+  "ca": "corredor o corredora d'apostes",
+  "cerca": [
+   "corredor d'apostes",
+   "corredora d'apostes"
+  ]
+ },
+ "961cbd1f-2a9b-4756-b227-67a1c23c94b6": {
+  "en": "casino cashier",
+  "es": "cajero de casino/cajera de casino",
+  "ca": "caixer o caixera de casino",
+  "cerca": [
+   "caixer de casino",
+   "caixera de casino"
+  ]
+ },
+ "eb198788-0b99-4583-a7c5-0139ff9f91ad": {
+  "en": "casino gaming manager",
+  "es": "jefe de sala de casino/jefa de sala de casino",
+  "ca": "cap de sala de casino"
+ },
+ "b89f5984-3fb7-4339-80d5-00d1b0750b53": {
+  "en": "casino pit boss",
+  "es": "supervisor de sala de juegos de casino/supervisora de sala de juegos de casino",
+  "ca": "supervisor o supervisora de sala de joc de casino",
+  "cerca": [
+   "supervisor de sala de joc de casino",
+   "supervisora de sala de joc de casino",
+   "pit boss"
+  ]
+ },
+ "fb1a7aab-1e33-4712-b8e0-d335243aba58": {
+  "en": "gaming dealer",
+  "es": "repartidor de cartas de casino/repartidora de cartas de casino",
+  "ca": "crupier",
+  "cerca": [
+   "repartidor de cartes",
+   "repartidora de cartes"
+  ]
+ },
+ "d18a8976-a283-42ad-9541-75c49396dbd7": {
+  "en": "lottery operator",
+  "es": "empleado de agencia de lotería/empleada de agencia de lotería",
+  "ca": "empleat o empleada d'administració de loteria",
+  "cerca": [
+   "empleat d'administració de loteria",
+   "empleada d'administració de loteria"
+  ]
+ },
+ "6fefa90d-9a71-49c6-be92-52397e9795e6": {
+  "en": "odds compiler",
+  "es": "analista de probabilidades",
+  "ca": "analista de probabilitats d'apostes"
+ },
+ "e96cec32-9960-4496-a790-a9d2254906fc": {
+  "en": "race track operator",
+  "es": "operador de panel de apuestas hípicas/operadora de panel de apuestas hípicas",
+  "ca": "operador o operadora d'apostes d'hipòdrom",
+  "cerca": [
+   "operador d'apostes d'hipòdrom",
+   "operadora d'apostes d'hipòdrom"
+  ]
+ },
+ "631aaef2-2d67-45c6-93a6-1b1abdf57542": {
+  "en": "pawnbroker",
+  "es": "prestamista",
+  "ca": "prestador o prestadora sobre penyores",
+  "cerca": [
+   "prestador sobre penyores",
+   "prestadora sobre penyores",
+   "prestamista"
+  ]
+ },
+ "50a66df6-c141-4b4a-937a-d3bc55737ae3": {
+  "en": "debt collector",
+  "es": "cobrador de deudas/cobradora de deudas",
+  "ca": "cobrador o cobradora de deutes",
+  "cerca": [
+   "cobrador de deutes",
+   "cobradora de deutes"
+  ]
+ },
+ "2d32bea0-dccd-4dc5-9ea9-c51c653a46ef": {
+  "en": "insurance collector",
+  "es": "cobrador de primas de seguros/cobradora de primas de seguros",
+  "ca": "cobrador o cobradora de primes d'assegurances",
+  "cerca": [
+   "cobrador de primes d'assegurances",
+   "cobradora de primes d'assegurances"
+  ]
+ },
+ "7153a12d-85e0-4123-87e9-46bb1a2dc929": {
+  "en": "ground steward/ground stewardess",
+  "es": "azafato de tierra/azafata de tierra",
+  "ca": "auxiliar de terra",
+  "cerca": [
+   "hostessa de terra"
+  ]
+ },
+ "a6007269-912a-4445-b792-b4d5fe016bb2": {
+  "en": "host/hostess",
+  "es": "azafato/azafata",
+  "ca": "amfitrió o amfitriona",
+  "cerca": [
+   "amfitrió",
+   "amfitriona",
+   "hostessa"
+  ]
+ },
+ "9a99a5fe-875d-49b2-9b53-cc1b73be1659": {
+  "en": "railway sales agent",
+  "es": "vendedor de billetes de tren en ventanilla/vendedora de billetes de tren en ventanilla",
+  "ca": "venedor o venedora de bitllets de tren",
+  "cerca": [
+   "venedor de bitllets de tren",
+   "venedora de bitllets de tren"
+  ]
+ },
+ "bdf2dd9d-6c92-46f4-a8e7-76c12302d3e7": {
+  "en": "ticket sales agent",
+  "es": "agente de venta de billetes",
+  "ca": "agent de venda de bitllets",
+  "cerca": [
+   "taquiller",
+   "taquillera"
+  ]
+ },
+ "b5d76ddd-f59a-491a-9543-f6c0e2d8a950": {
+  "en": "tour operator representative",
+  "es": "representante en destino de tour operador",
+  "ca": "representant de turoperador a la destinació"
+ },
+ "5b9a678a-7c35-4c50-a804-754b82652ee6": {
+  "en": "tour organiser",
+  "es": "organizador de viajes/organizadora de viajes",
+  "ca": "organitzador o organitzadora de viatges",
+  "cerca": [
+   "organitzador de viatges",
+   "organitzadora de viatges"
+  ]
+ },
+ "9b35eab1-2adc-4057-a620-181862656a19": {
+  "en": "tourist information officer",
+  "es": "informador turístico/informadora turística",
+  "ca": "informador turístic o informadora turística",
+  "cerca": [
+   "informador turístic",
+   "informadora turística"
+  ]
+ },
+ "79f8f68c-5509-4119-9373-8bef1c364d31": {
+  "en": "travel agent",
+  "es": "agente de viajes",
+  "ca": "agent de viatges"
+ },
+ "291da1ab-1f90-426d-bbc5-60d0fa7d608b": {
+  "en": "travel consultant",
+  "es": "asesor de viajes/asesora de viajes",
+  "ca": "assessor o assessora de viatges",
+  "cerca": [
+   "assessor de viatges",
+   "assessora de viatges"
+  ]
+ },
+ "b7b75eb6-34bc-462d-b412-eed393cc1397": {
+  "en": "customer contact centre information clerk",
+  "es": "agente de centro de atención al cliente",
+  "ca": "agent de centre d'atenció al client",
+  "cerca": [
+   "teleoperador",
+   "teleoperadora"
+  ]
+ },
+ "fde97584-d8e3-413e-a662-511c9055357e": {
+  "en": "live chat operator",
+  "es": "agente de atención al cliente por chat",
+  "ca": "agent d'atenció al client per xat"
+ },
+ "68450507-b4a0-40e0-895b-385fe705be10": {
+  "en": "emergency medical dispatcher",
+  "es": "agente telefónico de emergencias médicas",
+  "ca": "operador o operadora d'emergències mèdiques",
+  "cerca": [
+   "operador d'emergències mèdiques",
+   "operadora d'emergències mèdiques",
+   "gestor de trucades d'emergència",
+   "gestora de trucades d'emergència"
+  ]
+ },
+ "0bf68df5-e808-4c27-abf2-6f85440f2d7f": {
+  "en": "telephone switchboard operator",
+  "es": "agente telefónico en centralita/agente telefónica en centralita",
+  "ca": "telefonista de centraleta",
+  "cerca": [
+   "operador de centraleta",
+   "operadora de centraleta"
+  ]
+ },
+ "92b7776f-5d90-413d-b05f-51e429e28346": {
+  "en": "camping ground operative",
+  "es": "empleado de campings o campamentos/empleada de campings o campamentos",
+  "ca": "empleat o empleada de càmping",
+  "cerca": [
+   "empleat de càmping",
+   "empleada de càmping"
+  ]
+ },
+ "82025c02-9082-416c-998b-f51eb0359ee6": {
+  "en": "hospitality establishment receptionist",
+  "es": "recepcionista de alojamientos turísticos",
+  "ca": "recepcionista d'allotjament turístic",
+  "cerca": [
+   "recepcionista d'hotel"
+  ]
+ },
+ "6e6e44ba-d9f0-403b-93d4-a8d4bd67787a": {
+  "en": "night auditor",
+  "es": "auditor nocturno/auditora nocturna",
+  "ca": "auditor o auditora de nit",
+  "cerca": [
+   "auditor de nit",
+   "auditora de nit",
+   "recepcionista de nit"
+  ]
+ },
+ "13d1b2b4-99dd-44da-9734-c9f74bae18f7": {
+  "en": "customer service representative",
+  "es": "agente de servicio de atención al cliente",
+  "ca": "agent d'atenció al client"
+ },
+ "3469cbcc-5332-41dc-977a-29cf1b7ef7be": {
+  "en": "front line medical receptionist",
+  "es": "recepcionista de centro de atención médica/recepcionista de centro de atención médica",
+  "ca": "recepcionista de centre sanitari"
+ },
+ "f7b04542-d8c7-42db-8475-e63b507cce82": {
+  "en": "receptionist",
+  "es": "recepcionista",
+  "ca": "recepcionista"
+ },
+ "f00154a5-d27f-429e-b9a4-1d65c672cee7": {
+  "en": "veterinary receptionist",
+  "es": "recepcionista veterinario /recepcionista veterinaria",
+  "ca": "recepcionista de clínica veterinària"
+ },
+ "7843a4c6-a9f6-4095-94b9-45b384d4bd57": {
+  "en": "market research interviewer",
+  "es": "encuestador de estudio de mercado/encuestadora de estudio de mercado",
+  "ca": "enquestador o enquestadora d'estudis de mercat",
+  "cerca": [
+   "enquestador d'estudis de mercat",
+   "enquestadora d'estudis de mercat"
+  ]
+ },
+ "a1cf1406-3632-494c-bff3-0bd5d5327d8f": {
+  "en": "survey enumerator",
+  "es": "encuestador/encuestadora",
+  "ca": "enquestador o enquestadora",
+  "cerca": [
+   "enquestador",
+   "enquestadora"
+  ]
+ },
+ "1ae8d28e-407c-48ab-88ff-4cb25bfcdea6": {
+  "en": "hotel concierge",
+  "es": "conserje de hotel",
+  "ca": "conserge d'hotel"
+ },
+ "bafbc672-0ad9-41af-9de8-db0c91a24f9b": {
+  "en": "billing clerk",
+  "es": "empleado de contabilidad/empleada de contabilidad",
+  "ca": "empleat o empleada de facturació",
+  "cerca": [
+   "empleat de facturació",
+   "empleada de facturació",
+   "auxiliar de facturació"
+  ]
+ },
+ "5c1eba1e-7820-4287-9746-4c5906320100": {
+  "en": "sales support assistant",
+  "es": "asistente de departamento de ventas",
+  "ca": "auxiliar del departament de vendes",
+  "cerca": [
+   "assistent comercial"
+  ]
+ },
+ "1f665529-96e9-46c1-99f4-9ffbf9ffa036": {
+  "en": "auditing clerk",
+  "es": "auditor/auditora",
+  "ca": "auxiliar d'auditoria"
+ },
+ "b2e81332-0972-4e0f-9a4d-1d15c9c9513b": {
+  "en": "back office specialist",
+  "es": "técnico administrativo de gestión/técnica administrativa de gestión",
+  "ca": "tècnic administratiu o tècnica administrativa de gestió",
+  "cerca": [
+   "tècnic administratiu de gestió",
+   "tècnica administrativa de gestió"
+  ]
+ },
+ "35fbb8cd-c044-49a1-850c-010481c99b4a": {
+  "en": "financial markets back office administrator",
+  "es": "empleado administrativo de gestión financiera/empleada administrativa de gestión financiera",
+  "ca": "administratiu o administrativa de gestió de mercats financers",
+  "cerca": [
+   "administratiu de gestió de mercats financers",
+   "administrativa de gestió de mercats financers"
+  ]
+ },
+ "b7fc1cd1-0d6d-4e9e-8a9f-c3270201be81": {
+  "en": "foreign exchange cashier",
+  "es": "empleado de oficina de cambio de divisas/empleada de oficina de cambio de divisas",
+  "ca": "caixer o caixera de canvi de divises",
+  "cerca": [
+   "caixer de canvi de divises",
+   "caixera de canvi de divises"
+  ]
+ },
+ "9a39a143-d93c-4093-ba3b-47fb67ade318": {
+  "en": "insurance clerk",
+  "es": "empleado administrativo de compañía de seguros/empleada administrativa de compañía de seguros",
+  "ca": "administratiu o administrativa d'assegurances",
+  "cerca": [
+   "administratiu d'assegurances",
+   "administrativa d'assegurances"
+  ]
+ },
+ "fd0801c9-809a-4cfd-98ed-6c5860c163f2": {
+  "en": "investment clerk",
+  "es": "empleado administrativo del sector de inversión/empleada administrativa del sector de inversión",
+  "ca": "administratiu o administrativa d'inversions",
+  "cerca": [
+   "administratiu d'inversions",
+   "administrativa d'inversions"
+  ]
+ },
+ "c5c1c40f-d2b7-437f-b3e8-b9da48f6d728": {
+  "en": "property assistant",
+  "es": "asistente de gestión inmobiliaria",
+  "ca": "auxiliar de gestió immobiliària"
+ },
+ "84fabf82-4abf-4f41-99aa-55718a2e500b": {
+  "en": "tax clerk",
+  "es": "empleado de agencia tributaria/empleada de agencia tributaria",
+  "ca": "empleat o empleada d'administració tributària",
+  "cerca": [
+   "empleat d'administració tributària",
+   "empleada d'administració tributària"
+  ]
+ },
+ "ade351da-7bda-424e-8682-bbdcab2a25be": {
+  "en": "payroll clerk",
+  "es": "administrativo de nóminas/administrativa de nóminas",
+  "ca": "administratiu o administrativa de nòmines",
+  "cerca": [
+   "administratiu de nòmines",
+   "administrativa de nòmines",
+   "tècnic de nòmines",
+   "tècnica de nòmines"
+  ]
+ },
+ "143e49fc-832f-477c-8cac-8eabe6fd7bc2": {
+  "en": "footwear factory warehouse operator",
+  "es": "almacenero de fábrica de calzado/almacenera de fábrica de calzado",
+  "ca": "magatzemer o magatzemera de fàbrica de calçat",
+  "cerca": [
+   "magatzemer de fàbrica de calçat",
+   "magatzemera de fàbrica de calçat"
+  ]
+ },
+ "d7a9f9e0-e2f5-4804-a0e0-b21ebb1403ee": {
+  "en": "inventory coordinator",
+  "es": "coordinador de inventario/coordinadora de inventario",
+  "ca": "coordinador o coordinadora d'inventari",
+  "cerca": [
+   "coordinador d'inventari",
+   "coordinadora d'inventari"
+  ]
+ },
+ "31db6bd9-ee84-4a57-ac9e-87e243ba1c69": {
+  "en": "leather goods warehouse operator",
+  "es": "almacenero de fábrica de marroquinería/almacenera de fábrica de marroquinería",
+  "ca": "magatzemer o magatzemera de fàbrica de marroquineria",
+  "cerca": [
+   "magatzemer de fàbrica de marroquineria",
+   "magatzemera de fàbrica de marroquineria"
+  ]
+ },
+ "f84dbfe2-fa6b-43ef-97f5-54c3ad9c631f": {
+  "en": "raw material reception operator",
+  "es": "receptor de materia prima/receptora de materia prima",
+  "ca": "operari o operària de recepció de matèries primeres",
+  "cerca": [
+   "operari de recepció de matèries primeres",
+   "operària de recepció de matèries primeres"
+  ]
+ },
+ "30870ea4-5e8e-4b92-a9d5-65e3b97a9b30": {
+  "en": "raw materials warehouse specialist",
+  "es": "encargado de almacén de materias primas/encargada de almacén de materias primas",
+  "ca": "encarregat o encarregada de magatzem de matèries primeres",
+  "cerca": [
+   "encarregat de magatzem de matèries primeres",
+   "encarregada de magatzem de matèries primeres"
+  ]
+ },
+ "040fcfa5-24be-43eb-afd5-828297175b16": {
+  "en": "warehouse operators for clothing",
+  "es": "almacenero de fábrica textil/almacenera de fábrica textil",
+  "ca": "magatzemer o magatzemera de fàbrica de roba",
+  "cerca": [
+   "magatzemer de fàbrica de roba",
+   "magatzemera de fàbrica de roba"
+  ]
+ },
+ "187f063b-1002-4d46-9b79-c46b2caedbb3": {
+  "en": "machinery assembly coordinator",
+  "es": "coordinador de montaje de maquinaria/coordinadora de montaje de maquinaria",
+  "ca": "coordinador o coordinadora de muntatge de maquinària",
+  "cerca": [
+   "coordinador de muntatge de maquinària",
+   "coordinadora de muntatge de maquinària"
+  ]
+ },
+ "f3eb330a-03b5-4537-ac0e-bcee5c67bcff": {
+  "en": "aircraft cargo operations coordinator",
+  "es": "coordinador logístico de carga aérea/coordinadora logística de carga aérea",
+  "ca": "coordinador o coordinadora d'operacions de càrrega aèria",
+  "cerca": [
+   "coordinador d'operacions de càrrega aèria",
+   "coordinadora d'operacions de càrrega aèria"
+  ]
+ },
+ "6e785f05-969e-4940-aedb-d0f896bb0230": {
+  "en": "aircraft dispatcher",
+  "es": "despachador de vuelo/despachadora de vuelo",
+  "ca": "despatxador o despatxadora de vols",
+  "cerca": [
+   "despatxador de vols",
+   "despatxadora de vols",
+   "oficial d'operacions de vol"
+  ]
+ },
+ "d811881c-5241-47b1-be29-64ee488d3642": {
+  "en": "baggage flow supervisor",
+  "es": "supervisor de transporte de equipaje/supervisora de transporte de equipaje",
+  "ca": "supervisor o supervisora del flux d'equipatges",
+  "cerca": [
+   "supervisor del flux d'equipatges",
+   "supervisora del flux d'equipatges"
+  ]
+ },
+ "2b4b5f84-4367-4cb9-9fa0-0e631eded6c8": {
+  "en": "bridge operator",
+  "es": "operador de puentes/operadora de puentes",
+  "ca": "operador o operadora de ponts mòbils",
+  "cerca": [
+   "operador de ponts mòbils",
+   "operadora de ponts mòbils"
+  ]
+ },
+ "656674ac-9d4e-4a91-963f-c0b6edfd55a4": {
+  "en": "bus route supervisor",
+  "es": "supervisor de movimientos de autobús/supervisora de movimientos de autobús",
+  "ca": "supervisor o supervisora de rutes d'autobús",
+  "cerca": [
+   "supervisor de rutes d'autobús",
+   "supervisora de rutes d'autobús"
+  ]
+ },
+ "74d47633-8e9e-4e08-9cba-d2292c211218": {
+  "en": "dangerous goods safety adviser",
+  "es": "consejero de seguridad de productos peligrosos/consejera de seguridad de productos peligrosos",
+  "ca": "conseller o consellera de seguretat per al transport de mercaderies perilloses",
+  "cerca": [
+   "conseller de seguretat per al transport de mercaderies perilloses",
+   "consellera de seguretat per al transport de mercaderies perilloses",
+   "assessor ADR",
+   "assessora ADR"
+  ]
+ },
+ "49e28648-4fa8-4b36-ac4d-781c108547bf": {
+  "en": "freight transport dispatcher",
+  "es": "despachador de transporte aéreo/despachadora de transporte aéreo",
+  "ca": "expedidor o expedidora de transport de mercaderies",
+  "cerca": [
+   "expedidor de transport de mercaderies",
+   "expedidora de transport de mercaderies",
+   "gestor de trànsit",
+   "gestora de trànsit"
+  ]
+ },
+ "c3abb0cb-c78c-4136-b9f9-f9feca9179fa": {
+  "en": "gas scheduling representative",
+  "es": "planificador de flujo de gas/planificador de flujo de gas",
+  "ca": "planificador o planificadora del flux de gas",
+  "cerca": [
+   "planificador del flux de gas",
+   "planificadora del flux de gas"
+  ]
+ },
+ "555ad9ba-72cf-4bc0-9ea6-c36041462be5": {
+  "en": "gas transmission system operator",
+  "es": "operador de sistema de transmisión de gas/operadora de sistema de transmisión de gas",
+  "ca": "operador o operadora del sistema de transport de gas",
+  "cerca": [
+   "operador del sistema de transport de gas",
+   "operadora del sistema de transport de gas"
+  ]
+ },
+ "f57eb0cb-e67a-419c-9b7b-4abd811b7e2f": {
+  "en": "move coordinator",
+  "es": "coordinador de transporte/coordinadora de transporte",
+  "ca": "coordinador o coordinadora de mudances",
+  "cerca": [
+   "coordinador de mudances",
+   "coordinadora de mudances"
+  ]
+ },
+ "562dd713-5745-4457-929e-5b909da084ca": {
+  "en": "pipeline route manager",
+  "es": "supervisor de operaciones de conductos de distribución/supervisora de operaciones de conductos de distribución",
+  "ca": "gestor o gestora de rutes de canonades",
+  "cerca": [
+   "gestor de rutes de canonades",
+   "gestora de rutes de canonades"
+  ]
+ },
+ "fa404a79-4091-47f9-a635-c2e3c576ece8": {
+  "en": "port coordinator",
+  "es": "coordinador de operaciones portuarias/coordinadora de operaciones portuarias",
+  "ca": "coordinador o coordinadora d'operacions portuàries",
+  "cerca": [
+   "coordinador d'operacions portuàries",
+   "coordinadora d'operacions portuàries"
+  ]
+ },
+ "279c0ab1-212b-4e89-a41f-048f5de9dadf": {
+  "en": "rail logistics coordinator",
+  "es": "coordinador logístico de transporte ferroviario/coordinadora logística de transporte ferroviario",
+  "ca": "coordinador o coordinadora de logística ferroviària",
+  "cerca": [
+   "coordinador de logística ferroviària",
+   "coordinadora de logística ferroviària"
+  ]
+ },
+ "f643bff3-74ef-48d1-b033-820e2d8659e9": {
+  "en": "rail traffic controller",
+  "es": "controlador de tráfico ferroviario/controladora de tráfico ferroviario",
+  "ca": "controlador o controladora de trànsit ferroviari",
+  "cerca": [
+   "controlador de trànsit ferroviari",
+   "controladora de trànsit ferroviari"
+  ]
+ },
+ "b9836ed2-1ca7-49b4-9f0e-bb5d2ca14443": {
+  "en": "road transport maintenance scheduler",
+  "es": "planificador de mantenimiento de transporte por carretera/planificadora de mantenimiento de transporte por carretera",
+  "ca": "planificador o planificadora del manteniment del transport per carretera",
+  "cerca": [
+   "planificador del manteniment del transport per carretera",
+   "planificadora del manteniment del transport per carretera"
+  ]
+ },
+ "c3760388-d070-491a-9c1f-be305a576815": {
+  "en": "ship pilot dispatcher",
+  "es": "controlador de tráfico marítimo en puerto/controladora de tráfico marítimo en puerto",
+  "ca": "coordinador o coordinadora de practicatge",
+  "cerca": [
+   "coordinador de practicatge",
+   "coordinadora de practicatge",
+   "controlador de trànsit portuari",
+   "controladora de trànsit portuari"
+  ]
+ },
+ "260b01cc-7dd6-4584-8863-cae5426819c6": {
+  "en": "ship planner",
+  "es": "planificador de transporte marítimo/planificadora de transporte marítimo",
+  "ca": "planificador o planificadora de càrrega de vaixells",
+  "cerca": [
+   "planificador de càrrega de vaixells",
+   "planificadora de càrrega de vaixells"
+  ]
+ },
+ "61ed67cd-67d7-44d8-bc2d-47fc79110a59": {
+  "en": "taxi controller",
+  "es": "coordinador de reservas de taxis/coordinadora de reservas de taxis",
+  "ca": "coordinador o coordinadora de taxis",
+  "cerca": [
+   "coordinador de taxis",
+   "coordinadora de taxis",
+   "operador de ràdio taxi",
+   "operadora de ràdio taxi"
+  ]
+ },
+ "e9640041-ca34-4955-aa8c-629717d0dcda": {
+  "en": "tram controller",
+  "es": "coordinador de vehículos de tranvía/coordinadora de vehículos de tranvía",
+  "ca": "controlador o controladora de tramvies",
+  "cerca": [
+   "controlador de tramvies",
+   "controladora de tramvies"
+  ]
+ },
+ "0cd0082a-ca15-4dcd-b352-b7600c916d8e": {
+  "en": "vessel operations coordinator",
+  "es": "coordinador de operaciones marítimas/coordinadora de operaciones marítimas",
+  "ca": "coordinador o coordinadora d'operacions de vaixells",
+  "cerca": [
+   "coordinador d'operacions de vaixells",
+   "coordinadora d'operacions de vaixells"
+  ]
+ },
+ "8908d5aa-ac58-465e-9b75-7e02ed4af3a9": {
+  "en": "water traffic coordinator",
+  "es": "coordinador de tráfico marítimo/coordinadora de tráfico marítimo",
+  "ca": "coordinador o coordinadora de trànsit marítim",
+  "cerca": [
+   "coordinador de trànsit marítim",
+   "coordinadora de trànsit marítim"
+  ]
+ },
+ "37b15470-3b2d-4ae0-816c-c7c06ed15c99": {
+  "en": "library assistant",
+  "es": "asistente bibliotecario/asistente bibliotecaria",
+  "ca": "auxiliar de biblioteca",
+  "cerca": [
+   "ajudant de biblioteca"
+  ]
+ },
+ "511f366c-ba41-4826-9622-8cda6d6e3b91": {
+  "en": "mail clerk",
+  "es": "clasificador postal/clasificadora postal",
+  "ca": "classificador o classificadora de correu",
+  "cerca": [
+   "classificador de correu",
+   "classificadora de correu"
+  ]
+ },
+ "7ed2e153-8da8-4c0d-b4c5-3402c623f34b": {
+  "en": "postman/postwoman",
+  "es": "cartero/cartera",
+  "ca": "carter o cartera",
+  "cerca": [
+   "carter",
+   "cartera"
+  ]
+ },
+ "f8f34041-3640-41a9-852e-c5a7574de780": {
+  "en": "proofreader",
+  "es": "corrector lingüístico/correctora lingüística",
+  "ca": "corrector o correctora",
+  "cerca": [
+   "corrector",
+   "correctora",
+   "corrector de textos",
+   "correctora de textos"
+  ]
+ },
+ "9ab0f0db-1128-4050-becd-b09db5eabdaa": {
+  "en": "file clerk",
+  "es": "empleado administrativo de archivos/empleada administrativa de archivos",
+  "ca": "auxiliar d'arxiu",
+  "cerca": [
+   "administratiu d'arxiu",
+   "administrativa d'arxiu"
+  ]
+ },
+ "d8ed1703-9c03-4ea0-83cc-b6169bc54ffd": {
+  "en": "human resources assistant",
+  "es": "ayudante de recursos humanos",
+  "ca": "auxiliar de recursos humans",
+  "cerca": [
+   "administratiu de recursos humans",
+   "administrativa de recursos humans"
+  ]
+ },
+ "54cba39a-5bb8-4e4c-89cd-d6097d3c6c3a": {
+  "en": "advertising assistant",
+  "es": "ayudante de agencia publicitaria",
+  "ca": "auxiliar de publicitat"
+ },
+ "c8505fa5-0a33-4143-bd87-f24f569e8813": {
+  "en": "foreign language correspondence clerk",
+  "es": "empleado responsable de correspondencia en lengua extranjera/empleada responsable de correspondencia en lengua extranjera",
+  "ca": "empleat o empleada de correspondència en llengües estrangeres",
+  "cerca": [
+   "empleat de correspondència en llengües estrangeres",
+   "empleada de correspondència en llengües estrangeres"
+  ]
+ }
+}

@@ -1,0 +1,1148 @@
+{
+ "_meta": {
+  "estat": "Traducció pròpia, no oficial, pendent de revisió lingüística.",
+  "metode": "Esborrany fet per lots amb assistència d'un model de llenguatge i el glossari comú (glossari.json); revisió d'una mostra de 20 tasques per lot. Les traduccions ja publicades a src/lib/instruments.ts es mantenen.",
+  "font": "OIT WP140, Final_Scores_ISCO08_Gmyrek_et_al_2025.xlsx, commit ce5fc25",
+  "data": "2026-11-24"
+ },
+ "8111-1": {
+  "en": "Positioning, operating and monitoring the performance of a variety of underground and surface mining equipment including continuous mining, cutting and channelling plant",
+  "ca": "Col·locar, fer funcionar i vigilar el rendiment de diversos equips de mineria subterrània i a cel obert, incloses minadores contínues i màquines de tall i de canalització"
+ },
+ "8111-2": {
+  "en": "Setting up and operating drilling equipment in underground and surface mines and quarries",
+  "ca": "Preparar i fer funcionar equips de perforació en mines subterrànies i a cel obert i en pedreres"
+ },
+ "8111-3": {
+  "en": "Operating machinery and using hand or power tools to remove loosened rock, ore, coal and other deposits",
+  "ca": "Fer funcionar maquinària i utilitzar eines manuals o mecàniques per retirar la roca, la mena, el carbó i altres dipòsits que s'han desprès"
+ },
+ "8111-4": {
+  "en": "Preparing, fitting and installing supports in underground workings including rock bolts",
+  "ca": "Preparar, ajustar i instal·lar elements de sosteniment a les explotacions subterrànies, inclosos els bulons d'ancoratge"
+ },
+ "8111-5": {
+  "en": "Operating machinery to open new shafts, drives, air vents and rises",
+  "ca": "Fer funcionar maquinària per obrir pous, galeries, conductes de ventilació i xemeneies nous"
+ },
+ "8111-6": {
+  "en": "Operating auxiliary plant such as pumps to expel air, water and mud",
+  "ca": "Fer funcionar equips auxiliars, com ara bombes, per expulsar aire, aigua i fang"
+ },
+ "8111-7": {
+  "en": "Performing minor maintenance and repairs and lubricating and cleaning plant, machines and tools",
+  "ca": "Fer petites tasques de manteniment i reparació, i lubricar i netejar instal·lacions, màquines i eines"
+ },
+ "8111-8": {
+  "en": "Completing records detailing operations completed during shifts",
+  "ca": "Emplenar registres amb el detall de les operacions fetes durant cada torn"
+ },
+ "8111-9": {
+  "en": "Collecting mineral samples for laboratory analysis",
+  "ca": "Recollir mostres de minerals per analitzar-les al laboratori"
+ },
+ "8112-1": {
+  "en": "Setting up and operating stationary plant and machinery which grind, crush, cut, saw and slice rocks, minerals and stones according to the specifications for the job",
+  "ca": "Preparar i fer funcionar instal·lacions i maquinària fixes que molen, trituren, tallen, serren i llesquen roques, minerals i pedres segons les especificacions de la feina"
+ },
+ "8112-2": {
+  "en": "Positioning blocks and slabs of stone onto machines for sawing, cutting and further working",
+  "ca": "Col·locar blocs i lloses de pedra a les màquines per serrar-los, tallar-los i treballar-los posteriorment"
+ },
+ "8112-3": {
+  "en": "Monitoring and maintaining the flow of unprocessed rocks, minerals and stones from conveyors into machines",
+  "ca": "Controlar i mantenir el flux de roques, minerals i pedres sense tractar des de les cintes transportadores cap a les màquines"
+ },
+ "8112-4": {
+  "en": "Operating washing, separating, leaching, precipitating, filtering, extracting and combining equipment to remove waste material and recover minerals",
+  "ca": "Fer funcionar equips de rentatge, separació, lixiviació, precipitació, filtratge, extracció i combinació per eliminar el material de rebuig i recuperar minerals"
+ },
+ "8112-5": {
+  "en": "Combining mineral ores with solvents to facilitate further processing",
+  "ca": "Combinar menes amb dissolvents per facilitar-ne el processament posterior"
+ },
+ "8112-6": {
+  "en": "Separating metal and mineral concentrates from ore and alluvial deposits by thickening, flotation, gravity separation, filtration, and or magnetic and electrostatic separation",
+  "ca": "Separar concentrats metàl·lics i minerals de la mena i dels dipòsits al·luvials per espessiment, flotació, separació per gravetat, filtratge i/o separació magnètica i electrostàtica"
+ },
+ "8112-7": {
+  "en": "Observing meters, gauges and control panels, and adjusting valves and controls to ensure the safe and efficient operation of equipment, and detecting malfunctions, and assisting with plant and machinery maintenance and repair",
+  "ca": "Observar comptadors, indicadors i quadres de control, i ajustar vàlvules i comandaments per garantir el funcionament segur i eficient dels equips, detectar avaries i col·laborar en el manteniment i la reparació de les instal·lacions i la maquinària"
+ },
+ "8112-8": {
+  "en": "Examining processed materials visually or with hands to ensure compliance with established standards and job specifications, and collecting samples for testing in laboratories",
+  "ca": "Examinar els materials tractats a la vista o amb les mans per comprovar que compleixen les normes establertes i les especificacions de la feina, i recollir mostres per assajar-les al laboratori"
+ },
+ "8112-9": {
+  "en": "Recording information about processing completed during shifts, such as quantities, types and dimensions of materials produced",
+  "ca": "Registrar informació sobre el processament fet durant cada torn, com ara les quantitats, els tipus i les dimensions dels materials produïts"
+ },
+ "8112-10": {
+  "en": "Sorting, stacking and moving processed minerals and stone for packaging, further processing or shipping",
+  "ca": "Classificar, apilar i traslladar minerals i pedra tractats per embalar-los, processar-los posteriorment o expedir-los"
+ },
+ "8113-1": {
+  "en": "Dismantling, moving and assembling drilling rigs and auxiliary equipment",
+  "ca": "Desmuntar, traslladar i muntar torres de perforació i equips auxiliars"
+ },
+ "8113-2": {
+  "en": "Assembling and dismantling pipes, casings and drill heads, and replacing dysfunctional equipment",
+  "ca": "Muntar i desmuntar canonades, revestiments i capçals de perforació, i substituir els equips que no funcionen correctament"
+ },
+ "8113-3": {
+  "en": "Operating controls to lower and raise drill pipes and casings in and out of wells, regulate pressure in the well and control the speed of tools",
+  "ca": "Accionar els comandaments per baixar i pujar les canonades de perforació i els revestiments dins i fora dels pous, regular la pressió del pou i controlar la velocitat de les eines"
+ },
+ "8113-4": {
+  "en": "Preparing drilling fluid and checking the operation of pumps to ensure adequate circulation of fluid in drill pipe and well",
+  "ca": "Preparar el fluid de perforació i comprovar el funcionament de les bombes per garantir una circulació adequada del fluid a la canonada de perforació i al pou"
+ },
+ "8113-5": {
+  "en": "Monitoring gauges and other indicators and listening to equipment to detect malfunctions and unusual well conditions, and determining the need to change drilling or equipment",
+  "ca": "Vigilar indicadors i altres instruments i escoltar els equips per detectar avaries i condicions anòmales del pou, i determinar si cal canviar la perforació o l'equip"
+ },
+ "8113-6": {
+  "en": "Maintaining, adjusting, repairing and cleaning drilling rigs, hoisting and other machinery",
+  "ca": "Mantenir, ajustar, reparar i netejar torres de perforació, maquinària d'elevació i altra maquinària"
+ },
+ "8113-7": {
+  "en": "Maintaining records of drilling and servicing operations",
+  "ca": "Portar registres de les operacions de perforació i de manteniment"
+ },
+ "8113-8": {
+  "en": "Operating machines and tools to extract dust, cuttings and lost and broken drilling equipment from holes and wells",
+  "ca": "Fer funcionar màquines i eines per extreure dels forats i dels pous la pols, els detritus de perforació i els equips de perforació perduts o trencats"
+ },
+ "8113-9": {
+  "en": "Closing and sealing wells no longer in use",
+  "ca": "Tancar i segellar els pous que ja no es fan servir"
+ },
+ "8113-10": {
+  "en": "Supervising and training crew members",
+  "ca": "Supervisar i formar els membres de l'equip"
+ },
+ "8114-1": {
+  "en": "Operating extrusion, moulding, mixing, pumping, compacting, grinding and cutting machinery to manufacture and finish precast concrete and stone products",
+  "ca": "Fer funcionar maquinària d'extrusió, emmotllament, mescla, bombament, compactació, mòlta i tall per fabricar i acabar productes prefabricats de formigó i de pedra"
+ },
+ "8114-2": {
+  "en": "Operating plant to produce cement, lime and clinker, including loading and unloading ingredients and operating continuous feed equipment such as pumps and conveyors",
+  "ca": "Fer funcionar instal·lacions per produir ciment, calç i clínquer, incloses la càrrega i la descàrrega dels ingredients i el funcionament d'equips d'alimentació contínua, com ara bombes i cintes transportadores"
+ },
+ "8114-3": {
+  "en": "Operating plant and machines which weigh and mix sand, gravel, cement, water and other ingredients to make concrete",
+  "ca": "Fer funcionar instal·lacions i màquines que pesen i barregen sorra, grava, ciment, aigua i altres ingredients per fer formigó"
+ },
+ "8114-4": {
+  "en": "Operating plant and machinery which assembles and fills moulds with concrete and artificial stone mixtures, removes castings from moulds and finishes surfaces of precast products",
+  "ca": "Fer funcionar instal·lacions i maquinària que munten motlles i els omplen de mescles de formigó i de pedra artificial, desemmotllen les peces i fan l'acabat de les superfícies dels productes prefabricats"
+ },
+ "8114-5": {
+  "en": "Cutting, grinding, drilling, sandblasting and polishing concrete products and stone blocks, slabs and products to the specifications for the job",
+  "ca": "Tallar, esmerilar, perforar, tractar amb raig de sorra i polir productes de formigó i blocs, lloses i productes de pedra segons les especificacions de la feina"
+ },
+ "8114-6": {
+  "en": "Checking production plans and specifications to determine and select materials, ingredients, procedures, components, settings and adjustments for extrusion, moulding, mixing and compacting machines",
+  "ca": "Consultar els plans de producció i les especificacions per determinar i seleccionar els materials, els ingredients, els procediments, els components, la configuració i els ajustos de les màquines d'extrusió, emmotllament, mescla i compactació"
+ },
+ "8114-7": {
+  "en": "Monitoring plant and machines during operation by observing instruments such as temperature and pressure gauges, and adjusting controls and reporting malfunctions as necessary",
+  "ca": "Vigilar les instal·lacions i les màquines durant el funcionament observant instruments com ara els indicadors de temperatura i de pressió, i ajustar els comandaments i comunicar les avaries quan calgui"
+ },
+ "8114-8": {
+  "en": "Collecting and examining samples of mixtures and finished products for conformity to specifications and adjusting machine settings accordingly",
+  "ca": "Recollir i examinar mostres de les mescles i dels productes acabats per comprovar que s'ajusten a les especificacions, i ajustar la configuració de les màquines en conseqüència"
+ },
+ "8114-9": {
+  "en": "Checking and maintaining production records, including information about quantities, dimensions and types of materials and goods produced",
+  "ca": "Revisar i portar els registres de producció, amb informació sobre les quantitats, les dimensions i els tipus de materials i productes fabricats"
+ },
+ "8114-10": {
+  "en": "Arranging and assisting with plant and machinery maintenance and repair",
+  "ca": "Organitzar el manteniment i la reparació de les instal·lacions i la maquinària i col·laborar-hi"
+ },
+ "8121-1": {
+  "en": "Setting up, preparing and adjusting mineral ore and metal processing machinery to carry out one step in the overall mineral ore or metal processing operation",
+  "ca": "Preparar, condicionar i ajustar la maquinària de processament de menes i metalls per dur a terme una de les fases del procés global de tractament de menes o metalls"
+ },
+ "8121-2": {
+  "en": "Operating single-function machinery to grind, separate, filter, mix, treat, cast, roll, refine or otherwise process metals and mineral ores",
+  "ca": "Fer funcionar maquinària d'una sola funció per moldre, separar, filtrar, barrejar, tractar, colar, laminar, refinar o processar d'altres maneres metalls i menes"
+ },
+ "8121-3": {
+  "en": "Observing gauges, meters, computer printouts, video monitors and products to ensure correct operation of machines and verify specified processing conditions",
+  "ca": "Observar indicadors, comptadors, impresos d'ordinador, monitors de vídeo i productes per garantir que les màquines funcionen correctament i verificar les condicions de processament especificades"
+ },
+ "8121-4": {
+  "en": "Adjusting equipment, valves, pumps, controls and process equipment",
+  "ca": "Ajustar equips, vàlvules, bombes, comandaments i equips de procés"
+ },
+ "8121-5": {
+  "en": "Controlling the preparation, measuring and feeding of raw materials and processing agents into plant",
+  "ca": "Controlar la preparació, el mesurament i l'alimentació de les matèries primeres i els agents de processament a la instal·lació"
+ },
+ "8121-6": {
+  "en": "Controlling process start-up and shut-down, troubleshooting and monitoring outside process equipment",
+  "ca": "Controlar la posada en marxa i l'aturada del procés, resoldre incidències i vigilar els equips de procés exteriors"
+ },
+ "8121-7": {
+  "en": "Verifying equipment for malfunctions, carrying out routine operating tests and arranging for maintenance",
+  "ca": "Revisar els equips per detectar-hi avaries, fer proves de funcionament rutinàries i organitzar-ne el manteniment"
+ },
+ "8121-8": {
+  "en": "Analysing sample products, performing tests, recording data and writing production logs",
+  "ca": "Analitzar mostres de producte, fer proves, registrar dades i redactar diaris de producció"
+ },
+ "8122-1": {
+  "en": "Operating and monitoring equipment which cleans metal articles in preparation for electroplating, galvanizing, enamelling or similar processes",
+  "ca": "Fer funcionar i vigilar equips que netegen articles metàl·lics com a preparació per a la galvanoplàstia, la galvanització, l'esmaltatge o processos similars"
+ },
+ "8122-2": {
+  "en": "Operating and monitoring electroplating equipment",
+  "ca": "Fer funcionar i vigilar equips de galvanoplàstia"
+ },
+ "8122-3": {
+  "en": "Operating and monitoring hot-dip equipment used to coat iron and steel products",
+  "ca": "Fer funcionar i vigilar equips d'immersió en calent per recobrir productes de ferro i acer"
+ },
+ "8122-4": {
+  "en": "Operating and monitoring machines which automatically coat wire with non-ferrous metal",
+  "ca": "Fer funcionar i vigilar màquines que recobreixen automàticament filferro amb metall no fèrric"
+ },
+ "8122-5": {
+  "en": "Operating and monitoring equipment used to spray molten metal or other substances onto metal products to provide a protective or decorative coating or to build up worn or damaged surfaces",
+  "ca": "Fer funcionar i vigilar equips per projectar metall fos o altres substàncies sobre productes metàl·lics per donar-los un recobriment protector o decoratiu o per reconstruir superfícies gastades o malmeses"
+ },
+ "8122-6": {
+  "en": "Operating and monitoring equipment used to impart a rust-resistant finish to metal articles by treating them with chemicals and heating them",
+  "ca": "Fer funcionar i vigilar equips per donar un acabat antioxidant a articles metàl·lics tractant-los amb productes químics i escalfant-los"
+ },
+ "8122-7": {
+  "en": "Checking proper thickness of plating using micrometers, callipers or other devices recording data and writing production logs",
+  "ca": "Comprovar el gruix correcte del recobriment amb micròmetres, peus de rei o altres instruments, registrar dades i redactar diaris de producció"
+ },
+ "8122-8": {
+  "en": "Preparing and mixing metalizing solutions according to formulas or specifications",
+  "ca": "Preparar i barrejar solucions de metal·lització segons fórmules o especificacions"
+ },
+ "8131-1": {
+  "en": "Setting up, starting, controlling, adjusting and stopping machines and plant",
+  "ca": "Preparar, posar en marxa, controlar, ajustar i aturar màquines i instal·lacions"
+ },
+ "8131-2": {
+  "en": "Monitoring reaction processes and transfers of products in conformity with safety procedures",
+  "ca": "Vigilar els processos de reacció i els trasllats de productes d'acord amb els procediments de seguretat"
+ },
+ "8131-3": {
+  "en": "Monitoring meters, gauges and electronic instrumentation on one or more chemical or formulation units, such as mixers, kettles, blenders, dryers, tabletting, encapsulation, granulation and coating machines",
+  "ca": "Vigilar comptadors, indicadors i instrumentació electrònica d'una o diverses unitats químiques o de formulació, com ara mescladores, marmites, barrejadores, assecadors i màquines de comprimir, encapsular, granular i recobrir"
+ },
+ "8131-4": {
+  "en": "Measuring, weighing and loading chemical ingredients following formulation cards",
+  "ca": "Mesurar, pesar i carregar ingredients químics seguint les fitxes de formulació"
+ },
+ "8131-5": {
+  "en": "Making samples and performing routine chemical and physical tests of products and recording production data",
+  "ca": "Preparar mostres, fer proves químiques i físiques rutinàries dels productes i registrar les dades de producció"
+ },
+ "8131-6": {
+  "en": "Cleaning and performing minor repairs to machines and plant",
+  "ca": "Netejar màquines i instal·lacions i fer-hi petites reparacions"
+ },
+ "8132-1": {
+  "en": "Operating and monitoring equipment which makes photographic film and paper",
+  "ca": "Fer funcionar i vigilar equips que fabriquen pel·lícula i paper fotogràfics"
+ },
+ "8132-2": {
+  "en": "Operating, monitoring and testing photographic processing and printing equipment, and maintaining operational standards",
+  "ca": "Fer funcionar, vigilar i provar equips de revelatge i impressió fotogràfics, i mantenir-ne els estàndards de funcionament"
+ },
+ "8132-3": {
+  "en": "Preparing exposed film for different processing batches in dark rooms and dark chambers",
+  "ca": "Preparar la pel·lícula exposada per a diferents lots de revelatge en cambres fosques"
+ },
+ "8132-4": {
+  "en": "Inspecting images, films and prints, and adjusting settings on printmaking equipment to produce required colour, brightness, contrast, number, size and type of prints",
+  "ca": "Inspeccionar imatges, pel·lícules i còpies, i ajustar la configuració dels equips d'impressió per obtenir el color, la lluminositat, el contrast, el nombre, la mida i el tipus de còpies requerits"
+ },
+ "8132-5": {
+  "en": "Adjusting settings and running automatic developing equipment",
+  "ca": "Ajustar la configuració i fer funcionar equips de revelatge automàtic"
+ },
+ "8132-6": {
+  "en": "Operating equipment to transfer film to videotape or other electronic media",
+  "ca": "Fer funcionar equips per transferir pel·lícula a cinta de vídeo o a altres suports electrònics"
+ },
+ "8132-7": {
+  "en": "Performing photographic processing-related tasks",
+  "ca": "Fer tasques relacionades amb el processament fotogràfic"
+ },
+ "8132-8": {
+  "en": "Operating automatic equipment (in retail establishments) to develop colour negatives, prints and slides",
+  "ca": "Fer funcionar equips automàtics (en establiments comercials) per revelar negatius en color, còpies i diapositives"
+ },
+ "8141-1": {
+  "en": "Operating and monitoring machines which knead, mix and blend rubber and rubber compounds for further processing",
+  "ca": "Fer funcionar i vigilar màquines que pasten, barregen i combinen cautxú i compostos de cautxú per processar-los posteriorment"
+ },
+ "8141-2": {
+  "en": "Operating and monitoring machines which produce sheets of rubber or rubberized fabric by a rolling process",
+  "ca": "Fer funcionar i vigilar màquines que produeixen làmines de cautxú o de teixit cautxutat mitjançant un procés de laminatge"
+ },
+ "8141-3": {
+  "en": "Operating and monitoring machines which extrude compounded rubber or shape vulcanized rubber by moulding",
+  "ca": "Fer funcionar i vigilar màquines que extrudeixen cautxú compost o que donen forma al cautxú vulcanitzat per emmotllament"
+ },
+ "8141-4": {
+  "en": "Operating and monitoring machines which build up tires on a form, vulcanise tires and mould or rebuild used tyres",
+  "ca": "Fer funcionar i vigilar màquines que confeccionen pneumàtics sobre un motlle, vulcanitzen pneumàtics i emmotllen o recautxuten pneumàtics usats"
+ },
+ "8141-5": {
+  "en": "Examining outputs for defects and conformity to specifications",
+  "ca": "Examinar la producció per detectar-hi defectes i comprovar-ne la conformitat amb les especificacions"
+ },
+ "8141-6": {
+  "en": "Locating defects and repairing worn and faulty tyres by vulcanizing or other processes",
+  "ca": "Localitzar defectes i reparar pneumàtics gastats o defectuosos per vulcanització o altres processos"
+ },
+ "8142-1": {
+  "en": "Operating and monitoring machines which knead and blend compounds to obtain plastic materials",
+  "ca": "Fer funcionar i vigilar màquines que pasten i barregen compostos per obtenir materials plàstics"
+ },
+ "8142-2": {
+  "en": "Operating and monitoring machines which shape plastic materials by moulding, extrusion, blowing, cutting and other means",
+  "ca": "Fer funcionar i vigilar màquines que donen forma als materials plàstics per emmotllament, extrusió, bufat, tall i altres mitjans"
+ },
+ "8142-3": {
+  "en": "Operating and monitoring machines which laminate plastics and plastic-impregnated materials or produce fibreglass",
+  "ca": "Fer funcionar i vigilar màquines que laminen plàstics i materials impregnats de plàstic o que produeixen fibra de vidre"
+ },
+ "8142-4": {
+  "en": "Encasing uncoated wire, cord, cable and optic fibre in plastic",
+  "ca": "Recobrir de plàstic filferro, cordill, cable i fibra òptica sense recobriment"
+ },
+ "8142-5": {
+  "en": "Examining outputs for defects and conformity to specifications",
+  "ca": "Examinar la producció per detectar-hi defectes i comprovar-ne la conformitat amb les especificacions"
+ },
+ "8142-6": {
+  "en": "Recycling waste plastic materials",
+  "ca": "Reciclar residus de materials plàstics"
+ },
+ "8142-7": {
+  "en": "Making artificial eyes and contact lens discs, making and repairing spectacle frames and plastic parts of orthopaedic appliances",
+  "ca": "Fer ulls artificials i discos per a lents de contacte, i fer i reparar muntures d'ulleres i peces de plàstic d'aparells ortopèdics"
+ },
+ "8143-1": {
+  "en": "Operating and monitoring machines which glue paper to cardboard, cut it to the required length or cut and crease cardboard or paperboard to form box blanks",
+  "ca": "Fer funcionar i vigilar màquines que enganxen paper sobre cartró, el tallen a la llargada necessària o tallen i marquen els plecs del cartró o la cartolina per formar plantilles de caixes"
+ },
+ "8143-2": {
+  "en": "Operating and monitoring pressing machines which form drinking cups or other containers from paper, paperboard or cardboard",
+  "ca": "Fer funcionar i vigilar premses que formen gots o altres envasos de paper, cartolina o cartró"
+ },
+ "8143-3": {
+  "en": "Operating and monitoring machines which cut, fold and glue paper to make envelopes and paper bags, or which form bags from other similar material",
+  "ca": "Fer funcionar i vigilar màquines que tallen, pleguen i enganxen paper per fer sobres i bosses de paper, o que formen bosses amb altres materials similars"
+ },
+ "8151-1": {
+  "en": "Operating and monitoring machines for tearing woollen rags into fibre",
+  "ca": "Fer funcionar i vigilar màquines per esquinçar draps de llana i convertir-los en fibra"
+ },
+ "8151-2": {
+  "en": "Operating and monitoring machines for cleaning and turning woollen yarn waste into fluffed wool",
+  "ca": "Fer funcionar i vigilar màquines per netejar residus de fil de llana i convertir-los en llana esponjada"
+ },
+ "8151-3": {
+  "en": "Operating and monitoring machines which combine textile fibres into uniform blends",
+  "ca": "Fer funcionar i vigilar màquines que combinen fibres tèxtils en mescles uniformes"
+ },
+ "8151-4": {
+  "en": "Operating and monitoring machines which clean and fluff textile fibres, transform them into sliver, comb them into sliver for first drawing, combine slivers into sliver lap or sliver laps into ribbon lap",
+  "ca": "Fer funcionar i vigilar màquines que netegen i esponjen fibres tèxtils, les transformen en cinta, les pentinen en cinta per al primer estiratge, combinen cintes en napes de cintes o napes de cintes en napes de cinta plana"
+ },
+ "8151-5": {
+  "en": "Operating draw frame (machine) having number of drawing sets, each set combining several slivers into one of nearly same weight and thickness as any of original sliver",
+  "ca": "Fer funcionar un manuar (màquina) amb diversos grups d'estiratge, cadascun dels quals combina diverses cintes en una de sola, de pes i gruix gairebé iguals als de qualsevol de les cintes originals"
+ },
+ "8151-6": {
+  "en": "Operating and monitoring machines which spin thread and yarn from roving, wind two or more threads onto bobbin, twist two or more strands of yarn or thread into single strands of yarn to increase strength, smoothness and/or uniformity of yarn, or wind yarn or thread from one package to another",
+  "ca": "Fer funcionar i vigilar màquines que filen fil i filat a partir de metxa, bobinen dos o més fils en una bobina, retorcen dos o més caps de filat o fil en un sol filat per augmentar-ne la resistència, la suavitat i/o la uniformitat, o rebobinen filat o fil d'un suport a un altre"
+ },
+ "8151-7": {
+  "en": "Operating and monitoring spinning frame that draws out and twists roving or sliver into yarn",
+  "ca": "Fer funcionar i vigilar una contínua de filar que estira i retorç la metxa o la cinta per convertir-la en filat"
+ },
+ "8151-8": {
+  "en": "Operating and monitoring machines for drawing slivers received from drawing machine into loosely twisted strands",
+  "ca": "Fer funcionar i vigilar màquines per estirar les cintes que arriben del manuar i convertir-les en metxes poc torçades"
+ },
+ "8151-9": {
+  "en": "Preparing sizing for use in stiffening and finishing cloth and yarn by mixing ingredients such as starch, tallow, resins, soaps with water and boiling mixture for specified time in steam",
+  "ca": "Preparar l'aprest per endurir i acabar teixits i filats barrejant amb aigua ingredients com ara midó, sèu, resines i sabons, i bullint la mescla amb vapor durant el temps especificat"
+ },
+ "8151-10": {
+  "en": "Treating textiles with chemicals to make them water resistant",
+  "ca": "Tractar tèxtils amb productes químics per fer-los resistents a l'aigua"
+ },
+ "8151-11": {
+  "en": "Cleaning rollers and cylinders of carding machines to remove wool waste",
+  "ca": "Netejar els corrons i els cilindres de les màquines de cardar per treure'n els residus de llana"
+ },
+ "8151-12": {
+  "en": "Operating and resurfacing metal drawing rolls of various spinning, combing and lapping machines with new rubber or leather covers",
+  "ca": "Fer funcionar els corrons d'estiratge metàl·lics de diverses màquines de filar, pentinar i fer napes, i revestir-los amb cobertes noves de cautxú o de cuir"
+ },
+ "8152-1": {
+  "en": "Setting up and operating batteries of automatic, link-type knitting machines to knit garments of specified pattern and design",
+  "ca": "Preparar i fer funcionar bateries de màquines automàtiques de punt de tipus links-links per teixir peces amb el dibuix i el disseny especificats"
+ },
+ "8152-2": {
+  "en": "Threading yarn, thread and fabric through guides, needles, and rollers of machines for weaving, knitting or other processing",
+  "ca": "Passar el filat, el fil i el teixit per les guies, les agulles i els corrons de les màquines per teixir, fer punt o fer altres processos"
+ },
+ "8152-3": {
+  "en": "Tending automatic looms that simultaneously weave pile yarn, filling yarn and warp yarn material to produce carpets and rugs with various coloured designs",
+  "ca": "Atendre telers automàtics que teixeixen alhora el fil de pèl, el fil de trama i el fil d'ordit per produir catifes i estores amb dissenys de diversos colors"
+ },
+ "8152-4": {
+  "en": "Operating and monitoring loom on which yarn or twist is intersected and knotted at regular intervals to form mesh",
+  "ca": "Fer funcionar i vigilar un teler en què el filat o el cordill s'entrecreuen i es nuen a intervals regulars per formar malla"
+ },
+ "8152-5": {
+  "en": "Operating and monitoring large automatic multi-needle machines to embroider material or to sew lengths of several layers of material to make yard goods, quilts or mattress coverings",
+  "ca": "Fer funcionar i vigilar grans màquines automàtiques de diverses agulles per brodar material o cosir peces de diverses capes de material per fer gènere a metres, edredons o fundes de matalàs"
+ },
+ "8152-6": {
+  "en": "Tending circular knitting machines with automatic pattern controls that knit seamless hose",
+  "ca": "Atendre màquines circulars de punt amb control automàtic del dibuix que teixeixen mitges sense costura"
+ },
+ "8152-7": {
+  "en": "Operating and monitoring knitting machines to knit hosiery to shape of foot and leg",
+  "ca": "Fer funcionar i vigilar màquines de punt per teixir mitges amb la forma del peu i de la cama"
+ },
+ "8152-8": {
+  "en": "Operating and monitoring machine for knitting heel and toes of socks into ribs or tops cut from circular fabric",
+  "ca": "Fer funcionar i vigilar una màquina per teixir el taló i la punta dels mitjons sobre els canalés o les vores tallats de teixit circular"
+ },
+ "8152-9": {
+  "en": "Operating and monitoring machine which seams openings in toes of socks",
+  "ca": "Fer funcionar i vigilar una màquina que cus l'obertura de la punta dels mitjons"
+ },
+ "8152-10": {
+  "en": "Operating and monitoring crochet machine to knit lace, trimming etc. of desired pattern or design",
+  "ca": "Fer funcionar i vigilar una màquina de ganxet per teixir puntes, guarniments, etc., amb el dibuix o el disseny desitjat"
+ },
+ "8152-11": {
+  "en": "Examining looms to determine causes of loom stoppage, such as warp filling, harness breaks or mechanical defects",
+  "ca": "Examinar els telers per determinar les causes de les aturades, com ara problemes d'ordit i trama, trencaments dels lliços o defectes mecànics"
+ },
+ "8152-12": {
+  "en": "Repairing or replacing worn or defective needles and other components",
+  "ca": "Reparar o substituir agulles i altres components gastats o defectuosos"
+ },
+ "8152-13": {
+  "en": "Cleaning, oiling, and lubricating machines, using air hoses, cleaning solutions, rags, oil cans, and/or grease guns",
+  "ca": "Netejar, greixar i lubricar les màquines amb mànegues d'aire, solucions de neteja, draps, setrills d'oli i/o pistoles de greix"
+ },
+ "8153-1": {
+  "en": "Operating or tending sewing machines to perform garment sewing operations, such as joining, reinforcing, seaming or decorating garments or garment parts",
+  "ca": "Fer funcionar o atendre màquines de cosir per fer operacions de confecció, com ara unir, reforçar, fer costures o decorar peces de roba o parts de peces de roba"
+ },
+ "8153-2": {
+  "en": "Attaching buttons, hooks, zippers, fasteners or other accessories to fabric, using feeding hoppers or clamp holders",
+  "ca": "Posar botons, gafets, cremalleres, tancaments o altres accessoris a la roba amb tremuges d'alimentació o subjectadors de pinça"
+ },
+ "8153-3": {
+  "en": "Tending semiautomatic sewing machines with multiple-sewing heads controlled by pattern chain that embroiders various designs on garments",
+  "ca": "Atendre màquines de cosir semiautomàtiques amb diversos capçals de costura controlats per una cadena de patrons que broden diversos dissenys a les peces de roba"
+ },
+ "8153-4": {
+  "en": "Operating machines, such as single or double needle sergers and flat-bed felling machines to automatically join, reinforce, or decorate material or articles",
+  "ca": "Fer funcionar màquines, com ara remalladores d'una o dues agulles i màquines de repuntar de base plana, per unir, reforçar o decorar automàticament materials o articles"
+ },
+ "8153-5": {
+  "en": "Operating fur sewing machines to join fur pelt strips to required size and shape and join pelts into garment sections or shells",
+  "ca": "Fer funcionar màquines de cosir pell per unir tires de pell fins a la mida i la forma necessàries i unir pells en seccions o cossos de peces de roba"
+ },
+ "8153-6": {
+  "en": "Operating stitching machines to sew leather parts together for leather garments, handbags , gloves or similar items",
+  "ca": "Fer funcionar màquines de cosir per unir peces de cuir per a peces de vestir de cuir, bosses de mà, guants o articles similars"
+ },
+ "8153-7": {
+  "en": "Monitoring machine operation to detect problems such as defective stitching, breaks in thread, or machine malfunctions",
+  "ca": "Vigilar el funcionament de les màquines per detectar problemes com ara puntades defectuoses, fils trencats o avaries"
+ },
+ "8153-8": {
+  "en": "Performing equipment maintenance tasks such as replacing needles",
+  "ca": "Fer tasques de manteniment dels equips, com ara canviar les agulles"
+ },
+ "8154-1": {
+  "en": "Starting and controlling machines and equipment to bleach, dye or otherwise process and finish fabric, yarn, thread and/or other textile goods",
+  "ca": "Posar en marxa i controlar màquines i equips per blanquejar, tenyir o processar i acabar d'altres maneres teixits, filats, fils i/o altres productes tèxtils"
+ },
+ "8154-2": {
+  "en": "Tending machines that shrink woven or knitted cloth to predetermined size or strengthen the weave by interlocking the fibres",
+  "ca": "Atendre màquines que encongeixen teixits de calada o de punt fins a una mida predeterminada o que reforcen el teixit entrellaçant les fibres"
+ },
+ "8154-3": {
+  "en": "Tending a variety of automatic machines that comb and polish furs",
+  "ca": "Atendre diverses màquines automàtiques que pentinen i abrillanten pells"
+ },
+ "8154-4": {
+  "en": "Operating and monitoring machines that treat silk to give it body and weight",
+  "ca": "Fer funcionar i vigilar màquines que tracten la seda per donar-li cos i pes"
+ },
+ "8154-5": {
+  "en": "Operating and monitoring machines that impregnate textiles with chemicals to render them waterproof",
+  "ca": "Fer funcionar i vigilar màquines que impregnen els tèxtils amb productes químics per fer-los impermeables"
+ },
+ "8154-6": {
+  "en": "Dyeing articles to change or restore their colours",
+  "ca": "Tenyir articles per canviar-ne o restaurar-ne els colors"
+ },
+ "8154-7": {
+  "en": "Operating and monitoring machines that stretch or impart lustre or other type of finish to textiles",
+  "ca": "Fer funcionar i vigilar màquines que estiren els tèxtils o que els donen lluentor o un altre tipus d'acabat"
+ },
+ "8154-8": {
+  "en": "Tending and regulating equipment that fumigates and removes foreign matter from furs",
+  "ca": "Atendre i regular equips que fumiguen les pells i n'eliminen les matèries estranyes"
+ },
+ "8154-9": {
+  "en": "Operating machines that comb, dry and polish furs, and clean, sterilize and fluff feathers and blankets",
+  "ca": "Fer funcionar màquines que pentinen, assequen i abrillanten pells, i que netegen, esterilitzen i esponjen plomes i mantes"
+ },
+ "8154-10": {
+  "en": "Keying in processing instructions to programme electronic equipment",
+  "ca": "Introduir instruccions de processament per programar equips electrònics"
+ },
+ "8154-11": {
+  "en": "Observing display screens, control panels, equipment, and cloth entering or exiting processes to determine if equipment is operating correctly",
+  "ca": "Observar pantalles, quadres de control, equips i el teixit que entra als processos o en surt per determinar si els equips funcionen correctament"
+ },
+ "8154-12": {
+  "en": "Cleaning machine filters and lubricating equipment",
+  "ca": "Netejar els filtres de les màquines i lubricar els equips"
+ },
+ "8155-1": {
+  "en": "Operating and monitoring machines which remove flesh and fat from hides or pelts to clean and soften them prior to processing",
+  "ca": "Fer funcionar i vigilar màquines que treuen la carn i el greix dels cuirs o les pells per netejar-los i estovar-los abans de processar-los"
+ },
+ "8155-2": {
+  "en": "Operating and monitoring machines which remove long coarse hair from fur pelts, trim hair to even length and dye, stretch and smooth dressed pelts",
+  "ca": "Fer funcionar i vigilar màquines que treuen el pèl llarg i aspre de les pells, igualen la llargada del pèl i tenyeixen, estiren i allisen les pells adobades"
+ },
+ "8155-3": {
+  "en": "Operating and monitoring machines to remove epidermis hair roots, pigment cells and lime salts from grain side of skin",
+  "ca": "Fer funcionar i vigilar màquines per eliminar les arrels del pèl de l'epidermis, les cèl·lules pigmentàries i les sals de calç de la cara de flor de la pell"
+ },
+ "8155-4": {
+  "en": "Operating and monitoring machines to reduce thickness of hide or skin to uniform size",
+  "ca": "Fer funcionar i vigilar màquines per reduir el gruix del cuir o la pell fins a una mida uniforme"
+ },
+ "8155-5": {
+  "en": "Operating and monitoring machines to polish or roughen hides or skins to specified finishes",
+  "ca": "Fer funcionar i vigilar màquines per polir o esmerilar cuirs o pells fins a obtenir els acabats especificats"
+ },
+ "8155-6": {
+  "en": "Operating and monitoring machines which separate residual wool from skins, or flesh and hair from hides",
+  "ca": "Fer funcionar i vigilar màquines que separen la llana residual de les pells, o la carn i el pèl dels cuirs"
+ },
+ "8155-7": {
+  "en": "Operating and monitoring machines in which hides are split edgeways to form two or more pieces or to give uniform thickness",
+  "ca": "Fer funcionar i vigilar màquines en què els cuirs es divideixen pel cantell en dues o més peces o per donar-los un gruix uniforme"
+ },
+ "8155-8": {
+  "en": "Operating and monitoring machines which treat hides and skins in solutions to convert them into leather",
+  "ca": "Fer funcionar i vigilar màquines que tracten cuirs i pells en solucions per convertir-los en cuir"
+ },
+ "8155-9": {
+  "en": "Treating surface of leather with oil and operating glazing machine to give glossy finishes to leather",
+  "ca": "Tractar la superfície del cuir amb oli i fer funcionar màquines d'enllustrar per donar acabats brillants al cuir"
+ },
+ "8155-10": {
+  "en": "Operating and monitoring machines which apply dyes and stains to leather",
+  "ca": "Fer funcionar i vigilar màquines que apliquen tints i colorants al cuir"
+ },
+ "8155-11": {
+  "en": "Maintaining and repairing vats and other machinery",
+  "ca": "Mantenir i reparar tines i altra maquinària"
+ },
+ "8156-1": {
+  "en": "Operating and monitoring machines which mark patterns and cut shoe parts",
+  "ca": "Fer funcionar i vigilar màquines que marquen patrons i tallen peces de calçat"
+ },
+ "8156-2": {
+  "en": "Operating and monitoring machines which sew shoe parts together, or edge, polish, or apply ornaments and perform finishing tasks",
+  "ca": "Fer funcionar i vigilar màquines que cusen les peces del calçat, o que en fan el cantell, les polen o hi apliquen ornaments i fan tasques d'acabat"
+ },
+ "8156-3": {
+  "en": "Operating and monitoring machines which produce luggage, handbags, belts and other accessories, as well as other items such as saddles, collars or harnesses",
+  "ca": "Fer funcionar i vigilar màquines que produeixen articles de viatge, bosses de mà, cinturons i altres accessoris, així com altres articles com ara selles de muntar, collars o arnesos"
+ },
+ "8157-1": {
+  "en": "Sorting articles for cleaning according to the type, colour, fabric and cleaning treatment required",
+  "ca": "Classificar els articles per netejar segons el tipus, el color, el teixit i el tractament de neteja necessari"
+ },
+ "8157-2": {
+  "en": "Placing sorted articles into receptacles and onto conveyor belts for moving to repair and cleaning areas",
+  "ca": "Col·locar els articles classificats en recipients i en cintes transportadores per traslladar-los a les zones de reparació i de neteja"
+ },
+ "8157-3": {
+  "en": "Checking and removing stains from garments, replacing buttons and making minor repairs",
+  "ca": "Revisar les peces de roba i treure'n les taques, canviar botons i fer petites reparacions"
+ },
+ "8157-4": {
+  "en": "Loading and unloading washing machines, driers and extractors",
+  "ca": "Carregar i descarregar rentadores, assecadores i centrifugadores"
+ },
+ "8157-5": {
+  "en": "Adding cleaning agents and starches to articles",
+  "ca": "Afegir detergents i midó als articles"
+ },
+ "8157-6": {
+  "en": "Smoothing articles and guiding them through cleaning and pressing machines",
+  "ca": "Allisar els articles i guiar-los per les màquines de neteja i de planxar"
+ },
+ "8157-7": {
+  "en": "Stopping and starting machines to untangle, straighten and remove articles",
+  "ca": "Aturar i posar en marxa les màquines per desembolicar, adreçar i retirar els articles"
+ },
+ "8157-8": {
+  "en": "Placing articles on shelves and hanging articles for delivery and collection",
+  "ca": "Col·locar els articles als prestatges i penjar-los per al lliurament i la recollida"
+ },
+ "8157-9": {
+  "en": "Packaging articles and preparing orders for despatch",
+  "ca": "Embalar els articles i preparar les comandes per a l'expedició"
+ },
+ "8159-1": {
+  "en": "Operating and monitoring machines which form and make hats out of textiles, fur or leather",
+  "ca": "Fer funcionar i vigilar màquines que formen i fan barrets de tèxtil, pell o cuir"
+ },
+ "8159-2": {
+  "en": "Operating and monitoring machines which make miscellaneous articles such as braids or other trimmings",
+  "ca": "Fer funcionar i vigilar màquines que fan articles diversos, com ara trenes o altres guarniments"
+ },
+ "8159-3": {
+  "en": "Operating and monitoring machines which fold cloth into measured length",
+  "ca": "Fer funcionar i vigilar màquines que pleguen roba en llargades mesurades"
+ },
+ "8159-4": {
+  "en": "Operating and monitoring machines which wind thread, twine, or yarn into balls preparatory to shipping or further processing",
+  "ca": "Fer funcionar i vigilar màquines que debanen fil, cordill o filat en cabdells abans d'expedir-los o de processar-los posteriorment"
+ },
+ "8159-5": {
+  "en": "Operating and monitoring machines to measure size of pieces of leather",
+  "ca": "Fer funcionar i vigilar màquines per mesurar la mida de les peces de cuir"
+ },
+ "8160-1": {
+  "en": "Operating and monitoring machinery used to restrain, stun, slaughter animals and to trim carcasses into standard meat and fish cuts",
+  "ca": "Fer funcionar i vigilar maquinària utilitzada per immobilitzar, atordir i sacrificar animals i per especejar les canals en talls estàndard de carn i de peix"
+ },
+ "8160-2": {
+  "en": "Setting, operating and attending machinery and ovens to mix, bake and otherwise prepare bread and flour confectionery products",
+  "ca": "Ajustar, fer funcionar i atendre maquinària i forns per pastar, coure i preparar d'altres maneres pa i productes de pastisseria de farina"
+ },
+ "8160-3": {
+  "en": "Operating machinery to crush, mix, malt, cook and ferment grains and fruits to produce beer, wines, malt liquors, vinegar, yeast and related products",
+  "ca": "Fer funcionar maquinària per triturar, barrejar, maltejar, coure i fermentar cereals i fruites per produir cervesa, vins, begudes de malta, vinagre, llevat i productes afins"
+ },
+ "8160-4": {
+  "en": "Attending equipment to make jam, toffee, cheese, processed cheese, margarine, syrup, ice, pasta, ice-cream, sausages, chocolate, maize starch, edible fats and dextrin",
+  "ca": "Atendre equips per fer melmelada, caramels de tofe, formatge, formatge fos, margarina, xarop, gel, pasta, gelats, embotits, xocolata, midó de blat de moro, greixos comestibles i dextrina"
+ },
+ "8160-5": {
+  "en": "Operating equipment to cool, heat, dry, roast, blanch, pasteurize, smoke, sterilize, freeze, evaporate and concentrate foodstuffs and liquids used in food processing",
+  "ca": "Fer funcionar equips per refredar, escalfar, assecar, torrar, escaldar, pasteuritzar, fumar, esterilitzar, congelar, evaporar i concentrar aliments i líquids utilitzats en la transformació d'aliments"
+ },
+ "8160-6": {
+  "en": "Mixing, pulping, grinding, blending and separating foodstuffs and liquids with churning, pressing, sieving, grinding and filtering equipment",
+  "ca": "Barrejar, triturar en polpa, moldre, combinar i separar aliments i líquids amb equips de batre, premsar, tamisar, moldre i filtrar"
+ },
+ "8160-7": {
+  "en": "Processing tobacco leaves by machine to make cigarettes, cigars, pipe and other tobacco products",
+  "ca": "Processar fulles de tabac amb màquines per fer cigarretes, cigars, tabac de pipa i altres productes del tabac"
+ },
+ "8171-1": {
+  "en": "Operating and monitoring screening and bleaching equipment, digesters, mixing tanks, washers and other pulp processing machinery and equipment to carry out one or more cellulose processing steps",
+  "ca": "Fer funcionar i vigilar equips de depuració i blanqueig, digestors, tancs de mescla, rentadores i altres màquines i equips de processament de la pasta per dur a terme una o diverses fases del processament de la cel·lulosa"
+ },
+ "8171-2": {
+  "en": "Operating and monitoring papermaking and finishing process machinery and equipment to dry, calender, laminate, coat, slit, trim, wind or carry out other papermaking and finishing process steps",
+  "ca": "Fer funcionar i vigilar màquines i equips de fabricació i acabat del paper per assecar, calandrar, laminar, estucar, tallar longitudinalment, retallar, bobinar o dur a terme altres fases del procés de fabricació i acabat del paper"
+ },
+ "8171-3": {
+  "en": "Controlling start-up and shut-down of machinery and equipment, and observing equipment and machinery panel indicators, gauges, and other equipment to detect machinery and equipment malfunctions and ensure process steps are carried out according to specifications",
+  "ca": "Controlar la posada en marxa i l'aturada de les màquines i els equips, i observar els indicadors dels quadres, els manòmetres i altres equips per detectar avaries de les màquines i els equips i vetllar perquè les fases del procés es facin segons les especificacions"
+ },
+ "8171-4": {
+  "en": "Communicating with process control operators to make process adjustments and start up or shut down machinery and equipment as required",
+  "ca": "Comunicar-se amb el personal de control de processos per fer ajustos en el procés i posar en marxa o aturar màquines i equips quan calgui"
+ },
+ "8171-5": {
+  "en": "Analysing instrument readings and production test samples and making adjustments to production process and equipment as required",
+  "ca": "Analitzar les lectures dels instruments i les mostres de les proves de producció i fer els ajustos necessaris en el procés de producció i en els equips"
+ },
+ "8171-6": {
+  "en": "Mounting, positioning and threading paper rolls using a hoist",
+  "ca": "Muntar, col·locar i enfilar bobines de paper amb un aparell d'elevació"
+ },
+ "8171-7": {
+  "en": "Inspecting paper visually for wrinkles, holes, discoloration, streaks or other defects and taking corrective action",
+  "ca": "Inspeccionar visualment el paper per detectar-hi arrugues, forats, decoloracions, ratlles o altres defectes i aplicar mesures correctores"
+ },
+ "8171-8": {
+  "en": "Completing and maintaining production reports",
+  "ca": "Emplenar i portar els informes de producció"
+ },
+ "8172-1": {
+  "en": "Examining logs and rough lumber to determine size, condition, quality and other characteristics to decide best lumber cuts to carry out, or operating automated equipment to convey logs through laser scanners which determine the most productive and profitable cutting patterns",
+  "ca": "Examinar troncs i fusta en brut per determinar-ne la mida, l'estat, la qualitat i altres característiques i decidir els millors talls, o fer funcionar equips automatitzats que fan passar els troncs per escàners làser que determinen els patrons de tall més productius i rendibles"
+ },
+ "8172-2": {
+  "en": "Operating and monitoring log in-feed and conveyor systems",
+  "ca": "Fer funcionar i vigilar els sistemes d'alimentació i de transport de troncs"
+ },
+ "8172-3": {
+  "en": "Operating and monitoring head saws, resaws and multiblade saws to saw logs, cants, flitches, slabs or wings and remove rough edges from sawn timber into dressed lumber of various sizes, and saw or split shingles and shakes",
+  "ca": "Fer funcionar i vigilar serres principals, reserradores i serres de diverses fulles per serrar troncs, blocs escairats, taulons, costers o ales, treure les vores rugoses de la fusta serrada per obtenir fusta escairada de diverses mides, i serrar o esberlar teules de fusta"
+ },
+ "8172-4": {
+  "en": "Operating and monitoring plywood core-laying machines and hot-plate plywood presses and machines which cut veneer",
+  "ca": "Fer funcionar i vigilar màquines de col·locar l'ànima del contraxapat, premses de plats calents per a contraxapat i màquines que tallen xapa"
+ },
+ "8172-5": {
+  "en": "Cleaning and lubricating sawmill equipment",
+  "ca": "Netejar i lubricar els equips de la serradora"
+ },
+ "8181-1": {
+  "en": "Operating and monitoring glass-making furnaces to make glass by melting and fusing pre-mixed ingredients",
+  "ca": "Fer funcionar i vigilar forns de vidre per fabricar vidre fonent i fusionant ingredients prèviament barrejats"
+ },
+ "8181-2": {
+  "en": "Tending hot- or cold-end spray equipment used to coat glassware with surface hardener",
+  "ca": "Atendre equips de polvorització de la zona calenta o freda que s'utilitzen per recobrir els objectes de vidre amb enduridor de superfície"
+ },
+ "8181-3": {
+  "en": "Operating and maintaining machines that press or blow molten glass in moulds to form or shape containers, such as bottles, jars and drinking glasses",
+  "ca": "Fer funcionar i mantenir màquines que premsen o bufen vidre fos en motlles per formar envasos, com ara ampolles, pots i gots"
+ },
+ "8181-4": {
+  "en": "Operating hand press to mould glass into required shape",
+  "ca": "Fer funcionar una premsa manual per emmotllar el vidre amb la forma necessària"
+ },
+ "8181-5": {
+  "en": "Operating drawing kiln to process molten glass into continuous sheet of flat glass",
+  "ca": "Fer funcionar un forn d'estiratge per transformar el vidre fos en una làmina contínua de vidre pla"
+ },
+ "8181-6": {
+  "en": "Operating and monitoring floating-glass production plant",
+  "ca": "Fer funcionar i vigilar una planta de producció de vidre flotat"
+ },
+ "8181-7": {
+  "en": "Operating and maintaining finishing machines to grind, drill, sand, bevel, decorate, wash or polish glass or glass products",
+  "ca": "Fer funcionar i mantenir màquines d'acabat per rectificar, perforar, esmerilar, bisellar, decorar, rentar o polir vidre o productes de vidre"
+ },
+ "8181-8": {
+  "en": "Setting and operating press machines to mould ceramic articles from moist clay",
+  "ca": "Ajustar i fer funcionar premses per emmotllar articles de ceràmica amb argila humida"
+ },
+ "8181-9": {
+  "en": "Operating machines to mix clay with water to knead it into a suitable plastic condition or semi-liquid form for making ceramic products",
+  "ca": "Fer funcionar màquines per barrejar argila amb aigua i pastar-la fins a obtenir una consistència plàstica adequada o una forma semilíquida per fabricar productes ceràmics"
+ },
+ "8181-10": {
+  "en": "Operating and monitoring kilns which bake pottery, porcelain ware bricks and tiles",
+  "ca": "Fer funcionar i vigilar forns que couen terrissa, porcellana, maons i rajoles"
+ },
+ "8181-11": {
+  "en": "Operating and monitoring machines for making glaze or abrasives",
+  "ca": "Fer funcionar i vigilar màquines per fabricar esmalt ceràmic o abrasius"
+ },
+ "8181-12": {
+  "en": "Operating and monitoring machines which extrude molten glass to form fibreglass filaments",
+  "ca": "Fer funcionar i vigilar màquines que extrudeixen vidre fos per formar filaments de fibra de vidre"
+ },
+ "8181-13": {
+  "en": "Observing finished products to identify splits, cracks, breaks, colour and other imperfections",
+  "ca": "Observar els productes acabats per identificar-hi esquerdes, clivelles, trencaments, defectes de color i altres imperfeccions"
+ },
+ "8182-1": {
+  "en": "Operating, cleaning, lubricating and monitoring steam engines, boilers and auxiliary equipment such as pumps, compressors and air-conditioning equipment to supply and maintain steam and power for buildings, marine vessels or pneumatic tools",
+  "ca": "Fer funcionar, netejar, lubricar i vigilar màquines de vapor, calderes i equips auxiliars, com ara bombes, compressors i equips d'aire condicionat, per subministrar i mantenir el vapor i l'energia d'edificis, vaixells o eines pneumàtiques"
+ },
+ "8182-2": {
+  "en": "Analysing and recording instrument readings, troubleshooting and performing minor repairs to prevent equipment or system failure",
+  "ca": "Analitzar i registrar les lectures dels instruments, resoldre incidències i fer petites reparacions per evitar avaries dels equips o del sistema"
+ },
+ "8182-3": {
+  "en": "Monitoring and inspecting performance of equipment for efficient operation and ensuring boiler water, chemical, and fuel are maintained at required levels",
+  "ca": "Vigilar i inspeccionar el rendiment dels equips perquè funcionin de manera eficient i vetllar perquè l'aigua de la caldera, els productes químics i el combustible es mantinguin als nivells necessaris"
+ },
+ "8182-4": {
+  "en": "Firing coal furnaces by hand or with stokers and gas- or oil-fed boilers, using automatic gas feeds or oil pumps",
+  "ca": "Alimentar forns de carbó a mà o amb carregadors mecànics, i calderes de gas o de fueloil amb alimentadors automàtics de gas o bombes de fueloil"
+ },
+ "8182-5": {
+  "en": "Testing boiler water quality or arrange for testing, adjusting and taking necessary corrective action, such as adding chemicals to prevent corrosion and harmful deposits",
+  "ca": "Analitzar la qualitat de l'aigua de la caldera o encarregar-ne l'anàlisi, fer ajustos i aplicar les mesures correctores necessàries, com ara afegir productes químics per evitar la corrosió i els dipòsits nocius"
+ },
+ "8182-6": {
+  "en": "Monitoring ship’s engine, machinery and equipment indicators, recording variables and reporting abnormalities to ship’s engineer officer on watch",
+  "ca": "Vigilar els indicadors del motor, la maquinària i els equips del vaixell, registrar-ne les variables i comunicar les anomalies a l'oficial de màquines de guàrdia"
+ },
+ "8182-7": {
+  "en": "Operating and maintaining off-loading liquid pumps and valves",
+  "ca": "Fer funcionar i mantenir les bombes i les vàlvules de descàrrega de líquids"
+ },
+ "8183-1": {
+  "en": "Operating and monitoring machines that weigh, wrap, seal and pack various products",
+  "ca": "Fer funcionar i vigilar màquines que pesen, emboliquen, segellen i empaqueten diversos productes"
+ },
+ "8183-2": {
+  "en": "Operating and monitoring machines that fill and seal tubes, bottles, cans, boxes, bags and other containers with products such as food, beverages, paints, oils and lotions",
+  "ca": "Fer funcionar i vigilar màquines que omplen i segellen tubs, ampolles, llaunes, caixes, bosses i altres envasos amb productes com ara aliments, begudes, pintures, olis i locions"
+ },
+ "8183-3": {
+  "en": "Operating and monitoring machines that, by gluing or other methods, label products, packages and various containers",
+  "ca": "Fer funcionar i vigilar màquines que etiqueten productes, paquets i envasos diversos amb cola o per altres mètodes"
+ },
+ "8211-1": {
+  "en": "Assembling and installing prefabricated parts or components to form subassemblies, mechanical machinery, engines and finished motor vehicles",
+  "ca": "Muntar i instal·lar peces o components prefabricats per formar subconjunts, maquinària mecànica, motors i vehicles de motor acabats"
+ },
+ "8211-2": {
+  "en": "Reviewing work orders, specifications, diagrams and drawings to determine materials needed and assembly instructions",
+  "ca": "Revisar ordres de treball, especificacions, diagrames i plànols per determinar els materials necessaris i les instruccions de muntatge"
+ },
+ "8211-3": {
+  "en": "Recording production and operational data on specified forms",
+  "ca": "Registrar dades de producció i de funcionament en els formularis establerts"
+ },
+ "8211-4": {
+  "en": "Inspecting and testing completed components and assemblies",
+  "ca": "Inspeccionar i provar els components i els conjunts acabats"
+ },
+ "8211-5": {
+  "en": "Rejecting faulty assemblies and components",
+  "ca": "Rebutjar els conjunts i els components defectuosos"
+ },
+ "8212-1": {
+  "en": "Assembling component parts and electrical and electronic systems and positioning, aligning and fastening units to assemblies, subassemblies or frames using hand or power tools, soldering and micro-welding equipment",
+  "ca": "Muntar peces i sistemes elèctrics i electrònics, i col·locar, alinear i fixar unitats en conjunts, subconjunts o bastidors amb eines manuals o elèctriques i equips de soldadura d'estany i de microsoldadura"
+ },
+ "8212-2": {
+  "en": "Reviewing work orders, specifications, diagrams and drawings to determine materials needed and assembly instructions",
+  "ca": "Revisar ordres de treball, especificacions, diagrames i plànols per determinar els materials necessaris i les instruccions de muntatge"
+ },
+ "8212-3": {
+  "en": "Recording production and operational data on specified forms",
+  "ca": "Registrar dades de producció i de funcionament en els formularis establerts"
+ },
+ "8212-4": {
+  "en": "Operating wire-coiling machines to wind wire coils used in electrical equipment and components such as registers, transformers, armature wires, electric motors and generators",
+  "ca": "Fer funcionar màquines bobinadores per bobinar les bobines de fil utilitzades en equips i components elèctrics com ara resistències, transformadors, fils d'induït, motors elèctrics i generadors"
+ },
+ "8212-5": {
+  "en": "Inspecting and testing completed components and assemblies, wiring installations and circuits and rejecting faulty assembly components",
+  "ca": "Inspeccionar i provar components i conjunts acabats, instal·lacions de cablejat i circuits, i rebutjar els components de muntatge defectuosos"
+ },
+ "8219-1": {
+  "en": "Assembling component parts and positioning, aligning and fastening units to assemblies, subassemblies or frames using hand or power tools, soldering and micro-welding equipment",
+  "ca": "Muntar peces i col·locar, alinear i fixar unitats en conjunts, subconjunts o bastidors amb eines manuals o elèctriques i equips de soldadura d'estany i de microsoldadura"
+ },
+ "8219-2": {
+  "en": "Reviewing work orders, specifications, diagrams and drawings to determine materials needed and assembly instructions",
+  "ca": "Revisar ordres de treball, especificacions, diagrames i plànols per determinar els materials necessaris i les instruccions de muntatge"
+ },
+ "8219-3": {
+  "en": "Recording production and operational data on specified forms",
+  "ca": "Registrar dades de producció i de funcionament en els formularis establerts"
+ },
+ "8219-4": {
+  "en": "Inspecting and testing components and completed assemblies",
+  "ca": "Inspeccionar i provar components i conjunts acabats"
+ },
+ "8219-5": {
+  "en": "Rejecting faulty products",
+  "ca": "Rebutjar els productes defectuosos"
+ },
+ "8311-1": {
+  "en": "Driving or assisting in driving a steam, electric or diesel-electric locomotive engine",
+  "ca": "Conduir o ajudar a conduir una locomotora de vapor, elèctrica o dièsel-elèctrica"
+ },
+ "8311-2": {
+  "en": "Driving an underground or elevated passenger train",
+  "ca": "Conduir un tren de passatgers subterrani o elevat"
+ },
+ "8311-3": {
+  "en": "Driving a locomotive to haul carriages underground or on the surface of a mine or quarry",
+  "ca": "Conduir una locomotora per arrossegar vagonetes sota terra o a la superfície d'una mina o pedrera"
+ },
+ "8311-4": {
+  "en": "Watching for track hazards, observing signals and indicator gauges",
+  "ca": "Vigilar si hi ha perills a la via i observar els senyals i els indicadors"
+ },
+ "8311-5": {
+  "en": "Operating communications systems to communicate with train crews and traffic controllers to ensure safe operation and scheduling of trains",
+  "ca": "Fer funcionar sistemes de comunicacions per comunicar-se amb les tripulacions dels trens i amb el personal de control del trànsit per garantir la seguretat i el compliment dels horaris dels trens"
+ },
+ "8312-1": {
+  "en": "Taking charge of and safeguarding freight train during run",
+  "ca": "Fer-se càrrec d'un tren de mercaderies i vetllar per la seva seguretat durant el trajecte"
+ },
+ "8312-2": {
+  "en": "Controlling flow of railway traffic over section of line by operating signals and switches from control panel or signal box",
+  "ca": "Controlar el flux del trànsit ferroviari en un tram de línia accionant senyals i agulles des d'un quadre de control o una cabina de senyalització"
+ },
+ "8312-3": {
+  "en": "Switching and coupling rolling stock in railway yards and sidings in accordance with orders about loading, unloading and make-up of trains",
+  "ca": "Fer maniobres i acoblar material rodant a les estacions de classificació i a les vies mortes d'acord amb les ordres de càrrega, descàrrega i composició dels trens"
+ },
+ "8312-4": {
+  "en": "Making up trains for hauling by locomotive or cable and directing their movement along haulage ways in a mine or quarry",
+  "ca": "Formar combois perquè els arrossegui una locomotora o un cable i dirigir-ne el moviment per les galeries de transport d'una mina o pedrera"
+ },
+ "8312-5": {
+  "en": "Checking train systems and equipment such as air conditioning and heating systems, brakes and brake hoses prior to train run",
+  "ca": "Revisar els sistemes i els equips del tren, com ara l'aire condicionat i la calefacció, els frens i les mànegues de fre, abans de cada trajecte"
+ },
+ "8321-1": {
+  "en": "Driving and tending motorcycles or motorized tricycles to transport materials, goods and passengers",
+  "ca": "Conduir motocicletes o tricicles motoritzats, i tenir-ne cura, per transportar materials, mercaderies i persones"
+ },
+ "8321-2": {
+  "en": "Observing traffic rules and signals",
+  "ca": "Respectar les normes i els senyals de trànsit"
+ },
+ "8321-3": {
+  "en": "Cleaning and washing vehicles as well as performing maintenance and minor repairs",
+  "ca": "Netejar i rentar els vehicles, i fer-ne el manteniment i petites reparacions"
+ },
+ "8321-4": {
+  "en": "Keeping a record of journeys",
+  "ca": "Portar un registre dels trajectes"
+ },
+ "8321-5": {
+  "en": "Delivering messages",
+  "ca": "Lliurar missatges"
+ },
+ "8322-1": {
+  "en": "Driving and tending passenger, vans, cars or taxis",
+  "ca": "Conduir vehicles de passatgers, furgonetes, automòbils o taxis, i tenir-ne cura"
+ },
+ "8322-2": {
+  "en": "Driving and tending cars, vans or small trucks to deliver mail or goods",
+  "ca": "Conduir automòbils, furgonetes o camions petits, i tenir-ne cura, per lliurar correu o mercaderies"
+ },
+ "8322-3": {
+  "en": "Assisting passengers with handling of luggage",
+  "ca": "Ajudar les persones que viatgen a manipular l'equipatge"
+ },
+ "8322-4": {
+  "en": "Collecting fares, payments for deliveries, or documents certifying deliveries",
+  "ca": "Cobrar tarifes i pagaments de lliuraments, o recollir els documents que certifiquen els lliuraments"
+ },
+ "8322-5": {
+  "en": "Operating telecommunications equipment to report location and availability, and follow directions of control centre",
+  "ca": "Fer funcionar equips de telecomunicacions per comunicar la ubicació i la disponibilitat, i seguir les indicacions de la central de control"
+ },
+ "8322-6": {
+  "en": "Determining most appropriate route",
+  "ca": "Determinar la ruta més adequada"
+ },
+ "8322-7": {
+  "en": "Assisting physically challenged passengers",
+  "ca": "Ajudar les persones amb discapacitat física que viatgen"
+ },
+ "8322-8": {
+  "en": "Operating equipment to facilitate the loading and unloading of physically challenged passengers",
+  "ca": "Fer funcionar equips per facilitar la pujada i la baixada de les persones amb discapacitat física que viatgen"
+ },
+ "8331-1": {
+  "en": "Driving and tending motor buses, trolley buses or motor coaches to transport local or long-distance passengers, mail or goods",
+  "ca": "Conduir autobusos, troleibusos o autocars, i tenir-ne cura, per transportar persones en trajectes urbans o de llarg recorregut, correu o mercaderies"
+ },
+ "8331-2": {
+  "en": "Driving and tending street tramcars transporting passengers",
+  "ca": "Conduir tramvies que transporten persones, i tenir-ne cura"
+ },
+ "8331-3": {
+  "en": "Opening and closing doors before or after passengers board or alight",
+  "ca": "Obrir i tancar les portes abans o després que les persones que viatgen pugin o baixin"
+ },
+ "8331-4": {
+  "en": "Assisting passengers with luggage",
+  "ca": "Ajudar les persones que viatgen amb l'equipatge"
+ },
+ "8331-5": {
+  "en": "Controlling lighting, heating and ventilation on buses and trams",
+  "ca": "Controlar la il·luminació, la calefacció i la ventilació dels autobusos i els tramvies"
+ },
+ "8331-6": {
+  "en": "Observing traffic to ensure safe progress",
+  "ca": "Observar el trànsit per garantir una circulació segura"
+ },
+ "8331-7": {
+  "en": "Collecting fares or verifying passenger has necessary ticket",
+  "ca": "Cobrar els bitllets o comprovar que les persones que viatgen tenen el bitllet necessari"
+ },
+ "8332-1": {
+  "en": "Driving and tending a heavy motor vehicle, such as a lorry with or without trailer or a dump-truck, to transport goods, liquids or heavy materials over short or long distances",
+  "ca": "Conduir un vehicle de motor pesant, com ara un camió amb remolc o sense o un camió bolquet, i tenir-ne cura, per transportar mercaderies, líquids o materials pesants en distàncies curtes o llargues"
+ },
+ "8332-2": {
+  "en": "Determining the most appropriate routes",
+  "ca": "Determinar les rutes més adequades"
+ },
+ "8332-3": {
+  "en": "Ensuring goods are stowed and securely covered, to prevent loss and damage",
+  "ca": "Vetllar perquè les mercaderies estiguin estibades i ben cobertes per evitar pèrdues i danys"
+ },
+ "8332-4": {
+  "en": "Assisting with or carrying out loading or unloading operations, using various lifting or tipping devices",
+  "ca": "Ajudar en les operacions de càrrega o descàrrega, o fer-les, amb diversos dispositius d'elevació o de bolcada"
+ },
+ "8332-5": {
+  "en": "Carrying out minor maintenance to vehicles, and arranging major maintenance and repairs",
+  "ca": "Fer petites tasques de manteniment dels vehicles i organitzar-ne el manteniment i les reparacions importants"
+ },
+ "8332-6": {
+  "en": "Estimating weights to comply with load limitations, and ensuring the safe distribution of weights",
+  "ca": "Calcular els pesos per complir els límits de càrrega i vetllar perquè els pesos es distribueixin de manera segura"
+ },
+ "8341-1": {
+  "en": "Driving and tending tractor-drawn or self-propelled special-purpose farm machinery to plough land and sow, fertilize, cultivate and harvest crops",
+  "ca": "Conduir maquinària agrícola especialitzada arrossegada per tractor o autopropulsada, i tenir-ne cura, per llaurar la terra i sembrar, adobar, cultivar i collir conreus"
+ },
+ "8341-2": {
+  "en": "Driving and tending tractor-drawn or self-propelled special-purpose forestry machinery to clear land, plant, harvest and carry trees and timber or perform other forestry operations",
+  "ca": "Conduir maquinària forestal especialitzada arrossegada per tractor o autopropulsada, i tenir-ne cura, per desbrossar terrenys, plantar, talar i transportar arbres i fusta o fer altres operacions forestals"
+ },
+ "8341-3": {
+  "en": "Preparing and positioning plant for operation",
+  "ca": "Preparar i col·locar la maquinària per fer-la funcionar"
+ },
+ "8341-4": {
+  "en": "Adjusting speed, height and depth of implements",
+  "ca": "Ajustar la velocitat, l'alçada i la profunditat dels apers"
+ },
+ "8341-5": {
+  "en": "Operating plant to hold, lift and cut trees",
+  "ca": "Fer funcionar maquinària per subjectar, aixecar i tallar arbres"
+ },
+ "8341-6": {
+  "en": "Operating attachments to lift, swing, release and sort trees and logs, and operating auxiliary plant such as chipping machines and log splitting machines",
+  "ca": "Fer funcionar accessoris per aixecar, girar, deixar anar i classificar arbres i troncs, i fer funcionar maquinària auxiliar com ara estelladores i esberladores de troncs"
+ },
+ "8341-7": {
+  "en": "Feeding felled trees into processors to strip limbs and cut into logs and loading logs onto stockpiles and into trucks",
+  "ca": "Introduir els arbres tallats a les processadores per desbrancar-los i trossejar-los en troncs, i carregar els troncs en piles i en camions"
+ },
+ "8341-8": {
+  "en": "Servicing machinery and performing minor repairs",
+  "ca": "Fer el manteniment de la maquinària i petites reparacions"
+ },
+ "8342-1": {
+  "en": "Operating and monitoring excavating machinery equipped with moveable shovel, grab-bucket or dragline bucket, to excavate and move earth, rock, sand, gravel or similar materials",
+  "ca": "Fer funcionar i vigilar maquinària d'excavació equipada amb pala mòbil, cullera bivalva o cullera d'arrossegament per excavar i moure terra, roca, sorra, grava o materials similars"
+ },
+ "8342-2": {
+  "en": "Operating and monitoring machinery for digging trenches for sewers, drainage, water, oil, gas or similar pipelines",
+  "ca": "Fer funcionar i vigilar maquinària per excavar rases per a clavegueres, drenatges i conduccions d'aigua, petroli, gas o similars"
+ },
+ "8342-3": {
+  "en": "Operating and monitoring machinery equipped with concave steel blade to move, distribute and level earth, sand, snow and other materials",
+  "ca": "Fer funcionar i vigilar maquinària equipada amb una fulla d'acer còncava per moure, repartir i anivellar terra, sorra, neu i altres materials"
+ },
+ "8342-4": {
+  "en": "Operating and monitoring equipment to remove sand, gravel and mud from bottom of body of water",
+  "ca": "Fer funcionar i vigilar equips per retirar sorra, grava i fang del fons de masses d'aigua"
+ },
+ "8342-5": {
+  "en": "Operating and monitoring machines for hammering wooden, concrete or steel piles into ground",
+  "ca": "Fer funcionar i vigilar màquines per clavar a terra pilots de fusta, de formigó o d'acer"
+ },
+ "8342-6": {
+  "en": "Operating and monitoring power roller to compact and smooth layers of materials in making roads, pavements and similar work",
+  "ca": "Fer funcionar i vigilar un corró compactador per compactar i allisar capes de materials en la construcció de carreteres, paviments i obres similars"
+ },
+ "8342-7": {
+  "en": "Operating and monitoring machines which spread and smooth concrete or bituminous or tar preparations to construct roadways, roads or similar surfaces",
+  "ca": "Fer funcionar i vigilar màquines que estenen i allisen formigó o preparats bituminosos o de quitrà per construir calçades, carreteres o superfícies similars"
+ },
+ "8343-1": {
+  "en": "Operating and monitoring stationary or mobile cranes by raising and lowering jibs and booms, to lift, move, position or place equipment and materials",
+  "ca": "Fer funcionar i vigilar grues fixes o mòbils, pujant i baixant els braços i les plomes, per aixecar, moure, situar o col·locar equips i materials"
+ },
+ "8343-2": {
+  "en": "Operating and monitoring equipment for hoisting, lowering or raising workers and materials on construction sites or in mines",
+  "ca": "Fer funcionar i vigilar equips per hissar, baixar o pujar personal treballador i materials a les obres o a les mines"
+ },
+ "8343-3": {
+  "en": "Operating and monitoring ski-lifts and similar equipment",
+  "ca": "Fer funcionar i vigilar telesquís i equips similars"
+ },
+ "8343-4": {
+  "en": "Operating and monitoring machinery used to haul ferry or barge with goods, passengers and vehicles across short stretches of water",
+  "ca": "Fer funcionar i vigilar maquinària utilitzada per arrossegar transbordadors o barcasses amb mercaderies, persones i vehicles per travessar trams curts d'aigua"
+ },
+ "8343-5": {
+  "en": "Operating and monitoring machinery to open and close bridge for the passage of road and water traffic",
+  "ca": "Fer funcionar i vigilar maquinària per obrir i tancar ponts per permetre el pas del trànsit per carretera i per aigua"
+ },
+ "8343-6": {
+  "en": "Operating and monitoring cranes equipped with dredging attachments to dredge waterways and other areas",
+  "ca": "Fer funcionar i vigilar grues equipades amb accessoris de dragatge per dragar vies navegables i altres zones"
+ },
+ "8343-7": {
+  "en": "Operating cranes mounted on boats or barges to lift, move and place equipment and materials",
+  "ca": "Fer funcionar grues muntades en vaixells o barcasses per aixecar, moure i col·locar equips i materials"
+ },
+ "8344-1": {
+  "en": "Operating and monitoring lifting truck and similar equipment to load and unload, transport, lift and stack goods and pallets in terminals, harbours, warehouses, factories and other establishments",
+  "ca": "Fer funcionar i vigilar carretons elevadors i equips similars per carregar i descarregar, transportar, aixecar i apilar mercaderies i palets en terminals, ports, magatzems, fàbriques i altres establiments"
+ },
+ "8344-2": {
+  "en": "Positioning lifting devices under, over, or around loaded pallets, skids and boxes, and securing material or products for transport to designated areas",
+  "ca": "Col·locar els dispositius d'elevació sota, damunt o al voltant dels palets, les plataformes i les caixes carregats, i subjectar el material o els productes per transportar-los a les zones designades"
+ },
+ "8344-3": {
+  "en": "Inspecting equipment to identify wear and damage",
+  "ca": "Inspeccionar els equips per detectar-hi desgast i danys"
+ },
+ "8344-4": {
+  "en": "Performing routine maintenance on vehicles and equipment",
+  "ca": "Fer el manteniment rutinari dels vehicles i els equips"
+ },
+ "8344-5": {
+  "en": "Keeping records of work undertaken and breakdowns of vehicles",
+  "ca": "Portar registres de la feina feta i de les avaries dels vehicles"
+ },
+ "8350-1": {
+  "en": "Standing look-out watches at sea and when entering or leaving harbour or other narrow waters",
+  "ca": "Fer guàrdies de vigia al mar i en l'entrada o la sortida de ports o d'altres aigües estretes"
+ },
+ "8350-2": {
+  "en": "Steering ship according to instructions",
+  "ca": "Governar el vaixell segons les instruccions"
+ },
+ "8350-3": {
+  "en": "Handling ropes and wires, and operates mooring equipment",
+  "ca": "Manipular caps i cables, i fer funcionar els equips d'amarratge"
+ },
+ "8350-4": {
+  "en": "Maintaining and, in some cases, operating ship’s equipment, cargo gear, rigging, lifesaving and firefighting appliances",
+  "ca": "Mantenir i, en alguns casos, fer funcionar els equips del vaixell, els aparells de càrrega, l'eixàrcia i els dispositius de salvament i d'extinció d'incendis"
+ },
+ "8350-5": {
+  "en": "Performing deck and hull cleaning, scraping, painting and other maintenance duties as required",
+  "ca": "Netejar, rascar i pintar la coberta i el buc i fer altres tasques de manteniment segons calgui"
+ },
+ "8350-6": {
+  "en": "Breaking out, rigging and stowing cargo-handling gear, stationary rigging and running gear",
+  "ca": "Treure, aparellar i estibar els aparells de manipulació de la càrrega, l'eixàrcia fixa i l'eixàrcia de labor"
+ }
+}

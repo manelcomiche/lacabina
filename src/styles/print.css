@@ -1,0 +1,42 @@
+/* Print: a one-page summary of the passport. */
+
+@media print {
+  html,
+  body {
+    height: auto;
+    overflow: visible;
+    background: #fff;
+  }
+  .sky,
+  .canvas-wrap,
+  .grain,
+  .topbar,
+  .panel-foot,
+  .no-print,
+  .tabs {
+    display: none !important;
+  }
+  .stage {
+    position: static;
+    padding: 0;
+  }
+  .panel {
+    width: 100%;
+    max-height: none;
+    box-shadow: none;
+    border: none;
+  }
+  .panel-body {
+    overflow: visible;
+    background: none;
+  }
+  .print-block {
+    display: block !important;
+  }
+  .panel-head h1 {
+    font-size: 20pt;
+  }
+  .further {
+    display: none !important;
+  }
+}

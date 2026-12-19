@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 200 200" width="200" height="200">
+  <title>LaCabina</title>
+  <defs>
+    <clipPath id="face">
+      <circle cx="100" cy="100" r="84"/>
+    </clipPath>
+    <clipPath id="disc">
+      <circle cx="100" cy="100" r="90.5"/>
+    </clipPath>
+
+    <!-- Plane, front view: fin, tailplane, slim wings to the edge of the dial, four engines, fuselage -->
+    <g id="plane">
+      <path d="M100 54c1.4 0 2.3 1.6 2.6 4.4L105 92h-10l2.4-33.6c.3-2.8 1.2-4.4 2.6-4.4z"/>
+      <rect x="84" y="83" width="32" height="3.6" rx="1.8"/>
+      <path d="M0 102.5 90 98.5h20l90 4v3H0z"/>
+      <rect x="39.5" y="104" width="9" height="9" rx="4.5"/>
+      <rect x="60" y="104" width="10" height="10" rx="5"/>
+      <rect x="130" y="104" width="10" height="10" rx="5"/>
+      <rect x="151.5" y="104" width="9" height="9" rx="4.5"/>
+      <circle cx="100" cy="103" r="15"/>
+    </g>
+
+    <!-- Runway edge and circuit branches, left half (mirrored for the right) -->
+    <g id="traces">
+      <path d="M93 122 74 179M90.3 130H32M85.3 145H62l-8 8H48M80.3 160H62"/>
+    </g>
+    <g id="pads">
+      <circle cx="32" cy="130" r="3.2"/>
+      <circle cx="48" cy="153" r="3.2"/>
+      <circle cx="62" cy="160" r="3.2"/>
+    </g>
+  </defs>
+
+  <!-- Dial face -->
+  <circle cx="100" cy="100" r="86" fill="#F6EFE1"/>
+
+  <g clip-path="url(#face)">
+    <!-- Climbing horizon -->
+    <path d="M0 100 200 64v41.5H0z" fill="#E0662B"/>
+    <!-- Circuit-board ground -->
+    <rect x="0" y="108.5" width="200" height="92" fill="#1F2A44"/>
+    <rect x="0" y="105.5" width="200" height="3" fill="#F6EFE1"/>
+
+    <!-- Runway made of circuits -->
+    <g fill="none" stroke="#D9A43C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <use xlink:href="#traces"/>
+      <use xlink:href="#traces" transform="matrix(-1 0 0 1 200 0)"/>
+    </g>
+    <g fill="#D9A43C">
+      <use xlink:href="#pads"/>
+      <use xlink:href="#pads" transform="matrix(-1 0 0 1 200 0)"/>
+    </g>
+    <path d="M100 125v4M100 135v6M100 148v9M100 165v14" stroke="#F6EFE1" stroke-width="2.6" stroke-linecap="round"/>
+
+    <!-- Plane: cream outline, then navy body -->
+    <use xlink:href="#plane" fill="#F6EFE1" stroke="#F6EFE1" stroke-width="6" stroke-linejoin="round"/>
+    <use xlink:href="#plane" fill="#1F2A44"/>
+    <path d="M89.5 100.5Q100 92.5 110.5 100.5l-1.8 3.6Q100 98 91.3 104.1z" fill="#F6EFE1"/>
+    <g fill="#F6EFE1">
+      <circle cx="44" cy="108.5" r="1.6"/>
+      <circle cx="65" cy="109" r="1.8"/>
+      <circle cx="135" cy="109" r="1.8"/>
+      <circle cx="156" cy="108.5" r="1.6"/>
+    </g>
+  </g>
+
+  <!-- Attitude ticks -->
+  <g stroke="#1F2A44" stroke-width="5" stroke-linecap="round">
+    <path d="M100 26v15"/>
+    <path d="M132 44.6 137.5 35.1"/>
+    <path d="M68 44.6 62.5 35.1"/>
+    <path d="M155.4 68 164.9 62.5"/>
+    <path d="M44.6 68 35.1 62.5"/>
+  </g>
+
+  <!-- Bezel, broken by the horizon line -->
+  <circle cx="100" cy="100" r="86" fill="none" stroke="#1F2A44" stroke-width="9"/>
+  <path d="M0 105.5h24v3H0zM176 105.5h24v3h-24z" fill="#F6EFE1" clip-path="url(#disc)"/>
+</svg>

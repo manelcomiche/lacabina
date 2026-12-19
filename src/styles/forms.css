@@ -1,0 +1,138 @@
+/* Fields, consent checkbox, chips, toggles and choice cards. */
+
+textarea,
+input[type="text"] {
+  width: 100%;
+  border: 1.5px solid var(--line-strong);
+  background: var(--card-solid);
+  border-radius: 12px;
+  padding: 10px 12px;
+  font: inherit;
+  color: var(--ink);
+  resize: vertical;
+}
+textarea:focus,
+input[type="text"]:focus {
+  border-color: var(--ink);
+}
+textarea {
+  field-sizing: content;
+  min-height: 5.5em;
+  max-height: 14em;
+}
+
+.consent {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  margin: 8px 0 4px;
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+}
+.consent input {
+  width: 20px;
+  height: 20px;
+  margin-top: 1px;
+  accent-color: var(--ink);
+  flex: none;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 8px 0;
+}
+.chip {
+  border: 1.5px dashed var(--line);
+  background: transparent;
+  border-radius: 999px;
+  padding: 4px 11px;
+  font-size: 0.8rem;
+}
+.chip:hover {
+  border-color: var(--ink);
+}
+.chip-more {
+  border-style: solid;
+  font-weight: 600;
+}
+.chip[aria-pressed="true"] {
+  border-style: solid;
+  border-color: var(--teal);
+  background: var(--teal-soft);
+  color: var(--teal-ink);
+}
+
+.pill-toggle {
+  border: 1.5px solid var(--line);
+  background: var(--card-solid);
+  border-radius: 999px;
+  padding: 6px 13px;
+  font-size: 0.86rem;
+}
+.pill-toggle[aria-pressed="true"] {
+  background: var(--teal);
+  border-color: var(--teal);
+  color: #fff;
+}
+
+.preview {
+  font-family: var(--font-mono), monospace;
+  font-size: 0.74rem;
+  background: var(--paper-2);
+  border-radius: 10px;
+  padding: 8px 10px;
+  color: var(--ink-soft);
+  margin-top: 6px;
+  white-space: pre-wrap;
+}
+.preview mark {
+  background: var(--ink);
+  color: var(--paper);
+  border-radius: 3px;
+  padding: 0 3px;
+}
+
+/* Choice cards and toggles: a chosen card reads as chosen (teal and a tick, like the chips),
+   not only as a darker border; both answer the pointer. */
+.option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  border: 1.5px solid var(--line);
+  background: var(--card-solid);
+  text-align: left;
+  width: 100%;
+  position: relative;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+.option:hover,
+.pill-toggle:hover:not(:disabled) {
+  border-color: var(--line-strong);
+}
+.option[aria-pressed="true"] {
+  border-color: var(--teal);
+  box-shadow: inset 0 0 0 1px var(--teal);
+  background: var(--teal-soft);
+}
+.option[aria-pressed="true"]::after {
+  content: "✓";
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--teal);
+  color: #fff;
+  font-size: 0.74rem;
+  font-weight: 700;
+  display: grid;
+  place-items: center;
+}
+.pill-toggle[aria-pressed="true"]:hover {
+  border-color: var(--teal-ink);
+}

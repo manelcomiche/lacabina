@@ -1,0 +1,229 @@
+/* Blog (/blog, /blog/<slug>): 2D reading pages, no 3D canvas, a readable measure. */
+
+.shell[data-page="reading"] {
+  --panel-w: clamp(340px, 62vw, 720px);
+}
+.blog .panel-body {
+  line-height: 1.62;
+}
+.blog-meta {
+  font-family: var(--font-mono), monospace;
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+  color: var(--ink-soft);
+  margin: 2px 0 10px;
+}
+.blog-body {
+  max-width: 68ch;
+  font-size: 1.02rem;
+}
+.blog-body > p,
+.blog-body li {
+  text-wrap: pretty;
+}
+.legal.blog .blog-body h2 {
+  font-size: 1.22rem;
+  margin: 26px 0 8px;
+}
+.blog-body h3 {
+  font-size: 1.04rem;
+  margin: 18px 0 6px;
+}
+.blog-body a,
+.blog-teaser a,
+.blog-card h2 a {
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-color: var(--orange);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+}
+.blog-body a:hover,
+.blog-teaser a:hover,
+.blog-card h2 a:hover {
+  color: var(--orange-ink);
+}
+.legal.blog .panel-body li {
+  margin-bottom: 6px;
+}
+
+/* Tables with their source. */
+.blog-figure {
+  margin: 14px 0 18px;
+}
+.blog-table {
+  overflow-x: auto;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-m);
+  background: var(--card-solid);
+}
+.blog-table table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+.blog-table caption {
+  text-align: left;
+  padding: 10px 12px 8px;
+  font-weight: 600;
+  font-size: 0.86rem;
+}
+.blog-table th,
+.blog-table td {
+  text-align: left;
+  vertical-align: top;
+  padding: 7px 12px;
+  border-top: 1px solid var(--line);
+}
+.blog-table th {
+  color: var(--ink-soft);
+  background: var(--paper);
+}
+.blog-table .num {
+  text-align: right;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.blog-figure figcaption,
+.blog-quote figcaption {
+  font-size: 0.8rem;
+  color: var(--ink-soft);
+  margin-top: 6px;
+  line-height: 1.45;
+}
+
+/* Verbatim text from the app or a document. */
+/* A soft framed box with an opening quotation mark, not a coloured edge. */
+.blog-quote {
+  position: relative;
+  margin: 14px 0 16px;
+  padding: 12px 16px 12px 48px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-m);
+  background: var(--card-solid);
+}
+.blog-quote::before {
+  content: "\201C";
+  position: absolute;
+  left: 14px;
+  top: 2px;
+  font-family: var(--font-display), serif;
+  font-size: 2.6rem;
+  line-height: 1;
+  color: var(--orange-strong);
+}
+.blog-quote blockquote {
+  margin: 0;
+}
+.blog-quote blockquote p {
+  font-family: var(--font-display), serif;
+  font-size: 1.08rem;
+  line-height: 1.45;
+  margin: 0;
+}
+.blog-callout.note {
+  font-size: 0.94rem;
+  margin: 16px 0;
+}
+.blog-callout p {
+  margin: 0;
+}
+.blog-callout-title {
+  display: block;
+  margin-bottom: 2px;
+}
+
+/* Call to action towards a stage of the app. */
+.blog-stage {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 16px;
+  margin: 22px 0 14px;
+  padding: 14px 16px;
+  border: 1.5px solid var(--ink);
+  border-radius: var(--radius-m);
+  background: var(--card-solid);
+  box-shadow: 3px 3px 0 var(--ink);
+}
+.blog-stage p {
+  flex: 1 1 260px;
+  margin: 0;
+  font-size: 0.95rem;
+}
+.blog-disclosure {
+  margin-top: 18px;
+  padding-top: 10px;
+  border-top: 1px dashed var(--line);
+  font-size: 0.85rem;
+  font-style: italic;
+  color: var(--ink-soft);
+}
+.legal .panel-body ul.blog-tags {
+  list-style: none;
+  padding: 0;
+  margin: 8px 0 4px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.legal .panel-body ul.blog-tags li {
+  margin: 0;
+  padding: 2px 9px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--paper);
+  font-size: 0.74rem;
+  color: var(--ink-soft);
+}
+
+/* Index: newest first. */
+.legal .panel-body ol.blog-list {
+  list-style: none;
+  padding: 0;
+  margin: 4px 0 0;
+}
+.legal .panel-body ol.blog-list > li {
+  margin: 0;
+  padding: 14px 0;
+  border-top: 1px dashed var(--line);
+}
+.legal .panel-body ol.blog-list > li:first-child {
+  border-top: none;
+  padding-top: 4px;
+}
+.blog-card h2 {
+  font-size: 1.24rem;
+  margin: 0 0 6px;
+}
+.legal .panel-body .blog-card h2 {
+  margin-top: 0;
+}
+.blog-card p {
+  margin-bottom: 6px;
+}
+.blog-card .blog-meta {
+  margin: 0 0 4px;
+}
+
+/* "Del blog" on /professionals. */
+.legal .panel-body ul.blog-teaser {
+  list-style: none;
+  padding-left: 0;
+}
+.blog-teaser li {
+  margin-bottom: 8px;
+}
+.blog-teaser small {
+  display: block;
+  font-size: 0.82rem;
+  color: var(--ink-soft);
+}
+
+/* Wide screens: the reading page is centred, clear of the corner credit. */
+@media (min-width: 1280px) {
+  .shell[data-page="reading"][data-layout="side"] .stage {
+    justify-content: center;
+  }
+}

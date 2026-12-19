@@ -1,0 +1,2020 @@
+{
+ "_meta": {
+  "estat": "Traducció pròpia, no oficial, pendent de revisió lingüística.",
+  "metode": "Esborrany fet per lots amb assistència d'un model de llenguatge i el glossari comú (glossari.json); revisió d'una mostra de 20 tasques per lot. Les traduccions ja publicades a src/lib/instruments.ts es mantenen.",
+  "font": "OIT WP140, Final_Scores_ISCO08_Gmyrek_et_al_2025.xlsx, commit ce5fc25",
+  "data": "2026-11-24"
+ },
+ "7111-1": {
+  "en": "Preparing ground for erecting building or other structures",
+  "ca": "Preparar el terreny per aixecar edificis o altres estructures"
+ },
+ "7111-2": {
+  "en": "Erecting structures to support roof, and building and covering walls with appropriate materials",
+  "ca": "Aixecar estructures per sostenir la coberta, i construir i revestir murs amb els materials adequats"
+ },
+ "7111-3": {
+  "en": "Fixing rafters to roof and covering with roofing material",
+  "ca": "Fixar els cabirons a la coberta i cobrir-la amb material de cobertura"
+ },
+ "7111-4": {
+  "en": "Levelling floor to make it smooth and serviceable",
+  "ca": "Anivellar el terra perquè quedi llis i en condicions d'ús"
+ },
+ "7111-5": {
+  "en": "Maintaining and repairing existing structures",
+  "ca": "Mantenir i reparar estructures existents"
+ },
+ "7111-6": {
+  "en": "Arranging for specialized work such as bricklaying, painting, plumbing and electrical wiring to be done by subcontractors",
+  "ca": "Encarregar a empreses subcontractistes treballs especialitzats com ara obra de paleta, pintura, lampisteria i instal·lació elèctrica"
+ },
+ "7111-7": {
+  "en": "Coordinating and supervising the activities of subcontractors, labourers and other workers",
+  "ca": "Coordinar i supervisar les activitats de les empreses subcontractistes, els peons i altre personal"
+ },
+ "7112-1": {
+  "en": "Laying stone, brick and similar building blocks to construct or repair walls, partitions, fireplaces and other structures such as smokestacks, furnaces, converters, kilns and ovens, piers and abutments",
+  "ca": "Col·locar pedra, maó i blocs de construcció similars per construir o reparar murs, envans, xemeneies i altres estructures com ara xemeneies industrials, forns, convertidors, forns d'assecatge i forns de coure, pilars i estreps"
+ },
+ "7112-2": {
+  "en": "Laying footpaths, kerbs and pavements",
+  "ca": "Col·locar voreres, vorades i paviments"
+ },
+ "7112-3": {
+  "en": "Laying bricks or other masonry to build patios, garden walls and other decorative installations",
+  "ca": "Col·locar maons o altres elements d'obra de fàbrica per construir patis, murs de jardí i altres elements decoratius"
+ },
+ "7113-1": {
+  "en": "Driving wedges into quarried stone to break it into slabs or blocks",
+  "ca": "Clavar tascons a la pedra extreta de la pedrera per partir-la en lloses o blocs"
+ },
+ "7113-2": {
+  "en": "Selecting and grading slabs and blocks of granite, marble, and other stone",
+  "ca": "Seleccionar i classificar lloses i blocs de granit, marbre i altres pedres"
+ },
+ "7113-3": {
+  "en": "Cutting, shaping and finishing building and monumental stone such as granite or marble using hand tools or hand-held power tools",
+  "ca": "Tallar, donar forma i acabar pedra de construcció i monumental, com ara granit o marbre, amb eines manuals o eines elèctriques portàtils"
+ },
+ "7113-4": {
+  "en": "Making patterns and marking shapes on stone for subsequent sawing, planing, drilling and other dressing and cutting operations",
+  "ca": "Fer plantilles i marcar formes a la pedra per a les operacions posteriors de serrar, aplanar, foradar i altres operacions de desbast i tall"
+ },
+ "7113-5": {
+  "en": "Cutting and carving characters, figures or designs on stone blocks used for monuments or memorials",
+  "ca": "Tallar i gravar caràcters, figures o motius en blocs de pedra destinats a monuments o memorials"
+ },
+ "7113-6": {
+  "en": "Setting stone in the erection of monuments and memorials",
+  "ca": "Col·locar la pedra en l'erecció de monuments i memorials"
+ },
+ "7113-7": {
+  "en": "Repairing and replacing stonework on old buildings, churches and monuments",
+  "ca": "Reparar i substituir la pedra en edificis antics, esglésies i monuments"
+ },
+ "7114-1": {
+  "en": "Constructing and repairing reinforced concrete floors, walls, tanks, silos and other concrete structures",
+  "ca": "Construir i reparar sostres, murs, dipòsits, sitges i altres estructures de formigó armat"
+ },
+ "7114-2": {
+  "en": "Making shuttering or assembling prefabricated forms for moulding concrete",
+  "ca": "Fer encofrats o muntar motlles prefabricats per emmotllar el formigó"
+ },
+ "7114-3": {
+  "en": "Cementing openings in walls or casings for wells",
+  "ca": "Cimentar obertures en murs o revestiments de pous"
+ },
+ "7114-4": {
+  "en": "Finishing and smoothing surfaces of concrete structures",
+  "ca": "Acabar i allisar les superfícies d'estructures de formigó"
+ },
+ "7114-5": {
+  "en": "Applying a durable, smooth surfacing composed of cement, sand pigment and marble particles to floors, known as a terrazzo finish",
+  "ca": "Aplicar als terres un revestiment llis i durador compost de ciment, sorra, pigment i partícules de marbre, conegut com a acabat de terratzo"
+ },
+ "7115-1": {
+  "en": "Making, altering and repairing structural and other woodwork at a workbench and on a construction site",
+  "ca": "Fer, modificar i reparar elements de fusta estructurals i d'altres tipus al banc de treball i a l'obra"
+ },
+ "7115-2": {
+  "en": "Constructing, erecting and installing heavy-framed wooden structures on building sites",
+  "ca": "Construir, aixecar i instal·lar estructures d'entramat pesant de fusta a les obres"
+ },
+ "7115-3": {
+  "en": "Fitting, assembling and altering internal and external fixtures of buildings, such as walls, doors, door and window frames, facings and panelling",
+  "ca": "Ajustar, muntar i modificar elements fixos interiors i exteriors dels edificis, com ara parets, portes, bastiments de portes i finestres, revestiments i plafons"
+ },
+ "7115-4": {
+  "en": "Making, repairing and fitting scenic equipment for theatrical performances and motion picture or television productions",
+  "ca": "Fer, reparar i ajustar decorats per a espectacles teatrals i produccions cinematogràfiques o de televisió"
+ },
+ "7115-5": {
+  "en": "Constructing, assembling, altering and repairing wooden fixtures and fittings in train coaches, aircraft, ships, boats, floats and other vehicles",
+  "ca": "Construir, muntar, modificar i reparar elements fixos i accessoris de fusta en vagons de tren, aeronaus, vaixells, embarcacions, carrosses i altres vehicles"
+ },
+ "7119-1": {
+  "en": "Climbing and performing miscellaneous construction and building maintenance work on tall structures such as towers, chimneys and spires",
+  "ca": "Enfilar-se a estructures altes com ara torres, xemeneies i agulles de campanar i fer-hi treballs diversos de construcció i de manteniment d'edificis"
+ },
+ "7119-2": {
+  "en": "Erecting temporary metal or wooden scaffolding on building sites",
+  "ca": "Muntar bastides provisionals de metall o de fusta a les obres"
+ },
+ "7119-3": {
+  "en": "Demolishing buildings and other structures",
+  "ca": "Enderrocar edificis i altres estructures"
+ },
+ "7121-1": {
+  "en": "Studying drawings, specifications and construction sites to determine materials required",
+  "ca": "Estudiar plànols, especificacions i obres per determinar els materials necessaris"
+ },
+ "7121-2": {
+  "en": "Covering roof frameworks with slate and pre-fabricated tiles to cover pitched roofs",
+  "ca": "Cobrir l'estructura de les cobertes amb pissarra i teules prefabricades per cobrir teulades inclinades"
+ },
+ "7121-3": {
+  "en": "Laying a waterproof shield and fixing metallic or synthetic materials to a building’s frame",
+  "ca": "Col·locar una capa impermeabilitzant i fixar materials metàl·lics o sintètics a l'estructura d'un edifici"
+ },
+ "7121-4": {
+  "en": "Sizing and cutting roofing materials to fit around edges, corners and protuberances such as chimneys",
+  "ca": "Mesurar i tallar els materials de cobertura perquè s'ajustin a vores, cantonades i elements sobresortints com ara xemeneies"
+ },
+ "7121-5": {
+  "en": "Using natural materials such as thatching to provide roof coverings",
+  "ca": "Fer servir materials naturals, com ara la palla o el canyís, per fer cobertes"
+ },
+ "7121-6": {
+  "en": "Creating temporary structures such as scaffolding and ladders",
+  "ca": "Muntar estructures provisionals com ara bastides i escales"
+ },
+ "7122-1": {
+  "en": "Preparing floor areas for covering with a variety of materials",
+  "ca": "Preparar les superfícies de terra per revestir-les amb materials diversos"
+ },
+ "7122-2": {
+  "en": "Assembling carpet, tiles or other materials and laying them on floors according to design and other specifications",
+  "ca": "Muntar moqueta, rajoles o altres materials i col·locar-los als terres segons el disseny i altres especificacions"
+ },
+ "7122-3": {
+  "en": "Preparing wall areas for covering with tiles or other materials for decorative or other purposes such as acoustic insulation",
+  "ca": "Preparar les superfícies de paret per revestir-les amb rajoles o altres materials amb finalitats decoratives o d'altres tipus, com ara l'aïllament acústic"
+ },
+ "7122-4": {
+  "en": "Setting tiles and constructing and laying mosaic panels to walls, floors and other surfaces",
+  "ca": "Col·locar rajoles i construir i col·locar plafons de mosaic en parets, terres i altres superfícies"
+ },
+ "7123-1": {
+  "en": "Applying one or more coats of plaster to interior walls and ceilings of buildings to produce finished surface",
+  "ca": "Aplicar una o diverses capes de guix a les parets i els sostres interiors dels edificis per obtenir una superfície acabada"
+ },
+ "7123-2": {
+  "en": "Measuring, marking and installing ornamental plaster panels, and casting and trimming ornamental plaster cornices",
+  "ca": "Mesurar, marcar i instal·lar plafons ornamentals de guix, i emmotllar i retallar motllures ornamentals de guix"
+ },
+ "7123-3": {
+  "en": "Measuring, marking and cutting plasterboard, lifting and positioning panels and securing them to walls, ceilings and battens",
+  "ca": "Mesurar, marcar i tallar plaques de guix laminat, aixecar-les i col·locar-les i fixar-les a parets, sostres i llistons"
+ },
+ "7123-4": {
+  "en": "Covering joins and nail holes with wet plaster and sealing compounds, and smoothing them using wet brushes and sand paper",
+  "ca": "Cobrir les juntes i els forats dels claus amb guix humit i massilles de segellat, i allisar-los amb brotxes humides i paper de vidre"
+ },
+ "7123-5": {
+  "en": "Applying protective and decorative covering of cement, plaster and similar materials to exterior building surfaces",
+  "ca": "Aplicar revestiments protectors i decoratius de ciment, guix i materials similars a les superfícies exteriors dels edificis"
+ },
+ "7123-6": {
+  "en": "Making and installing decorative plaster fixtures of fibrous plaster",
+  "ca": "Fer i instal·lar elements decoratius d'escaiola armada amb fibres"
+ },
+ "7123-7": {
+  "en": "Applying and finishing acoustic, insulating and fireproofing materials bonded with plaster, plastic cement and similar materials",
+  "ca": "Aplicar i acabar materials acústics, aïllants i ignífugs lligats amb guix, ciment plàstic i materials similars"
+ },
+ "7124-1": {
+  "en": "Cutting insulation material by size and shape",
+  "ca": "Tallar el material aïllant a mida i amb la forma adequada"
+ },
+ "7124-2": {
+  "en": "Applying slabs and sheets of insulating or sound-absorbing materials to walls, floors and ceilings of buildings",
+  "ca": "Col·locar plaques i làmines de materials aïllants o absorbents del so a les parets, els terres i els sostres dels edificis"
+ },
+ "7124-3": {
+  "en": "Blowing and packing insulating or sound-absorbing materials into cavities between walls, floors and ceilings of buildings with power-driven machines",
+  "ca": "Insuflar i compactar materials aïllants o absorbents del so a les cambres entre parets, terres i sostres dels edificis amb màquines motoritzades"
+ },
+ "7124-4": {
+  "en": "Examining plans, specifications and work sites to determine the type, quality and quantity of insulation material required",
+  "ca": "Examinar plànols, especificacions i llocs de treball per determinar el tipus, la qualitat i la quantitat de material aïllant necessari"
+ },
+ "7124-5": {
+  "en": "Applying insulating materials to exposed surfaces of equipment such as boilers, pipes and tanks",
+  "ca": "Aplicar materials aïllants a les superfícies exposades d'equips com ara calderes, canonades i dipòsits"
+ },
+ "7124-6": {
+  "en": "Insulating refrigeration and air-conditioning equipment",
+  "ca": "Aïllar equips de refrigeració i d'aire condicionat"
+ },
+ "7125-1": {
+  "en": "Selecting the type of glass to be used, cutting to right size and shape and installing in windows, doors, showers and partitions of buildings",
+  "ca": "Seleccionar el tipus de vidre que s'ha de fer servir, tallar-lo a la mida i la forma adequades i instal·lar-lo en finestres, portes, dutxes i envans dels edificis"
+ },
+ "7125-2": {
+  "en": "Installing glass and mirrors in skylights, display cases, interior walls and ceilings",
+  "ca": "Instal·lar vidres i miralls en claraboies, vitrines, parets interiors i sostres"
+ },
+ "7125-3": {
+  "en": "Installing or replacing windscreens in vehicles or boats",
+  "ca": "Instal·lar o substituir parabrises de vehicles o embarcacions"
+ },
+ "7125-4": {
+  "en": "Creating decorative glass features such as glass walls, staircases, balustrades and stained-glass windows",
+  "ca": "Crear elements decoratius de vidre com ara parets de vidre, escales, baranes i vitralls"
+ },
+ "7126-1": {
+  "en": "Examining blueprints, drawings and specifications to determine the layout of plumbing and ventilation systems and materials required",
+  "ca": "Examinar plànols, dibuixos i especificacions per determinar la disposició de les instal·lacions de lampisteria i ventilació i els materials necessaris"
+ },
+ "7126-2": {
+  "en": "Measuring, cutting, threading, bending, jointing, assembling, installing, maintaining and repairing pipes, fittings and fixtures of drainage, heating, ventilation, water supply and sewerage systems",
+  "ca": "Mesurar, tallar, roscar, corbar, unir, muntar, instal·lar, mantenir i reparar canonades, accessoris i aparells de les instal·lacions de desguàs, calefacció, ventilació, subministrament d'aigua i clavegueram"
+ },
+ "7126-3": {
+  "en": "Installing gas appliances, dishwashers and water heaters, sinks and toilets using hand and power tools",
+  "ca": "Instal·lar aparells de gas, rentaplats i escalfadors d'aigua, piques i vàters amb eines manuals i elèctriques"
+ },
+ "7126-4": {
+  "en": "Laying clay, concrete or cast-iron pipes in ditches to form sewers, drains or water mains, or for other purposes",
+  "ca": "Col·locar canonades d'argila, formigó o ferro colat en rases per formar clavegueres, desguassos o conduccions principals d'aigua, o per a altres finalitats"
+ },
+ "7126-5": {
+  "en": "Inspecting, examining and testing installed systems and pipes, using pressure gauge, hydrostatic testing, observation or other methods",
+  "ca": "Inspeccionar, examinar i provar les instal·lacions i les canonades instal·lades mitjançant manòmetres, proves hidrostàtiques, observació o altres mètodes"
+ },
+ "7127-1": {
+  "en": "Interpreting blueprints, drawings or other specifications",
+  "ca": "Interpretar plànols, dibuixos o altres especificacions"
+ },
+ "7127-2": {
+  "en": "Assembling, installing and repairing components such as compressors, motors, condensers, evaporators, switches and gauges for air conditioning and refrigeration systems",
+  "ca": "Muntar, instal·lar i reparar components com ara compressors, motors, condensadors, evaporadors, interruptors i indicadors de mesura de les instal·lacions d'aire condicionat i de refrigeració"
+ },
+ "7127-3": {
+  "en": "Connecting piping and equipment by bolting, riveting, welding or brazing",
+  "ca": "Connectar canonades i equips mitjançant cargolat, reblat, soldadura o soldadura forta"
+ },
+ "7127-4": {
+  "en": "Testing systems, diagnosing faults and performing routine maintenance or servicing",
+  "ca": "Provar les instal·lacions, diagnosticar avaries i fer el manteniment o les revisions periòdiques"
+ },
+ "7131-1": {
+  "en": "Cleaning and preparing walls and other surfaces of buildings for painting or wallpapering",
+  "ca": "Netejar i preparar les parets i altres superfícies dels edificis per pintar-les o empaperar-les"
+ },
+ "7131-2": {
+  "en": "Selecting and preparing paints to required colours by mixing pigments and additives",
+  "ca": "Seleccionar i preparar les pintures amb els colors requerits barrejant pigments i additius"
+ },
+ "7131-3": {
+  "en": "Applying or spraying paint, varnish, and similar materials to surfaces, fixtures and fittings of buildings",
+  "ca": "Aplicar o polvoritzar pintura, vernís i materials similars a les superfícies, els elements fixos i els accessoris dels edificis"
+ },
+ "7131-4": {
+  "en": "Measuring and hanging wallpaper or other fabrics on interior walls and ceilings",
+  "ca": "Mesurar i penjar paper pintat o altres teixits a les parets i els sostres interiors"
+ },
+ "7131-5": {
+  "en": "Applying paints, varnishes and stains to surfaces using brushes, rollers and sprays",
+  "ca": "Aplicar pintures, vernissos i tints a les superfícies amb brotxes, corrons i polvoritzadors"
+ },
+ "7132-1": {
+  "en": "Preparing surfaces to be coated using a variety of methods to remove grease, dirt and rust",
+  "ca": "Preparar les superfícies que s'han de recobrir amb mètodes diversos per eliminar-ne el greix, la brutícia i el rovell"
+ },
+ "7132-2": {
+  "en": "Painting cars, buses, trucks and other vehicles, and applying varnish and other protective coatings",
+  "ca": "Pintar cotxes, autobusos, camions i altres vehicles, i aplicar-hi vernís i altres recobriments protectors"
+ },
+ "7132-3": {
+  "en": "Applying paint as well as protective coatings of enamel or varnish on metal, wooden and other manufactured products, usually with a hand-spraying device",
+  "ca": "Aplicar pintura i recobriments protectors d'esmalt o vernís a productes manufacturats de metall, de fusta i d'altres materials, normalment amb una pistola manual"
+ },
+ "7133-1": {
+  "en": "Cleaning exterior surfaces of stone, brick, metal or similar materials by means of chemicals, or a jet of steam or sand applied under high pressure",
+  "ca": "Netejar les superfícies exteriors de pedra, maó, metall o materials similars amb productes químics o amb un raig de vapor o de sorra a alta pressió"
+ },
+ "7133-2": {
+  "en": "Removing soot from flues, chimneys and connecting pipes",
+  "ca": "Treure el sutge de conductes de fums, xemeneies i canonades de connexió"
+ },
+ "7133-3": {
+  "en": "Removing asbestos, mould and fire-damaged surfaces from buildings",
+  "ca": "Retirar amiant, floridura i superfícies malmeses pel foc dels edificis"
+ },
+ "7211-1": {
+  "en": "Making moulds by hand or using auxiliary machines on a bench for small metal castings, on the foundry floor, or in a pit for large castings",
+  "ca": "Fer motlles a mà o amb màquines auxiliars al banc per a peces petites de fosa de metall, al terra de la foneria o en un fossat per a peces grans"
+ },
+ "7211-2": {
+  "en": "Making cores for use in metal moulds",
+  "ca": "Fer mascles per als motlles de metall"
+ },
+ "7211-3": {
+  "en": "Cleaning and smoothing moulds, core boxes, and repairing surface imperfections",
+  "ca": "Netejar i allisar motlles i caixes de mascles, i reparar-ne les imperfeccions superficials"
+ },
+ "7211-4": {
+  "en": "Moving and positioning work pieces such as mould sections, patterns, and bottom boards, using cranes, or signalling others to move work pieces",
+  "ca": "Moure i col·locar peces de treball com ara seccions de motlle, models i taulers de base amb grues, o fer senyals a altres persones perquè les moguin"
+ },
+ "7211-5": {
+  "en": "Positioning patterns inside mould sections and clamping sections together",
+  "ca": "Col·locar els models dins les seccions del motlle i subjectar les seccions entre si"
+ },
+ "7211-6": {
+  "en": "Cutting spouts, runner holes and sprue holes into moulds",
+  "ca": "Fer bocs de colada, canals d'alimentació i forats de colada als motlles"
+ },
+ "7211-7": {
+  "en": "Lifting upper mould sections from lower sections and remove moulded patterns",
+  "ca": "Aixecar les seccions superiors del motlle de les inferiors i retirar els models emmotllats"
+ },
+ "7212-1": {
+  "en": "Welding metal parts using gas flame, or an electric arc, thermite compound or other methods",
+  "ca": "Soldar peces metàl·liques amb flama de gas, arc elèctric, compost aluminotèrmic o altres mètodes"
+ },
+ "7212-2": {
+  "en": "Operating resistance-welding machines",
+  "ca": "Fer funcionar màquines de soldadura per resistència"
+ },
+ "7212-3": {
+  "en": "Using blowtorch to make and repair lead linings, pipes, floors and other lead fixtures",
+  "ca": "Fer servir el bufador per fer i reparar revestiments, canonades, terres i altres elements de plom"
+ },
+ "7212-4": {
+  "en": "Brazing metal parts together",
+  "ca": "Unir peces metàl·liques amb soldadura forta"
+ },
+ "7212-5": {
+  "en": "Cutting metal pieces using gas flame or an electric arc",
+  "ca": "Tallar peces metàl·liques amb flama de gas o arc elèctric"
+ },
+ "7212-6": {
+  "en": "Joining metal parts by hand soldering",
+  "ca": "Unir peces metàl·liques amb soldadura tova manual"
+ },
+ "7212-7": {
+  "en": "Monitoring the fitting, burning, and welding processes to avoid overheating of parts or warping, shrinking, distortion or expansion of material",
+  "ca": "Vigilar els processos d'ajust, tall tèrmic i soldadura per evitar el sobreescalfament de les peces o la deformació, la contracció, la distorsió o la dilatació del material"
+ },
+ "7212-8": {
+  "en": "Examining work pieces for defects and measuring work pieces with straight edges or templates to ensure conformance with specifications",
+  "ca": "Examinar les peces de treball per detectar-hi defectes i mesurar-les amb regles o plantilles per comprovar que s'ajusten a les especificacions"
+ },
+ "7213-1": {
+  "en": "Marking sheet metal for cutting and shaping",
+  "ca": "Marcar la xapa per tallar-la i donar-li forma"
+ },
+ "7213-2": {
+  "en": "Making and repairing household utensils and other articles in tin, copper and light alloys, or ornamental articles and fittings",
+  "ca": "Fer i reparar estris domèstics i altres articles de llauna, coure i aliatges lleugers, o articles i accessoris ornamentals"
+ },
+ "7213-3": {
+  "en": "Making and repairing boilers, tanks, vats and similar containers",
+  "ca": "Fer i reparar calderes, dipòsits, tines i recipients similars"
+ },
+ "7213-4": {
+  "en": "Installing and repairing sheet-metal parts of vehicles and aircraft",
+  "ca": "Instal·lar i reparar peces de xapa de vehicles i aeronaus"
+ },
+ "7213-5": {
+  "en": "Converting blueprints into shop drawings to be followed in the construction and assembly of sheet metal products",
+  "ca": "Convertir plànols en dibuixos de taller que s'han de seguir en la construcció i el muntatge de productes de xapa"
+ },
+ "7213-6": {
+  "en": "Determining project requirements, including scope, assembly sequences, and required methods and materials, according to blueprints, drawings, and written or verbal instructions",
+  "ca": "Determinar els requisits del projecte, inclosos l'abast, les seqüències de muntatge i els mètodes i materials necessaris, d'acord amb plànols, dibuixos i instruccions escrites o verbals"
+ },
+ "7213-7": {
+  "en": "Inspecting product quality and installation to ensure conformance to specifications",
+  "ca": "Inspeccionar la qualitat del producte i la instal·lació per comprovar que s'ajusten a les especificacions"
+ },
+ "7214-1": {
+  "en": "Marking metal framework as a guide when drilling, cutting and shaping metal stock for use in buildings, ships and other structures",
+  "ca": "Marcar l'estructura metàl·lica com a guia per foradar, tallar i donar forma als perfils metàl·lics destinats a edificis, vaixells i altres estructures"
+ },
+ "7214-2": {
+  "en": "Drilling, cutting and shaping structural steel in a workshop",
+  "ca": "Foradar, tallar i donar forma a l'acer estructural en un taller"
+ },
+ "7214-3": {
+  "en": "Erecting steel framework for buildings, bridges and other constructions",
+  "ca": "Muntar estructures d'acer per a edificis, ponts i altres construccions"
+ },
+ "7214-4": {
+  "en": "Assembling and erecting the framework and other metal parts of ships' structures",
+  "ca": "Muntar i aixecar l'estructura i altres peces metàl·liques de l'estructura dels vaixells"
+ },
+ "7214-5": {
+  "en": "Shaping and fitting structural-steel plates of ships under construction or repair",
+  "ca": "Donar forma i ajustar les planxes d'acer estructural dels vaixells en construcció o en reparació"
+ },
+ "7214-6": {
+  "en": "Riveting structural metal members by hand, machine or pneumatic riveter",
+  "ca": "Reblar elements metàl·lics estructurals a mà, a màquina o amb reblador pneumàtic"
+ },
+ "7215-1": {
+  "en": "Estimating the size, shape and weight of objects to be moved and deciding on the type of equipment to move them",
+  "ca": "Calcular la mida, la forma i el pes dels objectes que s'han de moure i decidir el tipus d'equip per moure'ls"
+ },
+ "7215-2": {
+  "en": "Installing and repairing cables, ropes, wires, pulleys and other tackle",
+  "ca": "Instal·lar i reparar cables, cordes, filferros, politges i altres aparells d'hissar"
+ },
+ "7215-3": {
+  "en": "Joining, repairing and fitting attachments to wires, ropes and cables",
+  "ca": "Unir, reparar i fixar accessoris a filferros, cordes i cables"
+ },
+ "7215-4": {
+  "en": "Working as member of crew erecting and repairing derricks for drilling water, gas and oil wells",
+  "ca": "Treballar com a membre d'una brigada que munta i repara torres de perforació de pous d'aigua, gas i petroli"
+ },
+ "7215-5": {
+  "en": "Lifting and mounting scenery, lighting and other equipment in theatres and on film sets",
+  "ca": "Hissar i muntar decorats, il·luminació i altres equips en teatres i platós de cinema"
+ },
+ "7215-6": {
+  "en": "Installing and maintaining communication towers, aerial cableways, funicular railways, ski lifts and similar infrastructure",
+  "ca": "Instal·lar i mantenir torres de comunicacions, telefèrics, funiculars, remuntadors i infraestructures similars"
+ },
+ "7221-1": {
+  "en": "Heating metal in forge furnace and manufacturing and repairing articles by drawing, bending, cutting, hammering metal on an anvil, punching, shearing, joining and hardening or tempering",
+  "ca": "Escalfar metall a la farga i fabricar i reparar articles mitjançant estirat, corbat, tall, martellejat del metall a l'enclusa, punxonat, cisallat, unió i trempat o revingut"
+ },
+ "7221-2": {
+  "en": "Shaping heated metal into forgings on power hammer equipped with open dies",
+  "ca": "Donar forma de peça forjada al metall calent amb un martell mecànic equipat amb matrius obertes"
+ },
+ "7221-3": {
+  "en": "Operating closed-die drop hammer to forge metal articles",
+  "ca": "Fer funcionar un martinet de matriu tancada per forjar articles de metall"
+ },
+ "7221-4": {
+  "en": "Operating a power-press machine equipped with closed dies to forge metal articles",
+  "ca": "Fer funcionar una premsa mecànica equipada amb matrius tancades per forjar articles de metall"
+ },
+ "7221-5": {
+  "en": "Drawing wire",
+  "ca": "Trefilar filferro"
+ },
+ "7221-6": {
+  "en": "Reading work orders or blueprints to determine specified tolerances and sequences of operations for machine setup",
+  "ca": "Llegir ordres de treball o plànols per determinar les toleràncies especificades i la seqüència d'operacions per a la preparació de la màquina"
+ },
+ "7221-7": {
+  "en": "Measuring and inspecting machine parts to ensure conformance to product specifications",
+  "ca": "Mesurar i inspeccionar peces de màquines per comprovar que s'ajusten a les especificacions del producte"
+ },
+ "7222-1": {
+  "en": "Reading and interpreting engineering drawings and specifications of tools, dies, prototypes or models",
+  "ca": "Llegir i interpretar dibuixos tècnics i especificacions d'eines, matrius, prototips o models"
+ },
+ "7222-2": {
+  "en": "Preparing templates and sketches, and determining work processes",
+  "ca": "Preparar plantilles i esbossos, i determinar els processos de treball"
+ },
+ "7222-3": {
+  "en": "Visualizing and computing dimensions, sizes, shapes and tolerances of assemblies, based on specifications",
+  "ca": "Visualitzar i calcular les dimensions, les mides, les formes i les toleràncies dels conjunts a partir de les especificacions"
+ },
+ "7222-4": {
+  "en": "Positioning, securing and measuring metal stock or castings to lay out for machining",
+  "ca": "Col·locar, subjectar i mesurar perfils metàl·lics o peces de fosa per traçar-los abans del mecanitzat"
+ },
+ "7222-5": {
+  "en": "Setting up, operating and maintaining conventional and computer numerically controlled machine tools to cut, turn, mill, plane, drill, bore, grind or otherwise shape work pieces to prescribed dimensions and finish",
+  "ca": "Preparar, fer funcionar i mantenir màquines eina convencionals i de control numèric per ordinador per tallar, tornejar, fresar, rebaixar, foradar, mandrinar, rectificar o donar forma d'altres maneres a les peces fins a les dimensions i l'acabat prescrits"
+ },
+ "7222-6": {
+  "en": "Fitting and assembling parts to make and repair jigs, fixtures and gauges",
+  "ca": "Ajustar i muntar peces per fer i reparar plantilles de mecanitzat, utillatges i calibres"
+ },
+ "7222-7": {
+  "en": "Repairing and modifying sports guns and other small arms",
+  "ca": "Reparar i modificar armes esportives i altres armes curtes"
+ },
+ "7222-8": {
+  "en": "Making, fitting, assembling, repairing and installing lock parts and locks",
+  "ca": "Fer, ajustar, muntar, reparar i instal·lar panys i peces de panys"
+ },
+ "7222-9": {
+  "en": "Making and repairing metal patterns for preparation of foundry moulds",
+  "ca": "Fer i reparar models metàl·lics per preparar motlles de foneria"
+ },
+ "7222-10": {
+  "en": "Laying out lines and reference points on metal stock to guide other workers who cut, turn, mill, grind or otherwise shape metal",
+  "ca": "Traçar línies i punts de referència en perfils metàl·lics per guiar altre personal que talla, torneja, fresa, rectifica o dona forma d'altres maneres al metall"
+ },
+ "7222-11": {
+  "en": "Verifying dimensions, alignments and clearances of finished parts for conformity with specifications, using precision measuring instruments and testing completed items for proper operation",
+  "ca": "Verificar les dimensions, les alineacions i els jocs de les peces acabades per comprovar que s'ajusten a les especificacions, amb instruments de mesura de precisió, i provar que els articles acabats funcionen correctament"
+ },
+ "7223-1": {
+  "en": "Setting one or more types of machine tool for production of metal articles in standardized series",
+  "ca": "Preparar un o diversos tipus de màquina eina per a la producció d'articles de metall en sèries estandarditzades"
+ },
+ "7223-2": {
+  "en": "Operating and monitoring metal working machines, such as lathes, milling, planing, boring, drilling, grinding or honing machines, including multipurpose numerically controlled metal working machines",
+  "ca": "Fer funcionar i vigilar màquines de treballar el metall, com ara torns, fresadores, rebaixadores, mandrinadores, trepants, rectificadores o lapidadores, incloses les màquines polivalents de control numèric per treballar el metall"
+ },
+ "7223-3": {
+  "en": "Performing similar tasks when machining plastics and other metal substitutes",
+  "ca": "Fer tasques similars en el mecanitzat de plàstics i altres substituts del metall"
+ },
+ "7223-4": {
+  "en": "Observing machine operations to detect work piece defects or machine malfunctions, and adjusting machines as necessary",
+  "ca": "Observar el funcionament de les màquines per detectar defectes en les peces o avaries de les màquines, i ajustar les màquines quan calgui"
+ },
+ "7223-5": {
+  "en": "Inspecting work pieces for defects, and measuring work pieces to determine accuracy of machine operation, using rules, templates or other measuring instruments",
+  "ca": "Inspeccionar les peces per detectar-hi defectes, i mesurar-les per determinar la precisió del funcionament de la màquina, amb regles, plantilles o altres instruments de mesura"
+ },
+ "7223-6": {
+  "en": "Changing worn machine accessories, such as cutting tools and brushes, using hand tools",
+  "ca": "Canviar accessoris de màquina desgastats, com ara eines de tall i raspalls, amb eines manuals"
+ },
+ "7224-1": {
+  "en": "Operating fixed or portable buffing and polishing machines",
+  "ca": "Fer funcionar màquines fixes o portàtils d'abrillantar i polir"
+ },
+ "7224-2": {
+  "en": "Sharpening cutting tools and instruments using grinding wheels or mechanically operated grinding machines",
+  "ca": "Esmolar eines i instruments de tall amb moles o màquines rectificadores mecàniques"
+ },
+ "7224-3": {
+  "en": "Repairing, adjusting and sharpening saw blades and metal teeth of cylinders in textile carding machines",
+  "ca": "Reparar, ajustar i esmolar fulles de serra i les pues metàl·liques dels cilindres de les màquines de cardar tèxtils"
+ },
+ "7224-4": {
+  "en": "Dressing grinding wheels, according to specifications",
+  "ca": "Ravivar moles segons les especificacions"
+ },
+ "7224-5": {
+  "en": "Monitoring machine operations to determine whether adjustments are necessary, and stopping machines when problems occur",
+  "ca": "Vigilar el funcionament de les màquines per determinar si calen ajustos, i aturar-les quan hi ha problemes"
+ },
+ "7224-6": {
+  "en": "Inspecting, feeling, and measuring work pieces to ensure that surfaces and dimensions meet specifications",
+  "ca": "Inspeccionar, palpar i mesurar les peces per comprovar que les superfícies i les dimensions compleixen les especificacions"
+ },
+ "7224-7": {
+  "en": "Selecting and mounting grinding wheels on machines according to specifications, using hand tools and applying knowledge of abrasives and grinding procedures",
+  "ca": "Seleccionar i muntar moles a les màquines segons les especificacions, amb eines manuals i aplicant els coneixements sobre abrasius i procediments de rectificat"
+ },
+ "7231-1": {
+  "en": "Detecting and diagnosing faults in engines and parts",
+  "ca": "Detectar i diagnosticar avaries en motors i peces"
+ },
+ "7231-2": {
+  "en": "Fitting, examining, testing and servicing motor vehicle and motorcycle engines",
+  "ca": "Muntar, examinar, provar i revisar motors d'automòbils i de motocicletes"
+ },
+ "7231-3": {
+  "en": "Replacing engine components or complete engines",
+  "ca": "Substituir components del motor o motors complets"
+ },
+ "7231-4": {
+  "en": "Fitting, examining, adjusting, dismantling, rebuilding and replacing defective parts of motor vehicles",
+  "ca": "Muntar, examinar, ajustar, desmuntar, reconstruir i substituir peces defectuoses de vehicles de motor"
+ },
+ "7231-5": {
+  "en": "Installing or adjusting motors and brakes, and adjusting steering or other parts of motor vehicles",
+  "ca": "Instal·lar o ajustar motors i frens, i ajustar la direcció o altres peces dels vehicles de motor"
+ },
+ "7231-6": {
+  "en": "Installing, adjusting, servicing and replacing mechatronics components of motor vehicles",
+  "ca": "Instal·lar, ajustar, revisar i substituir components mecatrònics dels vehicles de motor"
+ },
+ "7231-7": {
+  "en": "Performing scheduled maintenance services, such as oil changes, lubrications and engine tune-ups, to achieve smoother running of vehicles and ensure compliance with pollution regulations",
+  "ca": "Fer els serveis de manteniment programats, com ara canvis d'oli, lubricacions i posades a punt del motor, perquè els vehicles funcionin millor i per vetllar pel compliment de la normativa sobre contaminació"
+ },
+ "7231-8": {
+  "en": "Reassembling engines and parts after being repaired",
+  "ca": "Tornar a muntar motors i peces un cop reparats"
+ },
+ "7232-1": {
+  "en": "Fitting, examining, testing and servicing aircraft engines",
+  "ca": "Muntar, examinar, provar i revisar motors d'aeronaus"
+ },
+ "7232-2": {
+  "en": "Replacing engine components or complete engines",
+  "ca": "Substituir components del motor o motors complets"
+ },
+ "7232-3": {
+  "en": "Examining and inspecting airframes and aircraft components, including landing gear, hydraulic systems, and de-icers to detect wear, cracks, breaks, leaks, or other problems",
+  "ca": "Examinar i inspeccionar cèl·lules i components d'aeronaus, inclosos el tren d'aterratge, els sistemes hidràulics i els sistemes antigel, per detectar desgast, esquerdes, trencaments, fuites o altres problemes"
+ },
+ "7232-4": {
+  "en": "Maintaining, repairing, overhauling, modifying and testing aircraft structural, mechanical and hydraulic systems",
+  "ca": "Mantenir, reparar, revisar a fons, modificar i provar els sistemes estructurals, mecànics i hidràulics de les aeronaus"
+ },
+ "7232-5": {
+  "en": "Reading and interpreting manuals, service bulletins, and other specifications to determine the feasibility and method of repairing or replacing malfunctioning or damaged components",
+  "ca": "Llegir i interpretar manuals, butlletins de servei i altres especificacions per determinar la viabilitat i el mètode de reparació o substitució dels components que funcionen malament o estan malmesos"
+ },
+ "7232-6": {
+  "en": "Maintaining, repairing and rebuilding aircraft structures, functional components and parts such as wings and fuselage, rigging, hydraulic units, oxygen systems, fuel systems, electrical systems, gaskets, and seals",
+  "ca": "Mantenir, reparar i reconstruir estructures, components funcionals i peces d'aeronaus, com ara ales i fuselatge, cablatge de comandaments, unitats hidràuliques, sistemes d'oxigen, sistemes de combustible, sistemes elèctrics, juntes i segells"
+ },
+ "7232-7": {
+  "en": "Inspecting completed work to certify that maintenance meets standards and the aircraft is ready for operation",
+  "ca": "Inspeccionar la feina acabada per certificar que el manteniment compleix les normes i que l'aeronau està a punt per operar"
+ },
+ "7232-8": {
+  "en": "Maintaining repair logs, documenting all preventive and corrective aircraft maintenance",
+  "ca": "Portar els registres de reparacions i documentar tot el manteniment preventiu i correctiu de les aeronaus"
+ },
+ "7232-9": {
+  "en": "Installing and testing electrical and electronic components, assemblies and systems in aircraft",
+  "ca": "Instal·lar i provar components, conjunts i sistemes elèctrics i electrònics a les aeronaus"
+ },
+ "7232-10": {
+  "en": "Connecting components to assemblies such as radio systems, instruments, magnetos, inverters, and in-flight refuelling systems",
+  "ca": "Connectar components a conjunts com ara sistemes de ràdio, instruments, magnetos, inversors i sistemes de reabastiment en vol"
+ },
+ "7233-1": {
+  "en": "Fitting, installing, examining, servicing and repairing engines, machinery and mechanical equipment",
+  "ca": "Muntar, instal·lar, examinar, revisar i reparar motors, maquinària i equips mecànics"
+ },
+ "7233-2": {
+  "en": "Oiling and greasing stationary engines and machinery",
+  "ca": "Lubricar i greixar motors i maquinària fixos"
+ },
+ "7233-3": {
+  "en": "Inspecting and testing new machinery and mechanical equipment for conformity with standards and specifications",
+  "ca": "Inspeccionar i provar maquinària i equips mecànics nous per comprovar que s'ajusten a les normes i les especificacions"
+ },
+ "7233-4": {
+  "en": "Disassembling machinery and equipment to remove parts and make repairs",
+  "ca": "Desmuntar maquinària i equips per treure'n peces i fer-hi reparacions"
+ },
+ "7233-5": {
+  "en": "Examining parts for defects such as breakage and excessive wear",
+  "ca": "Examinar les peces per detectar-hi defectes com ara trencaments i desgast excessiu"
+ },
+ "7233-6": {
+  "en": "Operating newly repaired machinery and equipment to verify the adequacy of repairs",
+  "ca": "Fer funcionar la maquinària i els equips acabats de reparar per verificar que les reparacions són adequades"
+ },
+ "7233-7": {
+  "en": "Recording repairs and maintenance performed",
+  "ca": "Registrar les reparacions i el manteniment fets"
+ },
+ "7234-1": {
+  "en": "Examining, servicing and repairing bicycles and other non-motorized transport equipment",
+  "ca": "Examinar, revisar i reparar bicicletes i altres mitjans de transport no motoritzats"
+ },
+ "7234-2": {
+  "en": "Cleaning and lubricating bearings and other moving parts",
+  "ca": "Netejar i lubricar coixinets i altres peces mòbils"
+ },
+ "7234-3": {
+  "en": "Replacing and repairing components and accessories, such as brakes, gears, driving chain mechanism, wheels, and handle bars",
+  "ca": "Substituir i reparar components i accessoris, com ara frens, canvis de marxes, mecanisme de cadena de transmissió, rodes i manillars"
+ },
+ "7234-4": {
+  "en": "Changing tyres and controlling air pressure",
+  "ca": "Canviar pneumàtics i controlar la pressió de l'aire"
+ },
+ "7234-5": {
+  "en": "Spray-painting frames",
+  "ca": "Pintar quadres amb pistola"
+ },
+ "7234-6": {
+  "en": "Assembling new bicycles, wheelchairs and similar non-motorized equipment",
+  "ca": "Muntar bicicletes noves, cadires de rodes i equips no motoritzats similars"
+ },
+ "7311-1": {
+  "en": "Repairing, cleaning and adjusting mechanisms of timing instruments such as watches and clocks",
+  "ca": "Reparar, netejar i ajustar els mecanismes d'instruments de mesura del temps com ara rellotges de polsera i rellotges de paret"
+ },
+ "7311-2": {
+  "en": "Adjusting timing regulators, using calipers, watch-rate recorders and tweezers",
+  "ca": "Ajustar els reguladors de marxa amb calibres, cronocomparadors i pinces"
+ },
+ "7311-3": {
+  "en": "Cleaning, rinsing and drying timepiece parts, using solutions and ultrasonic or mechanical watch-cleaning machines",
+  "ca": "Netejar, esbandir i assecar peces de rellotgeria amb solucions i màquines de netejar rellotges ultrasòniques o mecàniques"
+ },
+ "7311-4": {
+  "en": "Testing timepiece accuracy and performance, using meters and other electronic instruments",
+  "ca": "Provar la precisió i el funcionament dels rellotges amb mesuradors i altres instruments electrònics"
+ },
+ "7311-5": {
+  "en": "Testing accuracy of meters, gauges, indicators or other recording or controlling instruments to locate defective components and for conformance to standards",
+  "ca": "Provar la precisió de comptadors, indicadors de mesura, indicadors o altres instruments de registre o de control per localitzar-ne els components defectuosos i comprovar que s'ajusten a les normes"
+ },
+ "7311-6": {
+  "en": "Calibrating instruments or scales, using hand tools and computer or electronic devices",
+  "ca": "Calibrar instruments o balances amb eines manuals i dispositius informàtics o electrònics"
+ },
+ "7311-7": {
+  "en": "Inspecting components, connections and drive mechanisms to detect defects",
+  "ca": "Inspeccionar components, connexions i mecanismes de transmissió per detectar-hi defectes"
+ },
+ "7311-8": {
+  "en": "Assembling instruments and devices such as barometers, control valves, gyroscopes, hygrometers, speedometers, tachometers and thermostats",
+  "ca": "Muntar instruments i dispositius com ara baròmetres, vàlvules de control, giroscopis, higròmetres, velocímetres, tacòmetres i termòstats"
+ },
+ "7311-9": {
+  "en": "Testing, calibrating and adjusting electronic, mercurial, aneroid and other types of meteorological instruments for compliance with printed specifications and schematic diagrams, using voltmeters, oscilloscopes, tube testers, and other test instruments",
+  "ca": "Provar, calibrar i ajustar instruments meteorològics electrònics, de mercuri, aneroides i d'altres tipus perquè s'ajustin a les especificacions impreses i als esquemes, amb voltímetres, oscil·loscopis, comprovadors de vàlvules i altres instruments de prova"
+ },
+ "7311-10": {
+  "en": "Adjusting and repairing masts, supporting structures, clearance lights, control panels, control cabling and wiring, and other electrical and mechanical devices",
+  "ca": "Ajustar i reparar pals, estructures de suport, llums de gàlib, quadres de control, cables i cablatge de control, i altres dispositius elèctrics i mecànics"
+ },
+ "7311-11": {
+  "en": "Repairing and setting optical instruments such as microscopes, telescopes, theodolites and sextants",
+  "ca": "Reparar i ajustar instruments òptics com ara microscopis, telescopis, teodolits i sextants"
+ },
+ "7311-12": {
+  "en": "Checking whether assembled units conform to specifications and ensuring stipulated performance and sensitivity by standard tests",
+  "ca": "Comprovar si les unitats muntades s'ajusten a les especificacions i garantir el rendiment i la sensibilitat estipulats mitjançant proves normalitzades"
+ },
+ "7312-1": {
+  "en": "Fabricating and assembling musical instruments and instrument parts of wood, ebonite, metal, leather and other materials",
+  "ca": "Fabricar i muntar instruments musicals i peces d'instruments de fusta, ebonita, metall, cuir i altres materials"
+ },
+ "7312-2": {
+  "en": "Repairing or replacing musical instrument parts and components, such as strings, bridges, felts and keys, using hand and power tools",
+  "ca": "Reparar o substituir peces i components d'instruments musicals, com ara cordes, ponts, feltres i tecles, amb eines manuals i elèctriques"
+ },
+ "7312-3": {
+  "en": "Playing and inspecting instruments to evaluate their sound quality and to locate any defects",
+  "ca": "Tocar i inspeccionar instruments per avaluar-ne la qualitat del so i localitzar-hi possibles defectes"
+ },
+ "7312-4": {
+  "en": "Adjusting string tensions to achieve proper tone or pitch of stringed instruments",
+  "ca": "Ajustar la tensió de les cordes per obtenir el to o l'afinació adequats dels instruments de corda"
+ },
+ "7312-5": {
+  "en": "Adjusting lips, reeds or toe hole of organ pipes, using hand tools, to regulate airflow and loudness of sound",
+  "ca": "Ajustar els llavis, les llengüetes o el forat del peu dels tubs d'orgue amb eines manuals per regular el flux d'aire i el volum del so"
+ },
+ "7312-6": {
+  "en": "Tuning and servicing pipe organs by adjusting pitch of organ A pipes to conform with pitch of tuning fork and adjusting pitch of other pipes with reference to pitch of tuned pipes",
+  "ca": "Afinar i revisar orgues de tubs ajustant l'afinació dels tubs del la perquè coincideixi amb la del diapasó i ajustant l'afinació dels altres tubs prenent com a referència la dels tubs afinats"
+ },
+ "7312-7": {
+  "en": "Installing new drumheads in percussion instruments",
+  "ca": "Col·locar pells noves als instruments de percussió"
+ },
+ "7312-8": {
+  "en": "Tuning accordions by aurally comparing pitch of reeds with master reeds and filing reeds to obtain standard pitch",
+  "ca": "Afinar acordions comparant d'oïda l'afinació de les llengüetes amb llengüetes patró i llimant les llengüetes per obtenir l'afinació estàndard"
+ },
+ "7312-9": {
+  "en": "Aligning pads and keys on reed or wind instruments",
+  "ca": "Alinear els tampons i les claus dels instruments de llengüeta o de vent"
+ },
+ "7312-10": {
+  "en": "Tuning percussion instruments to required pitch by tightening or loosening cords holding leather pieces fixed atop or at both ends of instrument",
+  "ca": "Afinar instruments de percussió a l'altura requerida tensant o destensant les cordes que subjecten les peces de cuir fixades a la part superior o a tots dos extrems de l'instrument"
+ },
+ "7312-11": {
+  "en": "Assembling and installing new pipe organs and pianos in buildings",
+  "ca": "Muntar i instal·lar orgues de tubs i pianos nous en edificis"
+ },
+ "7313-1": {
+  "en": "Casting jewellery and other non-ferrous metal articles by hand",
+  "ca": "Fondre a mà joies i altres articles de metalls no fèrrics"
+ },
+ "7313-2": {
+  "en": "Creating new jewellery designs and modifying existing designs, using computers as necessary",
+  "ca": "Crear dissenys nous de joies i modificar dissenys existents, amb l'ajuda d'ordinadors quan calgui"
+ },
+ "7313-3": {
+  "en": "Cutting designs in moulds or other materials to be used as models in the fabrication of metal and jewellery products",
+  "ca": "Tallar dissenys en motlles o altres materials que s'han de fer servir com a models en la fabricació de productes de metall i de joieria"
+ },
+ "7313-4": {
+  "en": "Altering existing jewellery mountings in order to reposition jewels or to adjust mountings",
+  "ca": "Modificar els muntatges de joies existents per recol·locar les pedres o ajustar els muntatges"
+ },
+ "7313-5": {
+  "en": "Repairing, reshaping and restyling old jewellery or precious metal ware following designs or instructions",
+  "ca": "Reparar, tornar a donar forma i renovar l'estil de joies antigues o d'objectes de metalls preciosos seguint dissenys o instruccions"
+ },
+ "7313-6": {
+  "en": "Making complete jewellery articles such as rings, necklaces, bangles, brooches and bracelets from materials such as gold, silver, platinum and precious or semi-precious stones",
+  "ca": "Fer joies completes com ara anells, collarets, braçalets rígids, broquets i polseres amb materials com ara or, plata, platí i pedres precioses o semiprecioses"
+ },
+ "7313-7": {
+  "en": "Examining gem surfaces and internal structures, using polariscopes, refractometers, microscopes, and other optical instruments to differentiate between stones, to identify rare specimens, or to detect flaws, defects or peculiarities affecting gem values",
+  "ca": "Examinar la superfície i l'estructura interna de les gemmes amb polariscopis, refractòmetres, microscopis i altres instruments òptics per distingir unes pedres d'altres, identificar exemplars rars o detectar imperfeccions, defectes o particularitats que n'afecten el valor"
+ },
+ "7313-8": {
+  "en": "Cutting and polishing gems and setting them in jewellery articles",
+  "ca": "Tallar i polir gemmes i engastar-les en joies"
+ },
+ "7313-9": {
+  "en": "Engraving or embossing letters, designs or decorative lines on jewellery and precious metal ware",
+  "ca": "Gravar o repujar lletres, dissenys o línies decoratives en joies i objectes de metalls preciosos"
+ },
+ "7313-10": {
+  "en": "Grinding, drilling and finishing jewel bearings for use in precision instruments such as compasses and chronometers",
+  "ca": "Rectificar, foradar i acabar rubins de rellotgeria per a instruments de precisió com ara brúixoles i cronòmetres"
+ },
+ "7313-11": {
+  "en": "Examining assembled or finished products to ensure conformance to specifications, using magnifying glasses or precision measuring instruments",
+  "ca": "Examinar els productes muntats o acabats amb lupes o instruments de mesura de precisió per comprovar que s'ajusten a les especificacions"
+ },
+ "7314-1": {
+  "en": "Making articles of pottery and porcelain",
+  "ca": "Fer articles de terrissa i de porcellana"
+ },
+ "7314-2": {
+  "en": "Making clay or plaster-of-Paris moulds",
+  "ca": "Fer motlles d'argila o de guix"
+ },
+ "7314-3": {
+  "en": "Reading technical drawings to know customer’s requirements",
+  "ca": "Llegir dibuixos tècnics per conèixer els requisits de la clientela"
+ },
+ "7314-4": {
+  "en": "Forming articles on potter's wheel by pressing thumbs into centres of revolving clay to form hollows, and press on the inside and outside of emerging clay cylinders with hands and fingers, gradually raising and shaping clay to desired forms and sizes",
+  "ca": "Modelar articles al torn de terrissaire prement amb els polzes el centre de l'argila que gira per fer-hi un buit, i prémer amb les mans i els dits l'interior i l'exterior dels cilindres d'argila que es van formant, aixecant l'argila i donant-li gradualment la forma i la mida desitjades"
+ },
+ "7314-5": {
+  "en": "Adjusting wheel speeds according to the feel of the clay as pieces enlarge and walls become thinner",
+  "ca": "Ajustar la velocitat del torn segons el tacte de l'argila a mesura que les peces s'eixamplen i les parets s'aprimen"
+ },
+ "7314-6": {
+  "en": "Operating jigger machines to form ceramic ware, such as bowls, cups, plates and saucers",
+  "ca": "Fer funcionar terrajadores per modelar peces de ceràmica, com ara bols, tasses, plats i platets"
+ },
+ "7314-7": {
+  "en": "Adjusting and setting controls of pug mill that mix, extrudes, cuts, and deposits clay charges in or over moulds as specified",
+  "ca": "Ajustar i regular els controls de la pastadora d'extrusió que barreja, extrudeix, talla i diposita les porcions d'argila dins o damunt dels motlles segons les especificacions"
+ },
+ "7314-8": {
+  "en": "Smoothening surfaces of finished pieces, using rubber scrapers and wet sponges",
+  "ca": "Allisar la superfície de les peces acabades amb rascadors de goma i esponges humides"
+ },
+ "7314-9": {
+  "en": "Forming abrasive wheels by moulding and pressing an abrasive mixture by hand or by machine",
+  "ca": "Fer moles abrasives emmotllant i premsant una barreja abrasiva a mà o a màquina"
+ },
+ "7314-10": {
+  "en": "Examining finished ware for defects verifying accuracy of shapes and sizes of objects, using callipers and templates",
+  "ca": "Examinar les peces acabades per detectar-hi defectes i verificar l'exactitud de la forma i la mida dels objectes amb calibres i plantilles"
+ },
+ "7314-11": {
+  "en": "Preparing work for sale or exhibition, and maintaining relationships with retail, pottery, art and resource networks that can facilitate sale or exhibition of work",
+  "ca": "Preparar les obres per a la venda o l'exposició, i mantenir relacions amb xarxes de comerç al detall, de ceràmica, d'art i de recursos que puguin facilitar la venda o l'exposició de les obres"
+ },
+ "7315-1": {
+  "en": "Heating glass to pliable stage using gas flames or ovens, and rotating glass to heat it uniformly",
+  "ca": "Escalfar el vidre fins que és mal·leable amb flames de gas o forns, i fer-lo girar perquè s'escalfi de manera uniforme"
+ },
+ "7315-2": {
+  "en": "Blowing and bending glass tubing into specified shapes to form scientific apparatus such as flasks, retorts and pipettes",
+  "ca": "Bufar i corbar tub de vidre fins a obtenir les formes especificades per fer aparells científics com ara matrassos, retortes i pipetes"
+ },
+ "7315-3": {
+  "en": "Grinding and polishing glass objects or parts to correct defects or to prepare surfaces for further finishing and smoothing and polishing rough edges, using belt sander or polishing wheels",
+  "ca": "Rectificar i polir objectes o peces de vidre per corregir-ne defectes o preparar-ne la superfície per a acabats posteriors, i allisar i polir les vores rugoses amb una polidora de banda o rodes de polir"
+ },
+ "7315-4": {
+  "en": "Examining glass stock and finished products and marking or discarding items with defects such as spots, stains, scars, snags, chips, scratches, or unacceptable shapes or finishes",
+  "ca": "Examinar el vidre en brut i els productes acabats i marcar o descartar les peces amb defectes com ara punts, taques, marques, enganxades, osques, ratllades o formes o acabats inacceptables"
+ },
+ "7315-5": {
+  "en": "Reading work orders to determine dimensions, cutting locations and quantities to cut",
+  "ca": "Llegir les ordres de treball per determinar les dimensions, els punts de tall i les quantitats que s'han de tallar"
+ },
+ "7315-6": {
+  "en": "Observing gauges, computer printouts and video monitors to verify specified processing conditions and make adjustments as necessary",
+  "ca": "Observar indicadors de mesura, llistats d'ordinador i monitors de vídeo per verificar les condicions de procés especificades i fer ajustos quan calgui"
+ },
+ "7315-7": {
+  "en": "Positioning pattern or drawing on glass, measuring dimensions, and marking cutting lines, using glass cutting tools and cutting glass along marked outlines or around pattern",
+  "ca": "Col·locar el patró o el dibuix sobre el vidre, mesurar-ne les dimensions i marcar les línies de tall amb eines de tallar vidre, i tallar el vidre seguint els contorns marcats o al voltant del patró"
+ },
+ "7315-8": {
+  "en": "Setting up, operating and adjusting computerized or robotic glass cutting equipment",
+  "ca": "Preparar, fer funcionar i ajustar equips informatitzats o robotitzats de tall de vidre"
+ },
+ "7315-9": {
+  "en": "Inspecting, weighing and measuring products to verify conformance to specifications, using instruments such as micrometers, callipers, magnifiers and rulers",
+  "ca": "Inspeccionar, pesar i mesurar els productes per verificar que s'ajusten a les especificacions, amb instruments com ara micròmetres, calibres, lupes i regles"
+ },
+ "7315-10": {
+  "en": "Regulating oven temperatures according to glass types to be processed",
+  "ca": "Regular la temperatura dels forns segons el tipus de vidre que s'ha de processar"
+ },
+ "7315-11": {
+  "en": "Transferring pattern for individual stained glass parts from full size drawing to pattern paper, using stylus to trace drawings",
+  "ca": "Traspassar el patró de cada peça de vitrall del dibuix a mida real al paper de patró, resseguint els dibuixos amb un estilet"
+ },
+ "7315-12": {
+  "en": "Spraying silver solution on glass to provide mirrored surface, using spray gun",
+  "ca": "Polvoritzar una solució de plata sobre el vidre amb una pistola per obtenir una superfície de mirall"
+ },
+ "7315-13": {
+  "en": "Laying out cutting and grinding optical and other glass to specified dimensions and weight for moulding into lens blanks and for use as watch crystals",
+  "ca": "Traçar, tallar i rectificar vidre òptic i d'altres tipus a les dimensions i el pes especificats per emmotllar-lo com a esbossos de lents i per fer-lo servir com a vidres de rellotge"
+ },
+ "7316-1": {
+  "en": "Painting decorative freehand designs on objects, such as pottery, glass, cigarette cases, lampshades",
+  "ca": "Pintar a mà alçada motius decoratius en objectes com ara peces de ceràmica, vidre, petaques i pantalles de llum"
+ },
+ "7316-2": {
+  "en": "Transferring from paper transfers decorative or ornamental designs on articles",
+  "ca": "Traspassar a articles motius decoratius o ornamentals a partir de calcomanies de paper"
+ },
+ "7316-3": {
+  "en": "Integrating and developing visual elements, such as line, space, mass, colour, and perspective, in order to produce desired effects such as the illustration of ideas, emotions or moods",
+  "ca": "Integrar i desenvolupar elements visuals, com ara la línia, l'espai, la massa, el color i la perspectiva, per obtenir els efectes desitjats, com ara la il·lustració d'idees, emocions o estats d'ànim"
+ },
+ "7316-4": {
+  "en": "Laying out and painting in one or more languages letters, figures, monograms and designs to make signs",
+  "ca": "Traçar i pintar, en una o diverses llengües, lletres, xifres, monogrames i motius per fer rètols"
+ },
+ "7316-5": {
+  "en": "Sketching or tracing design or lettering onto work piece or pattern material to prepare pattern or stencil",
+  "ca": "Esbossar o calcar el disseny o les lletres sobre la peça o el material del patró per preparar el patró o la plantilla"
+ },
+ "7316-6": {
+  "en": "Designing pattern or lettering to paint work pieces such as signs, glassware, pottery or zinc plates",
+  "ca": "Dissenyar el patró o les lletres per pintar peces com ara rètols, articles de vidre, ceràmica o planxes de zinc"
+ },
+ "7316-7": {
+  "en": "Using software and routing equipment to produce three-dimensional Carved images for application onto larger signage as well as engraved and inlaid signs",
+  "ca": "Fer servir programari i equips de fresat per produir imatges tallades en tres dimensions que s'apliquen a rètols més grans, així com rètols gravats i amb incrustacions"
+ },
+ "7316-8": {
+  "en": "Designing and producing normal flat cut lettering, or lettering that is shadowed with applied vinyl or lettering that is ready cut for application",
+  "ca": "Dissenyar i produir lletres tallades planes normals, lletres ombrejades amb vinil aplicat o lletres pretallades a punt per aplicar"
+ },
+ "7316-9": {
+  "en": "Writing, painting or printing signs or show cards used for display or other purposes",
+  "ca": "Escriure, pintar o imprimir rètols o cartells per a aparadors o altres finalitats"
+ },
+ "7316-10": {
+  "en": "Cutting out letters and signs for display purposes from wallboard or cardboard, by hand or machines such as electrically powered jigsaw or bandsaw",
+  "ca": "Retallar lletres i rètols per a exposició en plafons o cartró, a mà o amb màquines com ara serres de vaivé o serres de cinta elèctriques"
+ },
+ "7316-11": {
+  "en": "Examining sketches, diagrams, samples, blueprints, or photographs to decide how designs are to be etched, cut or engraved onto work pieces",
+  "ca": "Examinar esbossos, diagrames, mostres, plànols o fotografies per decidir com s'han de gravar a l'àcid, tallar o gravar els dissenys a les peces"
+ },
+ "7316-12": {
+  "en": "Measuring and computing dimensions of lettering, designs, or patterns to be engraved",
+  "ca": "Mesurar i calcular les dimensions de les lletres, els dissenys o els motius que s'han de gravar"
+ },
+ "7316-13": {
+  "en": "Engraving and printing patterns, ornamental designs, etchings, trademarks, figures or lettering onto flat or curved surfaces of a wide variety of metal, glass, plastic, or ceramic items",
+  "ca": "Gravar i imprimir motius, dissenys ornamentals, gravats a l'aiguafort, marques comercials, figures o lletres en superfícies planes o corbes d'una gran varietat d'articles de metall, vidre, plàstic o ceràmica"
+ },
+ "7316-14": {
+  "en": "Etching decorative designs, calibration markings and other figures on glass articles",
+  "ca": "Gravar a l'àcid motius decoratius, marques de calibratge i altres figures en articles de vidre"
+ },
+ "7317-1": {
+  "en": "Preparing wood, straw, rattan, reeds, shells, or similar materials",
+  "ca": "Preparar fusta, palla, rotang, canya, petxines o materials similars"
+ },
+ "7317-2": {
+  "en": "Carving floral and artistic designs on wooden surfaces for decorative purposes",
+  "ca": "Tallar motius florals i artístics en superfícies de fusta amb finalitats decoratives"
+ },
+ "7317-3": {
+  "en": "Painting freehand decorative designs on glass and pottery or porcelain ware",
+  "ca": "Pintar a mà alçada motius decoratius en vidre i en peces de ceràmica o porcellana"
+ },
+ "7317-4": {
+  "en": "Carving, assembling, weaving, painting and decorating various articles for personal or household use such as salad bowls, serving-spoons, cutting-boards, trays, vases, jugs, baskets, straw hats, straw mats and similar objects",
+  "ca": "Tallar, muntar, teixir, pintar i decorar diversos articles d'ús personal o domèstic com ara amanideres, culleres de servir, posts de tallar, safates, gerros, gerres, cistells, barrets de palla, estores de palla i objectes similars"
+ },
+ "7317-5": {
+  "en": "Carving, assembling, weaving and painting various decorative articles such as statues and other sculptures, chess pieces, jewellery and similar objects",
+  "ca": "Tallar, muntar, teixir i pintar diversos articles decoratius com ara estàtues i altres escultures, peces d'escacs, joies i objectes similars"
+ },
+ "7317-6": {
+  "en": "Making wicker furniture from peeled and softened rattan, reeds, rushes, willow branches and similar materials",
+  "ca": "Fer mobles de vímet amb rotang pelat i estovat, canya, jonc, branques de salze i materials similars"
+ },
+ "7317-7": {
+  "en": "Making various kinds of baskets by interlacing osier, rattan, reeds, rushes or similar materials",
+  "ca": "Fer diversos tipus de cistells entrellaçant vímet, rotang, canya, jonc o materials similars"
+ },
+ "7317-8": {
+  "en": "Forming bottom of basket by interlacing strips of rattan, wood veneer or other material with framework of rods of material such as willow",
+  "ca": "Fer el fons del cistell entrellaçant tires de rotang, xapa de fusta o un altre material amb un entramat de vares d'un material com ara el salze"
+ },
+ "7317-9": {
+  "en": "Inserting rods around edge of bottom between woven sections of bottom and bending them upright to serve as framework for sides",
+  "ca": "Inserir vares al voltant de la vora del fons entre les seccions teixides del fons i doblegar-les cap amunt perquè facin d'entramat dels costats"
+ },
+ "7317-10": {
+  "en": "Selecting and preparing brush materials, such as bristles, nylon, fibres and wire, and setting them in brush base",
+  "ca": "Seleccionar i preparar materials per a raspalls, com ara cerres, niló, fibres i filferro, i fixar-los a la base del raspall"
+ },
+ "7317-11": {
+  "en": "Selecting and preparing materials, such as broom corn, bass, whisker and fibre, and fastening them to broom handles",
+  "ca": "Seleccionar i preparar materials, com ara melca d'escombres, rafia, crin i fibra, i fixar-los als mànecs de les escombres"
+ },
+ "7318-1": {
+  "en": "Spinning and dyeing with natural dyestuffs, wool, cotton and other fibres",
+  "ca": "Filar i tenyir amb colorants naturals llana, cotó i altres fibres"
+ },
+ "7318-2": {
+  "en": "Lace-making and weaving, knitting or embroidering various garments and articles for household use",
+  "ca": "Fer puntes i teixir, fer punt o brodar diverses peces de roba i articles d'ús domèstic"
+ },
+ "7318-3": {
+  "en": "Preparing and dyeing hides with natural dyestuffs and making traditional footwear or handbags, belts and other accessories",
+  "ca": "Preparar i tenyir pells amb colorants naturals i fer calçat tradicional o bosses de mà, cinturons i altres complements"
+ },
+ "7318-4": {
+  "en": "Spinning and winding yarn by hand",
+  "ca": "Filar i debanar fil a mà"
+ },
+ "7318-5": {
+  "en": "Drawing warp threads into loom by hand",
+  "ca": "Passar a mà els fils d'ordit al teler"
+ },
+ "7318-6": {
+  "en": "Weaving plain or figured cloth, tapestry, lace, carpet or other fabrics on hand looms",
+  "ca": "Teixir roba llisa o estampada, tapissos, puntes, catifes o altres teixits en telers manuals"
+ },
+ "7318-7": {
+  "en": "Making carpets by using a knotting technique",
+  "ca": "Fer catifes amb una tècnica de nusos"
+ },
+ "7318-8": {
+  "en": "Knitting garments and other articles on hand-operated machine or by hand",
+  "ca": "Fer peces de roba i altres articles de punt amb màquina manual o a mà"
+ },
+ "7318-9": {
+  "en": "Crocheting or making braid by hand",
+  "ca": "Fer ganxet o trenes a mà"
+ },
+ "7318-10": {
+  "en": "Making nets by hand",
+  "ca": "Fer xarxes a mà"
+ },
+ "7318-11": {
+  "en": "Grading and classifying natural textile fibres",
+  "ca": "Classificar i seleccionar fibres tèxtils naturals"
+ },
+ "7318-12": {
+  "en": "Washing wool fibres",
+  "ca": "Rentar fibres de llana"
+ },
+ "7318-13": {
+  "en": "Cleaning and fluffing textile fibres",
+  "ca": "Netejar i esponjar fibres tèxtils"
+ },
+ "7318-14": {
+  "en": "Forming fibres into sliver, combing them, combining sliver into sliver laps or forming sliver into rove",
+  "ca": "Convertir les fibres en cinta de carda, pentinar-les, combinar les cintes en napes o convertir la cinta en metxa"
+ },
+ "7321-1": {
+  "en": "Operating graphic cameras and other photographic equipment to reproduce camera-ready copy onto films, plates and digital output devices",
+  "ca": "Fer funcionar càmeres d'arts gràfiques i altres equips fotogràfics per reproduir originals preparats per a la reproducció en pel·lícules, planxes i dispositius de sortida digital"
+ },
+ "7321-2": {
+  "en": "Using computer applications to generate images, text, layouts and impositions for print and other visual media displays",
+  "ca": "Fer servir aplicacions informàtiques per generar imatges, textos, maquetacions i imposicions per a impressió i altres suports visuals"
+ },
+ "7321-3": {
+  "en": "Operating plate making equipment to reproduce images from film to printing plates, digital output devices and presses",
+  "ca": "Fer funcionar equips de fabricació de planxes per reproduir imatges de la pel·lícula a planxes d'impressió, dispositius de sortida digital i premses"
+ },
+ "7321-4": {
+  "en": "Operating computer screen-based equipment for scanning, colour separation, colour correction, masking, creative design, combining, imposing, retouching, and other processes used to transfer copy to film and produce film for plate, digital output and cylinder productions",
+  "ca": "Fer funcionar equips basats en pantalla d'ordinador per a escaneig, separació de colors, correcció de color, emmascarament, disseny creatiu, combinació, imposició, retoc i altres processos que serveixen per traspassar els originals a pel·lícula i produir pel·lícula per a planxes, sortida digital i producció de cilindres"
+ },
+ "7321-5": {
+  "en": "Carrying out digital and chemical proofing from digital systems, and negative and positive films",
+  "ca": "Fer proves digitals i químiques a partir de sistemes digitals i de pel·lícules negatives i positives"
+ },
+ "7321-6": {
+  "en": "Evaluating printed proofs, checking and correcting them for quality",
+  "ca": "Avaluar les proves impreses, revisar-les i corregir-les per garantir-ne la qualitat"
+ },
+ "7321-7": {
+  "en": "Preparing and exposing carbon tissue for laying on cylinders by transfer method, and developing images",
+  "ca": "Preparar i insolar el paper pigment per aplicar-lo als cilindres pel mètode de transferència, i revelar les imatges"
+ },
+ "7322-1": {
+  "en": "Setting, adjusting and monitoring substrate-feed mechanisms, delivery mechanisms, inking systems and other printing machine functions",
+  "ca": "Preparar, ajustar i vigilar els mecanismes d'alimentació del suport, els mecanismes de sortida, els sistemes d'entintatge i altres funcions de la màquina d'imprimir"
+ },
+ "7322-2": {
+  "en": "Mixing ink and solvents to standard, and regulating paper and ink supply during print runs",
+  "ca": "Barrejar tinta i dissolvents segons la norma, i regular el subministrament de paper i tinta durant els tiratges"
+ },
+ "7322-3": {
+  "en": "Monitoring, evaluating and determining press to check print quality standards against proofs and detect malfunctions",
+  "ca": "Vigilar, avaluar i ajustar la premsa per comparar la qualitat d'impressió amb les proves i detectar-hi avaries"
+ },
+ "7322-4": {
+  "en": "Producing a variety of printed products using relief, lithographic, flexographic and gravure printing presses, and in-line finishing systems",
+  "ca": "Produir una varietat de productes impresos amb premses d'impressió en relleu, litogràfiques, flexogràfiques i de gravat, i amb sistemes d'acabat en línia"
+ },
+ "7322-5": {
+  "en": "Preparing plates, blankets and impression cylinders on small offset lithographic printing presses",
+  "ca": "Preparar planxes, mantelles i cilindres d'impressió en petites premses d'òfset"
+ },
+ "7322-6": {
+  "en": "Loading paper into feeding mechanisms",
+  "ca": "Carregar el paper als mecanismes d'alimentació"
+ },
+ "7322-7": {
+  "en": "Monitoring machine operations and quality of printing",
+  "ca": "Vigilar el funcionament de les màquines i la qualitat de la impressió"
+ },
+ "7322-8": {
+  "en": "Maintaining, adjusting, repairing and cleaning machines",
+  "ca": "Mantenir, ajustar, reparar i netejar les màquines"
+ },
+ "7322-9": {
+  "en": "Producing digital print images, and transferring and outputting images",
+  "ca": "Produir imatges d'impressió digital, i transferir i generar la sortida de les imatges"
+ },
+ "7323-1": {
+  "en": "Setting up and supervising the operation of automatic binding and finishing equipment",
+  "ca": "Preparar i supervisar el funcionament dels equips automàtics d'enquadernació i d'acabat"
+ },
+ "7323-2": {
+  "en": "Binding full, half and limp-bound books, and repairing bindings",
+  "ca": "Enquadernar llibres en enquadernació completa, mitja enquadernació i enquadernació flexible, i reparar enquadernacions"
+ },
+ "7323-3": {
+  "en": "Folding, collating and sewing signatures by machine and hand",
+  "ca": "Plegar, alçar i cosir plecs a màquina i a mà"
+ },
+ "7323-4": {
+  "en": "Operating paper guillotines for pre-press and post-press paper cutting and trimming, and programming electronically operated units",
+  "ca": "Fer funcionar guillotines de paper per al tall i el refilat del paper abans i després de la impressió, i programar unitats de funcionament electrònic"
+ },
+ "7323-5": {
+  "en": "Operating systems to insert printed material into newspapers, magazines and envelopes",
+  "ca": "Fer funcionar sistemes per encartar material imprès en diaris, revistes i sobres"
+ },
+ "7323-6": {
+  "en": "Embellishing printed products automatically and manually",
+  "ca": "Ennoblir productes impresos de manera automàtica i manual"
+ },
+ "7323-7": {
+  "en": "Operating photographic and electronic reproduction devices",
+  "ca": "Fer funcionar dispositius de reproducció fotogràfica i electrònica"
+ },
+ "7411-1": {
+  "en": "Installing, maintaining and repairing electrical wiring systems and related equipment in various buildings such as schools, hospitals, commercial establishments, residential buildings and other structures",
+  "ca": "Instal·lar, mantenir i reparar instal·lacions de cablatge elèctric i els equips relacionats en edificis diversos, com ara escoles, hospitals, establiments comercials, edificis residencials i altres construccions"
+ },
+ "7411-2": {
+  "en": "Examining blueprints, wiring diagrams and specifications to determine sequences and methods of operation",
+  "ca": "Examinar plànols, esquemes de cablatge i especificacions per determinar la seqüència i els mètodes de treball"
+ },
+ "7411-3": {
+  "en": "Planning layout and installation of electrical wiring, equipment and fixtures, based on job specifications and relevant standards",
+  "ca": "Planificar la disposició i la instal·lació del cablatge, els equips i els aparells elèctrics, d'acord amb les especificacions de l'obra i les normes aplicables"
+ },
+ "7411-4": {
+  "en": "Inspecting electrical systems, equipment and components to identify hazards, defects and the need for adjustment or repair",
+  "ca": "Inspeccionar instal·lacions, equips i components elèctrics per identificar-hi riscos, defectes i la necessitat d'ajustos o reparacions"
+ },
+ "7411-5": {
+  "en": "Selecting, cutting and connecting wire and cable to terminals and connectors",
+  "ca": "Seleccionar, tallar i connectar fils i cables a borns i connectors"
+ },
+ "7411-6": {
+  "en": "Measuring and laying out installation reference points",
+  "ca": "Mesurar i marcar els punts de referència de la instal·lació"
+ },
+ "7411-7": {
+  "en": "Positioning and installing electrical switchboards",
+  "ca": "Col·locar i instal·lar quadres elèctrics"
+ },
+ "7411-8": {
+  "en": "Testing continuity of circuit",
+  "ca": "Comprovar la continuïtat dels circuits"
+ },
+ "7412-1": {
+  "en": "Fitting, adjusting and repairing various kinds of electrical machinery and motors, generators, switchgear and control apparatus, instruments, or electrical parts of elevators and related equipment",
+  "ca": "Muntar, ajustar i reparar diversos tipus de maquinària i motors elèctrics, generadors, aparellatge de maniobra i de control, instruments o les parts elèctriques d'ascensors i equips relacionats"
+ },
+ "7412-2": {
+  "en": "Fitting, adjusting and repairing electrical parts in domestic appliances, industrial machines and other appliances",
+  "ca": "Muntar, ajustar i reparar les parts elèctriques d'electrodomèstics, màquines industrials i altres aparells"
+ },
+ "7412-3": {
+  "en": "Inspecting and testing manufactured electrical products",
+  "ca": "Inspeccionar i provar productes elèctrics fabricats"
+ },
+ "7412-4": {
+  "en": "Installing, testing, connecting, commissioning, maintaining and modifying electrical equipment, wiring and control systems",
+  "ca": "Instal·lar, provar, connectar, posar en servei, mantenir i modificar equips, cablatge i sistemes de control elèctrics"
+ },
+ "7412-5": {
+  "en": "Designing, installing, maintaining, servicing and repairing electric and hydraulic passenger and freight lifts, escalators, moving walkways and other lift equipment",
+  "ca": "Dissenyar, instal·lar, mantenir, revisar i reparar ascensors i muntacàrregues elèctrics i hidràulics, escales mecàniques, passadissos mòbils i altres equips d'elevació"
+ },
+ "7412-6": {
+  "en": "Connecting electrical systems to power supply",
+  "ca": "Connectar les instal·lacions elèctriques a la xarxa de subministrament"
+ },
+ "7412-7": {
+  "en": "Replacing and repairing defective parts",
+  "ca": "Substituir i reparar peces defectuoses"
+ },
+ "7413-1": {
+  "en": "Installing and repairing overhead and underground electrical power and electrical traction lines",
+  "ca": "Instal·lar i reparar línies elèctriques de transport d'energia i de tracció, aèries i soterrades"
+ },
+ "7413-2": {
+  "en": "Making joints in overhead and underground cables",
+  "ca": "Fer empalmaments en cables aeris i soterrats"
+ },
+ "7413-3": {
+  "en": "Adhering to safety practices and procedures, such as checking equipment regularly and erecting barriers around work areas",
+  "ca": "Seguir les pràctiques i els procediments de seguretat, com ara revisar els equips periòdicament i col·locar barreres al voltant de les zones de treball"
+ },
+ "7413-4": {
+  "en": "Opening switches or attaching grounding devices to remove electrical hazards from disturbed or fallen lines or to facilitate repairs",
+  "ca": "Obrir interruptors o connectar dispositius de posada a terra per eliminar els riscos elèctrics de les línies afectades o caigudes o per facilitar les reparacions"
+ },
+ "7413-5": {
+  "en": "Climbing poles or using truck-mounted buckets to access equipment",
+  "ca": "Enfilar-se als pals o fer servir cistelles muntades en camions per accedir als equips"
+ },
+ "7413-6": {
+  "en": "Identifying defective sectionalizing devices, circuit breakers, fuses, voltage regulators, transformers, switches, relays or wiring, using wiring diagrams and electrical-testing instruments",
+  "ca": "Identificar seccionadors, interruptors automàtics, fusibles, reguladors de tensió, transformadors, interruptors, relés o cablatge defectuosos, amb esquemes de cablatge i instruments de prova elèctrica"
+ },
+ "7421-1": {
+  "en": "Examining and testing machines, instruments, components, control systems and other electronic equipment to identify faults",
+  "ca": "Examinar i provar màquines, instruments, components, sistemes de control i altres equips electrònics per identificar-hi avaries"
+ },
+ "7421-2": {
+  "en": "Adjusting, repairing and replacing worn and defective parts and wiring, and maintaining machines, equipment and instruments",
+  "ca": "Ajustar, reparar i substituir peces i cablatge desgastats i defectuosos, i mantenir màquines, equips i instruments"
+ },
+ "7421-3": {
+  "en": "Reassembling, test operating and adjusting equipment",
+  "ca": "Tornar a muntar els equips, provar-ne el funcionament i ajustar-los"
+ },
+ "7421-4": {
+  "en": "Installing electronic instruments and control systems",
+  "ca": "Instal·lar instruments electrònics i sistemes de control"
+ },
+ "7421-5": {
+  "en": "Coordinating work with that of engineers, technicians and other maintenance personnel",
+  "ca": "Coordinar la feina amb la d'enginyers i enginyeres, tècnics i tècniques i altre personal de manteniment"
+ },
+ "7421-6": {
+  "en": "Interpreting test data to diagnose malfunctions and systemic performance problems",
+  "ca": "Interpretar les dades de les proves per diagnosticar avaries i problemes de rendiment del sistema"
+ },
+ "7421-7": {
+  "en": "Installing, adjusting, repairing or replacing electrical and electronic components, assemblies and systems using hand tools, power tools or soldering irons",
+  "ca": "Instal·lar, ajustar, reparar o substituir components, conjunts i sistemes elèctrics i electrònics amb eines manuals, eines elèctriques o soldadors"
+ },
+ "7421-8": {
+  "en": "Connecting components to assemblies such as radio systems, instruments, magnetos, inverters and in-flight refuelling systems",
+  "ca": "Connectar components a conjunts com ara sistemes de ràdio, instruments, magnetos, inversors i sistemes de reabastiment en vol"
+ },
+ "7421-9": {
+  "en": "Keeping records of maintenance and repair work",
+  "ca": "Portar registres dels treballs de manteniment i reparació"
+ },
+ "7422-1": {
+  "en": "Maintaining, troubleshooting, testing and repairing computers, data transmission equipment and computer peripherals",
+  "ca": "Mantenir, diagnosticar i resoldre avaries, provar i reparar ordinadors, equips de transmissió de dades i perifèrics"
+ },
+ "7422-2": {
+  "en": "Fitting and adjusting computer hardware",
+  "ca": "Muntar i ajustar maquinari informàtic"
+ },
+ "7422-3": {
+  "en": "Installing, maintaining, repairing and diagnosing malfunctions of microwave, telemetry, multiplexing, satellite and other radio and electromagnetic wave communications systems",
+  "ca": "Instal·lar, mantenir, reparar i diagnosticar avaries de sistemes de comunicacions per microones, telemetria, multiplexació, satèl·lit i altres sistemes de comunicacions per ràdio i ones electromagnètiques"
+ },
+ "7422-4": {
+  "en": "Providing technical advice and information, and monitoring the performance of complex telecommunications networks and equipment",
+  "ca": "Oferir assessorament i informació tècnica, i fer el seguiment del rendiment de xarxes i equips de telecomunicacions complexos"
+ },
+ "7422-5": {
+  "en": "Installing and repairing cabling for computer, radio, telephone and television transmission",
+  "ca": "Instal·lar i reparar el cablatge per a la transmissió informàtica, de ràdio, de telefonia i de televisió"
+ },
+ "7422-6": {
+  "en": "Joining telecommunications and data cables, and sealing sheathes",
+  "ca": "Empalmar cables de telecomunicacions i de dades, i segellar-ne les fundes"
+ },
+ "7422-7": {
+  "en": "Installing, maintaining and repairing antennae used in communications",
+  "ca": "Instal·lar, mantenir i reparar antenes de comunicacions"
+ },
+ "7511-1": {
+  "en": "Slaughtering animals",
+  "ca": "Sacrificar animals"
+ },
+ "7511-2": {
+  "en": "Flaying and trimming carcasses",
+  "ca": "Escorxar i polir canals"
+ },
+ "7511-3": {
+  "en": "Boning, cutting and dressing meat and fish for sale or further processing",
+  "ca": "Desossar, tallar i preparar carn i peix per a la venda o per a una transformació posterior"
+ },
+ "7511-4": {
+  "en": "Preparing ingredients and making sausages and similar products using chopping, mixing and shaping machines",
+  "ca": "Preparar ingredients i fer embotits i productes similars amb màquines de picar, barrejar i emmotllar"
+ },
+ "7511-5": {
+  "en": "Curing meat, fish and other foods",
+  "ca": "Curar carn, peix i altres aliments"
+ },
+ "7511-6": {
+  "en": "Operating smokehouses or ovens to smoke meat, fish and other foodstuffs",
+  "ca": "Fer funcionar fumadors o forns per fumar carn, peix i altres productes alimentaris"
+ },
+ "7511-7": {
+  "en": "Cooking or in other ways preparing meat, fish and related food items for sale",
+  "ca": "Cuinar o preparar d'altres maneres carn, peix i productes alimentaris relacionats per a la venda"
+ },
+ "7511-8": {
+  "en": "Selling meat or fish to customers, including wrapping, weighing and labelling products, and receiving payment",
+  "ca": "Vendre carn o peix a la clientela, cosa que inclou embolicar, pesar i etiquetar els productes i cobrar"
+ },
+ "7512-1": {
+  "en": "Making bread, cakes, biscuits, pastries, pies and other flour products",
+  "ca": "Fer pa, pastissos, galetes, pastes, pastissos farcits i altres productes de farina"
+ },
+ "7512-2": {
+  "en": "Making handmade confectionery from mixtures of sugar, chocolate and other ingredients using hand tools and some machines",
+  "ca": "Fer productes de confiteria artesans a partir de barreges de sucre, xocolata i altres ingredients amb eines manuals i algunes màquines"
+ },
+ "7512-3": {
+  "en": "Combining measured ingredients in bowls of mixing, blending or cooking machinery",
+  "ca": "Combinar ingredients mesurats als recipients de màquines de pastar, barrejar o coure"
+ },
+ "7512-4": {
+  "en": "Checking the quality of raw materials to ensure that standards and specifications are met",
+  "ca": "Comprovar la qualitat de les matèries primeres per vetllar pel compliment de les normes i les especificacions"
+ },
+ "7512-5": {
+  "en": "Applying glazes, icings or other toppings to baked goods, using spatulas or brushes",
+  "ca": "Aplicar glacejats, cobertures de sucre o altres cobertures als productes de forn amb espàtules o pinzells"
+ },
+ "7512-6": {
+  "en": "Checking the cleanliness of equipment and operation of premises before production runs to ensure compliance with occupational health and safety regulations",
+  "ca": "Comprovar la neteja dels equips i el funcionament de les instal·lacions abans de cada tanda de producció per vetllar pel compliment de la normativa de seguretat i salut laborals"
+ },
+ "7512-7": {
+  "en": "Monitoring oven temperatures and product appearance to determine baking times",
+  "ca": "Controlar la temperatura del forn i l'aspecte del producte per determinar els temps de cocció"
+ },
+ "7512-8": {
+  "en": "Coordinating the forming, loading, baking, unloading, de-panning and cooling of batches of bread, rolls, pastry and confectionary products",
+  "ca": "Coordinar el modelatge, l'enfornada, la cocció, la desenfornada, el desemmotllament i el refredament de les tandes de pa, panets, pastisseria i productes de confiteria"
+ },
+ "7513-1": {
+  "en": "Boiling or pasteurizing milk to achieve specified butter fat content",
+  "ca": "Bullir o pasteuritzar la llet per obtenir el contingut de matèria grassa especificat"
+ },
+ "7513-2": {
+  "en": "Separating cream from milk and churning cream into butter",
+  "ca": "Separar la nata de la llet i batre la nata per fer mantega"
+ },
+ "7513-3": {
+  "en": "Dumping measured amounts of starter and other ingredients into milk",
+  "ca": "Abocar a la llet quantitats mesurades de cultiu iniciador i altres ingredients"
+ },
+ "7513-4": {
+  "en": "Curdling milk, heating curd until it reaches desired firmness, draining curd and placing cheese into moulds to press it into shape",
+  "ca": "Quallar la llet, escalfar la quallada fins que arriba a la consistència desitjada, escórrer la quallada i posar el formatge en motlles per premsar-lo i donar-li forma"
+ },
+ "7513-5": {
+  "en": "Salting cheese and piercing or smearing cheese with cultured wash to develop mould growth",
+  "ca": "Salar el formatge i punxar-lo o untar-lo amb un rentat de cultius per afavorir el creixement de floridures"
+ },
+ "7513-6": {
+  "en": "Placing and turning cheese blocks on shelves to cure cheese",
+  "ca": "Col·locar i girar les peces de formatge als prestatges perquè madurin"
+ },
+ "7513-7": {
+  "en": "Monitoring product quality before packaging by inspecting, taking samples and adjusting treatment conditions when necessary",
+  "ca": "Controlar la qualitat del producte abans de l'envasament inspeccionant-lo, prenent-ne mostres i ajustant les condicions del tractament quan calgui"
+ },
+ "7513-8": {
+  "en": "Recording amounts of ingredients used, test results, and time cycles",
+  "ca": "Registrar les quantitats d'ingredients utilitzades, els resultats de les proves i els temps dels cicles"
+ },
+ "7514-1": {
+  "en": "Extracting juices from various fruits",
+  "ca": "Extreure sucs de diverses fruites"
+ },
+ "7514-2": {
+  "en": "Extracting oils from oil-bearing seeds, nuts or fruits",
+  "ca": "Extreure olis de llavors, fruits secs o fruites oleaginosos"
+ },
+ "7514-3": {
+  "en": "Cooking, salting or drying fruit, vegetables and related foods",
+  "ca": "Coure, salar o assecar fruita, hortalisses i aliments relacionats"
+ },
+ "7514-4": {
+  "en": "Mixing and adding ingredients such as pectin, sugar, spices and vinegar to assist preservation and enhance texture, appearance and flavour",
+  "ca": "Barrejar i afegir ingredients com ara pectina, sucre, espècies i vinagre per ajudar a la conservació i millorar la textura, l'aspecte i el sabor"
+ },
+ "7514-5": {
+  "en": "Transferring preserved foods to sterile jars, bottles or other containers",
+  "ca": "Passar els aliments en conserva a pots, ampolles o altres recipients esterilitzats"
+ },
+ "7515-1": {
+  "en": "Inspecting, testing, tasting and smelling agricultural products, food and beverages at various stages of processing",
+  "ca": "Inspeccionar, provar, tastar i olorar productes agrícoles, aliments i begudes en diverses fases de l'elaboració"
+ },
+ "7515-2": {
+  "en": "Determining quality, acceptability to consumer tastes and approximate value of products, and grading them into appropriate classes",
+  "ca": "Determinar la qualitat dels productes, l'acceptació que poden tenir entre les persones consumidores i el valor aproximat, i classificar-los en les categories adequades"
+ },
+ "7515-3": {
+  "en": "Discarding inferior products",
+  "ca": "Descartar els productes de qualitat inferior"
+ },
+ "7515-4": {
+  "en": "Recording the grade and/or identification numbers on tags, receiving, or sales sheets",
+  "ca": "Anotar la categoria o els números d'identificació a les etiquetes, als fulls de recepció o als fulls de venda"
+ },
+ "7515-5": {
+  "en": "Weighing and measuring products",
+  "ca": "Pesar i mesurar productes"
+ },
+ "7516-1": {
+  "en": "Grading cured tobacco leaves by type, quality and locality where grown",
+  "ca": "Classificar les fulles de tabac curades segons el tipus, la qualitat i la zona de conreu"
+ },
+ "7516-2": {
+  "en": "Mixing tobacco leaves according to formula to obtain a blend of distinct flavour",
+  "ca": "Barrejar fulles de tabac segons una fórmula per obtenir una barreja de sabor característic"
+ },
+ "7516-3": {
+  "en": "Tending vacuum container which moistens tobacco for further processing",
+  "ca": "Vigilar el recipient de buit que humiteja el tabac per a la transformació posterior"
+ },
+ "7516-4": {
+  "en": "Removing midribs and stalks from tobacco leaves and shredding tobacco",
+  "ca": "Treure els nervis centrals i les tiges de les fulles de tabac i picar el tabac"
+ },
+ "7516-5": {
+  "en": "Making cigars, cigarettes, snuff and other tobacco products by hand or with simple machines",
+  "ca": "Fer cigars, cigarrets, tabac en pols i altres productes del tabac a mà o amb màquines senzilles"
+ },
+ "7521-1": {
+  "en": "Operating and tending kilns, treating tanks and other equipment to dry lumber, prepare and season wood and other wood products, and to impregnate wood products with preservatives",
+  "ca": "Fer funcionar i vigilar assecadors, tancs de tractament i altres equips per assecar fusta serrada, preparar i assaonar fusta i altres productes de fusta, i impregnar els productes de fusta amb conservants"
+ },
+ "7521-2": {
+  "en": "Monitoring equipment operation, gauges, and panel lights in order to detect deviations from standards and to ensure that processes are operating according to specifications",
+  "ca": "Vigilar el funcionament dels equips, els indicadors de mesura i els pilots del quadre per detectar desviacions respecte a les normes i vetllar perquè els processos funcionin segons les especificacions"
+ },
+ "7521-3": {
+  "en": "Operating valves to admit treating solution into treatment vessels, maintain specified heat, vacuum and hydraulic pressure and level of solution during each phase of treatment cycle",
+  "ca": "Accionar les vàlvules per fer entrar la solució de tractament als recipients de tractament i mantenir la temperatura, el buit, la pressió hidràulica i el nivell de solució especificats durant cada fase del cicle de tractament"
+ },
+ "7521-4": {
+  "en": "Activating vacuum and hydraulic pressure pumps that remove air and steam from retort and force treating solution into pores of wood to accelerate treatment process",
+  "ca": "Activar les bombes de buit i de pressió hidràulica que extreuen l'aire i el vapor de l'autoclau i fan penetrar la solució de tractament als porus de la fusta per accelerar el procés de tractament"
+ },
+ "7521-5": {
+  "en": "Assisting in maintaining processing equipment and machines as required",
+  "ca": "Ajudar en el manteniment dels equips i les màquines de procés quan calgui"
+ },
+ "7521-6": {
+  "en": "Cleaning, lubricating and adjusting equipment",
+  "ca": "Netejar, lubricar i ajustar els equips"
+ },
+ "7521-7": {
+  "en": "Transporting materials and products to and from work areas, manually or using carts, handtrucks, or hoists",
+  "ca": "Transportar materials i productes a les zones de treball i des d'aquestes, a mà o amb carretons, transpaletes manuals o elevadors"
+ },
+ "7521-8": {
+  "en": "Completing and maintaining production reports",
+  "ca": "Emplenar i portar els informes de producció"
+ },
+ "7522-1": {
+  "en": "Operating woodworking machines, such as power saws, jointers, mortisers and shapers, and using hand tools to cut, shape and form parts and components",
+  "ca": "Fer funcionar màquines de treballar la fusta, com ara serres elèctriques, regruixadores, mortalladores i tupís, i fer servir eines manuals per tallar, perfilar i donar forma a peces i components"
+ },
+ "7522-2": {
+  "en": "Studying plans, verifying dimensions of articles to be made, or preparing specifications and checking the quality and fit of pieces in order to ensure adherence to specifications",
+  "ca": "Estudiar plànols, verificar les dimensions dels articles que s'han de fer o preparar especificacions, i comprovar la qualitat i l'encaix de les peces per vetllar pel compliment de les especificacions"
+ },
+ "7522-3": {
+  "en": "Trimming joints and fitting parts and subassemblies together to form complete units using glue and clamps, and reinforcing joints using nails, screws or other fasteners",
+  "ca": "Retocar les unions i encaixar peces i subconjunts per formar unitats completes amb cola i serjants, i reforçar les unions amb claus, cargols o altres elements de fixació"
+ },
+ "7522-4": {
+  "en": "Making, restyling and repairing various wooden articles, such as cabinets, furniture, vehicles, scale models, sports equipment and other parts or products",
+  "ca": "Fer, renovar i reparar diversos articles de fusta, com ara armaris, mobles, vehicles, maquetes, material esportiu i altres peces o productes"
+ },
+ "7522-5": {
+  "en": "Decorating furniture and fixtures by inlaying wood, applying veneer and carving designs",
+  "ca": "Decorar mobles i elements fixos amb marqueteria, aplicació de xapa i talla de motius"
+ },
+ "7522-6": {
+  "en": "Finishing surfaces of wooden articles or furniture",
+  "ca": "Acabar les superfícies d'articles o mobles de fusta"
+ },
+ "7523-1": {
+  "en": "Setting-up, programming, operating and monitoring several types of woodworking machines for sawing, shaping, boring, drilling, planing, pressing, turning, sanding or carving to fabricate or repair wooden parts for furniture, fixtures and other wooden products",
+  "ca": "Preparar, programar, fer funcionar i vigilar diversos tipus de màquines de treballar la fusta per serrar, perfilar, mandrinar, foradar, raspallar, premsar, tornejar, polir o tallar, per fabricar o reparar peces de fusta per a mobles, elements fixos i altres productes de fusta"
+ },
+ "7523-2": {
+  "en": "Operating preset special-purpose woodworking machines to fabricate wooden products such as coat hangers, mop handles, clothes pins and other products",
+  "ca": "Fer funcionar màquines de treballar la fusta d'ús específic ja preparades per fabricar productes de fusta com ara penja-robes, mànecs de pal de fregar, agulles d'estendre i altres productes"
+ },
+ "7523-3": {
+  "en": "Selecting knives, saws, blades, cutter heads, cams, bits or belts according to work piece, machine functions and product specifications",
+  "ca": "Seleccionar ganivets, serres, fulles, capçals portaeines, lleves, broques o bandes segons la peça, les funcions de la màquina i les especificacions del producte"
+ },
+ "7523-4": {
+  "en": "Installing and adjusting blades, cutter heads, boring-bits and sanding-belts, and using hand tools and rules",
+  "ca": "Instal·lar i ajustar fulles, capçals portaeines, broques i bandes de polir, i fer servir eines manuals i regles"
+ },
+ "7523-5": {
+  "en": "Setting and adjusting various kinds of woodworking machines for operation by others",
+  "ca": "Preparar i ajustar diversos tipus de màquines de treballar la fusta perquè les faci funcionar altre personal"
+ },
+ "7523-6": {
+  "en": "Reading and interpreting specifications or following verbal instructions",
+  "ca": "Llegir i interpretar especificacions o seguir instruccions verbals"
+ },
+ "7531-1": {
+  "en": "Making overcoats, suits, skirts, shirts, blouses, lingerie, corsetry, hats, wigs and similar garments, often to clients' individual requirements",
+  "ca": "Fer abrics, vestits, faldilles, camises, bruses, roba interior, cotilleria, barrets, perruques i peces de vestir similars, sovint segons les necessitats individuals de la clientela"
+ },
+ "7531-2": {
+  "en": "Selecting textile fabrics, leather or fur pelts matching the desired size, colour, texture, and quality of the garment; cutting to shape them to garment pattern and arranging them on pattern according to the design of the garment",
+  "ca": "Seleccionar teixits, cuir o pells adobades que s'ajustin a la mida, el color, la textura i la qualitat desitjats de la peça; tallar-los perquè prenguin la forma del patró de la peça i disposar-los sobre el patró segons el disseny de la peça"
+ },
+ "7531-3": {
+  "en": "Making garment style changes, such as tapering trouser legs, narrowing lapels, and adding or removing padding",
+  "ca": "Fer canvis d'estil a les peces de roba, com ara estretir les camals dels pantalons, estrènyer les solapes i afegir o treure farciment"
+ },
+ "7531-4": {
+  "en": "Selecting and modifying commercial patterns to customers' and clothing manufacturers' specifications and fit",
+  "ca": "Seleccionar i modificar patrons comercials segons les especificacions i les mides de la clientela i dels fabricants de roba"
+ },
+ "7531-5": {
+  "en": "Fitting, altering and repairing tailored clothing, dresses, coats and other made-to-measure garments according to customers' requests",
+  "ca": "Emprovar, arreglar i reparar roba de sastreria, vestits, abrics i altres peces fetes a mida segons les peticions de la clientela"
+ },
+ "7531-6": {
+  "en": "Making and caring for costumes used in theatrical, television and motion picture productions",
+  "ca": "Confeccionar i conservar el vestuari de les produccions teatrals, de televisió i cinematogràfiques"
+ },
+ "7531-7": {
+  "en": "Folding, twisting and draping material, such as satin or silk, or sewing ribbon or cloth in the form of artificial flowers or bows around crown and brim to shape and decorate hats",
+  "ca": "Plegar, cargolar i drapejar materials com ara el setí o la seda, o cosir cinta o roba en forma de flors artificials o llaços al voltant de la copa i l'ala per donar forma als barrets i decorar-los"
+ },
+ "7531-8": {
+  "en": "Sewing, and fastening together materials and hair strands to make wigs",
+  "ca": "Cosir i fixar entre si materials i blens de cabells per fer perruques"
+ },
+ "7531-9": {
+  "en": "Blending shades of hair to give natural appearance to wigs and arranging woven hair in specified position and sewing hair together to form hairpiece",
+  "ca": "Combinar tonalitats de cabell per donar un aspecte natural a les perruques, i disposar el cabell teixit en la posició especificada i cosir-lo per formar postissos"
+ },
+ "7531-10": {
+  "en": "Making, altering, restyling and repairing fur garments and other fur articles",
+  "ca": "Fer, arreglar, renovar l'estil i reparar peces de vestir i altres articles de pell"
+ },
+ "7531-11": {
+  "en": "Reclaiming furs or skins from old coats, gluing fabric to interior of fur coats and trimming fur garments",
+  "ca": "Recuperar pells d'abrics vells, enganxar teixit a l'interior dels abrics de pell i guarnir peces de vestir de pell"
+ },
+ "7532-1": {
+  "en": "Creating a master pattern for each size within a range of garment sizes, using charts, drafting instruments, computers, and/or grading devices",
+  "ca": "Crear un patró base per a cada talla d'una gamma de talles de roba amb taules, instruments de dibuix, ordinadors o dispositius d'escalat"
+ },
+ "7532-2": {
+  "en": "Creating the blueprint or pattern pieces for a particular apparel design with the aid of a computer",
+  "ca": "Crear amb ajuda de l'ordinador el plànol o les peces del patró d'un disseny de roba concret"
+ },
+ "7532-3": {
+  "en": "Calculating dimensions of patterns according to sizes, considering stretching of material",
+  "ca": "Calcular les dimensions dels patrons segons les talles, tenint en compte l'elasticitat del material"
+ },
+ "7532-4": {
+  "en": "Drawing details on outlined parts to indicate where parts are to be joined, as well as the positions of pleats, pockets, buttonholes on garments, decorative stitching on shoe parts or eyelets on canvas products using computers or drafting instruments",
+  "ca": "Dibuixar detalls a les peces contornejades per indicar on s'han d'unir les peces, i la posició dels plecs, les butxaques i els traus a les peces de roba, els pespuntejats decoratius a les peces de calçat o els ullets als productes de lona, amb ordinadors o instruments de dibuix"
+ },
+ "7532-5": {
+  "en": "Positioning templates or measuring materials to locate specified points of cuts or to obtain maximum yields and mark fabric accordingly",
+  "ca": "Col·locar plantilles o mesurar els materials per situar els punts de tall especificats o obtenir el màxim aprofitament, i marcar el teixit en conseqüència"
+ },
+ "7532-6": {
+  "en": "Laying out master pattern on fabric and cutting sample pattern",
+  "ca": "Estendre el patró base sobre el teixit i tallar el patró de mostra"
+ },
+ "7532-7": {
+  "en": "Testing patterns by making and fitting sample garments",
+  "ca": "Provar els patrons fent peces de mostra i emprovant-les"
+ },
+ "7532-8": {
+  "en": "Placing patterns on top of layers of fabric and cutting fabric following patterns, using electric or manual knives, cutters or computer numerically controlled cutting devices",
+  "ca": "Col·locar els patrons damunt de les capes de teixit i tallar el teixit seguint els patrons amb ganivets elèctrics o manuals, talladores o dispositius de tall de control numèric per ordinador"
+ },
+ "7532-9": {
+  "en": "Cutting fabric or fur pelts to make parts for garments and other fur articles",
+  "ca": "Tallar teixits o pells adobades per fer peces de roba i altres articles de pell"
+ },
+ "7532-10": {
+  "en": "Trimming excess material or cutting threads off finished products, such as cutting loose ends of a finished product",
+  "ca": "Retallar el material sobrant o tallar els fils dels productes acabats, com ara tallar els caps solts d'un producte acabat"
+ },
+ "7532-11": {
+  "en": "Positioning leather on cutting bed of machine, maximizing usage according to skin grain, skin flaws and skin stretch",
+  "ca": "Col·locar el cuir a la taula de tall de la màquina i aprofitar-lo al màxim segons el gra, els defectes i l'elasticitat de la pell"
+ },
+ "7532-12": {
+  "en": "Performing patternmaking, marking and cutting tasks in the manufacture of other products such as soft furnishings and canvas goods",
+  "ca": "Fer tasques de patronatge, marcatge i tall en la fabricació d'altres productes com ara articles tèxtils per a la llar i articles de lona"
+ },
+ "7533-1": {
+  "en": "Repairing defective or damaged portion of cloth or garment by hand, using matching thread and needle",
+  "ca": "Reparar a mà la part defectuosa o malmesa d'un teixit o d'una peça de roba amb fil del mateix color i agulla"
+ },
+ "7533-2": {
+  "en": "Removing stitches from garments to be altered, using rippers or razor blades",
+  "ca": "Desfer les costures de les peces de roba que s'han d'arreglar amb descosidors o fulles d'afaitar"
+ },
+ "7533-3": {
+  "en": "Selecting thread according to specifications or colour of parts or dyeing thread to match colour and shade of cloth to be darned",
+  "ca": "Seleccionar el fil segons les especificacions o el color de les peces, o tenyir el fil perquè coincideixi amb el color i el to del teixit que s'ha de sargir"
+ },
+ "7533-4": {
+  "en": "Patching holes, sewing tears and ripped seams, or darning defects in items, using needles and thread",
+  "ca": "Apedaçar forats, cosir esquinços i costures descosides, o sargir defectes dels articles amb agulla i fil"
+ },
+ "7533-5": {
+  "en": "Pulling knots to the wrong sides of garments, using hooks",
+  "ca": "Passar els nusos al revés de les peces de roba amb ganxos"
+ },
+ "7533-6": {
+  "en": "Trimming ends with scissors to make mended portion look uniform with pattern of cloth",
+  "ca": "Retallar els caps amb tisores perquè la part arreglada quedi uniforme amb el dibuix del teixit"
+ },
+ "7533-7": {
+  "en": "Sewing ornamental designs by hand over stamped, printed or stencilled patterns on fabric using needle and coloured thread",
+  "ca": "Cosir a mà motius ornamentals damunt de dibuixos estampats, impresos o fets amb plantilla sobre el teixit, amb agulla i fil de colors"
+ },
+ "7533-8": {
+  "en": "Embroidering ornamental designs on cloth by hand or machine using needle and coloured threads",
+  "ca": "Brodar motius ornamentals en teixit a mà o a màquina amb agulla i fils de colors"
+ },
+ "7533-9": {
+  "en": "Softening leather or shoe material with water to prepare it for sewing",
+  "ca": "Estovar el cuir o el material del calçat amb aigua per preparar-lo per cosir"
+ },
+ "7533-10": {
+  "en": "Sewing or gluing decorative trimmings to articles, such as hats, caps or millinery",
+  "ca": "Cosir o enganxar guarniments decoratius a articles com ara barrets, gorres o articles de barreteria"
+ },
+ "7533-11": {
+  "en": "Hand-sewing umbrella covers to frames, tacking cover to ribs along seams, sewing corners to tip of rib and sewing ties to outside of cover to hold umbrella when folded",
+  "ca": "Cosir a mà les teles dels paraigües a l'estructura, fixar la tela a les varetes al llarg de les costures, cosir les puntes a l'extrem de les varetes i cosir les vetes a l'exterior de la tela per subjectar el paraigua quan està plegat"
+ },
+ "7533-12": {
+  "en": "Fabricating and assembling thick cloth, canvas and similar materials into sails, awning, tarpaulins and tents",
+  "ca": "Fabricar i muntar teixits gruixuts, lona i materials similars per fer veles, tendals, lones i tendes de campanya"
+ },
+ "7534-1": {
+  "en": "Discussing upholstery fabric, colour and style with customers and providing cost estimate for upholstering furniture or other items",
+  "ca": "Parlar amb la clientela sobre el teixit, el color i l'estil de la tapisseria i donar un pressupost per entapissar mobles o altres articles"
+ },
+ "7534-2": {
+  "en": "Making upholstery patterns from sketches, customer descriptions or blueprints",
+  "ca": "Fer patrons de tapisseria a partir d'esbossos, descripcions de la clientela o plànols"
+ },
+ "7534-3": {
+  "en": "Laying out, measuring and cutting upholstery materials following patterns, templates, sketches, or design specifications",
+  "ca": "Traçar, mesurar i tallar materials de tapisseria seguint patrons, plantilles, esbossos o especificacions de disseny"
+ },
+ "7534-4": {
+  "en": "Installing, arranging and securing springs, padding and covering material to furniture frames",
+  "ca": "Instal·lar, disposar i fixar molles, farciment i material de revestiment a les estructures dels mobles"
+ },
+ "7534-5": {
+  "en": "Sewing upholstery materials by hand to seam cushions and joining sections of covering materials",
+  "ca": "Cosir a mà materials de tapisseria per fer les costures dels coixins i unir les seccions dels materials de revestiment"
+ },
+ "7534-6": {
+  "en": "Sewing rips or tears in material, or creating tufting, using needle and thread",
+  "ca": "Cosir esquinços o estripades del material, o fer capitonats, amb agulla i fil"
+ },
+ "7534-7": {
+  "en": "Tacking, gluing or sewing ornamental trims, buckles, braids, buttons and other accessories to covers or frames on upholstered items",
+  "ca": "Fixar amb tatxes, enganxar o cosir guarniments ornamentals, sivelles, galons, botons i altres accessoris a les fundes o a les estructures dels articles entapissats"
+ },
+ "7534-8": {
+  "en": "Laying out, cutting, fabricating and installing upholstery in aircrafts, motor vehicles, railway cars, boats and ships",
+  "ca": "Traçar, tallar, confeccionar i instal·lar tapisseria en aeronaus, vehicles de motor, vagons de ferrocarril, embarcacions i vaixells"
+ },
+ "7534-9": {
+  "en": "Repairing raw hide covering of artificial limbs",
+  "ca": "Reparar el revestiment de cuir cru de les pròtesis d'extremitats"
+ },
+ "7534-10": {
+  "en": "Renovating antique furniture using a variety of tools including ripping chisels, magnetic hammers and long needles",
+  "ca": "Restaurar mobles antics amb eines diverses, com ara escarpes de desentapissar, martells magnètics i agulles llargues"
+ },
+ "7534-11": {
+  "en": "Collaborating with interior designers to decorate rooms and coordinate furnishing fabrics",
+  "ca": "Col·laborar amb interioristes per decorar estances i coordinar els teixits d'interiorisme"
+ },
+ "7534-12": {
+  "en": "Making quilts, cushions and mattresses",
+  "ca": "Fer edredons, coixins i matalassos"
+ },
+ "7535-1": {
+  "en": "Sorting and grading pelts, hides and skins according to colour, shading, size and density",
+  "ca": "Triar i classificar pells adobades, cuirs i pells segons el color, la tonalitat, la mida i la densitat"
+ },
+ "7535-2": {
+  "en": "Scraping particles of flesh, fat or protective tissue from skins or pelts to clean and soften them",
+  "ca": "Raspar les restes de carn, greix o teixit protector de les pells per netejar-les i estovar-les"
+ },
+ "7535-3": {
+  "en": "Removing hair from skin or hides soaked in lime water",
+  "ca": "Depilar les pells o els cuirs amarats en aigua de calç"
+ },
+ "7535-4": {
+  "en": "Preparing hides by curing them with salt",
+  "ca": "Preparar els cuirs curant-los amb sal"
+ },
+ "7535-5": {
+  "en": "Removing long, coarse hair from pelts and trimming underlying hair to even length",
+  "ca": "Treure el pèl llarg i gruixut de les pells i retallar el pèl de sota a una llargada uniforme"
+ },
+ "7535-6": {
+  "en": "Tanning and dressing pelts to improve lustre and beauty or restore natural appearance of pelts",
+  "ca": "Adobar i preparar les pells per millorar-ne la lluentor i la bellesa o restituir-ne l'aspecte natural"
+ },
+ "7535-7": {
+  "en": "Preparing bark and myrobalan liquor for treating hides or skins",
+  "ca": "Preparar licors d'escorça i de mirobàlan per tractar cuirs o pells"
+ },
+ "7535-8": {
+  "en": "Treating hides and skins in tanning solution to convert them into leather",
+  "ca": "Tractar cuirs i pells en solució adobadora per convertir-los en cuir"
+ },
+ "7535-9": {
+  "en": "Tinting or dyeing furs to enhance natural shades of fur",
+  "ca": "Matisar o tenyir pells per realçar-ne els tons naturals"
+ },
+ "7535-10": {
+  "en": "Removing wrinkles and setting grains on wet hide or skin",
+  "ca": "Treure les arrugues i fixar el gra del cuir o la pell humits"
+ },
+ "7535-11": {
+  "en": "Dressing and applying dyes and stains to leather",
+  "ca": "Preparar el cuir i aplicar-hi tints i tintures"
+ },
+ "7535-12": {
+  "en": "Stretching and smoothing dressed pelts",
+  "ca": "Estirar i allisar les pells adobades"
+ },
+ "7535-13": {
+  "en": "Seasoning leather by applying chemical solution or oil evenly on surface by hand brush and allowing it to dry in open air",
+  "ca": "Assaonar el cuir aplicant de manera uniforme a la superfície una solució química o oli amb un raspall manual i deixant-lo assecar a l'aire lliure"
+ },
+ "7536-1": {
+  "en": "Making, modifying and repairing standard footwear to meet individual requirements",
+  "ca": "Fer, modificar i reparar calçat estàndard per adaptar-lo a les necessitats individuals"
+ },
+ "7536-2": {
+  "en": "Making, modifying and repairing orthopaedic or therapeutic footwear according to doctors' prescriptions, or modifying existing footwear for people with foot problems and special needs",
+  "ca": "Fer, modificar i reparar calçat ortopèdic o terapèutic segons la prescripció mèdica, o modificar calçat existent per a persones amb problemes als peus i necessitats especials"
+ },
+ "7536-3": {
+  "en": "Repairing belts, luggage, purses and similar products",
+  "ca": "Reparar cinturons, maletes, moneders i productes similars"
+ },
+ "7536-4": {
+  "en": "Taking plaster casts of deformed legs or feet to prepare drawings",
+  "ca": "Prendre motlles de guix de cames o peus deformats per preparar dibuixos"
+ },
+ "7536-5": {
+  "en": "Preparing inserts, heel pads and lifts from casts of customers' feet",
+  "ca": "Preparar plantilles, taloneres i alces a partir de motlles dels peus de la clientela"
+ },
+ "7536-6": {
+  "en": "Studying drawings and other specifications to make footwear according to customer’s needs",
+  "ca": "Estudiar dibuixos i altres especificacions per fer calçat segons les necessitats de la clientela"
+ },
+ "7536-7": {
+  "en": "Studying work orders and/or shoe part tags to obtain information about workloads, specifications and the types of materials to be used",
+  "ca": "Estudiar les ordres de treball o les etiquetes de les peces de calçat per obtenir informació sobre la càrrega de feina, les especificacions i els tipus de materials que s'han de fer servir"
+ },
+ "7536-8": {
+  "en": "Checking the texture, colour and strength of leather to ensure that it is adequate for a particular purpose",
+  "ca": "Comprovar la textura, el color i la resistència del cuir per assegurar-se que és adequat per a una finalitat concreta"
+ },
+ "7536-9": {
+  "en": "Cutting out, shaping and padding parts for making leather articles",
+  "ca": "Retallar, donar forma i encoixinar peces per fer articles de cuir"
+ },
+ "7536-10": {
+  "en": "Sewing rips or patching holes to repair articles, such as purses, belts, shoes and luggage",
+  "ca": "Cosir estripades o apedaçar forats per reparar articles com ara moneders, cinturons, sabates i maletes"
+ },
+ "7536-11": {
+  "en": "Removing and examining shoes, shoe parts and designs to verify conformance to specifications such as proper embedding of stitches in channels",
+  "ca": "Retirar i examinar sabates, peces de sabates i dissenys per verificar que s'ajusten a les especificacions, com ara que els punts quedin ben encastats a les regates"
+ },
+ "7536-12": {
+  "en": "Attaching accessories or ornamentation to decorate or protect products",
+  "ca": "Fixar accessoris o ornaments per decorar o protegir els productes"
+ },
+ "7536-13": {
+  "en": "Making and repairing articles such as saddles and harnesses for animals, luggage, handbags, brief-cases, leather bags, belts and other accessories",
+  "ca": "Fer i reparar articles com ara selles i arreus per a animals, maletes, bosses de mà, carteres, bosses de cuir, cinturons i altres complements"
+ },
+ "7541-1": {
+  "en": "Taking safety precautions, such as monitoring dive lengths and depths, and registering with authorities before diving expeditions begin",
+  "ca": "Prendre precaucions de seguretat, com ara controlar la durada i la profunditat de les immersions, i registrar-se davant les autoritats abans de començar les expedicions d'immersió"
+ },
+ "7541-2": {
+  "en": "Checking and maintaining diving equipment such as helmets, masks, air tanks, diving suits, harnesses and gauges",
+  "ca": "Revisar i mantenir l'equip d'immersió, com ara cascos, màscares, ampolles d'aire, vestits d'immersió, arnesos i indicadors de mesura"
+ },
+ "7541-3": {
+  "en": "Descending into water with the aid of diver helpers, using scuba gear or diving suits",
+  "ca": "Submergir-se a l'aigua amb l'ajuda d'auxiliars de busseig, amb equip autònom o amb escafandre"
+ },
+ "7541-4": {
+  "en": "Working under water to lay and repair bridges, piers and harbour-wall foundations",
+  "ca": "Treballar sota l'aigua per construir i reparar fonaments de ponts, molls i dics de port"
+ },
+ "7541-5": {
+  "en": "Inspecting for suspected damage and making minor repairs to ships' hulls and underwater installations",
+  "ca": "Inspeccionar possibles danys i fer reparacions menors als cascos dels vaixells i a les instal·lacions submarines"
+ },
+ "7541-6": {
+  "en": "Reporting on condition of wrecked ships",
+  "ca": "Informar sobre l'estat dels vaixells naufragats"
+ },
+ "7541-7": {
+  "en": "Removing underwater obstructions",
+  "ca": "Retirar obstacles submarins"
+ },
+ "7541-8": {
+  "en": "Drilling holes for underwater blasting",
+  "ca": "Foradar barrinades per a voladures submarines"
+ },
+ "7541-9": {
+  "en": "Performing various underwater tasks connected with salvage work or recovering dead bodies",
+  "ca": "Fer diverses tasques submarines relacionades amb treballs de salvament o de recuperació de cadàvers"
+ },
+ "7541-10": {
+  "en": "Gathering shellfish, sponges and other aquatic life forms",
+  "ca": "Recollir mol·luscs i crustacis, esponges i altres formes de vida aquàtica"
+ },
+ "7541-11": {
+  "en": "Communicating with workers on the surface while under water, using signal lines or telephones",
+  "ca": "Comunicar-se sota l'aigua amb el personal de superfície mitjançant cordes de senyals o telèfons"
+ },
+ "7541-12": {
+  "en": "Obtaining information about diving tasks and environmental conditions",
+  "ca": "Obtenir informació sobre les tasques d'immersió i les condicions ambientals"
+ },
+ "7542-1": {
+  "en": "Ensuring workplace safety and explosives handling, storage and transport procedures and regulations are followed",
+  "ca": "Vetllar pel compliment de la seguretat al lloc de treball i dels procediments i la normativa de manipulació, emmagatzematge i transport d'explosius"
+ },
+ "7542-2": {
+  "en": "Planning and giving instructions for the layout, depth and diameter of blast holes",
+  "ca": "Planificar la disposició, la profunditat i el diàmetre de les barrinades i donar-ne instruccions"
+ },
+ "7542-3": {
+  "en": "Checking depth and cleanliness of blast holes",
+  "ca": "Comprovar la profunditat i la neteja de les barrinades"
+ },
+ "7542-4": {
+  "en": "Determining quantity and type of explosives to be used",
+  "ca": "Determinar la quantitat i el tipus d'explosius que s'han de fer servir"
+ },
+ "7542-5": {
+  "en": "Loading explosives into blast holes",
+  "ca": "Carregar els explosius a les barrinades"
+ },
+ "7542-6": {
+  "en": "Assembling, or directing other workers to assemble, primer charges using detonators and explosive cartridges, and attaching electrical wires, fuses and detonating cords to primers",
+  "ca": "Muntar, o dirigir altre personal perquè les munti, les càrregues iniciadores amb detonadors i cartutxos explosius, i connectar cables elèctrics, metxes i cordons detonants als iniciadors"
+ },
+ "7542-7": {
+  "en": "Connecting wires, fuses and detonator cords into series, testing electrical circuits and repairing malfunctions, and connecting series to blasting machines",
+  "ca": "Connectar en sèrie cables, metxes i cordons detonants, provar els circuits elèctrics i reparar-ne les avaries, i connectar la sèrie als explosors"
+ },
+ "7542-8": {
+  "en": "Covering charges, filling blast holes with rock dust, sand and other materials, and tamping material to compact charges",
+  "ca": "Cobrir les càrregues, omplir les barrinades amb pols de roca, sorra i altres materials, i atacar el material per compactar les càrregues"
+ },
+ "7542-9": {
+  "en": "Ensuring all explosives are detonated, and reporting and attending to misfires",
+  "ca": "Vetllar perquè detonin tots els explosius, i informar de les barrinades fallides i encarregar-se'n"
+ },
+ "7542-10": {
+  "en": "Declaring blast areas safe before and after detonation of explosives",
+  "ca": "Declarar segures les zones de voladura abans i després de la detonació dels explosius"
+ },
+ "7542-11": {
+  "en": "Compiling and maintaining records about usage of explosives in compliance with laws and regulations",
+  "ca": "Elaborar i portar registres sobre l'ús d'explosius d'acord amb la legislació i la normativa"
+ },
+ "7543-1": {
+  "en": "Inspecting and testing products, parts and materials for conformity with specifications and standards",
+  "ca": "Inspeccionar i provar productes, peces i materials per comprovar que s'ajusten a les especificacions i les normes"
+ },
+ "7543-2": {
+  "en": "Grading and classifying natural textile fibres for spinning and winding",
+  "ca": "Classificar i seleccionar fibres tèxtils naturals per a la filatura i el bobinatge"
+ },
+ "7543-3": {
+  "en": "Discarding or rejecting products, materials and equipment not meeting specifications",
+  "ca": "Descartar o rebutjar els productes, els materials i els equips que no compleixen les especificacions"
+ },
+ "7543-4": {
+  "en": "Analysing and interpreting blueprints, data, manuals, and other materials to determine specifications, inspection and testing procedures",
+  "ca": "Analitzar i interpretar plànols, dades, manuals i altres materials per determinar les especificacions i els procediments d'inspecció i de prova"
+ },
+ "7543-5": {
+  "en": "Notifying supervisors and other personnel of production problems, and assisting in identifying and correcting these problems",
+  "ca": "Informar el personal supervisor i altre personal dels problemes de producció, i ajudar a identificar-los i corregir-los"
+ },
+ "7543-6": {
+  "en": "Recording inspection or test data, such as weights, temperatures, grades or moisture content, and quantities inspected or graded",
+  "ca": "Registrar les dades d'inspecció o de prova, com ara pesos, temperatures, categories o contingut d'humitat, i les quantitats inspeccionades o classificades"
+ },
+ "7543-7": {
+  "en": "Marking items with details such as grade and acceptance or rejection status",
+  "ca": "Marcar els articles amb dades com ara la categoria i l'estat d'acceptació o rebuig"
+ },
+ "7543-8": {
+  "en": "Measuring dimensions of products using instruments such as rulers, callipers, gauges, or micrometers",
+  "ca": "Mesurar les dimensions dels productes amb instruments com ara regles, calibres, galgues o micròmetres"
+ },
+ "7543-9": {
+  "en": "Analysing test data and making computations as necessary to determine test results",
+  "ca": "Analitzar les dades de les proves i fer els càlculs necessaris per determinar-ne els resultats"
+ },
+ "7544-1": {
+  "en": "Operating and monitoring equipment for spraying pests and weeds",
+  "ca": "Fer funcionar i vigilar equips per polvoritzar contra plagues i males herbes"
+ },
+ "7544-2": {
+  "en": "Mixing chemicals according to instructions",
+  "ca": "Barrejar productes químics segons les instruccions"
+ },
+ "7544-3": {
+  "en": "Covering areas to specified depths with pesticides, applying knowledge of weather conditions, droplet sizes, elevation-to-distance ratios, and obstructions",
+  "ca": "Cobrir zones amb plaguicides fins a les profunditats especificades, aplicant els coneixements sobre condicions meteorològiques, mida de les gotes, relació entre altura i distància i obstacles"
+ },
+ "7544-4": {
+  "en": "Spraying or releasing chemical solutions or toxic gases and setting traps to kill pests and vermin, such as mice, termites and roaches",
+  "ca": "Polvoritzar o alliberar solucions químiques o gasos tòxics i parar trampes per eliminar plagues i animals nocius, com ara ratolins, tèrmits i paneroles"
+ },
+ "7544-5": {
+  "en": "Lifting, pushing and swinging nozzles, hoses and tubes in order to direct spray over designated areas",
+  "ca": "Aixecar, empènyer i moure broquets, mànegues i tubs per dirigir la polvorització cap a les zones designades"
+ },
+ "7544-6": {
+  "en": "Filling sprayer tanks with water and chemicals",
+  "ca": "Omplir els dipòsits dels polvoritzadors amb aigua i productes químics"
+ },
+ "7544-7": {
+  "en": "Cleaning and servicing machinery to ensure operating efficiency",
+  "ca": "Netejar i revisar la maquinària per garantir-ne l'eficiència de funcionament"
+ },
+ "7549-1": {
+  "en": "Heating, moulding and pressing optical glass to make lens blanks",
+  "ca": "Escalfar, emmotllar i premsar vidre òptic per fer esbossos de lents"
+ },
+ "7549-2": {
+  "en": "Grinding and polishing lens blanks",
+  "ca": "Rectificar i polir esbossos de lents"
+ }
+}

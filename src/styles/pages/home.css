@@ -1,0 +1,157 @@
+/* Home page (/): the occupation search, the six steps and the card to continue a journey. */
+
+.home-search {
+  padding: 14px;
+  margin: 4px 0 14px;
+  border: 1.5px solid var(--ink);
+  border-radius: var(--radius-m);
+  background: var(--card-solid);
+  box-shadow: 3px 3px 0 var(--ink);
+}
+.home-search label {
+  font-family: var(--font-display), serif;
+  font-size: 1.2rem;
+}
+.home-skip {
+  margin-top: 10px;
+  white-space: normal;
+  text-align: left;
+}
+
+/* The six steps on the home page: numbers in a tinted disc, no side stripes. */
+.home-journey {
+  margin: 0 0 14px;
+}
+.home-journey h2 {
+  font-size: 1.05rem;
+  margin: 0 0 8px;
+}
+.home-journey ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 6px;
+}
+.home-journey li {
+  display: grid;
+  grid-template-columns: 26px 1fr;
+  gap: 10px;
+  align-items: start;
+  font-size: 0.96rem;
+}
+.home-journey-n {
+  display: inline-grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--mustard-soft);
+  color: var(--ink);
+  font-weight: 700;
+  font-size: 0.85rem;
+}
+.home-journey p {
+  margin: 10px 0 0;
+  font-weight: 600;
+}
+
+.value-ico {
+  width: 30px;
+  height: 30px;
+  border-radius: 9px;
+  background: var(--paper-2);
+  display: grid;
+  place-items: center;
+  color: var(--ink);
+}
+.value-list {
+  list-style: none;
+  margin: 0 0 12px;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+}
+.value-list li {
+  display: grid;
+  grid-template-columns: 32px 1fr;
+  gap: 10px;
+  align-items: start;
+  font-size: 0.98rem;
+}
+.value-list .value-ico {
+  width: 32px;
+  height: 32px;
+}
+
+.home-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2px 14px;
+  margin: 10px 0 0;
+  color: var(--ink-soft);
+  font-size: 0.88rem;
+}
+.home-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 18px;
+  margin: 4px 0;
+}
+.home-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  font-weight: 600;
+  color: var(--ink);
+  text-underline-offset: 3px;
+}
+
+/* A journey under way: continue where you left it. */
+.resume {
+  display: grid;
+  gap: 10px;
+  align-items: center;
+  margin: 0 0 12px;
+  padding: 10px 12px;
+  border-radius: var(--radius-m);
+  background: var(--ink);
+  color: var(--paper);
+  grid-template-columns: 34px 1fr;
+}
+.resume p {
+  margin: 0;
+  line-height: 1.35;
+  font-size: 0.95rem;
+}
+.resume p span {
+  color: #dfe3ea;
+}
+.resume-ico {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--orange-strong);
+  display: grid;
+  place-items: center;
+}
+.resume .btn {
+  background: var(--paper);
+  border-color: var(--paper);
+  color: var(--ink);
+}
+
+@media (max-width: 520px) {
+  .home-search {
+    padding: 12px;
+    box-shadow: 2px 2px 0 var(--ink);
+  }
+}
+
+@media (max-width: 440px) {
+  .resume .btn {
+    grid-column: 1 / -1;
+  }
+}

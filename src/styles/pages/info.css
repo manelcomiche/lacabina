@@ -1,0 +1,113 @@
+/* Information pages: manual, professionals and the legal texts. */
+
+.legal .panel-body h2 {
+  margin-top: 16px;
+}
+.legal .panel-body ul {
+  margin: 0 0 10px;
+  padding-left: 18px;
+}
+.legal .panel-body li {
+  margin-bottom: 4px;
+}
+
+.can {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.can > div {
+  border-radius: 14px;
+  padding: 10px 14px;
+  border: 1.5px solid var(--line);
+  background: var(--card-solid);
+}
+.can ul {
+  margin: 4px 0 0;
+  padding-left: 18px;
+  font-size: 0.86rem;
+}
+.manual-steps {
+  margin: 0 0 8px;
+  padding-left: 0;
+  list-style: none;
+  display: grid;
+  gap: 8px;
+}
+/* The copilot's state sits right under its heading; the origin tags keep a little air below. */
+.manual-copilot {
+  margin-top: 0;
+}
+.manual-origins {
+  margin-bottom: 6px;
+}
+
+/* /professionals */
+.pro-cta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 14px;
+  margin: 2px 0 16px;
+}
+.pro-doc {
+  flex: 1 1 260px;
+  display: grid;
+  grid-template-columns: 40px 1fr;
+  gap: 10px;
+  align-items: center;
+  padding: 10px 12px;
+  border: 1.5px solid var(--ink);
+  border-radius: var(--radius-m);
+  background: var(--card-solid);
+  box-shadow: 3px 3px 0 var(--ink);
+  text-decoration: none;
+}
+.pro-doc:hover {
+  transform: translateY(-1px);
+}
+.pro-doc b {
+  display: block;
+  font-size: 0.93rem;
+}
+.pro-doc small {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--ink-soft);
+}
+.pro-doc-ico {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-s);
+  background: var(--orange-strong);
+  color: #fff;
+  display: grid;
+  place-items: center;
+}
+.pro .can h2 {
+  margin-top: 0;
+}
+.legal.pro .panel-body ul.pro-uses,
+.legal.pro .panel-body ul.pro-guarantees {
+  list-style: none;
+  padding-left: 0;
+}
+.pro-uses li {
+  margin-bottom: 8px;
+}
+.pro-guarantees li {
+  display: grid;
+  grid-template-columns: 22px 1fr;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+.pro-guarantees svg {
+  margin-top: 3px;
+  color: var(--teal-ink);
+}
+
+@media (max-width: 520px) {
+  .can {
+    grid-template-columns: 1fr;
+  }
+}

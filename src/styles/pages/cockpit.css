@@ -1,0 +1,171 @@
+/* Step «Cabina» (/lectura): task cards, readings and the occupation report (more in screens/cockpit/cockpit.module.css). */
+
+.task-cards {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+}
+.card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 10px;
+  margin-top: 8px;
+}
+.card-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 4px 10px;
+  margin-top: 4px;
+}
+.card-foot details.ref {
+  flex: 1 1 220px;
+  border: none;
+  padding: 0;
+  margin: 0;
+  font-size: 0.92rem;
+}
+.card-foot details.ref summary {
+  font-weight: 600;
+}
+
+.readings {
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+  margin-top: 6px;
+}
+details.ref {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 8px 12px;
+  margin-top: 10px;
+  font-size: 0.84rem;
+}
+details.ref summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+details.ref table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 6px;
+  font-size: 0.88rem;
+}
+details.ref td {
+  padding: 4px 0;
+  border-top: 1px dotted var(--line);
+}
+.ref-body {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 10px;
+  align-items: center;
+}
+.ref-body ul.readings {
+  display: block;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.ref-body ul.readings li {
+  margin: 2px 0;
+}
+
+/* Occupation report. */
+.occ {
+  margin-top: 12px;
+  border-radius: 14px;
+  background: linear-gradient(180deg, #24304d, #1a2238);
+  color: #e9e3d4;
+  padding: 12px 14px 10px;
+}
+.occ header {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-bottom: 8px;
+}
+.occ-k {
+  color: #f2b27a;
+}
+.occ header b {
+  font-family: var(--font-display), serif;
+  font-size: 1rem;
+  color: #fff;
+}
+.occ header .mono {
+  font-size: 0.7rem;
+  color: #b7bfd3;
+  font-weight: 400;
+}
+.occ-row {
+  display: grid;
+  grid-template-columns: 9.5em 1fr 2.6em;
+  grid-template-areas: "src bar val" ". note note";
+  gap: 2px 10px;
+  align-items: center;
+  padding: 6px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+.occ-src {
+  grid-area: src;
+  font-size: 0.78rem;
+  line-height: 1.2;
+}
+.occ-src small {
+  display: block;
+  font-family: var(--font-mono), monospace;
+  font-size: 0.6rem;
+  color: #9aa3b8;
+}
+.occ-bar {
+  grid-area: bar;
+  height: 10px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.1);
+  overflow: hidden;
+}
+.occ-bar i {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, var(--mustard), var(--orange));
+}
+.occ-val {
+  grid-area: val;
+  font-family: var(--font-mono), monospace;
+  font-size: 0.85rem;
+  text-align: right;
+  color: #fff;
+}
+.occ-note {
+  grid-area: note;
+  font-size: 0.7rem;
+  color: #b7bfd3;
+}
+.occ-foot {
+  font-size: 0.7rem;
+  color: #b7bfd3;
+  margin: 6px 0 0;
+}
+
+@container (min-width: 640px) {
+  .task-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 520px) {
+  .ref-body {
+    grid-template-columns: 1fr;
+  }
+  .occ-row {
+    grid-template-columns: 1fr 2.6em;
+    grid-template-areas: "src val" "bar bar" "note note";
+  }
+}

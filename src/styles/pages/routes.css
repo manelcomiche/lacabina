@@ -1,0 +1,110 @@
+/* Routes (/rutes): what you have and what you need, the missions and the map labels (more in screens/routes/routes.module.css). */
+
+.have-need {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  font-size: 0.84rem;
+}
+.have-need ul {
+  margin: 4px 0 0;
+  padding-left: 0;
+  list-style: none;
+}
+.have-need li {
+  padding: 3px 0;
+  display: flex;
+  gap: 6px;
+}
+.have-need .have b {
+  color: var(--teal-ink);
+}
+.have-need .need b {
+  color: var(--orange-ink);
+}
+
+/* Missions (also in the flight plan of the passport). */
+.missions {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  position: relative;
+}
+.missions::before {
+  content: "";
+  position: absolute;
+  left: 13px;
+  top: 14px;
+  bottom: 14px;
+  border-left: 2px dashed var(--line);
+}
+.mission {
+  display: grid;
+  grid-template-columns: 28px 1fr auto;
+  gap: 10px;
+  align-items: center;
+  padding: 6px 0;
+  position: relative;
+  font-size: 0.88rem;
+}
+.mission .dot {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 2px solid var(--line-strong);
+  background: var(--paper);
+  display: grid;
+  place-items: center;
+  z-index: 1;
+  padding: 0;
+}
+.mission.done .dot {
+  background: var(--teal);
+  border-color: var(--teal);
+  color: #fff;
+}
+.mission.done span.t {
+  color: var(--ink-soft);
+  text-decoration: line-through;
+}
+
+/* Labels of the 3D route map (components/three/RouteMap.tsx). */
+.map-label {
+  font-family: var(--font-mono), monospace;
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  background: var(--paper);
+  color: var(--ink);
+  border: 1.5px solid var(--ink);
+  border-radius: 6px;
+  padding: 4px 8px;
+  white-space: nowrap;
+  box-shadow: 2px 2px 0 var(--ink);
+  cursor: pointer;
+}
+.map-label.home {
+  background: var(--mustard);
+}
+.map-label.active {
+  background: var(--orange-strong);
+  color: #fff;
+  border-color: var(--orange-strong);
+  box-shadow: 2px 2px 0 var(--ink);
+}
+
+/* Band layout: phones and portrait tablets (see layout.css). */
+@media (max-width: 759px), (max-aspect-ratio: 85/100) {
+  .map-label {
+    font-size: 9px;
+    padding: 2px 5px;
+    max-width: 110px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+}
+
+@media (max-width: 520px) {
+  .have-need {
+    grid-template-columns: 1fr;
+  }
+}

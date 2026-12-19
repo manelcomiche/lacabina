@@ -1,0 +1,200 @@
+/* The final flight plan of the passport ("Pla de vol" tab). */
+.plan {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+.title {
+  font-size: 1.05rem;
+  margin: 0;
+}
+.lede {
+  margin: 0;
+  font-size: 0.88rem;
+}
+/* "No és una recomanació": a note that sits in the plan's gap, without its own margin. */
+.plan .notice {
+  margin: 0;
+}
+.steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.step {
+  border: 1.5px solid var(--line);
+  border-radius: 14px;
+  background: var(--card-solid);
+  padding: 11px 13px;
+  min-width: 0;
+}
+.step:focus-visible {
+  outline: 3px solid var(--sky-deep);
+  outline-offset: 2px;
+}
+.stepChosen {
+  border-color: var(--teal);
+}
+.stepHead {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+.num {
+  flex: none;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-family: var(--font-mono), monospace;
+  font-size: 0.8rem;
+  font-weight: 600;
+  background: var(--paper);
+  border: 1.5px solid var(--line-strong);
+  color: var(--ink);
+}
+.stepChosen .num {
+  background: var(--teal);
+  border-color: var(--teal);
+  color: #fff;
+}
+.stepName {
+  font-size: 0.98rem;
+  margin: 2px 0 0;
+}
+.hint {
+  margin: 2px 0 0;
+  font-size: 0.8rem;
+  color: var(--ink-soft);
+}
+.body {
+  margin: 8px 0 0 36px;
+  min-width: 0;
+}
+.chosenTitle {
+  margin: 0;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+.chosenTitle a {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+.chosenTitle :global(svg) {
+  margin-left: 4px;
+  vertical-align: -2px;
+}
+.detail {
+  margin: 2px 0 0;
+  font-size: 0.8rem;
+  color: var(--ink-soft);
+  overflow-wrap: anywhere;
+}
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 8px;
+}
+.options {
+  list-style: none;
+  margin: 6px 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px dashed var(--line);
+  border-radius: 10px;
+  padding: 7px 9px;
+  min-width: 0;
+}
+.optionText {
+  flex: 1;
+  min-width: 0;
+}
+.optionTitle {
+  margin: 0;
+  font-size: 0.88rem;
+  overflow-wrap: anywhere;
+}
+.optionActions {
+  flex: none;
+  display: flex;
+  gap: 4px;
+  align-items: center;
+}
+.label {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin: 0 0 3px;
+}
+.small {
+  font-size: 0.8rem;
+  margin: 4px 0 0;
+}
+.topics {
+  border: 0;
+  margin: 6px 0 0;
+  padding: 0;
+  min-width: 0;
+}
+.topics .topicChips {
+  margin: 0;
+}
+.reminder {
+  border: 1.5px dashed var(--line);
+  border-radius: 14px;
+  background: var(--card-solid);
+  padding: 11px 13px;
+}
+.reminder fieldset {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+}
+.reminder legend {
+  font-weight: 600;
+  font-size: 0.92rem;
+  padding: 0;
+  margin-bottom: 4px;
+}
+.when {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  font-size: 0.86rem;
+}
+.when label {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+.reminder .download {
+  margin-top: 8px;
+}
+
+@media (max-width: 520px) {
+  .body {
+    margin-left: 0;
+  }
+  .option {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .optionActions {
+    justify-content: flex-end;
+  }
+}

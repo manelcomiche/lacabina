@@ -1,0 +1,660 @@
+{
+ "_meta": {
+  "estat": "Traducció pròpia, no oficial, pendent de revisió lingüística.",
+  "metode": "Esborrany fet per lots amb assistència d'un model de llenguatge i el glossari comú (glossari.json); revisió d'una mostra de 20 tasques per lot. Les traduccions ja publicades a src/lib/instruments.ts es mantenen.",
+  "font": "OIT WP140, Final_Scores_ISCO08_Gmyrek_et_al_2025.xlsx, commit ce5fc25",
+  "data": "2026-11-24"
+ },
+ "4110-1": {
+  "en": "Recording, preparing, sorting, classifying and filing information",
+  "ca": "Registrar, preparar, ordenar, classificar i arxivar informació"
+ },
+ "4110-2": {
+  "en": "Sorting, opening and sending mail",
+  "ca": "Classificar, obrir i enviar el correu"
+ },
+ "4110-3": {
+  "en": "Photocopying and faxing documents",
+  "ca": "Fotocopiar i enviar documents per fax"
+ },
+ "4110-4": {
+  "en": "Preparing reports and correspondence of a routine nature",
+  "ca": "Preparar informes i correspondència de caràcter rutinari"
+ },
+ "4110-5": {
+  "en": "Recording issue of equipment to staff",
+  "ca": "Registrar el material que es lliura al personal"
+ },
+ "4110-6": {
+  "en": "Responding to telephone or electronic enquiries or forwarding to appropriate person",
+  "ca": "Respondre consultes telefòniques o electròniques, o derivar-les a la persona adequada"
+ },
+ "4110-7": {
+  "en": "Checking figures, preparing invoices and recording details of financial transactions made",
+  "ca": "Comprovar xifres, preparar factures i registrar les dades de les operacions financeres"
+ },
+ "4110-8": {
+  "en": "Transcribing information onto computers, and proofreading and correcting copy",
+  "ca": "Passar informació a l'ordinador, i revisar i corregir textos"
+ },
+ "4120-1": {
+  "en": "Checking, formatting and transcribing correspondence, minutes and reports from dictation, electronic documents or written drafts to conform to office standards, using typewriter, personal computer or other word processing equipment",
+  "ca": "Revisar, donar format i transcriure correspondència, actes i informes a partir de dictats, documents electrònics o esborranys, d'acord amb les normes de l'oficina"
+ },
+ "4120-2": {
+  "en": "Using various computer software packages including spreadsheets to provide administrative support",
+  "ca": "Fer servir diversos programes informàtics, inclosos els fulls de càlcul, per donar suport administratiu"
+ },
+ "4120-3": {
+  "en": "Dealing with incoming or outgoing mail",
+  "ca": "Gestionar el correu d'entrada i de sortida"
+ },
+ "4120-4": {
+  "en": "Scanning, recording and distributing mail, correspondence and documents",
+  "ca": "Escanejar, registrar i distribuir el correu, la correspondència i els documents"
+ },
+ "4120-5": {
+  "en": "Screening requests for meetings or appointments and helping to organize meetings",
+  "ca": "Filtrar les peticions de reunions o cites i ajudar a organitzar reunions"
+ },
+ "4120-6": {
+  "en": "Screening and recording staff-members' leave and other entitlements",
+  "ca": "Revisar i registrar els permisos i altres drets del personal"
+ },
+ "4120-7": {
+  "en": "Organizing and supervising filing systems",
+  "ca": "Organitzar i supervisar els sistemes d'arxiu"
+ },
+ "4120-8": {
+  "en": "Dealing with routine correspondence on their own initiative",
+  "ca": "Gestionar la correspondència rutinària per iniciativa pròpia"
+ },
+ "4131-1": {
+  "en": "Typing written material from rough drafts, corrected copies, voice recordings or shorthand using a computer, word processor or typewriter",
+  "ca": "Mecanografiar textos a partir d'esborranys, còpies corregides, enregistraments de veu o taquigrafia amb un ordinador, un processador de textos o una màquina d'escriure"
+ },
+ "4131-2": {
+  "en": "Checking completed work for proper spelling, grammar, punctuation and formatting",
+  "ca": "Revisar la feina acabada per comprovar-ne l'ortografia, la gramàtica, la puntuació i el format"
+ },
+ "4131-3": {
+  "en": "Gathering and arranging the material to be typed, following instructions",
+  "ca": "Recollir i ordenar el material que s'ha de mecanografiar, seguint les instruccions"
+ },
+ "4131-4": {
+  "en": "Filing and storing completed documents on computer hard drive or disk, or maintain a computer filing system to store, retrieve or update documents",
+  "ca": "Arxivar i desar els documents acabats al disc dur de l'ordinador o en disc, o mantenir un sistema d'arxiu informàtic per desar, recuperar o actualitzar documents"
+ },
+ "4131-5": {
+  "en": "Taking dictation and recording other matter in shorthand",
+  "ca": "Prendre dictats i transcriure altres continguts en taquigrafia"
+ },
+ "4131-6": {
+  "en": "Reproducing the spoken word, environmental sounds and song lyrics as captions for cinema and television programming",
+  "ca": "Reproduir com a subtítols per al cinema i la televisió les paraules dites, els sons ambientals i les lletres de les cançons"
+ },
+ "4131-7": {
+  "en": "Transcribing information recorded in shorthand and on sound recording equipment",
+  "ca": "Transcriure informació enregistrada en taquigrafia i en equips d'enregistrament de so"
+ },
+ "4132-1": {
+  "en": "Receiving and registering invoices, forms, records and other documents for data capture",
+  "ca": "Rebre i registrar factures, formularis, registres i altres documents per a la captura de dades"
+ },
+ "4132-2": {
+  "en": "Entering numerical data, codes and text from source material into computer-compatible storage and processing devices",
+  "ca": "Introduir dades numèriques, codis i text a partir de documents originals en dispositius d'emmagatzematge i tractament compatibles amb l'ordinador"
+ },
+ "4132-3": {
+  "en": "Verifying accuracy and completeness of data and correcting entered data, if needed",
+  "ca": "Verificar l'exactitud i la integritat de les dades i corregir les dades introduïdes, si cal"
+ },
+ "4132-4": {
+  "en": "Operating bookkeeping and calculating machines",
+  "ca": "Fer funcionar màquines de comptabilitat i de càlcul"
+ },
+ "4132-5": {
+  "en": "Importing and exporting data between different database systems and software",
+  "ca": "Importar i exportar dades entre diferents sistemes de bases de dades i programes"
+ },
+ "4211-1": {
+  "en": "Process customer cash deposits and withdrawals, cheques, transfers, bills, credit card payments, money orders, certified cheques and other related banking transactions",
+  "ca": "Tramitar ingressos i retirades d'efectiu de la clientela, xecs, transferències, rebuts, pagaments amb targeta de crèdit, girs postals, xecs conformats i altres operacions bancàries relacionades"
+ },
+ "4211-2": {
+  "en": "Crediting and debiting clients' accounts",
+  "ca": "Abonar i carregar imports als comptes de la clientela"
+ },
+ "4211-3": {
+  "en": "Paying bills and making money transfers on clients' behalf",
+  "ca": "Pagar rebuts i fer transferències de diners en nom de la clientela"
+ },
+ "4211-4": {
+  "en": "Receiving mail, selling postage stamps and conducting other post office counter business such as bill payments, money transfers and related business",
+  "ca": "Rebre correu, vendre segells i fer altres operacions de finestreta d'oficina de correus, com ara pagaments de rebuts, girs de diners i operacions relacionades"
+ },
+ "4211-5": {
+  "en": "Changing money from one currency to another, as requested by clients",
+  "ca": "Canviar diners d'una moneda a una altra, a petició de la clientela"
+ },
+ "4211-6": {
+  "en": "Making records of all transactions and reconciling them with cash balance",
+  "ca": "Registrar totes les operacions i quadrar-les amb el saldo de caixa"
+ },
+ "4212-1": {
+  "en": "Determining risks to decide odds and to hedge or refuse bets",
+  "ca": "Determinar els riscos per fixar les quotes i per cobrir o rebutjar apostes"
+ },
+ "4212-2": {
+  "en": "Preparing and issuing lists of approximate odds",
+  "ca": "Preparar i publicar llistes de quotes aproximades"
+ },
+ "4212-3": {
+  "en": "Distributing cards, rolling dice or spinning a roulette wheel",
+  "ca": "Repartir cartes, llançar daus o fer girar la ruleta"
+ },
+ "4212-4": {
+  "en": "Explaining and interpreting operating rules of a gambling establishment",
+  "ca": "Explicar i interpretar les normes de funcionament d'un establiment de jocs d'atzar"
+ },
+ "4212-5": {
+  "en": "Announcing winning numbers, paying winners and collecting payments from losers",
+  "ca": "Anunciar els números guanyadors, pagar a les persones guanyadores i cobrar a les perdedores"
+ },
+ "4213-1": {
+  "en": "Evaluating articles offered as pledges, calculating interest, and lending money",
+  "ca": "Avaluar els objectes oferts com a penyora, calcular els interessos i prestar diners"
+ },
+ "4213-2": {
+  "en": "Returning articles when the loan is paid or, in the event of non-payment, selling pledged articles",
+  "ca": "Retornar els objectes quan es paga el préstec o, en cas d'impagament, vendre els objectes empenyorats"
+ },
+ "4213-3": {
+  "en": "Lending money as personal loans against success of future harvest and other similar undertakings",
+  "ca": "Prestar diners com a préstecs personals amb la garantia de l'èxit d'una collita futura o d'altres empreses semblants"
+ },
+ "4213-4": {
+  "en": "Collecting loans when the pledge involved the success of future harvest and other similar undertakings",
+  "ca": "Cobrar els préstecs quan la garantia era l'èxit d'una collita futura o d'altres empreses semblants"
+ },
+ "4213-5": {
+  "en": "Keeping a record of items received and money distributed and received",
+  "ca": "Portar un registre dels objectes rebuts i dels diners prestats i cobrats"
+ },
+ "4214-1": {
+  "en": "Tracing and locating debtors",
+  "ca": "Buscar i localitzar persones deutores"
+ },
+ "4214-2": {
+  "en": "Telephoning, visiting, or writing to customers to collect money or arrange for later payments",
+  "ca": "Trucar, visitar o escriure a la clientela per cobrar diners o acordar pagaments posteriors"
+ },
+ "4214-3": {
+  "en": "Preparing reports including amounts collected, and maintain records and files related to collection work",
+  "ca": "Preparar informes amb els imports cobrats, i portar els registres i expedients relacionats amb la feina de cobrament"
+ },
+ "4214-4": {
+  "en": "Recommending legal action or discontinuation of service when payment cannot be otherwise obtained",
+  "ca": "Recomanar accions legals o la suspensió del servei quan no es pot obtenir el pagament d'una altra manera"
+ },
+ "4214-5": {
+  "en": "Asking for and collecting charity payments",
+  "ca": "Demanar i recaptar donatius per a obres benèfiques"
+ },
+ "4221-1": {
+  "en": "Obtaining information about the availability, cost and convenience of different types of transport and accommodation, ascertaining customer’s requirements and advising them on travel arrangements",
+  "ca": "Obtenir informació sobre la disponibilitat, el cost i la conveniència de diferents tipus de transport i d'allotjament, esbrinar les necessitats de la clientela i assessorar-la sobre l'organització del viatge"
+ },
+ "4221-2": {
+  "en": "Providing information about local and regional attractions, sightseeing tours, restaurants, arts and entertainment, and providing maps and brochures",
+  "ca": "Donar informació sobre atraccions locals i regionals, visites turístiques, restaurants, art i espectacles, i proporcionar mapes i fullets"
+ },
+ "4221-3": {
+  "en": "Preparing itineraries",
+  "ca": "Preparar itineraris"
+ },
+ "4221-4": {
+  "en": "Making and confirming reservations for travel, tours and accommodation",
+  "ca": "Fer i confirmar reserves de viatges, circuits i allotjament"
+ },
+ "4221-5": {
+  "en": "Issuing tickets, boarding passes and vouchers",
+  "ca": "Emetre bitllets, targetes d'embarcament i vals"
+ },
+ "4221-6": {
+  "en": "Helping customers in obtaining necessary travel documents such as visas",
+  "ca": "Ajudar la clientela a obtenir els documents de viatge necessaris, com ara visats"
+ },
+ "4221-7": {
+  "en": "Verifying travel documentation and registering passengers and luggage at check-in and departure",
+  "ca": "Verificar la documentació de viatge i registrar els passatgers i passatgeres i l'equipatge a la facturació i a la sortida"
+ },
+ "4221-8": {
+  "en": "Preparing bills and receiving payments",
+  "ca": "Preparar factures i cobrar els pagaments"
+ },
+ "4222-1": {
+  "en": "Dealing with incoming calls and messages from clients, whether to answer queries, handle calls for service or sort out complaints",
+  "ca": "Atendre les trucades i els missatges que arriben de la clientela, ja sigui per respondre consultes, gestionar sol·licituds de servei o resoldre queixes"
+ },
+ "4222-2": {
+  "en": "Identifying requirements and entering events into a computer system",
+  "ca": "Identificar les necessitats i introduir les incidències en un sistema informàtic"
+ },
+ "4222-3": {
+  "en": "Dispatching tasks to other units, when relevant",
+  "ca": "Derivar tasques a altres unitats, quan correspongui"
+ },
+ "4222-4": {
+  "en": "Invoicing or handling payments, where necessary",
+  "ca": "Facturar o gestionar pagaments, quan calgui"
+ },
+ "4222-5": {
+  "en": "Sending letters, information sheets and other documents to clients",
+  "ca": "Enviar cartes, fulls informatius i altres documents a la clientela"
+ },
+ "4222-6": {
+  "en": "Advising clients of additional products or services",
+  "ca": "Informar la clientela sobre altres productes o serveis"
+ },
+ "4223-1": {
+  "en": "Operating switchboards and consoles to connect, hold, transfer, and disconnect telephone calls",
+  "ca": "Fer funcionar centraletes i consoles per connectar, retenir, transferir i desconnectar trucades telefòniques"
+ },
+ "4223-2": {
+  "en": "Making connections for outgoing calls",
+  "ca": "Establir connexions per a les trucades de sortida"
+ },
+ "4223-3": {
+  "en": "Dealing with telephone inquiries and recording messages",
+  "ca": "Atendre consultes telefòniques i prendre nota dels missatges"
+ },
+ "4223-4": {
+  "en": "Forwarding messages to staff or clients",
+  "ca": "Transmetre missatges al personal o a la clientela"
+ },
+ "4223-5": {
+  "en": "Investigating operating system problems and informing repair services",
+  "ca": "Investigar els problemes de funcionament del sistema i avisar els serveis de reparació"
+ },
+ "4224-1": {
+  "en": "Maintaining an inventory of rooms available for occupancy, reservations and room assignments",
+  "ca": "Mantenir un inventari de les habitacions disponibles, les reserves i les assignacions d'habitacions"
+ },
+ "4224-2": {
+  "en": "Registering arriving guests, assigning rooms; verifying customer’s credit and issuing room keys",
+  "ca": "Registrar els hostes que arriben, assignar habitacions, verificar el crèdit de la clientela i lliurar les claus de les habitacions"
+ },
+ "4224-3": {
+  "en": "Providing information regarding hotel services and services available in the community",
+  "ca": "Donar informació sobre els serveis de l'hotel i els serveis disponibles a la zona"
+ },
+ "4224-4": {
+  "en": "Providing information about availability of accommodation and making room reservations",
+  "ca": "Donar informació sobre la disponibilitat d'allotjament i fer reserves d'habitacions"
+ },
+ "4224-5": {
+  "en": "Responding to guests’ requests for housekeeping and maintenance services as well as complaints",
+  "ca": "Respondre les peticions dels hostes relatives als serveis de neteja i manteniment, i també les queixes"
+ },
+ "4224-6": {
+  "en": "Contacting housekeeping or maintenance services when guests report problems",
+  "ca": "Avisar els serveis de neteja o manteniment quan els hostes comuniquen problemes"
+ },
+ "4224-7": {
+  "en": "Compiling and checking guest accounts for charges using computerized or manual systems",
+  "ca": "Elaborar i revisar els càrrecs dels comptes dels hostes amb sistemes informatitzats o manuals"
+ },
+ "4224-8": {
+  "en": "Receiving and forwarding messages in person or using telephone or telephone switchboard",
+  "ca": "Rebre i transmetre missatges en persona o per telèfon o centraleta"
+ },
+ "4224-9": {
+  "en": "Reviewing statements of charges to departing guests and receiving payment",
+  "ca": "Revisar els extractes de càrrecs amb els hostes que marxen i cobrar-los"
+ },
+ "4225-1": {
+  "en": "Answering inquiries about goods services, and policy and providing information about their availability, location, price and related issues",
+  "ca": "Respondre consultes sobre productes, serveis i polítiques, i donar informació sobre la disponibilitat, la ubicació, el preu i altres aspectes relacionats"
+ },
+ "4225-2": {
+  "en": "Responding to inquiries about problems and providing advice, information and assistance",
+  "ca": "Respondre consultes sobre problemes i oferir assessorament, informació i ajuda"
+ },
+ "4225-3": {
+  "en": "Recording information about inquiries and complaints",
+  "ca": "Registrar informació sobre les consultes i les queixes"
+ },
+ "4225-4": {
+  "en": "Referring complex inquiries to team leaders or expert advisers",
+  "ca": "Derivar les consultes complexes als caps d'equip o al personal assessor especialitzat"
+ },
+ "4225-5": {
+  "en": "Issuing relevant forms, information kits and brochures to interested parties",
+  "ca": "Lliurar els formularis, els dossiers informatius i els fullets corresponents a les persones interessades"
+ },
+ "4226-1": {
+  "en": "Receiving and welcoming visitors, guests or clients",
+  "ca": "Rebre i acollir visitants, convidats o clients"
+ },
+ "4226-2": {
+  "en": "Making appointments for clients",
+  "ca": "Donar cita a la clientela"
+ },
+ "4226-3": {
+  "en": "Dealing with telephone requests for information or appointments",
+  "ca": "Atendre peticions telefòniques d'informació o de cites"
+ },
+ "4226-4": {
+  "en": "Directing clients to appropriate location or person",
+  "ca": "Adreçar la clientela al lloc o a la persona adequats"
+ },
+ "4226-5": {
+  "en": "Supplying information pamphlets, brochures or forms",
+  "ca": "Proporcionar opuscles, fullets o formularis informatius"
+ },
+ "4227-1": {
+  "en": "Contacting individuals by telephone or in person and explaining the purpose of the interview",
+  "ca": "Contactar amb persones per telèfon o en persona i explicar-los l'objectiu de l'entrevista"
+ },
+ "4227-2": {
+  "en": "Asking questions following the outlines of questionnaires and surveys",
+  "ca": "Fer preguntes seguint el guió dels qüestionaris i les enquestes"
+ },
+ "4227-3": {
+  "en": "Recording responses on paper or entering responses directly into a computer database through computer-assisted interviewing systems",
+  "ca": "Anotar les respostes en paper o introduir-les directament en una base de dades informàtica mitjançant sistemes d'entrevista assistida per ordinador"
+ },
+ "4227-4": {
+  "en": "Identifying and resolving inconsistencies in responses",
+  "ca": "Detectar i resoldre incoherències en les respostes"
+ },
+ "4227-5": {
+  "en": "Providing feedback to survey sponsors concerning problems in obtaining valid data",
+  "ca": "Informar les entitats que encarreguen l'enquesta dels problemes per obtenir dades vàlides"
+ },
+ "4229-1": {
+  "en": "Interviewing patients to obtain and process information required to provide hospital services",
+  "ca": "Entrevistar pacients per obtenir i tramitar la informació necessària per prestar serveis hospitalaris"
+ },
+ "4229-2": {
+  "en": "Interviewing applicants for public assistance to gather information pertinent to their application",
+  "ca": "Entrevistar les persones que sol·liciten ajuts públics per recollir la informació rellevant per a la sol·licitud"
+ },
+ "4229-3": {
+  "en": "Verifying the accuracy of information provided",
+  "ca": "Verificar l'exactitud de la informació facilitada"
+ },
+ "4229-4": {
+  "en": "Initiating procedures to grant, modify, deny or terminate assistance",
+  "ca": "Iniciar els procediments per concedir, modificar, denegar o retirar els ajuts"
+ },
+ "4229-5": {
+  "en": "Providing information and answering questions concerning benefits and claims procedures",
+  "ca": "Donar informació i respondre preguntes sobre les prestacions i els procediments de reclamació"
+ },
+ "4229-6": {
+  "en": "Referring patients or applicants to other organizations if they are ineligible for services",
+  "ca": "Derivar pacients o sol·licitants a altres organitzacions si no tenen dret als serveis"
+ },
+ "4311-1": {
+  "en": "Checking figures, postings and documents for correct entry, mathematical accuracy and proper codes",
+  "ca": "Comprovar xifres, assentaments i documents per verificar que estan ben registrats, que els càlculs són exactes i que els codis són correctes"
+ },
+ "4311-2": {
+  "en": "Operating computers programmed with accounting software to record, store and analyse information",
+  "ca": "Fer servir ordinadors amb programari de comptabilitat per registrar, desar i analitzar informació"
+ },
+ "4311-3": {
+  "en": "Classifying, recording and summarizing numerical and financial data to compile and keep financial records, using journals and ledgers or computers",
+  "ca": "Classificar, registrar i resumir dades numèriques i financeres per elaborar i mantenir els registres comptables, en llibres o amb ordinador"
+ },
+ "4311-4": {
+  "en": "Calculating, preparing and issuing bills, invoices, account statements and other financial statements according to established procedures",
+  "ca": "Calcular, preparar i emetre rebuts, factures, extractes de compte i altres estats financers d'acord amb els procediments establerts"
+ },
+ "4311-5": {
+  "en": "Compiling statistical, financial, accounting or auditing reports and tables pertaining to such matters as cash receipts, expenditures, accounts payable and receivable, and profits and losses",
+  "ca": "Elaborar informes i taules estadístics, financers, comptables o d'auditoria sobre qüestions com ara cobraments en efectiu, despeses, comptes a pagar i a cobrar, i guanys i pèrdues"
+ },
+ "4312-1": {
+  "en": "Processing insurance enrolments, cancellations, claims transactions, policy changes and payments",
+  "ca": "Tramitar altes, baixes, sinistres, canvis de pòlissa i pagaments d'assegurances"
+ },
+ "4312-2": {
+  "en": "Obtaining and compiling statistical or actuarial data based on routine or special sources of information",
+  "ca": "Obtenir i recopilar dades estadístiques o actuarials a partir de fonts d'informació habituals o especials"
+ },
+ "4312-3": {
+  "en": "Calculating totals, averages, percentages and other details and presenting them in the required tabular form",
+  "ca": "Calcular totals, mitjanes, percentatges i altres detalls i presentar-los en el format de taula requerit"
+ },
+ "4312-4": {
+  "en": "Preparing financial documents, and calculating interest or brokerage charges and stamp duties payable",
+  "ca": "Preparar documents financers i calcular els interessos o les comissions d'intermediació i els impostos de timbre que s'han de pagar"
+ },
+ "4312-5": {
+  "en": "Maintaining records of bonds, shares and other securities bought or sold on behalf of clients or employer",
+  "ca": "Portar registres dels bons, les accions i altres valors comprats o venuts per compte de la clientela o de l'empresa"
+ },
+ "4313-1": {
+  "en": "Maintaining records of employee attendance, leave and overtime to calculate pay and benefit entitlements, using manual or computerized systems",
+  "ca": "Portar registres de l'assistència, els permisos i les hores extres del personal per calcular el sou i les prestacions a què té dret, amb sistemes manuals o informatitzats"
+ },
+ "4313-2": {
+  "en": "Preparing and verifying statements of earnings for employees, indicating gross and net salaries and deductions such as taxes, union dues, garnishments and insurance and pension plans",
+  "ca": "Preparar i verificar les nòmines del personal, amb el sou brut i el net i les deduccions com ara impostos, quotes sindicals, embargaments i assegurances i plans de pensions"
+ },
+ "4313-3": {
+  "en": "Preparing employee payments and benefit payments by cheque or electronic transfer",
+  "ca": "Preparar els pagaments del sou i de les prestacions del personal per xec o per transferència electrònica"
+ },
+ "4313-4": {
+  "en": "Reviewing time sheets, work charts, wage computation and other information to detect and reconcile payroll discrepancies",
+  "ca": "Revisar els fulls d'hores, els quadres de treball, el càlcul dels salaris i altra informació per detectar i resoldre discrepàncies en les nòmines"
+ },
+ "4313-5": {
+  "en": "Verifying attendance, hours worked and pay adjustments, and posting information onto designated records",
+  "ca": "Verificar l'assistència, les hores treballades i els ajustos de sou, i anotar la informació als registres corresponents"
+ },
+ "4321-1": {
+  "en": "Arranging and controlling receipt and dispatch of goods and keeping relevant records",
+  "ca": "Organitzar i controlar la recepció i l'expedició de mercaderies i portar els registres corresponents"
+ },
+ "4321-2": {
+  "en": "Maintaining stock records, verifying issue of goods, estimating needs and making requisitions of new stocks",
+  "ca": "Portar els registres d'existències, verificar les sortides de mercaderies, estimar les necessitats i fer comandes d'existències noves"
+ },
+ "4321-3": {
+  "en": "Receiving, storing and issuing tools, spare parts, or various equipment and maintaining relevant records",
+  "ca": "Rebre, emmagatzemar i lliurar eines, recanvis o equips diversos i portar els registres corresponents"
+ },
+ "4321-4": {
+  "en": "Weighing goods received or produced, or for issue or dispatch and maintaining relevant records",
+  "ca": "Pesar les mercaderies rebudes o produïdes, o les que s'han de lliurar o expedir, i portar els registres corresponents"
+ },
+ "4321-5": {
+  "en": "Compiling inventories of furniture and other items received for storage",
+  "ca": "Elaborar inventaris dels mobles i altres articles rebuts per emmagatzemar"
+ },
+ "4322-1": {
+  "en": "Computing quantities, qualities and types of materials required by production programme",
+  "ca": "Calcular les quantitats, les qualitats i els tipus de materials que requereix el programa de producció"
+ },
+ "4322-2": {
+  "en": "Preparing production requirements schedules, ensuring that materials are available when needed, and keeping relevant records",
+  "ca": "Preparar els calendaris de necessitats de producció, vetllar perquè els materials estiguin disponibles quan calgui i portar els registres corresponents"
+ },
+ "4322-3": {
+  "en": "Preparing or assisting in the preparation of production operation schedules on the basis of customers' orders and production capacity and performance",
+  "ca": "Preparar o ajudar a preparar els calendaris de les operacions de producció a partir de les comandes de la clientela i de la capacitat i el rendiment de producció"
+ },
+ "4322-4": {
+  "en": "Verifying stocks, arranging deliveries and investigating delays",
+  "ca": "Verificar les existències, organitzar els lliuraments i investigar els retards"
+ },
+ "4322-5": {
+  "en": "Recording and coordinating the flow of work and materials between departments",
+  "ca": "Registrar i coordinar el flux de feina i de materials entre departaments"
+ },
+ "4323-1": {
+  "en": "Keeping records of operational aspects and coordinating the timing of passenger and freight transport",
+  "ca": "Portar registres dels aspectes operatius i coordinar els horaris del transport de passatgers i de mercaderies"
+ },
+ "4323-2": {
+  "en": "Directing train routings within a division or zone of a railway system and keeping related records",
+  "ca": "Dirigir els itineraris dels trens dins d'una divisió o zona d'una xarxa ferroviària i portar-ne els registres corresponents"
+ },
+ "4323-3": {
+  "en": "Directing, controlling and keeping records of freight handling at a railway yard",
+  "ca": "Dirigir i controlar la manipulació de mercaderies en una estació de classificació ferroviària i portar-ne els registres"
+ },
+ "4323-4": {
+  "en": "Coordinating and keeping records of operational activities concerning road transport, such as allocation and scheduling of vehicles and drivers, loading and unloading of vehicles and storage of goods in transit",
+  "ca": "Coordinar i portar els registres de les activitats operatives del transport per carretera, com ara l'assignació i la planificació de vehicles i personal de conducció, la càrrega i descàrrega de vehicles i l'emmagatzematge de mercaderies en trànsit"
+ },
+ "4323-5": {
+  "en": "Coordinating and keeping records of operational activities concerning air transport of passengers and freight, such as passenger lists and freight manifests",
+  "ca": "Coordinar i portar els registres de les activitats operatives del transport aeri de passatgers i mercaderies, com ara les llistes de passatgers i els manifests de càrrega"
+ },
+ "4323-6": {
+  "en": "Preparing reports for management",
+  "ca": "Preparar informes per a la direcció"
+ },
+ "4411-1": {
+  "en": "Issuing and receiving library books and other materials",
+  "ca": "Prestar i recollir llibres i altres materials de la biblioteca"
+ },
+ "4411-2": {
+  "en": "Placing books and other library materials on shelves",
+  "ca": "Col·locar als prestatges els llibres i altres materials de la biblioteca"
+ },
+ "4411-3": {
+  "en": "Performing clerical activities such as manual and electronic filing, word processing and occasional typing",
+  "ca": "Fer tasques administratives com ara arxivar en paper i en format electrònic, tractar textos i mecanografiar ocasionalment"
+ },
+ "4411-4": {
+  "en": "Maintaining journal subscriptions",
+  "ca": "Gestionar les subscripcions a revistes"
+ },
+ "4411-5": {
+  "en": "Assisting library users in accessing basic library materials and making interlibrary loans",
+  "ca": "Ajudar les persones usuàries de la biblioteca a accedir als materials bàsics i tramitar préstecs interbibliotecaris"
+ },
+ "4411-6": {
+  "en": "Maintaining library records relating to the acquisition, issue and return of books and other materials",
+  "ca": "Portar els registres de la biblioteca relatius a l'adquisició, el préstec i la devolució de llibres i altres materials"
+ },
+ "4412-1": {
+  "en": "Performing mail-handling duties in public post offices or privately owned delivery establishments",
+  "ca": "Fer tasques de tractament del correu en oficines de correus públiques o en empreses privades de missatgeria"
+ },
+ "4412-2": {
+  "en": "Sorting and delivering mail to private houses and businesses",
+  "ca": "Classificar i repartir el correu a domicilis particulars i a empreses"
+ },
+ "4412-3": {
+  "en": "Providing delivery confirmation records when requested by the client",
+  "ca": "Proporcionar justificants d'entrega quan la clientela ho demana"
+ },
+ "4412-4": {
+  "en": "Sorting and keeping simple records of incoming and outgoing correspondence and dispatching outgoing mail in various establishments",
+  "ca": "Classificar i portar registres senzills de la correspondència d'entrada i de sortida i expedir el correu de sortida en diversos establiments"
+ },
+ "4413-1": {
+  "en": "Converting information into codes and classifying information by codes for data-processing purposes",
+  "ca": "Convertir informació en codis i classificar-la per codis per al tractament de dades"
+ },
+ "4413-2": {
+  "en": "Comparing proofs of texts and related material prepared for printing with original material, correcting errors and marking texts for printer according to the established rules",
+  "ca": "Comparar les proves dels textos i del material relacionat preparat per a la impremta amb els originals, corregir els errors i marcar els textos per a la impremta segons les normes establertes"
+ },
+ "4413-3": {
+  "en": "Sorting forms and marking them with identification numbers",
+  "ca": "Classificar formularis i marcar-los amb números d'identificació"
+ },
+ "4413-4": {
+  "en": "Sorting documents for filing or to collate sets of pages",
+  "ca": "Classificar documents per arxivar-los o per ordenar jocs de pàgines"
+ },
+ "4413-5": {
+  "en": "Addressing circulars and envelopes by hand",
+  "ca": "Escriure a mà l'adreça de circulars i sobres"
+ },
+ "4414-1": {
+  "en": "Reading letters and other written matter to persons who are unable to read or write and providing necessary interpretation and information",
+  "ca": "Llegir cartes i altres textos escrits a persones que no saben llegir ni escriure i oferir-los la interpretació i la informació necessàries"
+ },
+ "4414-2": {
+  "en": "Writing letters and completing forms on behalf of others",
+  "ca": "Escriure cartes i omplir formularis en nom d'altres persones"
+ },
+ "4414-3": {
+  "en": "Offering advice to individuals and interpreting and helping with the completion of government and other official forms",
+  "ca": "Assessorar les persones i interpretar i ajudar a omplir formularis de l'Administració i altres formularis oficials"
+ },
+ "4415-1": {
+  "en": "Sorting or classifying materials according to guidelines such as content, purpose, user criteria, or chronological, alphabetical, or numerical order",
+  "ca": "Ordenar o classificar materials segons criteris com ara el contingut, la finalitat, les necessitats de les persones usuàries o l'ordre cronològic, alfabètic o numèric"
+ },
+ "4415-2": {
+  "en": "Filing material in drawers, cabinets and storage boxes",
+  "ca": "Arxivar material en calaixos, armaris i caixes d'emmagatzematge"
+ },
+ "4415-3": {
+  "en": "Locating and remove materials from files when requested",
+  "ca": "Localitzar i retirar materials dels arxius quan es demanen"
+ },
+ "4415-4": {
+  "en": "Keeping records of materials filed and removed",
+  "ca": "Portar registres dels materials arxivats i retirats"
+ },
+ "4415-5": {
+  "en": "Photocopying, scanning or faxing documents",
+  "ca": "Fotocopiar, escanejar o enviar documents per fax"
+ },
+ "4416-1": {
+  "en": "Updating information on, employment history, salaries, performance evaluations, qualifications and training and leave taken and accumulated",
+  "ca": "Actualitzar la informació sobre la trajectòria laboral, els sous, les avaluacions del rendiment, les qualificacions i la formació, i els permisos gaudits i acumulats"
+ },
+ "4416-2": {
+  "en": "Initiating records for newly appointed workers and checking records for completeness",
+  "ca": "Obrir expedients per al personal de nova incorporació i comprovar que els expedients són complets"
+ },
+ "4416-3": {
+  "en": "Processing applications for employment and promotions and advising applicants of results",
+  "ca": "Tramitar les sol·licituds d'ocupació i de promoció i comunicar-ne el resultat a les persones sol·licitants"
+ },
+ "4416-4": {
+  "en": "Receiving and answering inquiries about employment entitlements and conditions",
+  "ca": "Rebre i respondre consultes sobre els drets i les condicions laborals"
+ },
+ "4416-5": {
+  "en": "Sending out job applications and announcements of job openings and job examinations",
+  "ca": "Enviar sol·licituds d'ocupació i anuncis de llocs de treball vacants i d'exàmens de selecció"
+ },
+ "4416-6": {
+  "en": "Maintaining and updating manual and computerized filing and registration systems, and compiling and preparing reports and documents relating to personnel activities",
+  "ca": "Mantenir i actualitzar els sistemes manuals i informatitzats d'arxiu i registre, i recopilar i preparar informes i documents relacionats amb la gestió del personal"
+ },
+ "4416-7": {
+  "en": "Storing and retrieving personnel records and files on request",
+  "ca": "Desar i recuperar els registres i els expedients del personal quan es demanen"
+ },
+ "4419-1": {
+  "en": "Receiving customers' orders for classified advertising, writing and editing copy, calculating advertising rates and billing customers",
+  "ca": "Rebre les comandes d'anuncis classificats de la clientela, redactar-ne i revisar-ne el text, calcular les tarifes publicitàries i facturar-les a la clientela"
+ },
+ "4419-2": {
+  "en": "Writing business and government correspondence such as replies to requests for information and assistance, damage claims, credit and billing enquiries and service complaints",
+  "ca": "Redactar correspondència comercial i administrativa, com ara respostes a peticions d'informació i d'ajuda, reclamacions per danys, consultes sobre crèdit i facturació i queixes sobre el servei"
+ },
+ "4419-3": {
+  "en": "Assisting in the preparation of periodicals, advertisements, catalogues, directories and other material for publication",
+  "ca": "Ajudar a preparar publicacions periòdiques, anuncis, catàlegs, directoris i altres materials per publicar"
+ },
+ "4419-4": {
+  "en": "Reading newspapers, magazines, press releases and other publications to locate and file articles of interest to staff and clients",
+  "ca": "Llegir diaris, revistes, comunicats de premsa i altres publicacions per localitzar i arxivar articles d'interès per al personal i la clientela"
+ }
+}

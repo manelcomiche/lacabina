@@ -1,0 +1,2352 @@
+{
+ "_meta": {
+  "estat": "Traducció pròpia, no oficial, pendent de revisió lingüística.",
+  "metode": "Esborrany fet per lots amb assistència d'un model de llenguatge i el glossari comú (glossari.json); revisió d'una mostra de 20 tasques per lot. Les traduccions ja publicades a src/lib/instruments.ts es mantenen.",
+  "font": "OIT WP140, Final_Scores_ISCO08_Gmyrek_et_al_2025.xlsx, commit ce5fc25",
+  "data": "2026-11-24"
+ },
+ "3111-1": {
+  "en": "Collecting samples and preparing materials and equipment for experiments, tests and analyses",
+  "ca": "Recollir mostres i preparar materials i equips per a experiments, proves i anàlisis"
+ },
+ "3111-2": {
+  "en": "Carrying out routine laboratory tests and performing a variety of technical support functions to assist chemical and physical scientists in research, development, analysis and testing",
+  "ca": "Fer proves rutinàries de laboratori i exercir diverses funcions de suport tècnic per ajudar el personal científic de les ciències químiques i físiques en tasques de recerca, desenvolupament, anàlisi i assaig"
+ },
+ "3111-3": {
+  "en": "Controlling the quality and quantity of laboratory supplies by testing samples and monitoring usage and preparing detailed estimates of quantities and costs of materials and labour required for projects, according to the specifications given",
+  "ca": "Controlar la qualitat i la quantitat dels subministraments de laboratori mitjançant l'anàlisi de mostres i el seguiment del consum, i preparar estimacions detallades de les quantitats i els costos dels materials i de la mà d'obra necessaris per als projectes, d'acord amb les especificacions donades"
+ },
+ "3111-4": {
+  "en": "Setting up, operating, and maintaining laboratory instruments and equipment, monitoring experiments, making observations, and calculating and recording results",
+  "ca": "Preparar, fer funcionar i mantenir instruments i equips de laboratori, fer el seguiment dels experiments, fer observacions i calcular i registrar els resultats"
+ },
+ "3111-5": {
+  "en": "Preparing materials for experimentation such as freezing and slicing specimens and mixing chemicals",
+  "ca": "Preparar materials per a l'experimentació, com ara congelar i seccionar espècimens i barrejar productes químics"
+ },
+ "3111-6": {
+  "en": "Collecting and testing earth and water samples, recording observations and analysing data in support of geologists or geophysicists",
+  "ca": "Recollir i analitzar mostres de sòl i d'aigua, registrar observacions i analitzar dades per donar suport al personal de geologia o de geofísica"
+ },
+ "3112-1": {
+  "en": "Performing or assisting with field and laboratory tests of soils and construction materials",
+  "ca": "Fer proves de camp i de laboratori de sòls i materials de construcció, o col·laborar-hi"
+ },
+ "3112-2": {
+  "en": "Providing technical assistance connected with the construction of buildings and other structures, and with surveys or the preparation of survey reports",
+  "ca": "Prestar assistència tècnica en la construcció d'edificis i altres estructures, i en els aixecaments topogràfics o la preparació dels informes corresponents"
+ },
+ "3112-3": {
+  "en": "Ensuring compliance with design specifications, relevant legislation and regulations, and maintenance of desired standards of materials and work",
+  "ca": "Vetllar pel compliment de les especificacions de disseny i de la legislació i la normativa aplicables, i pel manteniment dels estàndards exigits als materials i a l'obra"
+ },
+ "3112-4": {
+  "en": "Applying technical knowledge of building and civil engineering principles and practices in order to identify and solve problems arising",
+  "ca": "Aplicar coneixements tècnics dels principis i les pràctiques de l'edificació i l'enginyeria civil per identificar i resoldre els problemes que sorgeixin"
+ },
+ "3112-5": {
+  "en": "Assisting with the preparation of detailed estimates of quantities and costs of materials and labour required for projects, according to the specifications given",
+  "ca": "Col·laborar en l'elaboració d'estimacions detallades de les quantitats i els costos dels materials i de la mà d'obra necessaris per als projectes, d'acord amb les especificacions donades"
+ },
+ "3112-6": {
+  "en": "Organizing maintenance and repairs",
+  "ca": "Organitzar el manteniment i les reparacions"
+ },
+ "3112-7": {
+  "en": "Inspecting buildings and structures during and after construction to ensure that they comply with building, grading, zoning and safety laws and approved plans, specifications and standards, as well as with other rules concerning quality and safety of buildings",
+  "ca": "Inspeccionar edificis i estructures durant la construcció i després per vetllar perquè compleixin les lleis d'edificació, d'anivellament de terrenys, d'ordenació urbanística i de seguretat, els plànols, les especificacions i les normes aprovats, i altres normes sobre la qualitat i la seguretat dels edificis"
+ },
+ "3112-8": {
+  "en": "Inspecting industrial plant, hotels, cinemas and other buildings and structures to detect fire hazards and advise on how they can be removed",
+  "ca": "Inspeccionar plantes industrials, hotels, cinemes i altres edificis i estructures per detectar riscos d'incendi i assessorar sobre com eliminar-los"
+ },
+ "3112-9": {
+  "en": "Advising on the installation of fire detectors and sprinkler systems and the use of materials in the construction of buildings, and means of transportation to reduce risk of fire and extent of damage and danger if fire occurs",
+  "ca": "Assessorar sobre la instal·lació de detectors d'incendi i sistemes de ruixadors, i sobre l'ús de materials en la construcció d'edificis i de mitjans de transport per reduir el risc d'incendi i, si se'n produeix un, l'abast dels danys i del perill"
+ },
+ "3113-1": {
+  "en": "Providing technical assistance in research on and development of electrical equipment and facilities, or testing prototypes",
+  "ca": "Prestar assistència tècnica en la recerca i el desenvolupament d'equips i instal·lacions elèctrics, o provar prototips"
+ },
+ "3113-2": {
+  "en": "Designing and preparing blueprints of electrical installations and circuitry according to the specifications given",
+  "ca": "Dissenyar i preparar plànols d'instal·lacions i circuits elèctrics d'acord amb les especificacions donades"
+ },
+ "3113-3": {
+  "en": "Preparing detailed estimates of quantities and costs of materials and labour required for manufacture and installation, according to the specifications given",
+  "ca": "Elaborar estimacions detallades de les quantitats i els costos dels materials i de la mà d'obra necessaris per a la fabricació i la instal·lació, d'acord amb les especificacions donades"
+ },
+ "3113-4": {
+  "en": "Monitoring technical aspects of the manufacture, installation, utilization, maintenance and repair of electrical systems and equipment to ensure satisfactory performance and compliance with specifications and regulations",
+  "ca": "Supervisar els aspectes tècnics de la fabricació, la instal·lació, la utilització, el manteniment i la reparació de sistemes i equips elèctrics per garantir-ne un funcionament satisfactori i el compliment de les especificacions i la normativa"
+ },
+ "3113-5": {
+  "en": "Planning installation methods, checking completed installation for safety and controls or undertaking the initial running of the new electrical equipment or systems",
+  "ca": "Planificar els mètodes d'instal·lació, comprovar la seguretat i els controls de la instal·lació acabada o encarregar-se de la posada en marxa inicial dels nous equips o sistemes elèctrics"
+ },
+ "3113-6": {
+  "en": "Assembling, installing, testing, calibrating, modifying and repairing electrical equipment and installations to conform with regulations and safety requirements",
+  "ca": "Muntar, instal·lar, provar, calibrar, modificar i reparar equips i instal·lacions elèctrics d'acord amb la normativa i els requisits de seguretat"
+ },
+ "3114-1": {
+  "en": "Providing technical assistance in research and development of electronic equipment, or testing prototypes",
+  "ca": "Prestar assistència tècnica en la recerca i el desenvolupament d'equips electrònics, o provar prototips"
+ },
+ "3114-2": {
+  "en": "Designing and preparing blueprints of electronic circuitry according to the specifications given",
+  "ca": "Dissenyar i preparar plànols de circuits electrònics d'acord amb les especificacions donades"
+ },
+ "3114-3": {
+  "en": "Preparing detailed estimates of quantities and costs of materials and labour required for the manufacture and installation of electronic equipment, according to the specifications given",
+  "ca": "Elaborar estimacions detallades de les quantitats i els costos dels materials i de la mà d'obra necessaris per a la fabricació i la instal·lació d'equips electrònics, d'acord amb les especificacions donades"
+ },
+ "3114-4": {
+  "en": "Monitoring technical aspects of the manufacture, utilization, maintenance and repair of electronic equipment to ensure satisfactory performance and ensure compliance with specifications and regulations",
+  "ca": "Supervisar els aspectes tècnics de la fabricació, la utilització, el manteniment i la reparació d'equips electrònics per garantir-ne un funcionament satisfactori i el compliment de les especificacions i la normativa"
+ },
+ "3114-5": {
+  "en": "Assisting in the design, development, installation, operation and maintenance of electronic systems",
+  "ca": "Col·laborar en el disseny, el desenvolupament, la instal·lació, el funcionament i el manteniment de sistemes electrònics"
+ },
+ "3114-6": {
+  "en": "Planning installation methods, checking completed installation for safety and controls or undertaking the initial running of the new electronic equipment or system",
+  "ca": "Planificar els mètodes d'instal·lació, comprovar la seguretat i els controls de la instal·lació acabada o encarregar-se de la posada en marxa inicial dels nous equips o sistemes electrònics"
+ },
+ "3114-7": {
+  "en": "Conducting tests of electronic systems, collecting and analysing data, and assembling circuitry in support of electronics engineers",
+  "ca": "Fer proves de sistemes electrònics, recollir i analitzar dades i muntar circuits per donar suport al personal d'enginyeria electrònica"
+ },
+ "3115-1": {
+  "en": "Providing technical assistance in research on and development of machines and mechanical installations, facilities and components, or testing prototypes",
+  "ca": "Prestar assistència tècnica en la recerca i el desenvolupament de màquines i d'instal·lacions, equipaments i components mecànics, o provar prototips"
+ },
+ "3115-2": {
+  "en": "Designing and preparing layouts of machines and mechanical installations, facilities and components according to the specifications given",
+  "ca": "Dissenyar i preparar plànols de disposició de màquines i d'instal·lacions, equipaments i components mecànics d'acord amb les especificacions donades"
+ },
+ "3115-3": {
+  "en": "Preparing detailed estimates of quantities and costs of materials and labour required for manufacture and installation according to the specifications given",
+  "ca": "Elaborar estimacions detallades de les quantitats i els costos dels materials i de la mà d'obra necessaris per a la fabricació i la instal·lació, d'acord amb les especificacions donades"
+ },
+ "3115-4": {
+  "en": "Monitoring technical aspects of manufacture, utilization, maintenance and repair of machines and mechanical installations, facilities and components to ensure satisfactory performance and compliance with specifications and regulations",
+  "ca": "Supervisar els aspectes tècnics de la fabricació, la utilització, el manteniment i la reparació de màquines i d'instal·lacions, equipaments i components mecànics per garantir-ne un funcionament satisfactori i el compliment de les especificacions i la normativa"
+ },
+ "3115-5": {
+  "en": "Developing and monitoring the implementation of safety standards and procedures for marine survey work in relation to ships' hulls, equipment and cargoes",
+  "ca": "Elaborar normes i procediments de seguretat per a les inspeccions navals dels cascos, els equips i les càrregues dels vaixells, i fer el seguiment de la seva aplicació"
+ },
+ "3115-6": {
+  "en": "Assembling and installing new and modified mechanical assemblies, components, machine tools and controls, and hydraulic power systems",
+  "ca": "Muntar i instal·lar conjunts mecànics, components, màquines eina i controls, nous o modificats, i sistemes de potència hidràulica"
+ },
+ "3115-7": {
+  "en": "Conducting tests of mechanical systems, collecting and analysing data and assembling and installing mechanical assemblies in support of mechanical engineers",
+  "ca": "Fer proves de sistemes mecànics, recollir i analitzar dades i muntar i instal·lar conjunts mecànics per donar suport al personal d'enginyeria mecànica"
+ },
+ "3115-8": {
+  "en": "Ensuring that mechanical engineering designs and finished work are within specifications, regulations and contract provisions",
+  "ca": "Vetllar perquè els dissenys d'enginyeria mecànica i els treballs acabats s'ajustin a les especificacions, la normativa i les clàusules contractuals"
+ },
+ "3116-1": {
+  "en": "Assisting in research on and development of industrial chemical processes, plant and equipment, or testing prototypes",
+  "ca": "Col·laborar en la recerca i el desenvolupament de processos, plantes i equips químics industrials, o provar prototips"
+ },
+ "3116-2": {
+  "en": "Designing and preparing layouts of chemical plants according to the specifications given",
+  "ca": "Dissenyar i preparar plànols de disposició de plantes químiques d'acord amb les especificacions donades"
+ },
+ "3116-3": {
+  "en": "Preparing detailed estimates of quantities and costs of materials and labour required for manufacture and installation, according to the specifications given",
+  "ca": "Elaborar estimacions detallades de les quantitats i els costos dels materials i de la mà d'obra necessaris per a la fabricació i la instal·lació, d'acord amb les especificacions donades"
+ },
+ "3116-4": {
+  "en": "Monitoring technical aspects of the construction, installation, operation, maintenance and repair of chemical plants to ensure satisfactory performance and compliance with specifications and regulations",
+  "ca": "Supervisar els aspectes tècnics de la construcció, la instal·lació, el funcionament, el manteniment i la reparació de plantes químiques per garantir-ne un funcionament satisfactori i el compliment de les especificacions i la normativa"
+ },
+ "3116-5": {
+  "en": "Conducting chemical and physical laboratory tests to assist scientists and engineers in making qualitative and quantitative analyses of solids, liquids, and gaseous materials",
+  "ca": "Fer assajos químics i físics de laboratori per ajudar el personal científic i d'enginyeria a fer anàlisis qualitatives i quantitatives de materials sòlids, líquids i gasosos"
+ },
+ "3117-1": {
+  "en": "Providing technical assistance to aid in research on and development of processes to determine the properties of metals and new alloys",
+  "ca": "Prestar assistència tècnica en la recerca i el desenvolupament de processos per determinar les propietats dels metalls i dels nous aliatges"
+ },
+ "3117-2": {
+  "en": "Providing technical assistance in geological and topographical surveys, and in the design and layout of oil, natural gas and mineral ore extraction and transportation systems, and processing and refining plants for minerals and metals",
+  "ca": "Prestar assistència tècnica en estudis geològics i topogràfics, i en el disseny i la distribució de sistemes d'extracció i transport de petroli, gas natural i menes minerals, i de plantes de tractament i refinació de minerals i metalls"
+ },
+ "3117-3": {
+  "en": "Preparing detailed estimates of quantities and costs of materials and labour required for mineral, oil and natural gas exploration, extraction, processing and transport projects",
+  "ca": "Elaborar estimacions detallades de les quantitats i els costos dels materials i de la mà d'obra necessaris per a projectes d'exploració, extracció, tractament i transport de minerals, petroli i gas natural"
+ },
+ "3117-4": {
+  "en": "Monitoring technical, regulatory and safety aspects of the construction, installation, operation, maintenance and repair of mineral ore, oil and natural gas exploration, extraction, transport and storage installations and of mineral processing plants",
+  "ca": "Supervisar els aspectes tècnics, normatius i de seguretat de la construcció, la instal·lació, el funcionament, el manteniment i la reparació d'instal·lacions d'exploració, extracció, transport i emmagatzematge de menes minerals, petroli i gas natural, i de plantes de tractament de minerals"
+ },
+ "3117-5": {
+  "en": "Helping plan and design mines, mine shafts, tunnels and underground first-aid facilities",
+  "ca": "Ajudar a planificar i dissenyar mines, pous miners, túnels i instal·lacions subterrànies de primers auxilis"
+ },
+ "3117-6": {
+  "en": "Collecting and preparing rock, mineral and metal samples, performing laboratory tests to determine properties, analysing and reporting test results and maintaining testing equipment",
+  "ca": "Recollir i preparar mostres de roques, minerals i metalls, fer proves de laboratori per determinar-ne les propietats, analitzar els resultats de les proves i informar-ne, i mantenir els equips d'assaig"
+ },
+ "3117-7": {
+  "en": "Using microscopes, electromagnetic irradiation machines, spectrometers, spectrographs, densitometers and tension testing machines",
+  "ca": "Fer servir microscopis, màquines d'irradiació electromagnètica, espectròmetres, espectrògrafs, densitòmetres i màquines d'assaig de tracció"
+ },
+ "3117-8": {
+  "en": "Assisting scientists in the use of electrical, sonic or nuclear measuring instruments in both laboratory and production activities to obtain data indicating potential sources of metallic ore, gas, or petroleum",
+  "ca": "Ajudar el personal científic a fer servir instruments de mesura elèctrics, sònics o nuclears, tant al laboratori com en la producció, per obtenir dades que indiquin possibles fonts de menes metàl·liques, gas o petroli"
+ },
+ "3118-1": {
+  "en": "Preparing and revising working drawings from sketches and specifications prepared by engineers and designers for the manufacture, installation and erection of machinery and equipment or for the construction, modification, maintenance and repair of buildings, dams, bridges, roads and other architectural and civil engineering projects",
+  "ca": "Preparar i revisar plànols de treball a partir d'esbossos i especificacions elaborats pel personal d'enginyeria i de disseny per a la fabricació, la instal·lació i el muntatge de maquinària i equips o per a la construcció, la modificació, el manteniment i la reparació d'edificis, preses, ponts, carreteres i altres projectes d'arquitectura i enginyeria civil"
+ },
+ "3118-2": {
+  "en": "Operating computer-aided design and drafting equipment to create, modify and generate hard-copy and digital representations of working drawings",
+  "ca": "Fer servir equips de disseny i delineació assistits per ordinador per crear, modificar i generar representacions impreses i digitals de plànols de treball"
+ },
+ "3118-3": {
+  "en": "Operating digitizing table or similar equipment to transfer hard-copy representation of working drawings, maps and other curves to digital form",
+  "ca": "Fer servir taules digitalitzadores o equips similars per passar a format digital representacions impreses de plànols de treball, mapes i altres corbes"
+ },
+ "3118-4": {
+  "en": "Preparing and revising illustrations for reference works, brochures and technical manuals dealing with the assembly, installation, operation, maintenance and repair of machinery and other equipment and goods",
+  "ca": "Preparar i revisar il·lustracions per a obres de referència, fullets i manuals tècnics sobre el muntatge, la instal·lació, el funcionament, el manteniment i la reparació de maquinària i altres equips i béns"
+ },
+ "3118-5": {
+  "en": "Copying drawings and paintings onto stone or metal plates for printing",
+  "ca": "Copiar dibuixos i pintures en planxes de pedra o de metall per a la impressió"
+ },
+ "3118-6": {
+  "en": "Preparing wiring diagrams, circuit board assembly diagrams and layout drawings used for manufacture, installation and repair of electrical equipment in factories, power plants, and buildings",
+  "ca": "Preparar esquemes de cablejat, esquemes de muntatge de plaques de circuits i plànols de disposició per a la fabricació, la instal·lació i la reparació d'equips elèctrics en fàbriques, centrals elèctriques i edificis"
+ },
+ "3118-7": {
+  "en": "Creating detailed working diagrams of machinery and mechanical devices, including dimensions, fastening methods and other engineering information",
+  "ca": "Crear esquemes de treball detallats de maquinària i dispositius mecànics, amb les dimensions, els mètodes de fixació i altres dades d'enginyeria"
+ },
+ "3118-8": {
+  "en": "Arranging for completed drawings to be reproduced for use as working drawings",
+  "ca": "Encarregar la reproducció dels plànols acabats perquè es facin servir com a plànols de treball"
+ },
+ "3119-1": {
+  "en": "Collecting data and providing technical assistance regarding: efficient, safe and economic utilization of personnel, material and equipment; methods of work and sequence of operations and supervision of their implementation; and efficient layout of plant or establishment",
+  "ca": "Recollir dades i prestar assistència tècnica sobre: la utilització eficient, segura i econòmica del personal, els materials i els equips; els mètodes de treball i la seqüència de les operacions, i la supervisió de la seva aplicació; i la distribució eficient de la planta o l'establiment"
+ },
+ "3119-2": {
+  "en": "Aiding in the identification of potential hazards and introducing safety procedures and devices",
+  "ca": "Ajudar a identificar riscos potencials i implantar procediments i dispositius de seguretat"
+ },
+ "3119-3": {
+  "en": "Modifying and testing equipment and devices used in the prevention, control, and remediation of environmental pollution, site remediation and land reclamation",
+  "ca": "Modificar i provar equips i dispositius per a la prevenció, el control i la correcció de la contaminació ambiental, la descontaminació d'emplaçaments i la recuperació de terrenys"
+ },
+ "3119-4": {
+  "en": "Assisting in the development of environmental pollution remediation devices under the direction of an engineer",
+  "ca": "Col·laborar en el desenvolupament de dispositius de correcció de la contaminació ambiental sota la direcció d'un enginyer o una enginyera"
+ },
+ "3119-5": {
+  "en": "Assisting engineers in testing and designing robotics equipment",
+  "ca": "Ajudar el personal d'enginyeria a provar i dissenyar equips de robòtica"
+ },
+ "3121-1": {
+  "en": "Supervising and coordinating the activities of workers who extract minerals and other natural deposits from the earth, and who operate underground conveyances or heavy equipment in surface mines and quarries",
+  "ca": "Supervisar i coordinar les activitats del personal que extreu minerals i altres dipòsits naturals de la terra i que fa funcionar transports subterranis o maquinària pesant en mines a cel obert i pedreres"
+ },
+ "3121-2": {
+  "en": "Establishing methods to meet work schedules and recommending measures to mining managers to improve productivity",
+  "ca": "Establir mètodes per complir els calendaris de treball i recomanar mesures a la direcció de la mina per millorar la productivitat"
+ },
+ "3121-3": {
+  "en": "Working with managerial and technical personnel, other departments and contractors to resolve operational problems and coordinate activities",
+  "ca": "Treballar amb el personal directiu i tècnic, altres departaments i empreses contractistes per resoldre problemes operatius i coordinar activitats"
+ },
+ "3121-4": {
+  "en": "Providing reports and other information to mining managers about all aspects of mining or quarrying operations",
+  "ca": "Proporcionar informes i altra informació a la direcció de la mina sobre tots els aspectes de les operacions de mineria o d'explotació de pedreres"
+ },
+ "3121-5": {
+  "en": "Determining staffing and material needs for the mine or quarry",
+  "ca": "Determinar les necessitats de personal i de material de la mina o la pedrera"
+ },
+ "3122-1": {
+  "en": "Co-ordinating and supervising the activities of process control technicians, machine operators, assemblers and other manufacturing labourers",
+  "ca": "Coordinar i supervisar les activitats del personal tècnic de control de processos, del personal d'operació de màquines, del personal de muntatge i d'altres peons de la indústria manufacturera"
+ },
+ "3122-2": {
+  "en": "Organizing and planning the daily work with regard to plans, economy, staff and environment",
+  "ca": "Organitzar i planificar el treball diari tenint en compte els plans, els aspectes econòmics, el personal i el medi ambient"
+ },
+ "3122-3": {
+  "en": "Preparing cost estimates, records and reports",
+  "ca": "Preparar estimacions de costos, registres i informes"
+ },
+ "3122-4": {
+  "en": "Identifying shortage of staff or components",
+  "ca": "Detectar la manca de personal o de components"
+ },
+ "3122-5": {
+  "en": "Ensuring safety of workers",
+  "ca": "Vetllar per la seguretat del personal"
+ },
+ "3122-6": {
+  "en": "Instructing and training new staff",
+  "ca": "Instruir i formar el personal nou"
+ },
+ "3123-1": {
+  "en": "Reading specifications to determine construction requirements and planning procedures",
+  "ca": "Llegir les especificacions per determinar els requisits de construcció i planificar els procediments"
+ },
+ "3123-2": {
+  "en": "Organizing and coordinating the material and human resources required to complete jobs",
+  "ca": "Organitzar i coordinar els recursos materials i humans necessaris per enllestir els treballs"
+ },
+ "3123-3": {
+  "en": "Examining and inspecting work progress",
+  "ca": "Examinar i inspeccionar l'avanç de les obres"
+ },
+ "3123-4": {
+  "en": "Examining equipment and construction sites to ensure that health and safety requirements are met",
+  "ca": "Examinar els equips i les obres per vetllar perquè es compleixin els requisits de seguretat i salut"
+ },
+ "3123-5": {
+  "en": "Supervising construction sites and coordinating work with other construction projects",
+  "ca": "Supervisar les obres i coordinar els treballs amb altres projectes de construcció"
+ },
+ "3123-6": {
+  "en": "Supervising the activities of building trades workers, labourers and other construction workers",
+  "ca": "Supervisar les activitats del personal d'oficis de la construcció, dels peons i d'altre personal de la construcció"
+ },
+ "3131-1": {
+  "en": "Operating, monitoring and inspecting various types of energy generating power plants",
+  "ca": "Fer funcionar, vigilar i inspeccionar diversos tipus de centrals de generació d'energia"
+ },
+ "3131-2": {
+  "en": "Operating and controlling power generating systems and equipment including boilers, turbines, generators, condensers, and reactors in hydro, thermal, coal, oil, natural gas, and nuclear power plants to generate and distribute electrical power",
+  "ca": "Fer funcionar i controlar sistemes i equips de generació d'energia, com ara calderes, turbines, generadors, condensadors i reactors, en centrals hidroelèctriques, tèrmiques, de carbó, de fueloil, de gas natural i nuclears per generar i distribuir energia elèctrica"
+ },
+ "3131-3": {
+  "en": "Controlling start-up and shut-down of power plant equipment, controlling switching operations, regulating water levels and communicating with systems operators to regulate and coordinate transmission loads, frequency and line voltages",
+  "ca": "Controlar l'engegada i l'aturada dels equips de la central, controlar les maniobres de commutació, regular els nivells d'aigua i comunicar-se amb el personal d'operació del sistema per regular i coordinar les càrregues de transport, la freqüència i les tensions de línia"
+ },
+ "3131-4": {
+  "en": "Taking readings from charts, meters and gauges at established intervals, troubleshooting and performing corrective action as necessary",
+  "ca": "Prendre lectures de gràfics, comptadors i indicadors a intervals establerts, diagnosticar avaries i aplicar les mesures correctores necessàries"
+ },
+ "3131-5": {
+  "en": "Completing and maintaining station records, logs and reports, and communicating with other plant personnel to assess equipment operating status",
+  "ca": "Emplenar i portar els registres, els diaris d'operacions i els informes de la central, i comunicar-se amb altre personal de la planta per avaluar l'estat de funcionament dels equips"
+ },
+ "3131-6": {
+  "en": "Cleaning and maintaining equipment such as generators, boilers, turbines, pumps, and compressors in order to prevent equipment failure or deterioration",
+  "ca": "Netejar i mantenir equips com ara generadors, calderes, turbines, bombes i compressors per evitar-ne avaries o deteriorament"
+ },
+ "3132-1": {
+  "en": "Operating and monitoring computerized control systems, machinery and related equipment in wastewater treatment, sewage treatment, and liquid waste plants to regulate flow, treatment and disposal of sewage and wastes, and in water filtration and treatment plants to regulate the treatment and distribution of water for human consumption and for later disposal into natural water systems",
+  "ca": "Fer funcionar i vigilar sistemes de control informatitzats, maquinària i equips relacionats en plantes de tractament d'aigües residuals, de clavegueram i de residus líquids per regular el cabal, el tractament i l'eliminació de les aigües residuals i els residus, i en plantes de filtratge i tractament d'aigua per regular el tractament i la distribució de l'aigua per al consum humà i per al seu abocament posterior als sistemes hídrics naturals"
+ },
+ "3132-2": {
+  "en": "Controlling the operation of multiple-hearth incinerator furnaces and related equipment to burn sludge and solid waste in waste treatment plants",
+  "ca": "Controlar el funcionament de forns incineradors de soleres múltiples i equips relacionats per cremar fangs i residus sòlids en plantes de tractament de residus"
+ },
+ "3132-3": {
+  "en": "Inspecting equipment and monitoring operating conditions, meters, filters, chlorinators and gauges in central control room to determine load requirements, to verify that flows, pressures and temperatures are within specification, and to detect malfunctions",
+  "ca": "Inspeccionar els equips i vigilar les condicions de funcionament, els comptadors, els filtres, els cloradors i els indicadors des de la sala de control central per determinar les necessitats de càrrega, comprovar que els cabals, les pressions i les temperatures estan dins de les especificacions i detectar anomalies de funcionament"
+ },
+ "3132-4": {
+  "en": "Monitoring and adjusting controls of auxiliary equipment, such as exhaust emissions, scrubbers and incinerator heat recovery units",
+  "ca": "Vigilar i ajustar els controls dels equips auxiliars, com ara els d'emissions de gasos d'escapament, els depuradors de gasos i les unitats de recuperació de calor de la incineradora"
+ },
+ "3132-5": {
+  "en": "Collecting and testing water and sewage samples for chemical and bacterial content, using test equipment and colour analysis standards",
+  "ca": "Recollir i analitzar mostres d'aigua i d'aigües residuals per determinar-ne el contingut químic i bacterià, amb equips d'anàlisi i patrons colorimètrics"
+ },
+ "3132-6": {
+  "en": "Analysing test results to make adjustments to plant equipment and systems to disinfect and deodorize water and other liquids",
+  "ca": "Analitzar els resultats de les proves per ajustar els equips i els sistemes de la planta a fi de desinfectar i desodoritzar l'aigua i altres líquids"
+ },
+ "3132-7": {
+  "en": "Performing security and safety checks in plant and on grounds",
+  "ca": "Fer controls de seguretat a la planta i al recinte"
+ },
+ "3132-8": {
+  "en": "Completing and maintaining plant logs and reports",
+  "ca": "Emplenar i portar els diaris d'operacions i els informes de la planta"
+ },
+ "3133-1": {
+  "en": "Operating electronic or computerized control panel from a central control room to monitor and optimize physical and chemical processes for several processing units",
+  "ca": "Fer funcionar un tauler de control electrònic o informatitzat des d'una sala de control central per vigilar i optimitzar els processos físics i químics de diverses unitats de processament"
+ },
+ "3133-2": {
+  "en": "Adjusting equipment, valves, pumps, controls and process equipment",
+  "ca": "Ajustar equips, vàlvules, bombes, controls i equips de procés"
+ },
+ "3133-3": {
+  "en": "Controlling the preparation, measuring and feeding of raw materials and processing agents such as catalysts and filtering media into plant",
+  "ca": "Controlar la preparació, el mesurament i l'alimentació a la planta de les matèries primeres i dels agents de procés, com ara catalitzadors i mitjans filtrants"
+ },
+ "3133-4": {
+  "en": "Controlling process start-up and shut-down, troubleshooting and monitoring outside process equipment",
+  "ca": "Controlar l'engegada i l'aturada dels processos, diagnosticar avaries i vigilar els equips de procés exteriors"
+ },
+ "3133-5": {
+  "en": "Verifying equipment for malfunctions, carrying out routine operating tests and arranging for maintenance",
+  "ca": "Revisar els equips per detectar-ne anomalies de funcionament, fer proves rutinàries de funcionament i organitzar-ne el manteniment"
+ },
+ "3133-6": {
+  "en": "Analysing sample products, performing tests, recording data and writing production logs",
+  "ca": "Analitzar mostres de productes, fer proves, registrar dades i redactar els diaris de producció"
+ },
+ "3134-1": {
+  "en": "Operating electronic or computerized control panel from a central control room to monitor and optimize physical and chemical processes for several processing units",
+  "ca": "Fer funcionar un tauler de control electrònic o informatitzat des d'una sala de control central per vigilar i optimitzar els processos físics i químics de diverses unitats de processament"
+ },
+ "3134-2": {
+  "en": "Adjusting equipment, valves, pumps, controls and process equipment",
+  "ca": "Ajustar equips, vàlvules, bombes, controls i equips de procés"
+ },
+ "3134-3": {
+  "en": "Controlling process start-up and shut-down, troubleshooting and monitoring outside process equipment",
+  "ca": "Controlar l'engegada i l'aturada dels processos, diagnosticar avaries i vigilar els equips de procés exteriors"
+ },
+ "3134-4": {
+  "en": "Verifying equipment for malfunctions, testing well pipes for leaks and fractures and arranging for maintenance",
+  "ca": "Revisar els equips per detectar-ne anomalies de funcionament, comprovar si les canonades dels pous tenen fuites o fissures, i organitzar-ne el manteniment"
+ },
+ "3134-5": {
+  "en": "Analysing sample products, performing tests, recording data and writing production logs",
+  "ca": "Analitzar mostres de productes, fer proves, registrar dades i redactar els diaris de producció"
+ },
+ "3135-1": {
+  "en": "Coordinating and monitoring the operation of a particular aspect of metal processing production through control panels, computer terminals or other control systems, usually from a central control room",
+  "ca": "Coordinar i vigilar el funcionament d'un aspecte concret de la producció de transformació de metalls mitjançant taulers de control, terminals d'ordinador o altres sistemes de control, normalment des d'una sala de control central"
+ },
+ "3135-2": {
+  "en": "Operating multi-function central process control machinery to grind, separate, filter, melt, roast, treat, refine or otherwise process metals",
+  "ca": "Fer funcionar maquinària multifuncional de control central de processos per moldre, separar, filtrar, fondre, torrar, tractar, refinar o transformar d'altres maneres els metalls"
+ },
+ "3135-3": {
+  "en": "Observing computer printouts, video monitors and gauges to verify specified processing conditions and to make necessary adjustments",
+  "ca": "Observar les impressions d'ordinador, els monitors de vídeo i els indicadors per comprovar que es compleixen les condicions de processament especificades i fer els ajustos necessaris"
+ },
+ "3135-4": {
+  "en": "Coordinating and supervising production crew such as machine and process operators, assistants and helpers",
+  "ca": "Coordinar i supervisar l'equip de producció, com ara el personal d'operació de màquines i de processos, auxiliars i ajudants"
+ },
+ "3135-5": {
+  "en": "Starting up and shutting down the production system in cases of emergency or as required by schedule",
+  "ca": "Engegar i aturar el sistema de producció en cas d'emergència o quan ho estableixi la programació"
+ },
+ "3135-6": {
+  "en": "Providing and organising training for members of production crew",
+  "ca": "Proporcionar i organitzar formació per als membres de l'equip de producció"
+ },
+ "3135-7": {
+  "en": "Maintaining shift log of production and other data and preparing production and other reports",
+  "ca": "Portar el diari de torn de la producció i altres dades, i preparar informes de producció i d'altres tipus"
+ },
+ "3141-1": {
+  "en": "Assisting in designing, setting up and conducting experiments",
+  "ca": "Col·laborar en el disseny, la preparació i la realització d'experiments"
+ },
+ "3141-2": {
+  "en": "Setting up, calibrating, operating and maintaining laboratory instruments and equipment",
+  "ca": "Preparar, calibrar, fer funcionar i mantenir instruments i equips de laboratori"
+ },
+ "3141-3": {
+  "en": "Collecting and preparing specimens and samples, chemical solutions and slides and growing cultures for use in experiments",
+  "ca": "Recollir i preparar espècimens i mostres, solucions químiques i preparacions microscòpiques, i fer créixer cultius per als experiments"
+ },
+ "3141-4": {
+  "en": "Performing routine field and laboratory tests",
+  "ca": "Fer proves rutinàries de camp i de laboratori"
+ },
+ "3141-5": {
+  "en": "Monitoring experiments to ensure adherence to correct laboratory quality control procedures and health and safety guidelines",
+  "ca": "Fer el seguiment dels experiments per vetllar perquè es compleixin els procediments de control de qualitat del laboratori i les directrius de seguretat i salut"
+ },
+ "3141-6": {
+  "en": "Making observations of tests and analysing, calculating, recording and reporting test results using appropriate scientific methods",
+  "ca": "Observar les proves i analitzar, calcular, registrar i comunicar els resultats amb els mètodes científics adequats"
+ },
+ "3141-7": {
+  "en": "Preserving, classifying and cataloguing specimens and samples",
+  "ca": "Conservar, classificar i catalogar espècimens i mostres"
+ },
+ "3141-8": {
+  "en": "Keeping detailed logs of worked performed",
+  "ca": "Portar registres detallats de la feina feta"
+ },
+ "3141-9": {
+  "en": "Using computers to develop models and analyse data",
+  "ca": "Fer servir ordinadors per desenvolupar models i analitzar dades"
+ },
+ "3141-10": {
+  "en": "Using complex and high-powered equipment to perform work",
+  "ca": "Fer servir equips complexos i d'alta potència per fer la feina"
+ },
+ "3141-11": {
+  "en": "Participating in the research, development and manufacture of products and processes",
+  "ca": "Participar en la recerca, el desenvolupament i la fabricació de productes i processos"
+ },
+ "3141-12": {
+  "en": "Ordering and stocking laboratory supplies",
+  "ca": "Fer comandes de material de laboratori i mantenir-ne l'estoc"
+ },
+ "3141-13": {
+  "en": "Maintaining relevant databases",
+  "ca": "Mantenir les bases de dades corresponents"
+ },
+ "3142-1": {
+  "en": "Preparing materials and equipment for experiments, tests and analyses",
+  "ca": "Preparar materials i equips per a experiments, proves i anàlisis"
+ },
+ "3142-2": {
+  "en": "Collecting and preparing specimens such as soils, plant or animal cells, tissues or parts or animal organs for experiments, tests and analyses",
+  "ca": "Recollir i preparar espècimens, com ara sòls, cèl·lules vegetals o animals, teixits o parts de plantes o d'animals, o òrgans d'animals, per a experiments, proves i anàlisis"
+ },
+ "3142-3": {
+  "en": "Assisting with and performing experiments, tests and analyses applying methods and techniques such as microscopy, histochemistry, chromatography, electrophoresis and spectroscopy",
+  "ca": "Col·laborar en experiments, proves i anàlisis, i fer-ne, aplicant mètodes i tècniques com ara la microscòpia, la histoquímica, la cromatografia, l'electroforesi i l'espectroscòpia"
+ },
+ "3142-4": {
+  "en": "Identifying pathogenic micro-organisms and insects, parasites, fungi and weeds harmful to crops and livestock, and assisting in devising methods of control",
+  "ca": "Identificar microorganismes patògens i insectes, paràsits, fongs i males herbes nocius per als conreus i el bestiar, i ajudar a idear mètodes de control"
+ },
+ "3142-5": {
+  "en": "Analysing produce to set and maintain standards of quality",
+  "ca": "Analitzar productes agraris per establir i mantenir normes de qualitat"
+ },
+ "3142-6": {
+  "en": "Conducting or supervising operational programmes such as fish hatchery, greenhouse and livestock production programmes",
+  "ca": "Dur a terme o supervisar programes operatius, com ara programes de piscifactories, d'hivernacles i de producció ramadera"
+ },
+ "3142-7": {
+  "en": "Analysing samples of seeds for quality, purity and germination rating",
+  "ca": "Analitzar mostres de llavors per determinar-ne la qualitat, la puresa i el poder germinatiu"
+ },
+ "3142-8": {
+  "en": "Collecting data and estimating quantities and costs of materials and labour required for projects",
+  "ca": "Recollir dades i estimar les quantitats i els costos dels materials i de la mà d'obra necessaris per als projectes"
+ },
+ "3142-9": {
+  "en": "Organizing maintenance and repairs of research equipment",
+  "ca": "Organitzar el manteniment i les reparacions dels equips de recerca"
+ },
+ "3143-1": {
+  "en": "Conducting forest inventories, surveys and field measurements following accepted scientific and operational procedures",
+  "ca": "Fer inventaris forestals, estudis i mesuraments de camp seguint els procediments científics i operatius acceptats"
+ },
+ "3143-2": {
+  "en": "Assisting in and performing technical functions in the preparation of forest management and harvest plans using photogrammetric and mapping techniques and computerized information systems",
+  "ca": "Col·laborar en l'elaboració de plans de gestió i d'aprofitament forestal, i exercir-hi funcions tècniques, amb tècniques fotogramètriques i cartogràfiques i sistemes d'informació informatitzats"
+ },
+ "3143-3": {
+  "en": "Assisting in planning and supervision of construction of access routes and forest roads",
+  "ca": "Col·laborar en la planificació i la supervisió de la construcció de vies d'accés i pistes forestals"
+ },
+ "3143-4": {
+  "en": "Implementing, supervising and performing technical functions in silvicultural operations involving site preparation, planting, and tending of tree crops",
+  "ca": "Aplicar i supervisar les operacions silvícoles de preparació del terreny, plantació i cura de les plantacions d'arbres, i exercir-hi funcions tècniques"
+ },
+ "3143-5": {
+  "en": "Coordinating activities such as timber scaling, forest fire suppression, disease or insect control or pre-commercial thinning of forest stands",
+  "ca": "Coordinar activitats com ara la cubicació de fusta, l'extinció d'incendis forestals, el control de malalties o plagues d'insectes o les aclarides precomercials de les masses forestals"
+ },
+ "3143-6": {
+  "en": "Supervising and performing technical functions in forest harvesting operations",
+  "ca": "Supervisar les operacions d'aprofitament forestal i exercir-hi funcions tècniques"
+ },
+ "3143-7": {
+  "en": "Ensuring adherence to regulations and policies concerning environmental protection, resource utilization, fire safety and accident prevention",
+  "ca": "Vetllar pel compliment de la normativa i les polítiques sobre protecció del medi ambient, ús dels recursos, seguretat contra incendis i prevenció d'accidents"
+ },
+ "3143-8": {
+  "en": "Supervising forest tree nursery operations",
+  "ca": "Supervisar les operacions dels vivers forestals"
+ },
+ "3143-9": {
+  "en": "Providing technical support to forestry research programmes in areas such as tree improvement, seed orchard operations, insect and disease surveys or experimental forestry and forest engineering research",
+  "ca": "Prestar suport tècnic a programes de recerca forestal en àmbits com ara la millora genètica d'arbres, la gestió d'hortes de llavors, els estudis de plagues i malalties o la recerca experimental en silvicultura i enginyeria forestal"
+ },
+ "3143-10": {
+  "en": "Preparing forest cultivation and cutting plans",
+  "ca": "Preparar plans de cultiu i de tallada forestals"
+ },
+ "3151-1": {
+  "en": "Controlling and participating in the operation, maintenance and repair of mechanical, electrical and electronic equipment and machinery on board ship",
+  "ca": "Controlar el funcionament, el manteniment i la reparació dels equips i la maquinària mecànics, elèctrics i electrònics de bord, i participar-hi"
+ },
+ "3151-2": {
+  "en": "Ordering fuel and other engine-room department stores and maintaining record of operations",
+  "ca": "Demanar el combustible i altres proveïments del departament de màquines i portar el registre de les operacions"
+ },
+ "3151-3": {
+  "en": "Performing technical supervision of the installation, maintenance and repair of ship’s machinery and equipment to ensure compliance with specifications and regulations",
+  "ca": "Fer la supervisió tècnica de la instal·lació, el manteniment i la reparació de la maquinària i els equips del vaixell per garantir el compliment de les especificacions i la normativa"
+ },
+ "3151-4": {
+  "en": "Inspecting and conducting maintenance and emergency repairs to engines, machinery and auxiliary equipment",
+  "ca": "Inspeccionar motors, maquinària i equips auxiliars i fer-ne el manteniment i les reparacions d'emergència"
+ },
+ "3151-5": {
+  "en": "Standing engine room watch, monitoring and noting performance of engines, machinery and auxiliary equipment",
+  "ca": "Fer guàrdies a la sala de màquines, i vigilar i anotar el rendiment dels motors, la maquinària i els equips auxiliars"
+ },
+ "3152-1": {
+  "en": "Commanding and navigating ship or similar vessel at sea or on inland waterways",
+  "ca": "Comandar i governar vaixells o embarcacions similars en el mar o en vies navegables interiors"
+ },
+ "3152-2": {
+  "en": "Controlling and participating in deck and bridge-watch activities",
+  "ca": "Controlar les activitats de coberta i de guàrdia al pont, i participar-hi"
+ },
+ "3152-3": {
+  "en": "Navigating vessels into and out of ports and through channels, straits and other waters where special knowledge is required",
+  "ca": "Conduir vaixells en l'entrada i la sortida de ports i a través de canals, estrets i altres aigües on calen coneixements especials"
+ },
+ "3152-4": {
+  "en": "Ensuring safe loading and unloading of cargo and observance of safety regulations and procedures by crew and passengers",
+  "ca": "Vetllar perquè la càrrega i la descàrrega es facin amb seguretat i perquè la tripulació i el passatge compleixin la normativa i els procediments de seguretat"
+ },
+ "3152-5": {
+  "en": "Performing technical supervision of maintenance and repair of ship to ensure compliance with specifications and regulations",
+  "ca": "Fer la supervisió tècnica del manteniment i la reparació del vaixell per garantir el compliment de les especificacions i la normativa"
+ },
+ "3152-6": {
+  "en": "Applying knowledge of principles and practices relating to ship’s operation and navigation in order to identify and solve problems arising in the course of their work",
+  "ca": "Aplicar coneixements dels principis i les pràctiques de l'operació i la navegació de vaixells per identificar i resoldre els problemes que sorgeixin en la feina"
+ },
+ "3152-7": {
+  "en": "Ordering ship’s stores and recruiting crew as required and maintaining record of operations",
+  "ca": "Demanar els proveïments del vaixell, contractar la tripulació quan calgui i portar el registre de les operacions"
+ },
+ "3152-8": {
+  "en": "Transmitting and receiving routine and emergency information with shore stations and other ships",
+  "ca": "Transmetre i rebre informació rutinària i d'emergència amb les estacions costaneres i altres vaixells"
+ },
+ "3153-1": {
+  "en": "Flying and navigating aircraft in accordance with established control and operating procedures",
+  "ca": "Pilotar i navegar aeronaus d'acord amb els procediments de control i d'operació establerts"
+ },
+ "3153-2": {
+  "en": "Preparing and submitting flight plan or examining standard flight plan",
+  "ca": "Preparar i presentar el pla de vol o examinar el pla de vol estàndard"
+ },
+ "3153-3": {
+  "en": "Controlling the operation of mechanical, electrical and electronic equipment and ensuring that all instruments and controls work properly",
+  "ca": "Controlar el funcionament dels equips mecànics, elèctrics i electrònics i vetllar perquè tots els instruments i comandaments funcionin correctament"
+ },
+ "3153-4": {
+  "en": "Applying knowledge of principles and practices of flying in order to identify and solve problems arising in the course of their work",
+  "ca": "Aplicar coneixements dels principis i les pràctiques del pilotatge per identificar i resoldre els problemes que sorgeixin en la feina"
+ },
+ "3153-5": {
+  "en": "Examining maintenance records and conducting inspections to ensure that aircraft are mechanically sound, maintenance has been performed and that all equipment is operational",
+  "ca": "Examinar els registres de manteniment i fer inspeccions per comprovar que les aeronaus estan en bon estat mecànic, que s'ha fet el manteniment i que tots els equips funcionen"
+ },
+ "3153-6": {
+  "en": "Signing necessary certificates and maintaining official records of flight",
+  "ca": "Signar els certificats necessaris i portar els registres oficials del vol"
+ },
+ "3153-7": {
+  "en": "Obtaining briefings and clearances before flights and maintaining contact with air traffic or flight control during flight",
+  "ca": "Rebre les sessions informatives i les autoritzacions abans dels vols i mantenir el contacte amb el control de trànsit aeri o de vol durant el vol"
+ },
+ "3154-1": {
+  "en": "Directing and controlling aircraft approaching and leaving airport and their movement on the ground",
+  "ca": "Dirigir i controlar les aeronaus que s'acosten a l'aeroport i que en surten, i els seus moviments en terra"
+ },
+ "3154-2": {
+  "en": "Directing and controlling aircraft operating in designated airspace sector",
+  "ca": "Dirigir i controlar les aeronaus que operen en un sector de l'espai aeri determinat"
+ },
+ "3154-3": {
+  "en": "Examining and approving flight plans",
+  "ca": "Examinar i aprovar plans de vol"
+ },
+ "3154-4": {
+  "en": "Informing flight crew and operations staff about weather conditions, operational facilities, flight plans and air traffic",
+  "ca": "Informar la tripulació i el personal d'operacions sobre les condicions meteorològiques, les instal·lacions operatives, els plans de vol i el trànsit aeri"
+ },
+ "3154-5": {
+  "en": "Applying knowledge of principles and practices of air traffic control in order to identify and solve problems arising in the course of their work",
+  "ca": "Aplicar coneixements dels principis i les pràctiques del control del trànsit aeri per identificar i resoldre els problemes que sorgeixin en la feina"
+ },
+ "3154-6": {
+  "en": "Initiating and organizing emergency, search and rescue services and procedures",
+  "ca": "Activar i organitzar els serveis i els procediments d'emergència, de recerca i de salvament"
+ },
+ "3154-7": {
+  "en": "Directing activities of all aircraft and service vehicles on or near airport runways",
+  "ca": "Dirigir les activitats de totes les aeronaus i els vehicles de servei a les pistes de l'aeroport o a prop"
+ },
+ "3154-8": {
+  "en": "Maintaining radio and telephone contact with adjacent control towers, terminal control units and other control centres, and coordinating the movement of aircraft into adjoining areas",
+  "ca": "Mantenir el contacte per ràdio i per telèfon amb les torres de control adjacents, les unitats de control terminal i altres centres de control, i coordinar el moviment de les aeronaus cap a les zones contigües"
+ },
+ "3155-1": {
+  "en": "Carrying out technical duties related to the development of electronic and computerized air navigation systems and equipment, and testing prototypes",
+  "ca": "Exercir funcions tècniques relacionades amb el desenvolupament de sistemes i equips electrònics i informatitzats de navegació aèria, i provar prototips"
+ },
+ "3155-2": {
+  "en": "Providing technical help in the design and layout of specific interface circuitry of air navigation and aircraft detection tracking systems",
+  "ca": "Prestar ajuda tècnica en el disseny i la distribució de circuits d'interfície específics dels sistemes de navegació aèria i de detecció i seguiment d'aeronaus"
+ },
+ "3155-3": {
+  "en": "Preparing and contributing to the preparation of cost estimates and technical and training specifications for air traffic control and safety equipment",
+  "ca": "Preparar estimacions de costos i especificacions tècniques i de formació per als equips de control i seguretat del trànsit aeri, o col·laborar-hi"
+ },
+ "3155-4": {
+  "en": "Providing or assisting with the technical supervision of construction, installation and operation of ground-based air navigation equipment and its maintenance and repair to ensure that standards and specifications are met",
+  "ca": "Fer la supervisió tècnica de la construcció, la instal·lació i el funcionament dels equips terrestres de navegació aèria, i del seu manteniment i reparació, o col·laborar-hi, per garantir el compliment de les normes i les especificacions"
+ },
+ "3155-5": {
+  "en": "Applying the knowledge and skills of air traffic safety engineering principles and practices in order to identify and solve problems arising in the course of their work",
+  "ca": "Aplicar els coneixements i les habilitats dels principis i les pràctiques de l'enginyeria de seguretat del trànsit aeri per identificar i resoldre els problemes que sorgeixin en la feina"
+ },
+ "3155-6": {
+  "en": "Developing, modifying and debugging system software",
+  "ca": "Desenvolupar, modificar i depurar programari de sistemes"
+ },
+ "3155-7": {
+  "en": "Modifying existing ground-based air navigation systems and equipment to adapt them to new air traffic control procedures, in order to improve capability, reliability and integrity, or to facilitate air traffic control procedures and airspace designation",
+  "ca": "Modificar els sistemes i equips terrestres de navegació aèria existents per adaptar-los als nous procediments de control del trànsit aeri, a fi de millorar-ne la capacitat, la fiabilitat i la integritat, o de facilitar els procediments de control del trànsit aeri i la designació de l'espai aeri"
+ },
+ "3155-8": {
+  "en": "Controlling, monitoring and certifying communication navigation and surveillance air traffic management equipment and calibrating the ground-based air navigation system to ensure maximum accuracy and safety of flight, take-off and landing operations",
+  "ca": "Controlar, vigilar i certificar els equips de comunicació, navegació i vigilància de la gestió del trànsit aeri, i calibrar el sistema terrestre de navegació aèria per garantir la màxima precisió i seguretat de les operacions de vol, enlairament i aterratge"
+ },
+ "3155-9": {
+  "en": "Providing technical training and supervising other workers",
+  "ca": "Impartir formació tècnica i supervisar altre personal"
+ },
+ "3211-1": {
+  "en": "Operating or overseeing operation of radiologic, ultrasound and magnetic imaging equipment to produce images of the body for diagnostic purposes",
+  "ca": "Fer funcionar equips de radiologia, ecografia i ressonància magnètica, o supervisar-ne el funcionament, per obtenir imatges del cos amb finalitats diagnòstiques"
+ },
+ "3211-2": {
+  "en": "Explaining procedures, observing and positioning patients, and using protection devices to ensure safety and comfort during examination, scan or treatment",
+  "ca": "Explicar els procediments, observar i col·locar els pacients i fer servir dispositius de protecció per garantir-ne la seguretat i la comoditat durant l'exploració, l'escàner o el tractament"
+ },
+ "3211-3": {
+  "en": "Position imaging or treatment equipment, monitoring video displays, and adjusting settings and controls according to technical specifications",
+  "ca": "Col·locar els equips d'imatge o de tractament, vigilar les pantalles i ajustar els paràmetres i els controls d'acord amb les especificacions tècniques"
+ },
+ "3211-4": {
+  "en": "Reviewing and evaluating developed x-rays, video tape or computer generated information to determine if images are satisfactory for diagnostic purposes, and recording results of procedures",
+  "ca": "Revisar i avaluar les radiografies revelades, les cintes de vídeo o la informació generada per ordinador per determinar si les imatges són adequades per al diagnòstic, i registrar els resultats dels procediments"
+ },
+ "3211-5": {
+  "en": "Monitoring patients' conditions and reactions, and reporting abnormal signs to a medical practitioner",
+  "ca": "Vigilar l'estat i les reaccions dels pacients i comunicar els signes anòmals al personal mèdic"
+ },
+ "3211-6": {
+  "en": "Measuring and recording radiation dosage or radiopharmaceuticals received and used for patients, following prescription issued by a medical practitioner",
+  "ca": "Mesurar i registrar la dosi de radiació o els radiofàrmacs rebuts i utilitzats en els pacients, seguint la prescripció del personal mèdic"
+ },
+ "3211-7": {
+  "en": "Administering, detecting and mapping radiopharmaceuticals or radiation in patients' bodies, using radioisotope, camera or other equipment for diagnosing and treating diseases",
+  "ca": "Administrar, detectar i cartografiar radiofàrmacs o radiació al cos dels pacients amb radioisòtops, gammacàmeres o altres equips per diagnosticar i tractar malalties"
+ },
+ "3211-8": {
+  "en": "Recording and disposing of radioactive materials and storing radiopharmaceuticals, following radiation safety procedures",
+  "ca": "Registrar i eliminar els materials radioactius i emmagatzemar els radiofàrmacs seguint els procediments de protecció radiològica"
+ },
+ "3212-1": {
+  "en": "Conducting chemical analysis of body fluids, including blood, urine and spinal fluid, to determine presence of normal and abnormal components",
+  "ca": "Fer anàlisis químiques de líquids corporals, com ara la sang, l'orina i el líquid cefalorraquidi, per determinar la presència de components normals i anòmals"
+ },
+ "3212-2": {
+  "en": "Operating, calibrating and maintaining equipment used in quantitative and qualitative analysis, such as spectrophotometers, calorimeters, flame photometers and computer-controlled analysers",
+  "ca": "Fer funcionar, calibrar i mantenir els equips d'anàlisi quantitativa i qualitativa, com ara espectrofotòmetres, calorímetres, fotòmetres de flama i analitzadors controlats per ordinador"
+ },
+ "3212-3": {
+  "en": "Entering data from analysis of laboratory tests and clinical results into records-keeping systems and reporting results to medical practitioners and other health professionals",
+  "ca": "Introduir les dades de les anàlisis de laboratori i els resultats clínics en els sistemes de registre i comunicar els resultats al personal mèdic i a altres professionals de la salut"
+ },
+ "3212-4": {
+  "en": "Analysing samples of biological material for chemical content or reaction",
+  "ca": "Analitzar mostres de material biològic per determinar-ne el contingut químic o la reacció química"
+ },
+ "3212-5": {
+  "en": "Setting up, cleaning and maintaining laboratory equipment",
+  "ca": "Preparar, netejar i mantenir els equips de laboratori"
+ },
+ "3212-6": {
+  "en": "Analysing laboratory findings to check the accuracy of the results",
+  "ca": "Analitzar les troballes de laboratori per comprovar l'exactitud dels resultats"
+ },
+ "3212-7": {
+  "en": "Establishing and monitoring programmes to ensure the accuracy of laboratory results and developing, standardizing, evaluating, and modifying procedures, techniques and tests used in the analysis of specimens",
+  "ca": "Establir programes per garantir l'exactitud dels resultats de laboratori i fer-ne el seguiment, i desenvolupar, estandarditzar, avaluar i modificar els procediments, les tècniques i les proves que es fan servir en l'anàlisi de mostres"
+ },
+ "3212-8": {
+  "en": "Obtaining specimens, cultivating, isolating and identifying microorganisms for analysis",
+  "ca": "Obtenir mostres i cultivar, aïllar i identificar microorganismes per analitzar-los"
+ },
+ "3212-9": {
+  "en": "Examining cells stained with dye to locate abnormalities",
+  "ca": "Examinar cèl·lules tenyides amb colorants per localitzar-hi anomalies"
+ },
+ "3212-10": {
+  "en": "Inoculating fertilized eggs, broths or other bacteriological media with organisms",
+  "ca": "Inocular organismes en ous fecundats, brous o altres medis bacteriològics"
+ },
+ "3213-1": {
+  "en": "Preparing medications and other pharmaceutical compounds under the guidance of a pharmacist or other health professional",
+  "ca": "Preparar medicaments i altres compostos farmacèutics sota la supervisió del personal farmacèutic o d'altres professionals de la salut"
+ },
+ "3213-2": {
+  "en": "Dispensing medicines and drugs to clients and giving written and oral instructions on their use, as prescribed by medical doctors, veterinarians or other health professionals",
+  "ca": "Dispensar medicaments i fàrmacs a la clientela i donar instruccions escrites i orals sobre el seu ús, segons la prescripció del personal mèdic, veterinari o d'altres professionals de la salut"
+ },
+ "3213-3": {
+  "en": "Receiving prescriptions or refill requests from health professionals and verifying that information is complete and accurate according to medical record-keeping standards",
+  "ca": "Rebre receptes o sol·licituds de renovació dels professionals de la salut i comprovar que la informació és completa i correcta d'acord amb les normes de registre mèdic"
+ },
+ "3213-4": {
+  "en": "Maintaining proper storage and security conditions for drugs",
+  "ca": "Mantenir les condicions adequades d'emmagatzematge i de seguretat dels medicaments"
+ },
+ "3213-5": {
+  "en": "Filling and labelling containers with prescribed medications",
+  "ca": "Omplir i etiquetar envasos amb els medicaments prescrits"
+ },
+ "3213-6": {
+  "en": "Assisting clients by answering questions, locating items or referring them to a pharmacist for medication information",
+  "ca": "Atendre la clientela responent preguntes, localitzant productes o derivant-la al personal farmacèutic perquè l'informi sobre la medicació"
+ },
+ "3213-7": {
+  "en": "Pricing and filing prescriptions that have been filled and establish and maintaining patient records, including lists of medications taken by individual patients",
+  "ca": "Posar preu a les receptes dispensades i arxivar-les, i obrir i mantenir els registres dels pacients, incloses les llistes de medicaments que pren cada pacient"
+ },
+ "3213-8": {
+  "en": "Ordering, labelling, and counting stock of medications, chemicals and supplies, and entering inventory data into records-keeping systems",
+  "ca": "Demanar, etiquetar i comptar les existències de medicaments, productes químics i subministraments, i introduir les dades d'inventari en els sistemes de registre"
+ },
+ "3213-9": {
+  "en": "Cleaning and preparing equipment and containers used to prepare and dispense medicines and pharmaceutical compounds",
+  "ca": "Netejar i preparar els equips i els envasos que es fan servir per preparar i dispensar medicaments i compostos farmacèutics"
+ },
+ "3214-1": {
+  "en": "Examining, interviewing, and measuring patients in order to determine their appliance needs, and to identify factors that could affect appliance fit",
+  "ca": "Examinar, entrevistar i prendre mides als pacients per determinar les seves necessitats d'aparells i identificar els factors que en podrien afectar l'ajust"
+ },
+ "3214-2": {
+  "en": "Conferring with medical and dental practitioners in order to formulate specifications and prescriptions for devices and appliances",
+  "ca": "Consultar el personal mèdic i odontològic per definir les especificacions i les prescripcions dels dispositius i aparells"
+ },
+ "3214-3": {
+  "en": "Interpreting prescriptions or specifications to determine the type of product or device to be fabricated, and the materials and tools that will be required",
+  "ca": "Interpretar les prescripcions o especificacions per determinar el tipus de producte o dispositiu que s'ha de fabricar, i els materials i les eines que caldran"
+ },
+ "3214-4": {
+  "en": "Making or receiving casts or impressions of patients' torsos, limbs, mouths or teeth for use as fabrication patterns",
+  "ca": "Fer o rebre motlles o impressions del tors, les extremitats, la boca o les dents dels pacients per fer-los servir com a patrons de fabricació"
+ },
+ "3214-5": {
+  "en": "Designing and making orthotic and prosthetic devices using materials such as thermoplastic and thermosetting materials, metal alloys and leather, and hand and power tools",
+  "ca": "Dissenyar i fabricar ortesis i pròtesis amb materials com ara termoplàstics i termoestables, aliatges metàl·lics i cuir, i amb eines manuals i elèctriques"
+ },
+ "3214-6": {
+  "en": "Fitting appliances and devices onto patients, testing and evaluating them, and making adjustments for proper fit, function and comfort",
+  "ca": "Col·locar aparells i dispositius als pacients, provar-los i avaluar-los, i ajustar-los perquè encaixin, funcionin i resultin còmodes"
+ },
+ "3214-7": {
+  "en": "Repairing, modifying and maintaining medical and dental prosthetic and supportive devices, according to specifications",
+  "ca": "Reparar, modificar i mantenir pròtesis i dispositius de suport mèdics i dentals, d'acord amb les especificacions"
+ },
+ "3214-8": {
+  "en": "Bending, forming, and shaping fabric or material so that it conforms to prescribed contours needed to fabricate structural components",
+  "ca": "Doblegar, conformar i modelar teles o materials perquè s'adaptin als contorns prescrits necessaris per fabricar components estructurals"
+ },
+ "3214-9": {
+  "en": "Fabricating full and partial dentures and constructing mouth guards, crowns, metal clasps, inlays, bridgework and other aids",
+  "ca": "Fabricar dentadures completes i parcials i construir protectors bucals, corones, ganxos metàl·lics, incrustacions, ponts i altres aparells"
+ },
+ "3214-10": {
+  "en": "Instructing patients in the use and care of prosthetic or orthotic devices",
+  "ca": "Instruir els pacients en l'ús i la cura de les pròtesis o ortesis"
+ },
+ "3221-1": {
+  "en": "Providing nursing and personal care and treatment and health advice to patients according to care plans established by health professionals",
+  "ca": "Proporcionar cures d'infermeria i personals, tractament i consells de salut als pacients d'acord amb els plans de cures establerts pels professionals de la salut"
+ },
+ "3221-2": {
+  "en": "Administering medications and other treatments to patients, monitoring patients' condition and responses to treatment, and referring patients and their families to a health professional for specialised care as needed",
+  "ca": "Administrar medicaments i altres tractaments als pacients, fer el seguiment del seu estat i de la seva resposta al tractament, i derivar els pacients i les seves famílies a un professional de la salut per a una atenció especialitzada quan calgui"
+ },
+ "3221-3": {
+  "en": "Cleaning wounds and applying surgical dressings",
+  "ca": "Netejar ferides i aplicar apòsits quirúrgics"
+ },
+ "3221-4": {
+  "en": "Updating information on patients' condition and treatments received in record-keeping systems",
+  "ca": "Actualitzar en els sistemes de registre la informació sobre l'estat dels pacients i els tractaments rebuts"
+ },
+ "3221-5": {
+  "en": "Assisting in planning and managing the care of individual patients",
+  "ca": "Col·laborar en la planificació i la gestió de l'atenció de cada pacient"
+ },
+ "3221-6": {
+  "en": "Assisting in giving first-aid treatment in emergencies",
+  "ca": "Col·laborar en l'aplicació de primers auxilis en emergències"
+ },
+ "3222-1": {
+  "en": "Providing advice to women, families and communities on health, nutrition, hygiene, exercise, birth and emergency plans, breastfeeding, infant care, family planning and contraception, lifestyle and other topics related to pregnancy and childbirth",
+  "ca": "Assessorar les dones, les famílies i les comunitats sobre salut, nutrició, higiene, exercici, plans de part i d'emergència, lactància materna, cura del nadó, planificació familiar i anticoncepció, estil de vida i altres temes relacionats amb l'embaràs i el part"
+ },
+ "3222-2": {
+  "en": "Assessing progress during pregnancy and childbirth, and recognizing signs and symptoms requiring referral to a health professional",
+  "ca": "Avaluar l'evolució de l'embaràs i el part, i reconèixer els signes i símptomes que requereixen la derivació a un professional de la salut"
+ },
+ "3222-3": {
+  "en": "Providing delivery care, usually only in the absence of identified potential complications, or assisting medical doctors or midwifery professionals with delivery care",
+  "ca": "Assistir el part, normalment només quan no s'han detectat possibles complicacions, o ajudar el personal mèdic o els professionals de llevadoria en l'assistència al part"
+ },
+ "3222-4": {
+  "en": "Providing care and support to women and newborns following childbirth, monitoring their health status, and identifying signs and symptoms requiring referral to a health professional",
+  "ca": "Proporcionar atenció i suport a les dones i als nadons després del part, fer el seguiment del seu estat de salut i identificar els signes i símptomes que requereixen la derivació a un professional de la salut"
+ },
+ "3230-1": {
+  "en": "Examining patients and interviewing them and their families to determine their health status and the nature of physical or mental disorders or illnesses or other ailments",
+  "ca": "Examinar els pacients i entrevistar-los, a ells i a les seves famílies, per determinar-ne l'estat de salut i la naturalesa dels trastorns o malalties físics o mentals o d'altres dolències"
+ },
+ "3230-2": {
+  "en": "Recommending and providing care and treatment for illnesses and other ailments using traditional techniques and medicaments, such as physical manipulation and exercises, blood-letting using natural vessels, and preparations using herbs, plants, insects and animal extracts",
+  "ca": "Recomanar i proporcionar atenció i tractament per a malalties i altres dolències amb tècniques i remeis tradicionals, com ara la manipulació física i els exercicis, les sagnies amb recipients naturals i els preparats a base d'herbes, plantes, insectes i extractes animals"
+ },
+ "3230-3": {
+  "en": "Administering treatments such as acupuncture, ayurvedic, homeopathic and herbal medicine according to therapeutic care plans and procedures usually developed by a traditional medicine or other health professional",
+  "ca": "Administrar tractaments com ara l'acupuntura, la medicina aiurvèdica, l'homeopatia i la fitoteràpia d'acord amb els plans i els procediments terapèutics elaborats normalment per un professional de la medicina tradicional o un altre professional de la salut"
+ },
+ "3230-4": {
+  "en": "Providing care and treatment for physical injuries such as setting and healing fractured and dislocated bones using traditional methods of physical manipulation and herbal therapies",
+  "ca": "Proporcionar atenció i tractament per a lesions físiques, com ara reduir i consolidar fractures i luxacions, amb mètodes tradicionals de manipulació física i teràpies a base d'herbes"
+ },
+ "3230-5": {
+  "en": "Advising individuals, families and the community on health, nutrition, hygiene, lifestyle and other issues to maintain or improve health and well-being",
+  "ca": "Assessorar les persones, les famílies i la comunitat sobre salut, nutrició, higiene, estil de vida i altres qüestions per mantenir o millorar la salut i el benestar"
+ },
+ "3230-6": {
+  "en": "Referring patients to, and exchanging information with, other health care providers to ensure comprehensive and continuing care",
+  "ca": "Derivar els pacients a altres proveïdors d'atenció sanitària i intercanviar-hi informació per garantir una atenció integral i continuada"
+ },
+ "3240-1": {
+  "en": "Advising communities and individuals on the treatment of animals and their diseases and injuries",
+  "ca": "Assessorar les comunitats i les persones sobre el tractament dels animals i de les seves malalties i lesions"
+ },
+ "3240-2": {
+  "en": "Conducting examinations of animals to make diagnoses or refer more difficult cases to veterinarians when needed",
+  "ca": "Examinar animals per fer diagnòstics o derivar els casos més difícils al personal veterinari quan calgui"
+ },
+ "3240-3": {
+  "en": "Treating ill or injured animals, especially for common diseases and disorders",
+  "ca": "Tractar animals malalts o ferits, especialment de malalties i trastorns comuns"
+ },
+ "3240-4": {
+  "en": "Cleaning and sterilising examination tables and instruments and preparing materials used in the examination and treatment of animals",
+  "ca": "Netejar i esterilitzar les taules i els instruments d'exploració, i preparar els materials que es fan servir en l'exploració i el tractament dels animals"
+ },
+ "3240-5": {
+  "en": "Carrying out technical tasks connected with artificial insemination of animals",
+  "ca": "Dur a terme tasques tècniques relacionades amb la inseminació artificial d'animals"
+ },
+ "3240-6": {
+  "en": "Getting animals ready for examination or treatment and restraining or holding them during treatment",
+  "ca": "Preparar els animals per a l'exploració o el tractament i immobilitzar-los o subjectar-los durant el tractament"
+ },
+ "3240-7": {
+  "en": "Assisting veterinarians to administer anaesthetics and oxygen during treatment",
+  "ca": "Ajudar el personal veterinari a administrar anestèsics i oxigen durant el tractament"
+ },
+ "3240-8": {
+  "en": "Placing animals in cages for recovery from operations and monitoring their condition",
+  "ca": "Posar els animals en gàbies perquè es recuperin de les operacions i vigilar-ne l'estat"
+ },
+ "3240-9": {
+  "en": "Producing radiographs, collecting samples and performing other laboratory tests to assist in diagnosis of animal health problems",
+  "ca": "Fer radiografies, recollir mostres i fer altres proves de laboratori per ajudar a diagnosticar problemes de salut dels animals"
+ },
+ "3240-10": {
+  "en": "Performing routine animal dental procedures and assisting veterinarians with animal dentistry",
+  "ca": "Fer procediments dentals rutinaris en animals i ajudar el personal veterinari en odontologia animal"
+ },
+ "3251-1": {
+  "en": "Advising communities and individuals on dental hygiene, diet and other preventive measures to reduce potential risks to oral health",
+  "ca": "Assessorar les comunitats i les persones sobre higiene dental, alimentació i altres mesures preventives per reduir els possibles riscos per a la salut bucodental"
+ },
+ "3251-2": {
+  "en": "Conducting visual and physical examinations of patients' mouths, teeth and related structures to assess oral health status",
+  "ca": "Fer exploracions visuals i físiques de la boca, les dents i les estructures relacionades dels pacients per avaluar-ne l'estat de salut bucodental"
+ },
+ "3251-3": {
+  "en": "Identifying cases of patients with poor oral health or oral disease requiring referral to a dentist or other health professional",
+  "ca": "Identificar els casos de pacients amb mala salut bucodental o malalties bucals que requereixen la derivació a un dentista o a un altre professional de la salut"
+ },
+ "3251-4": {
+  "en": "Assisting dentists during complex dental procedures",
+  "ca": "Assistir el personal d'odontologia durant procediments dentals complexos"
+ },
+ "3251-5": {
+  "en": "Providing fluoride treatments, cleaning and removing deposits from teeth, preparing cavities and placing fillings, administering local anaesthesia, and performing other types of basic or routine clinical dental procedures",
+  "ca": "Aplicar tractaments amb fluor, netejar les dents i eliminar-ne els dipòsits, preparar cavitats i fer obturacions, administrar anestèsia local i fer altres procediments clínics dentals bàsics o rutinaris"
+ },
+ "3251-6": {
+  "en": "Preparing, cleaning and sterilizing dental instruments, equipment and materials used in the examination and treatment of patients",
+  "ca": "Preparar, netejar i esterilitzar els instruments, els equips i els materials dentals que es fan servir en l'exploració i el tractament dels pacients"
+ },
+ "3251-7": {
+  "en": "Getting patients ready for examination or treatment including explaining procedures and correct positioning",
+  "ca": "Preparar els pacients per a l'exploració o el tractament, cosa que inclou explicar-los els procediments i com s'han de col·locar correctament"
+ },
+ "3251-8": {
+  "en": "Taking impressions of the mouth and dental radiographs to support diagnosis and fitting of dental prosthetics",
+  "ca": "Prendre impressions de la boca i fer radiografies dentals per donar suport al diagnòstic i a la col·locació de pròtesis dentals"
+ },
+ "3252-1": {
+  "en": "Planning, developing, maintaining and operating a variety of health record indexes and storage and retrieval systems to collect, classify, store and analyse information",
+  "ca": "Planificar, desenvolupar, mantenir i gestionar diversos índexs de registres sanitaris i sistemes d'emmagatzematge i recuperació per recollir, classificar, emmagatzemar i analitzar informació"
+ },
+ "3252-2": {
+  "en": "Transcribing, compiling and processing patient medical records, admission and discharge documents and other medical reports into records-keeping systems to provide data for patient monitoring and referral, epidemiological monitoring, research, billing, cost control and care improvement",
+  "ca": "Transcriure, compilar i processar en els sistemes de registre els historials clínics, els documents d'ingrés i d'alta i altres informes mèdics dels pacients per proporcionar dades per al seguiment i la derivació de pacients, la vigilància epidemiològica, la recerca, la facturació, el control de costos i la millora de l'atenció"
+ },
+ "3252-3": {
+  "en": "Reviewing records for completeness, accuracy and compliance with regulations",
+  "ca": "Revisar els registres per comprovar que són complets i exactes i que compleixen la normativa"
+ },
+ "3252-4": {
+  "en": "Translating narrative descriptions and numeric information from medical records and other documents on health services delivery into codes associated with standard classification systems",
+  "ca": "Convertir les descripcions narratives i la informació numèrica dels historials clínics i d'altres documents sobre la prestació de serveis de salut en codis de sistemes de classificació normalitzats"
+ },
+ "3252-5": {
+  "en": "Protecting the security of medical records to ensure that confidentiality is maintained and releasing information to authorized persons and agencies in accordance with regulations",
+  "ca": "Protegir la seguretat dels historials clínics per garantir-ne la confidencialitat i facilitar informació a les persones i els organismes autoritzats d'acord amb la normativa"
+ },
+ "3252-6": {
+  "en": "Supervising clerical and administrative workers involved in the maintenance of medical records",
+  "ca": "Supervisar el personal administratiu i d'oficina que s'ocupa del manteniment dels historials clínics"
+ },
+ "3253-1": {
+  "en": "Providing information to families and communities on a range of health issues including nutrition, hygiene, infant and child care, immunizations, family planning, risk factors and prevention of common infectious diseases, poisoning prevention, first aid for treatment of simple and common ailments, substance abuse, domestic violence, and other topics",
+  "ca": "Informar les famílies i les comunitats sobre diverses qüestions de salut, com ara nutrició, higiene, cura de nadons i infants, vacunacions, planificació familiar, factors de risc i prevenció de malalties infeccioses comunes, prevenció d'intoxicacions, primers auxilis per tractar dolències simples i comunes, abús de substàncies, violència domèstica i altres temes"
+ },
+ "3253-2": {
+  "en": "Visiting families in their homes to provide information on the health, social and other services available and support them in gaining access to these services",
+  "ca": "Visitar les famílies a casa seva per informar-les sobre els serveis de salut, socials i d'altres tipus disponibles i ajudar-les a accedir-hi"
+ },
+ "3253-3": {
+  "en": "Visiting families who do not usually access medical establishments to monitor on a regular basis certain conditions, such as progress with pregnancy, child growth and development, and environmental sanitation",
+  "ca": "Visitar les famílies que no acostumen a anar als centres mèdics per fer el seguiment periòdic de determinades situacions, com ara l'evolució de l'embaràs, el creixement i el desenvolupament infantils i el sanejament ambiental"
+ },
+ "3253-4": {
+  "en": "Distributing to households medical supplies for the prevention and treatment of endemic diseases such as malaria, pneumonia and diarrhoeal diseases, and instructing family and community members in the use of these products",
+  "ca": "Distribuir a les llars subministraments mèdics per a la prevenció i el tractament de malalties endèmiques com ara la malària, la pneumònia i les malalties diarreiques, i instruir les famílies i els membres de la comunitat en l'ús d'aquests productes"
+ },
+ "3253-5": {
+  "en": "Conducting outreach efforts to groups who do not usually access medical establishments with information and basic medical supplies for prevention and management of certain health conditions for which they are most at risk, such as HIV/AIDS and other communicable diseases",
+  "ca": "Fer accions de proximitat adreçades a grups que no acostumen a anar als centres mèdics, amb informació i subministraments mèdics bàsics per a la prevenció i el control de determinats problemes de salut amb més risc per a ells, com ara el VIH/sida i altres malalties transmissibles"
+ },
+ "3253-6": {
+  "en": "Collecting data from households and communities who do not usually access medical establishments for purposes of patient monitoring and referral and reporting to meet health regulations",
+  "ca": "Recollir dades de les llars i les comunitats que no acostumen a anar als centres mèdics per al seguiment i la derivació de pacients i per a les notificacions que exigeix la normativa sanitària"
+ },
+ "3254-1": {
+  "en": "Examining and taking facial and eye measurements of clients for fitting of eyeglasses and other optical devices",
+  "ca": "Examinar la clientela i prendre-li mesures facials i oculars per adaptar ulleres i altres dispositius òptics"
+ },
+ "3254-2": {
+  "en": "Providing advice to clients with selection and maintenance of eyeglasses and frames, types of contact lenses and other optical devices for performance, safety, comfort and lifestyle",
+  "ca": "Assessorar la clientela en la selecció i el manteniment d'ulleres i muntures, tipus de lents de contacte i altres dispositius òptics tenint en compte el rendiment, la seguretat, la comoditat i l'estil de vida"
+ },
+ "3254-3": {
+  "en": "Interpreting optical prescriptions and preparing work order for optical laboratory for grinding and mounting of lenses in frames, preparation of contact lenses and other required work",
+  "ca": "Interpretar les prescripcions òptiques i preparar les ordres de treball per al laboratori òptic per al tallat i el muntatge de lents en muntures, la preparació de lents de contacte i altres treballs necessaris"
+ },
+ "3254-4": {
+  "en": "Verifying exactness of finished optical appliances and devices to the original prescription and fit of clients",
+  "ca": "Comprovar que els aparells i dispositius òptics acabats s'ajusten exactament a la prescripció original i a les mesures de la clientela"
+ },
+ "3255-1": {
+  "en": "Administering manual treatments such as massage therapy or pressure point therapy",
+  "ca": "Aplicar tractaments manuals, com ara la massoteràpia o la digitopressió"
+ },
+ "3255-2": {
+  "en": "Administering electrical modality treatments, ultrasound and other physical therapies using specialized techniques and equipment",
+  "ca": "Aplicar tractaments d'electroteràpia, ultrasons i altres teràpies físiques amb tècniques i equips especialitzats"
+ },
+ "3255-3": {
+  "en": "Instructing, motivating, safeguarding and assisting patients as they practice physical exercises, relaxation techniques and functional activities",
+  "ca": "Instruir, motivar, protegir i ajudar els pacients mentre fan exercicis físics, tècniques de relaxació i activitats funcionals"
+ },
+ "3255-4": {
+  "en": "Conferring with physiotherapists or other health care providers to evaluate patient information for planning, modifying, and coordinating treatment",
+  "ca": "Consultar el personal de fisioteràpia o altres proveïdors d'atenció sanitària per avaluar la informació dels pacients a fi de planificar, modificar i coordinar el tractament"
+ },
+ "3255-5": {
+  "en": "Monitoring and recording patients' progress during treatments, including measuring their range-of-joint motion and vital signs",
+  "ca": "Fer el seguiment i el registre de l'evolució dels pacients durant els tractaments, cosa que inclou mesurar l'amplitud del moviment articular i les constants vitals"
+ },
+ "3255-6": {
+  "en": "Fitting patients for orthopaedic braces, prostheses and other physical supportive devices such as crutches, and instructing patients in the use of such devices",
+  "ca": "Adaptar als pacients ortesis, pròtesis i altres dispositius de suport físic, com ara crosses, i instruir-los en l'ús d'aquests dispositius"
+ },
+ "3256-1": {
+  "en": "Interviewing patients and their families to obtain information on their health status and medical history",
+  "ca": "Entrevistar els pacients i les seves famílies per obtenir informació sobre el seu estat de salut i els seus antecedents mèdics"
+ },
+ "3256-2": {
+  "en": "Assisting medical doctors and other health professionals to examine and treat patients, including measuring and recording vital signs, administering medications and performing routine clinical procedures such as giving injections and removing sutures",
+  "ca": "Ajudar el personal mèdic i altres professionals de la salut a examinar i tractar els pacients, cosa que inclou mesurar i registrar les constants vitals, administrar medicaments i fer procediments clínics rutinaris com ara posar injeccions i retirar punts de sutura"
+ },
+ "3256-3": {
+  "en": "Getting patients ready for examination and treatment, including explaining procedures and showing them to examination rooms",
+  "ca": "Preparar els pacients per a l'exploració i el tractament, cosa que inclou explicar-los els procediments i acompanyar-los a les sales d'exploració"
+ },
+ "3256-4": {
+  "en": "Preparing and handling medical instruments and supplies, including sterilizing instruments and disposing of contaminated supplies in accordance with safety procedures",
+  "ca": "Preparar i manipular instruments i material mèdic, cosa que inclou esterilitzar els instruments i eliminar el material contaminat d'acord amb els procediments de seguretat"
+ },
+ "3256-5": {
+  "en": "Collecting blood, tissue or other specimens, and preparing them for laboratory testing",
+  "ca": "Extreure sang, teixits o altres mostres i preparar-les per a les proves de laboratori"
+ },
+ "3256-6": {
+  "en": "Providing information to patients and families on health care topics including medications prescribed by a medical doctor or other health professional",
+  "ca": "Informar els pacients i les famílies sobre temes d'atenció sanitària, inclosa la medicació prescrita pel personal mèdic o per altres professionals de la salut"
+ },
+ "3256-7": {
+  "en": "Providing prescription and drug refill information to pharmacies",
+  "ca": "Facilitar a les farmàcies informació sobre receptes i renovacions de medicaments"
+ },
+ "3256-8": {
+  "en": "Maintaining cleanliness of patient waiting and examination rooms",
+  "ca": "Mantenir netes les sales d'espera i d'exploració"
+ },
+ "3256-9": {
+  "en": "Recording information on patients' medical history, diagnostic testing and treatment procedures and results, and other information in medical records-keeping systems",
+  "ca": "Registrar en els sistemes de registre mèdic la informació sobre els antecedents mèdics dels pacients, les proves diagnòstiques, els procediments de tractament i els seus resultats, i altres dades"
+ },
+ "3256-10": {
+  "en": "Scheduling appointments with patients, and preparing documentation required for billing, reporting and insurance purposes",
+  "ca": "Programar cites amb els pacients i preparar la documentació necessària per a la facturació, els informes i les assegurances"
+ },
+ "3257-1": {
+  "en": "Advising employers’ and workers’ representatives on the implementation of government and other rules and regulations concerning occupational safety and the working environment",
+  "ca": "Assessorar els representants de les empreses i de la plantilla sobre l'aplicació de les normes i els reglaments governamentals i d'altres tipus relatius a la seguretat laboral i l'entorn de treball"
+ },
+ "3257-2": {
+  "en": "Inspecting places of work to ensure that the working environment, machinery and equipment conform to government and other rules, regulations and standards related to sanitation and/or occupational and environmental health and safety",
+  "ca": "Inspeccionar els llocs de treball per vetllar perquè l'entorn de treball, la maquinària i els equips s'ajustin a les normes, els reglaments i els estàndards governamentals i d'altres tipus en matèria de sanejament o de seguretat i salut laborals i ambientals"
+ },
+ "3257-3": {
+  "en": "Giving advice on environmental sanitary problems and techniques",
+  "ca": "Assessorar sobre problemes i tècniques de sanejament ambiental"
+ },
+ "3257-4": {
+  "en": "Inspecting places of work and, by interviews, observations and other means, obtaining information about work practices and accidents to determine compliance with safety rules and regulations",
+  "ca": "Inspeccionar els llocs de treball i obtenir informació sobre les pràctiques laborals i els accidents, mitjançant entrevistes, observacions i altres mitjans, per determinar si es compleixen les normes i els reglaments de seguretat"
+ },
+ "3257-5": {
+  "en": "Inspecting areas of production, processing, transport, handling, storage and sale of products to ensure conformity with government and other rules, regulations and standards",
+  "ca": "Inspeccionar les zones de producció, transformació, transport, manipulació, emmagatzematge i venda de productes per vetllar perquè s'ajustin a les normes, els reglaments i els estàndards governamentals i d'altres tipus"
+ },
+ "3257-6": {
+  "en": "Advising enterprises and the general public on the implementation of government and other rules and regulations concerning hygiene, sanitation, purity and grading of primary products, food, drugs, cosmetics and similar goods",
+  "ca": "Assessorar les empreses i el públic en general sobre l'aplicació de les normes i els reglaments governamentals i d'altres tipus relatius a la higiene, el sanejament, la puresa i la classificació de productes primaris, aliments, medicaments, cosmètics i béns similars"
+ },
+ "3257-7": {
+  "en": "Inspecting establishments to ensure that they conform to government and other rules and regulations concerning emission of pollutants and disposal of dangerous wastes",
+  "ca": "Inspeccionar establiments per vetllar perquè compleixin les normes i els reglaments governamentals i d'altres tipus sobre l'emissió de contaminants i l'eliminació de residus perillosos"
+ },
+ "3257-8": {
+  "en": "Initiating action to maintain or improve hygiene and prevent pollution of water, air, food or soil",
+  "ca": "Emprendre accions per mantenir o millorar la higiene i prevenir la contaminació de l'aigua, l'aire, els aliments o el sòl"
+ },
+ "3257-9": {
+  "en": "Promoting preventive and corrective measures such as control of disease carrying organisms and of harmful substances in the air, hygienic food handling, proper disposal of waste and cleaning of public places",
+  "ca": "Promoure mesures preventives i correctores, com ara el control dels organismes transmissors de malalties i de les substàncies nocives a l'aire, la manipulació higiènica dels aliments, l'eliminació adequada dels residus i la neteja dels espais públics"
+ },
+ "3257-10": {
+  "en": "Estimating quantities and costs of materials and labour required for health, safety and sanitation remediation projects",
+  "ca": "Estimar les quantitats i els costos dels materials i de la mà d'obra necessaris per a projectes de correcció en matèria de salut, seguretat i sanejament"
+ },
+ "3258-1": {
+  "en": "Assessing health status of persons involved in accidents, natural disasters and other emergency situations, and determining needs for immediate and specialized medical assistance",
+  "ca": "Avaluar l'estat de salut de les persones implicades en accidents, catàstrofes naturals i altres situacions d'emergència, i determinar les necessitats d'assistència mèdica immediata i especialitzada"
+ },
+ "3258-2": {
+  "en": "Performing medical procedures and administering drugs and other therapies according to protocol for emergency medical treatment, including resuscitating and defibrillating patients and operating life-support equipment",
+  "ca": "Fer procediments mèdics i administrar fàrmacs i altres teràpies d'acord amb el protocol de tractament mèdic d'emergència, incloses la reanimació i la desfibril·lació de pacients i el maneig d'equips de suport vital"
+ },
+ "3258-3": {
+  "en": "Monitoring changes in health status of patients during transport to and from medical, rehabilitation and other health care facilities",
+  "ca": "Vigilar els canvis en l'estat de salut dels pacients durant el trasllat cap a centres mèdics, de rehabilitació i altres centres sanitaris, i des d'aquests centres"
+ },
+ "3258-4": {
+  "en": "Providing information and training to community groups and essential service workers in first aid for initial care of an illness or injury",
+  "ca": "Proporcionar informació i formació en primers auxilis per a l'atenció inicial d'una malaltia o lesió a grups comunitaris i al personal de serveis essencials"
+ },
+ "3258-5": {
+  "en": "Attending and/or patrolling large-scale public gatherings and other events where health emergencies are more likely to occur",
+  "ca": "Donar cobertura a grans concentracions públiques i altres esdeveniments on és més probable que es produeixin emergències sanitàries, o patrullar-hi"
+ },
+ "3258-6": {
+  "en": "Recording information on patients' conditions and treatments provided in medical records-keeping systems",
+  "ca": "Registrar en els sistemes de registre mèdic la informació sobre l'estat dels pacients i els tractaments aplicats"
+ },
+ "3259-1": {
+  "en": "Interviewing and examining patients to obtain information on their health status and the nature and extent of injury, illness or other physical or mental health condition",
+  "ca": "Entrevistar i examinar els pacients per obtenir informació sobre el seu estat de salut i la naturalesa i l'abast de la lesió, la malaltia o un altre problema de salut física o mental"
+ },
+ "3259-2": {
+  "en": "Providing information and counselling to patients and families about certain health conditions, prevention and treatment options, treatment adherence, and personal behaviours that can affect health outcomes",
+  "ca": "Proporcionar informació i assessorament als pacients i les famílies sobre determinats problemes de salut, opcions de prevenció i tractament, adherència al tractament i conductes personals que poden afectar els resultats de salut"
+ },
+ "3259-3": {
+  "en": "Administering therapeutic care and treatment to patients; (d ) performing certain basic clinical procedures, such as administration of HIV antibody tests or insertion of intrauterine devices",
+  "ca": "Administrar atenció i tractament terapèutics als pacients, i fer determinats procediments clínics bàsics, com ara proves d'anticossos del VIH o la inserció de dispositius intrauterins"
+ },
+ "3259-4": {
+  "en": "Dispensing and advising on dietary supplements, antiretroviral and prophylaxis medications, and other healthcare products",
+  "ca": "Dispensar suplements dietètics, medicaments antiretrovirals i profilàctics i altres productes sanitaris, i assessorar sobre aquests productes"
+ },
+ "3259-5": {
+  "en": "Monitoring patients' progress through treatment plans, and identifying signs and symptoms requiring referral to a medical doctor or other health professional",
+  "ca": "Fer el seguiment de l'evolució dels pacients en els plans de tractament i identificar els signes i símptomes que requereixen la derivació al personal mèdic o a un altre professional de la salut"
+ },
+ "3259-6": {
+  "en": "Recording information on patients' health status and responses to treatment in medical records-keeping systems",
+  "ca": "Registrar en els sistemes de registre mèdic la informació sobre l'estat de salut dels pacients i la seva resposta al tractament"
+ },
+ "3259-7": {
+  "en": "Sharing information with other health care providers when required to ensure continuing and comprehensive care",
+  "ca": "Compartir informació amb altres proveïdors d'atenció sanitària quan calgui per garantir una atenció continuada i integral"
+ },
+ "3311-1": {
+  "en": "Obtaining information about the financial circumstances of customers and companies in which investments may be made",
+  "ca": "Obtenir informació sobre la situació financera de la clientela i de les empreses en què es poden fer inversions"
+ },
+ "3311-2": {
+  "en": "Analysing market trends for securities, bonds, stocks and other financial instruments, including foreign exchange",
+  "ca": "Analitzar les tendències del mercat de valors, bons, accions i altres instruments financers, incloses les divises"
+ },
+ "3311-3": {
+  "en": "Informing prospective customers about market conditions and prospects",
+  "ca": "Informar la clientela potencial sobre les condicions i les perspectives del mercat"
+ },
+ "3311-4": {
+  "en": "Advising on and participating in the negotiation of terms for, and organization of, loans and placement of stocks and bonds in the financial market to raise capital for customers",
+  "ca": "Assessorar i participar en la negociació de les condicions i l'organització de préstecs i en la col·locació d'accions i bons al mercat financer per obtenir capital per a la clientela"
+ },
+ "3311-5": {
+  "en": "Recording and transmitting buy and sell orders for securities, stocks, bonds or other financial instruments and for foreign exchange for future or immediate delivery",
+  "ca": "Registrar i transmetre ordres de compra i venda de valors, accions, bons o altres instruments financers i de divises, amb lliurament a terme o immediat"
+ },
+ "3312-1": {
+  "en": "Interviewing applicants for personal, mortgage, student and business loans",
+  "ca": "Entrevistar les persones que sol·liciten préstecs personals, hipotecaris, per a estudis i per a empreses"
+ },
+ "3312-2": {
+  "en": "Researching and evaluating loan applicant’s financial status, references, credit and ability to repay the loan",
+  "ca": "Estudiar i avaluar la situació financera, les referències, l'historial creditici i la capacitat de retornar el préstec de les persones sol·licitants"
+ },
+ "3312-3": {
+  "en": "Submitting credit and loan applications to management with recommendations for approval or rejection",
+  "ca": "Presentar a la direcció les sol·licituds de crèdit i de préstec amb recomanacions d'aprovació o de denegació"
+ },
+ "3312-4": {
+  "en": "Approving or rejecting loan applications within authorized limits ensuring that credit standards of the institution are respected",
+  "ca": "Aprovar o denegar sol·licituds de préstec dins dels límits autoritzats, vetllant perquè es respectin els criteris de crèdit de l'entitat"
+ },
+ "3312-5": {
+  "en": "Keeping records of payments, and preparing routine letters requesting payment for overdue accounts and forwarding these for legal action",
+  "ca": "Portar registres dels pagaments, preparar cartes ordinàries de reclamació del pagament de deutes vençuts i trametre-les perquè s'emprenguin accions legals"
+ },
+ "3312-6": {
+  "en": "Completing credit and loan documentation",
+  "ca": "Completar la documentació de crèdits i préstecs"
+ },
+ "3313-1": {
+  "en": "Maintaining complete records of all financial transactions of an undertaking according to general bookkeeping principles, with guidance from Accountants",
+  "ca": "Portar registres complets de totes les operacions financeres d'una empresa d'acord amb els principis generals de comptabilitat, amb l'orientació de comptables"
+ },
+ "3313-2": {
+  "en": "Verifying accuracy of documents and records relating to payments, receipts and other financial transactions",
+  "ca": "Verificar l'exactitud dels documents i registres relatius a pagaments, cobraments i altres operacions financeres"
+ },
+ "3313-3": {
+  "en": "Preparing financial statements and reports for specified periods",
+  "ca": "Preparar estats financers i informes de períodes determinats"
+ },
+ "3313-4": {
+  "en": "Applying knowledge of bookkeeping principles and practices in order to identify and solve problems arising in the course of their work",
+  "ca": "Aplicar els coneixements de principis i pràctiques de comptabilitat per detectar i resoldre els problemes que sorgeixen en el curs de la feina"
+ },
+ "3313-5": {
+  "en": "Using standard computer software packages to perform accounting and related calculations",
+  "ca": "Fer servir paquets de programari estàndard per fer càlculs comptables i afins"
+ },
+ "3313-6": {
+  "en": "Supervising the work of accounts and bookkeeping clerks",
+  "ca": "Supervisar la feina del personal auxiliar de comptes i de comptabilitat"
+ },
+ "3314-1": {
+  "en": "Assisting in planning and performing statistical, mathematical, actuarial and related calculations",
+  "ca": "Col·laborar en la planificació i la realització de càlculs estadístics, matemàtics, actuarials i afins"
+ },
+ "3314-2": {
+  "en": "Preparing detailed estimates of quantities and costs of materials and labour required for statistical census and survey operations",
+  "ca": "Preparar estimacions detallades de les quantitats i els costos de materials i de mà d'obra necessaris per als censos i les enquestes estadístiques"
+ },
+ "3314-3": {
+  "en": "Performing technical tasks connected with establishing, maintaining and using registers and sampling frames for census and survey operations",
+  "ca": "Fer tasques tècniques relacionades amb la creació, el manteniment i l'ús de registres i marcs mostrals per a censos i enquestes"
+ },
+ "3314-4": {
+  "en": "Performing technical tasks connected with data collection and quality control operations in censuses and surveys",
+  "ca": "Fer tasques tècniques relacionades amb la recollida de dades i les operacions de control de qualitat en censos i enquestes"
+ },
+ "3314-5": {
+  "en": "Using standard computer software packages to perform mathematical, actuarial, statistical, accounting and related calculations",
+  "ca": "Fer servir paquets de programari estàndard per fer càlculs matemàtics, actuarials, estadístics, comptables i afins"
+ },
+ "3314-6": {
+  "en": "Preparing statistical, mathematical, actuarial, accounting and other results for presentation in graphical or tabular form",
+  "ca": "Preparar resultats estadístics, matemàtics, actuarials, comptables i d'altres tipus per presentar-los en forma de gràfics o taules"
+ },
+ "3314-7": {
+  "en": "Applying knowledge of statistical, mathematical, actuarial, accounting and related principles and practices in order to identify and solve problems arising in the course of their work",
+  "ca": "Aplicar els coneixements de principis i pràctiques estadístics, matemàtics, actuarials, comptables i afins per detectar i resoldre els problemes que sorgeixen en el curs de la feina"
+ },
+ "3314-8": {
+  "en": "Supervising the work of statistical clerks",
+  "ca": "Supervisar la feina del personal auxiliar d'estadística"
+ },
+ "3315-1": {
+  "en": "Determining the quality or value of raw materials, real estate, industrial equipment, personal and household effects, works of art, gems and other objects",
+  "ca": "Determinar la qualitat o el valor de matèries primeres, béns immobles, equips industrials, efectes personals i domèstics, obres d'art, pedres precioses i altres objectes"
+ },
+ "3315-2": {
+  "en": "Assessing the extent of damage or loss and liabilities of insurance companies and underwriters for losses covered by insurance policies",
+  "ca": "Avaluar l'abast dels danys o les pèrdues i les responsabilitats de les companyies d'assegurances i de les entitats subscriptores per pèrdues cobertes per pòlisses d'assegurança"
+ },
+ "3315-3": {
+  "en": "Obtaining records of sales and value of similar items or property",
+  "ca": "Obtenir registres de vendes i del valor d'articles o béns similars"
+ },
+ "3315-4": {
+  "en": "Inspecting items or property to evaluate condition, size and construction",
+  "ca": "Inspeccionar articles o béns per avaluar-ne l'estat, la mida i la construcció"
+ },
+ "3315-5": {
+  "en": "Preparing reports of value, outlining the estimation factors and methods used",
+  "ca": "Preparar informes de taxació que exposin els factors i els mètodes d'estimació utilitzats"
+ },
+ "3321-1": {
+  "en": "Obtaining information about customers’ circumstances necessary to determine appropriate type of insurance and conditions",
+  "ca": "Obtenir la informació sobre la situació de la clientela necessària per determinar el tipus i les condicions d'assegurança adequats"
+ },
+ "3321-2": {
+  "en": "Negotiating with customers to determine type and degree of risk for which insurance is required",
+  "ca": "Negociar amb la clientela per determinar el tipus i el grau de risc que cal assegurar"
+ },
+ "3321-3": {
+  "en": "Explaining details of insurance and conditions, risk coverage premiums and benefits to customers",
+  "ca": "Explicar a la clientela els detalls i les condicions de l'assegurança, les primes de cobertura del risc i les prestacions"
+ },
+ "3321-4": {
+  "en": "Assisting clients to determine the type and level of coverage required, calculating premiums and establishing method of payment",
+  "ca": "Ajudar la clientela a determinar el tipus i el nivell de cobertura que necessita, calcular les primes i establir la forma de pagament"
+ },
+ "3321-5": {
+  "en": "Negotiating and placing reinsurance contracts",
+  "ca": "Negociar i col·locar contractes de reassegurança"
+ },
+ "3321-6": {
+  "en": "Advising on, negotiating terms for and placing insurance contracts for large or special types of projects, installations or risks",
+  "ca": "Assessorar, negociar les condicions i col·locar contractes d'assegurança per a projectes, instal·lacions o riscos de grans dimensions o de tipus especials"
+ },
+ "3322-1": {
+  "en": "Soliciting orders and selling goods to retail, industrial, wholesale and other establishments",
+  "ca": "Captar comandes i vendre mercaderies a establiments de comerç al detall, industrials, de comerç a l'engròs i d'altres tipus"
+ },
+ "3322-2": {
+  "en": "Selling equipment, supplies and related services to business establishments or individuals",
+  "ca": "Vendre equips, subministraments i serveis relacionats a empreses o particulars"
+ },
+ "3322-3": {
+  "en": "Obtaining and updating knowledge of market conditions and of employer’s and competitors’ goods and services",
+  "ca": "Obtenir i actualitzar coneixements sobre les condicions del mercat i sobre els béns i serveis de l'empresa pròpia i de la competència"
+ },
+ "3322-4": {
+  "en": "Providing prospective customers with information about the characteristics and functions of the products and equipment for sale, and demonstrating its use or qualities",
+  "ca": "Proporcionar a la clientela potencial informació sobre les característiques i les funcions dels productes i equips en venda, i fer demostracions del seu ús o de les seves qualitats"
+ },
+ "3322-5": {
+  "en": "Quoting prices and credit terms, recording orders and arranging deliveries",
+  "ca": "Indicar preus i condicions de crèdit, registrar comandes i organitzar lliuraments"
+ },
+ "3322-6": {
+  "en": "Reporting customers’ reactions and requirements to suppliers and manufacturers",
+  "ca": "Comunicar les reaccions i les necessitats de la clientela als proveïdors i als fabricants"
+ },
+ "3322-7": {
+  "en": "Following up clients to ensure satisfaction with products purchased",
+  "ca": "Fer el seguiment de la clientela per vetllar perquè estigui satisfeta amb els productes comprats"
+ },
+ "3323-1": {
+  "en": "Determining or negotiating contract terms and conditions, awarding supplier contracts or recommending contract awards for the purchase of equipment, raw materials, products, services and merchandise for resale",
+  "ca": "Determinar o negociar les clàusules i les condicions dels contractes, adjudicar contractes a proveïdors o recomanar adjudicacions per a la compra d'equips, matèries primeres, productes, serveis i mercaderies per revendre"
+ },
+ "3323-2": {
+  "en": "Obtaining information about requirements and stock and developing specifications for quantity and quality to be purchased, costs, delivery dates and other contract conditions",
+  "ca": "Obtenir informació sobre les necessitats i les existències i definir especificacions de quantitat i qualitat de les compres, costos, dates de lliurament i altres condicions del contracte"
+ },
+ "3323-3": {
+  "en": "Purchasing general and specialized equipment, materials or business services for use or for further processing by their establishment",
+  "ca": "Comprar equips, materials o serveis perquè l'empresa els faci servir o els transformi"
+ },
+ "3323-4": {
+  "en": "Inviting tenders, consulting with suppliers and reviewing quotations",
+  "ca": "Sol·licitar ofertes, consultar els proveïdors i revisar pressupostos"
+ },
+ "3323-5": {
+  "en": "Purchasing merchandise for resale by retail or wholesale establishments",
+  "ca": "Comprar mercaderies perquè les revenguin establiments de comerç al detall o a l'engròs"
+ },
+ "3323-6": {
+  "en": "Studying market reports, trade periodicals and sales promotion materials and visiting trade shows, showrooms, factories and product design events",
+  "ca": "Estudiar informes de mercat, publicacions periòdiques del sector i material de promoció de vendes, i visitar fires comercials, salons d'exposició, fàbriques i esdeveniments de disseny de producte"
+ },
+ "3323-7": {
+  "en": "Selecting the merchandise or products that best fit the establishment's requirements",
+  "ca": "Seleccionar les mercaderies o els productes que s'ajusten millor a les necessitats de l'establiment"
+ },
+ "3323-8": {
+  "en": "Interviewing suppliers and negotiating prices, discounts, credit terms and transportation arrangements",
+  "ca": "Entrevistar proveïdors i negociar preus, descomptes, condicions de crèdit i condicions de transport"
+ },
+ "3323-9": {
+  "en": "Overseeing distribution of merchandise to outlets and maintaining adequate stock levels",
+  "ca": "Supervisar la distribució de mercaderies als punts de venda i mantenir uns nivells d'existències adequats"
+ },
+ "3323-10": {
+  "en": "Establishing delivery schedules, monitoring progress and contacting clients and suppliers to resolve problems",
+  "ca": "Establir calendaris de lliurament, fer-ne el seguiment i contactar amb clients i proveïdors per resoldre problemes"
+ },
+ "3324-1": {
+  "en": "Establishing contact between buyers and sellers of commodities",
+  "ca": "Posar en contacte compradors i venedors de productes bàsics"
+ },
+ "3324-2": {
+  "en": "Discussing buying or selling requirements of clients and giving advice accordingly",
+  "ca": "Parlar amb la clientela de les seves necessitats de compra o de venda i assessorar-la en conseqüència"
+ },
+ "3324-3": {
+  "en": "Buying and selling cargo space on ships",
+  "ca": "Comprar i vendre espai de càrrega en vaixells"
+ },
+ "3324-4": {
+  "en": "Negotiating purchase or sale of commodities and commodity futures",
+  "ca": "Negociar la compra o la venda de productes bàsics i de futurs sobre productes bàsics"
+ },
+ "3324-5": {
+  "en": "Finding cargo and/or storage space for commodities and negotiating freight, shipping and storage charges",
+  "ca": "Trobar espai de càrrega o d'emmagatzematge, o tots dos, per a productes bàsics i negociar les tarifes de flet, d'expedició i d'emmagatzematge"
+ },
+ "3324-6": {
+  "en": "Monitoring and analysing market trends and other factors affecting the supply and demand for commodities and shipping services",
+  "ca": "Fer el seguiment i l'anàlisi de les tendències del mercat i d'altres factors que afecten l'oferta i la demanda de productes bàsics i de serveis d'expedició"
+ },
+ "3331-1": {
+  "en": "Carrying out customs clearing procedures for exports or imports",
+  "ca": "Fer els tràmits de despatx duaner d'exportacions o importacions"
+ },
+ "3331-2": {
+  "en": "Ensuring that insurance is in order",
+  "ca": "Vetllar perquè les assegurances estiguin en regla"
+ },
+ "3331-3": {
+  "en": "Ensuring that export/import licences and other formalities are in order",
+  "ca": "Vetllar perquè les llicències d'exportació i d'importació i altres formalitats estiguin en regla"
+ },
+ "3331-4": {
+  "en": "Signing and issuing bills of lading",
+  "ca": "Signar i emetre coneixements d'embarcament"
+ },
+ "3331-5": {
+  "en": "Checking import/export documentation to determine cargo contents, and classifying goods into different fee or tariff groups, using a tariff coding system",
+  "ca": "Comprovar la documentació d'importació i d'exportació per determinar el contingut de la càrrega i classificar les mercaderies en els diferents grups de taxes o aranzels, mitjançant un sistema de codificació aranzelària"
+ },
+ "3332-1": {
+  "en": "Promoting conferences, conventions and trade shows to potential customers",
+  "ca": "Promocionar conferències, congressos i fires comercials entre la clientela potencial"
+ },
+ "3332-2": {
+  "en": "Responding to inquiries concerning services provided and costs for room and equipment hire, catering and related services",
+  "ca": "Respondre consultes sobre els serveis que s'ofereixen i els costos del lloguer de sales i equips, del càtering i de serveis relacionats"
+ },
+ "3332-3": {
+  "en": "Meeting with clients to discuss their needs and outlining package options to meet these needs",
+  "ca": "Reunir-se amb la clientela per parlar de les seves necessitats i presentar opcions de paquets que hi responguin"
+ },
+ "3332-4": {
+  "en": "Arranging and coordinating services, such as, conference facilities, catering, signage, displays, audiovisual and computer equipment, accommodation, transport and social events, for participants, logistical arrangements for presenters",
+  "ca": "Organitzar i coordinar serveis per a les persones participants, com ara instal·lacions per a conferències, càtering, senyalització, expositors, equips audiovisuals i informàtics, allotjament, transport i actes socials, i la logística per a les persones ponents"
+ },
+ "3332-5": {
+  "en": "Organizing registration of participants",
+  "ca": "Organitzar la inscripció de les persones participants"
+ },
+ "3332-6": {
+  "en": "Negotiating the type and costs of services to be provided within budget",
+  "ca": "Negociar el tipus i el cost dels serveis que s'han de prestar dins del pressupost"
+ },
+ "3332-7": {
+  "en": "Overseeing work by contractors and reporting on variations to work orders",
+  "ca": "Supervisar la feina de les empreses contractistes i informar de les modificacions de les ordres de treball"
+ },
+ "3333-1": {
+  "en": "Matching jobseekers with vacancies",
+  "ca": "Posar en relació les persones que busquen feina amb les vacants"
+ },
+ "3333-2": {
+  "en": "Finding workers for vacant posts against a commission from the employer or worker",
+  "ca": "Trobar personal per a llocs vacants a canvi d'una comissió pagada per l'empresa ocupadora o per la persona treballadora"
+ },
+ "3333-3": {
+  "en": "Discussing with employers the skills and other characteristics required of the workers to be employed or contracted",
+  "ca": "Parlar amb les empreses ocupadores de les competències i altres característiques que ha de tenir el personal que s'ha d'ocupar o contractar"
+ },
+ "3333-4": {
+  "en": "Finding workers with appropriate skills, and undertaking the necessary formalities according to national or international regulations and requirements",
+  "ca": "Trobar personal amb les competències adequades i fer els tràmits necessaris d'acord amb la normativa i els requisits nacionals o internacionals"
+ },
+ "3333-5": {
+  "en": "Ensuring that the employment contracts meet legal requirements and signing them",
+  "ca": "Vetllar perquè els contractes de treball compleixin els requisits legals i signar-los"
+ },
+ "3333-6": {
+  "en": "Advising on training schemes",
+  "ca": "Assessorar sobre programes de formació"
+ },
+ "3334-1": {
+  "en": "Obtaining information about properties to be sold or leased, the circumstances of their owner and the needs of prospective buyers or tenants",
+  "ca": "Obtenir informació sobre els immobles que es volen vendre o llogar, la situació de les persones propietàries i les necessitats de les possibles persones compradores o arrendatàries"
+ },
+ "3334-2": {
+  "en": "Showing properties to be sold or leased to prospective buyers or tenants and explaining terms of sale or conditions of rent or lease",
+  "ca": "Ensenyar els immobles en venda o en lloguer a les possibles persones compradores o arrendatàries i explicar les condicions de venda, de lloguer o d'arrendament"
+ },
+ "3334-3": {
+  "en": "Facilitating negotiations with tenants and owners on rents and fees",
+  "ca": "Facilitar les negociacions amb les persones arrendatàries i propietàries sobre els lloguers i els honoraris"
+ },
+ "3334-4": {
+  "en": "Drawing up leasing and sale agreements and estimating costs",
+  "ca": "Redactar contractes d'arrendament i de compravenda i estimar-ne els costos"
+ },
+ "3334-5": {
+  "en": "Arranging signing of lease agreements and transfer of property rights",
+  "ca": "Organitzar la signatura dels contractes d'arrendament i la transmissió dels drets de propietat"
+ },
+ "3334-6": {
+  "en": "Collecting rent and bond monies on behalf of owner and inspecting properties before, during and after tenancies",
+  "ca": "Cobrar el lloguer i les fiances en nom de la propietat i inspeccionar els immobles abans, durant i després dels arrendaments"
+ },
+ "3334-7": {
+  "en": "Ensuring the availability of workers to perform maintenance of the properties",
+  "ca": "Vetllar perquè hi hagi personal disponible per fer el manteniment dels immobles"
+ },
+ "3339-1": {
+  "en": "Obtaining information about services to be sold and needs of prospective buyers",
+  "ca": "Obtenir informació sobre els serveis que es volen vendre i les necessitats de les possibles persones compradores"
+ },
+ "3339-2": {
+  "en": "Negotiating contracts on behalf of seller or buyer and explaining terms of sale and payment to client",
+  "ca": "Negociar contractes en nom de la part venedora o compradora i explicar a la clientela les condicions de venda i de pagament"
+ },
+ "3339-3": {
+  "en": "Signing agreements on behalf of seller or buyer and ensuring that contract is honoured",
+  "ca": "Signar acords en nom de la part venedora o compradora i vetllar pel compliment del contracte"
+ },
+ "3339-4": {
+  "en": "Making sure that the business service purchased is made available to the buyer in the agreed format at the agreed time",
+  "ca": "Assegurar-se que el servei empresarial comprat es posa a disposició de la part compradora en el format i el moment acordats"
+ },
+ "3339-5": {
+  "en": "Selling by auction various kinds of property, cars, commodities, livestock, art, jewellery and other objects",
+  "ca": "Vendre en subhasta béns de diversos tipus, cotxes, productes bàsics, bestiar, obres d'art, joies i altres objectes"
+ },
+ "3339-6": {
+  "en": "Organizing group tours for business or vacation travel and making bulk travel and accommodation bookings",
+  "ca": "Organitzar viatges en grup de negocis o de vacances i fer reserves col·lectives de viatges i d'allotjament"
+ },
+ "3341-1": {
+  "en": "Coordinating, assigning and reviewing the work of clerks engaged in the following duties: word processing, record keeping and filing, operating telephones and switchboards; data entry, desktop publishing and other activities involving general office and administrative skills",
+  "ca": "Coordinar, assignar i revisar la feina del personal auxiliar administratiu que fa les tasques següents: tractament de textos, gestió de registres i arxiu, atenció de telèfons i centraletes, introducció de dades, autoedició i altres activitats que requereixen competències generals d'oficina i administratives"
+ },
+ "3341-2": {
+  "en": "Establishing work schedules and procedures and co-coordinating activities with other work units or departments",
+  "ca": "Establir horaris i procediments de treball i coordinar les activitats amb altres unitats o departaments"
+ },
+ "3341-3": {
+  "en": "Resolving work-related problems and preparing and submitting progress and other reports",
+  "ca": "Resoldre problemes relacionats amb la feina i preparar i presentar informes de progrés i d'altres tipus"
+ },
+ "3341-4": {
+  "en": "Training and instructing employees in job duties, safety procedures and company policies, or arranging for training to be provided",
+  "ca": "Formar i instruir el personal en les funcions del lloc de treball, els procediments de seguretat i les polítiques de l'empresa, o organitzar-ne la formació"
+ },
+ "3341-5": {
+  "en": "Evaluating employees’ job performance and conformity with regulations, and recommending appropriate personnel action",
+  "ca": "Avaluar el rendiment del personal i el compliment de la normativa, i recomanar les mesures de personal adequades"
+ },
+ "3341-6": {
+  "en": "Assisting in recruitment, interviewing and selection of employees",
+  "ca": "Col·laborar en la captació, les entrevistes i la selecció del personal"
+ },
+ "3342-1": {
+  "en": "Preparing and processing legal documents and papers, such as deeds, wills, affidavits and briefs",
+  "ca": "Preparar i tramitar documents i escrits jurídics, com ara escriptures, testaments, declaracions jurades i escrits processals"
+ },
+ "3342-2": {
+  "en": "Reviewing and proofreading documents and correspondence to ensure compliance with legal procedures",
+  "ca": "Revisar i corregir documents i correspondència per vetllar pel compliment dels procediments legals"
+ },
+ "3342-3": {
+  "en": "Mailing, faxing or arranging for delivery of legal correspondence to clients, witnesses and court officials",
+  "ca": "Enviar per correu o per fax la correspondència jurídica adreçada a la clientela, als testimonis i al personal dels tribunals, o organitzar-ne el lliurament"
+ },
+ "3342-4": {
+  "en": "Organizing and maintaining documents, case files and law libraries",
+  "ca": "Organitzar i mantenir documents, expedients i biblioteques jurídiques"
+ },
+ "3342-5": {
+  "en": "Screening requests for meetings, and scheduling and organizing meetings",
+  "ca": "Filtrar les sol·licituds de reunió i programar i organitzar reunions"
+ },
+ "3342-6": {
+  "en": "Assisting in the preparation of budgets, monitoring of expenditures, drafting of contracts and purchasing or acquisition orders",
+  "ca": "Col·laborar en l'elaboració de pressupostos, el seguiment de la despesa, la redacció de contractes i les ordres de compra o d'adquisició"
+ },
+ "3342-7": {
+  "en": "Supervising the work of office support workers",
+  "ca": "Supervisar la feina del personal de suport d'oficina"
+ },
+ "3343-1": {
+  "en": "Drafting administrative correspondence and minutes",
+  "ca": "Redactar correspondència administrativa i actes"
+ },
+ "3343-2": {
+  "en": "Obtaining, proposing and monitoring deadlines and follow-up dates",
+  "ca": "Obtenir, proposar i controlar terminis i dates de seguiment"
+ },
+ "3343-3": {
+  "en": "Screening requests for meetings, and scheduling and organizing meetings and travel arrangements",
+  "ca": "Filtrar les sol·licituds de reunió, programar i organitzar reunions i organitzar viatges"
+ },
+ "3343-4": {
+  "en": "Assisting in the preparation of budgets, monitoring of expenditures, drafting of contracts and purchasing or acquisition orders",
+  "ca": "Col·laborar en l'elaboració de pressupostos, el seguiment de la despesa, la redacció de contractes i les ordres de compra o d'adquisició"
+ },
+ "3343-5": {
+  "en": "Liaising with other staff about a range of matters relating to the organization’s operations",
+  "ca": "Coordinar-se amb altre personal sobre diverses qüestions relacionades amb el funcionament de l'organització"
+ },
+ "3343-6": {
+  "en": "Writing and answering business or technical letters and other similar correspondence",
+  "ca": "Redactar i respondre cartes comercials o tècniques i altra correspondència similar"
+ },
+ "3343-7": {
+  "en": "Preparing verbatim reports of proceedings in legislative assemblies, courts of law or other places using shorthand or specialized office equipment",
+  "ca": "Fer transcripcions literals de les sessions d'assemblees legislatives, tribunals o altres llocs mitjançant la taquigrafia o equips d'oficina especialitzats"
+ },
+ "3343-8": {
+  "en": "Supervising the work of clerical support workers",
+  "ca": "Supervisar la feina del personal de suport administratiu"
+ },
+ "3344-1": {
+  "en": "Scheduling and confirming medical appointments and communicating messages for medical staff; and patients",
+  "ca": "Programar i confirmar cites mèdiques i transmetre missatges al personal mèdic i als pacients"
+ },
+ "3344-2": {
+  "en": "Compiling, recording and reviewing medical charts, reports, documents and correspondence",
+  "ca": "Recopilar, registrar i revisar historials, informes, documents i correspondència mèdics"
+ },
+ "3344-3": {
+  "en": "Interviewing patients to complete forms, documents and case histories",
+  "ca": "Entrevistar pacients per emplenar formularis, documents i històries clíniques"
+ },
+ "3344-4": {
+  "en": "Completing insurance and other claims forms",
+  "ca": "Emplenar formularis de reclamació a asseguradores i d'altres tipus"
+ },
+ "3344-5": {
+  "en": "Maintaining medical files and records and technical library",
+  "ca": "Mantenir els expedients i registres mèdics i la biblioteca tècnica"
+ },
+ "3344-6": {
+  "en": "Preparing financial statements and billing procedures",
+  "ca": "Preparar estats financers i gestionar els procediments de facturació"
+ },
+ "3344-7": {
+  "en": "Assisting in the preparation of budgets, drafting of contracts and purchasing or acquisition orders",
+  "ca": "Col·laborar en l'elaboració de pressupostos, la redacció de contractes i les ordres de compra o d'adquisició"
+ },
+ "3344-8": {
+  "en": "Supervising the work of office support workers and other office staff",
+  "ca": "Supervisar la feina del personal de suport d'oficina i d'altre personal administratiu"
+ },
+ "3351-1": {
+  "en": "Patrolling national borders and coastal waters to stop persons from illegally entering or leaving the country and from illegally importing or exporting currency or goods",
+  "ca": "Patrullar les fronteres nacionals i les aigües costaneres per impedir que hi hagi persones que entrin al país o en surtin il·legalment i que s'importin o s'exportin il·legalment divises o mercaderies"
+ },
+ "3351-2": {
+  "en": "Checking travel documents of persons crossing national borders to ensure that they have the necessary authorizations and certificates",
+  "ca": "Comprovar els documents de viatge de les persones que travessen les fronteres nacionals per verificar que tenen les autoritzacions i els certificats necessaris"
+ },
+ "3351-3": {
+  "en": "Inspecting the luggage of persons crossing national borders to ensure that it conforms to government rules and regulations concerning import or export of goods and currencies",
+  "ca": "Inspeccionar l'equipatge de les persones que travessen les fronteres nacionals per vetllar perquè s'ajusti a les normes i la normativa governamentals sobre la importació o l'exportació de mercaderies i divises"
+ },
+ "3351-4": {
+  "en": "Examining transport documents and freight of vehicles crossing national borders to ensure conformity with government rules and regulations concerning goods in transit and the import and export of goods, and to verify that necessary payments have been made",
+  "ca": "Examinar els documents de transport i la càrrega dels vehicles que travessen les fronteres nacionals per vetllar perquè s'ajustin a les normes i la normativa governamentals sobre les mercaderies en trànsit i la importació i l'exportació de mercaderies, i per verificar que s'han fet els pagaments necessaris"
+ },
+ "3351-5": {
+  "en": "Detaining persons and seizing prohibited and undeclared goods found to be in violation of immigration and customs laws",
+  "ca": "Detenir persones i decomissar mercaderies prohibides i no declarades quan es constata que s'han infringit les lleis d'immigració i de duanes"
+ },
+ "3351-6": {
+  "en": "Coordinating and cooperating with other agencies involved in law enforcement, deportation and prosecution",
+  "ca": "Coordinar-se i cooperar amb altres organismes que intervenen en l'aplicació de la llei, l'expulsió i l'acció penal"
+ },
+ "3351-7": {
+  "en": "Performing related administrative tasks to record findings, transactions, violations and determinations",
+  "ca": "Fer les tasques administratives relacionades per deixar constància de les constatacions, les operacions, les infraccions i les resolucions"
+ },
+ "3351-8": {
+  "en": "When necessary, testifying in a court of law about the circumstances and results of investigations carried out",
+  "ca": "Declarar en un tribunal, quan sigui necessari, sobre les circumstàncies i els resultats de les investigacions fetes"
+ },
+ "3352-1": {
+  "en": "Advising organizations, enterprises and the public on government laws, rules and regulations concerning the determination and payment of taxes, duties and other government fees, and on the public’s rights and obligations",
+  "ca": "Assessorar organitzacions, empreses i la ciutadania sobre les lleis, les normes i la normativa governamentals relatives a la determinació i el pagament d'impostos, drets i altres taxes públiques, i sobre els drets i les obligacions de la ciutadania"
+ },
+ "3352-2": {
+  "en": "Examining tax returns, bills of sale and other relevant documents to determine type and amount of taxes, duties and other types of fees to be paid",
+  "ca": "Examinar declaracions tributàries, contractes de compravenda i altres documents pertinents per determinar el tipus i l'import dels impostos, els drets i altres taxes que s'han de pagar"
+ },
+ "3352-3": {
+  "en": "Investigating filed tax returns and accounting records, systems and internal controls of organizations to ensure compliance with taxation laws and regulations",
+  "ca": "Investigar les declaracions tributàries presentades i els registres comptables, els sistemes i els controls interns de les organitzacions per vetllar pel compliment de la legislació i la normativa tributàries"
+ },
+ "3352-4": {
+  "en": "Performing related administrative tasks to document findings, maintain records and report on actions taken for cases",
+  "ca": "Fer les tasques administratives relacionades per documentar les constatacions, portar registres i informar de les actuacions fetes en cada expedient"
+ },
+ "3353-1": {
+  "en": "Advising individuals and organizations on government laws, rules and regulations concerning government benefit programmes and the determination and disbursement of payments or referral to services, as well as on the public’s rights and obligations",
+  "ca": "Assessorar persones i organitzacions sobre les lleis, les normes i la normativa governamentals relatives als programes de prestacions públiques i a la determinació i el pagament de les prestacions o la derivació a serveis, i també sobre els drets i les obligacions de la ciutadania"
+ },
+ "3353-2": {
+  "en": "Examining applications and other relevant documents to determine types and amounts of benefit which individuals are eligible to receive",
+  "ca": "Examinar sol·licituds i altres documents pertinents per determinar els tipus i els imports de les prestacions a què tenen dret les persones"
+ },
+ "3353-3": {
+  "en": "Assessing documentation and interviewing benefit recipients to ensure eligibility for continuing benefits or services",
+  "ca": "Avaluar la documentació i entrevistar les persones beneficiàries per comprovar que continuen tenint dret a les prestacions o els serveis"
+ },
+ "3353-4": {
+  "en": "Performing related administrative tasks to maintain client records and prepare reports on determinations regarding eligibility, referral decisions, termination of benefits and abuse or fraud",
+  "ca": "Fer les tasques administratives relacionades per mantenir els registres de les persones usuàries i preparar informes sobre les resolucions relatives al dret a prestacions, les decisions de derivació, l'extinció de prestacions i els abusos o fraus"
+ },
+ "3354-1": {
+  "en": "Advising individuals on government laws and regulations concerning the type of licence required and the conditions attached to such licences, and on the public's rights and obligations",
+  "ca": "Assessorar les persones sobre les lleis i la normativa governamentals relatives al tipus de llicència que necessiten i a les condicions que comporta, i sobre els drets i les obligacions de la ciutadania"
+ },
+ "3354-2": {
+  "en": "Examining applications and relevant documents and determining whether a licence can be granted and the conditions which should be attached",
+  "ca": "Examinar sol·licituds i documents pertinents i determinar si es pot concedir una llicència i quines condicions s'hi han d'associar"
+ },
+ "3354-3": {
+  "en": "Examining applications and approving the issue of passports",
+  "ca": "Examinar sol·licituds i aprovar l'expedició de passaports"
+ },
+ "3354-4": {
+  "en": "Performing related administrative tasks to process applications, document activities, evaluations and determinations, and to prepare correspondence to inform applicants of licensing decisions",
+  "ca": "Fer les tasques administratives relacionades per tramitar sol·licituds, documentar les activitats, les avaluacions i les resolucions, i preparar la correspondència per informar les persones sol·licitants de les decisions sobre llicències"
+ },
+ "3354-5": {
+  "en": "Administering and scoring tests required to license applicants",
+  "ca": "Administrar i puntuar les proves que han de superar les persones sol·licitants per obtenir una llicència"
+ },
+ "3355-1": {
+  "en": "Establishing contacts and sources of information about crimes planned or committed, in order to prevent crimes or identify suspected offenders",
+  "ca": "Establir contactes i fonts d'informació sobre delictes planificats o comesos per prevenir delictes o identificar persones sospitoses"
+ },
+ "3355-2": {
+  "en": "Obtaining and verifying evidence by examining crime and accident scenes for clues and physical evidence, interviewing witnesses and suspects and analysing documents and computer files",
+  "ca": "Obtenir i verificar proves examinant els escenaris de delictes i accidents per trobar-hi indicis i proves físiques, interrogant testimonis i persones sospitoses i analitzant documents i fitxers informàtics"
+ },
+ "3355-3": {
+  "en": "Analysing evidence in order to solve crimes, identify criminal activity and gather information for court cases",
+  "ca": "Analitzar proves per resoldre delictes, identificar activitats delictives i reunir informació per als processos judicials"
+ },
+ "3355-4": {
+  "en": "Establishing contacts and sources of information not readily available or apparent concerning establishments or the circumstances and behaviour of persons, usually with the aim of preventing a crime",
+  "ca": "Establir contactes i fonts d'informació no fàcilment disponibles o evidents sobre establiments o sobre les circumstàncies i el comportament de persones, normalment amb l'objectiu de prevenir un delicte"
+ },
+ "3355-5": {
+  "en": "Making arrests",
+  "ca": "Practicar detencions"
+ },
+ "3355-6": {
+  "en": "Testifying in courts of law or reporting to superiors about circumstances and results of investigations",
+  "ca": "Declarar en tribunals o informar els superiors sobre les circumstàncies i els resultats de les investigacions"
+ },
+ "3359-1": {
+  "en": "Examining places of business to ensure the use of correct weights and measures in trade",
+  "ca": "Inspeccionar establiments comercials per vetllar perquè s'utilitzin pesos i mesures correctes en el comerç"
+ },
+ "3359-2": {
+  "en": "Monitoring price regulations to assess appropriateness of costs for goods and services to protect consumer interests",
+  "ca": "Controlar el compliment de la normativa de preus per avaluar si els costos dels béns i serveis són adequats, a fi de protegir els interessos de les persones consumidores"
+ },
+ "3359-3": {
+  "en": "Monitoring wage regulations to ensure appropriate levels of pay for work performed and to assess compliance with employment standards legislation",
+  "ca": "Controlar el compliment de la normativa salarial per vetllar perquè la remuneració sigui adequada a la feina feta i per avaluar el compliment de la legislació laboral"
+ },
+ "3359-4": {
+  "en": "Performing related investigative and administrative tasks to record findings, document compliance problems or inappropriate business practices and to prepare reports and correspondence",
+  "ca": "Fer les tasques d'investigació i administratives relacionades per deixar constància de les constatacions, documentar problemes d'incompliment o pràctiques comercials inadequades i preparar informes i correspondència"
+ },
+ "3411-1": {
+  "en": "Documenting court proceedings and judgements",
+  "ca": "Documentar les actuacions judicials i les sentències"
+ },
+ "3411-2": {
+  "en": "Serving statements of claims, summonses, warrants, subpoenas and other court orders",
+  "ca": "Notificar demandes, emplaçaments, manaments, citacions a comparèixer i altres resolucions judicials"
+ },
+ "3411-3": {
+  "en": "Maintaining order in court and hearing rooms",
+  "ca": "Mantenir l'ordre a les sales de vistes i d'audiències"
+ },
+ "3411-4": {
+  "en": "Preparing legal documents including trial briefs, pleadings, appeals, wills and contracts and preparing, papers summarizing legal positions or setting out conditions of loans or insurance",
+  "ca": "Preparar documents jurídics, com ara memorials de judici, escrits processals, recursos, testaments i contractes, i preparar documents que resumeixen posicions jurídiques o que estableixen les condicions de préstecs o assegurances"
+ },
+ "3411-5": {
+  "en": "Investigating facts, assembling evidence and researching relevant statutes, decisions and other legal documents to prepare cases",
+  "ca": "Investigar fets, reunir proves i consultar les lleis, les resolucions i altres documents jurídics pertinents per preparar casos"
+ },
+ "3411-6": {
+  "en": "Advising clients on legal matters",
+  "ca": "Assessorar la clientela sobre qüestions jurídiques"
+ },
+ "3411-7": {
+  "en": "Examining documentation such as mortgages, liens, judgements, easements, contracts and maps in order to verify properties’ legal descriptions and ownership",
+  "ca": "Examinar documentació com ara hipoteques, gravàmens, sentències, servituds, contractes i mapes per verificar la descripció jurídica i la titularitat dels béns immobles"
+ },
+ "3411-8": {
+  "en": "Preparing documents relating to transfer of real estate, stocks or other matters requiring formal registration",
+  "ca": "Preparar documents relatius a la transmissió de béns immobles, accions o altres béns o afers que requereixen inscripció formal en un registre"
+ },
+ "3411-9": {
+  "en": "Investigating possible cases of theft of goods, money or information from business establishments and of other possible cases of unlawful behaviour by customers or employees",
+  "ca": "Investigar possibles casos de robatori de mercaderies, diners o informació en establiments comercials i altres possibles casos de comportament il·lícit de la clientela o del personal"
+ },
+ "3411-10": {
+  "en": "Investigating establishments or the circumstances and behaviour of persons on behalf of clients",
+  "ca": "Investigar establiments o les circumstàncies i el comportament de persones per encàrrec de clients"
+ },
+ "3412-1": {
+  "en": "Collecting information relevant to clients’ needs and assessing their relevant skills, strengths and deficits",
+  "ca": "Recollir informació pertinent sobre les necessitats de les persones usuàries i avaluar-ne les capacitats, els punts forts i les mancances"
+ },
+ "3412-2": {
+  "en": "Helping persons with disabilities or the elderly to obtain services and to improve their ability to function in society",
+  "ca": "Ajudar les persones amb discapacitat o les persones grans a obtenir serveis i a millorar la seva capacitat de desenvolupar-se en la societat"
+ },
+ "3412-3": {
+  "en": "Assisting clients to identify options and develop plans of action while providing necessary support and assistance",
+  "ca": "Ajudar les persones usuàries a identificar opcions i elaborar plans d'acció, i proporcionar-los el suport i l'ajuda necessaris"
+ },
+ "3412-4": {
+  "en": "Assisting clients to identify and access community resources including legal, medical and financial assistance, housing, employment, transportation, assistance with moves, day care and other referral services",
+  "ca": "Ajudar les persones usuàries a identificar recursos comunitaris i accedir-hi, com ara assistència jurídica, mèdica i financera, habitatge, ocupació, transport, ajuda en les mudances, atenció diürna i altres serveis de derivació"
+ },
+ "3412-5": {
+  "en": "Counselling clients living in group homes and half-way houses, supervising their activities and assisting in pre-release and release planning",
+  "ca": "Orientar les persones usuàries que viuen en llars col·lectives i en centres de reinserció, supervisar-ne les activitats i col·laborar en la planificació de la preparació per a la sortida i de la sortida"
+ },
+ "3412-6": {
+  "en": "Participating in the selection and admission of clients to appropriate programmes",
+  "ca": "Participar en la selecció i l'admissió de les persones usuàries als programes adequats"
+ },
+ "3412-7": {
+  "en": "Providing crisis intervention and emergency shelter services",
+  "ca": "Prestar serveis d'intervenció en crisi i d'allotjament d'emergència"
+ },
+ "3412-8": {
+  "en": "Implementing life skills workshops, substance abuse treatment programmes, behaviour management programmes, youth services programmes and other community and social service programmes under the supervision of social work or health care professionals",
+  "ca": "Dur a terme tallers d'habilitats per a la vida, programes de tractament de drogodependències, programes de gestió de la conducta, programes de serveis per a joves i altres programes de serveis comunitaris i socials sota la supervisió de professionals del treball social o de l'atenció sanitària"
+ },
+ "3412-9": {
+  "en": "Assisting in evaluating the effectiveness of interventions and programmes by monitoring and reporting on clients' progress",
+  "ca": "Col·laborar en l'avaluació de l'eficàcia de les intervencions i els programes fent el seguiment del progrés de les persones usuàries i informant-ne"
+ },
+ "3412-10": {
+  "en": "Maintaining contact with other social service agencies, schools and health care providers involved with clients to provide information and obtain feedback on clients' overall situation and progress",
+  "ca": "Mantenir el contacte amb altres organismes de serveis socials, centres educatius i proveïdors d'atenció sanitària que intervenen amb les persones usuàries per proporcionar informació i obtenir retorn sobre la seva situació general i el seu progrés"
+ },
+ "3413-1": {
+  "en": "Undertaking religious works",
+  "ca": "Fer tasques religioses"
+ },
+ "3413-2": {
+  "en": "Preaching and propagating the teachings of a particular religious faith",
+  "ca": "Predicar i difondre els ensenyaments d'una fe religiosa determinada"
+ },
+ "3413-3": {
+  "en": "Assisting at services of public worship and religious rites",
+  "ca": "Assistir en els serveis de culte públic i els ritus religiosos"
+ },
+ "3413-4": {
+  "en": "Providing religious education, spiritual guidance and moral support to individuals and communities",
+  "ca": "Oferir educació religiosa, orientació espiritual i suport moral a persones i comunitats"
+ },
+ "3413-5": {
+  "en": "Administering and participating in programmes to provide food, clothing and shelter to those in need",
+  "ca": "Gestionar programes per proporcionar menjar, roba i allotjament a les persones necessitades i participar-hi"
+ },
+ "3413-6": {
+  "en": "Advising communities and individuals on proper behaviour and faith to preserve or improve well-being",
+  "ca": "Aconsellar comunitats i persones sobre el comportament adequat i la fe per preservar o millorar el benestar"
+ },
+ "3421-1": {
+  "en": "Participating in competitive sporting events",
+  "ca": "Participar en competicions esportives"
+ },
+ "3421-2": {
+  "en": "Participating in regular practice and training sessions and undertaking private training to maintain the required standard of fitness and skill",
+  "ca": "Participar en sessions periòdiques de pràctica i d'entrenament i fer entrenament individual per mantenir el nivell de forma física i d'habilitat requerit"
+ },
+ "3421-3": {
+  "en": "Undertaking sports promotional activities and media interviews",
+  "ca": "Fer activitats de promoció esportiva i entrevistes amb els mitjans de comunicació"
+ },
+ "3421-4": {
+  "en": "Maintaining a high degree of expertise in a particular sport",
+  "ca": "Mantenir un alt nivell de domini d'un esport determinat"
+ },
+ "3421-5": {
+  "en": "Deciding on strategies in consultation with coaches",
+  "ca": "Decidir estratègies en consulta amb el cos tècnic"
+ },
+ "3421-6": {
+  "en": "Assessing other competitors and conditions at venues",
+  "ca": "Avaluar els rivals i les condicions dels recintes esportius"
+ },
+ "3421-7": {
+  "en": "Competing in sporting events",
+  "ca": "Competir en esdeveniments esportius"
+ },
+ "3421-8": {
+  "en": "Adhering to the rules and regulations associated with a specific sport",
+  "ca": "Respectar les normes i els reglaments d'un esport específic"
+ },
+ "3422-1": {
+  "en": "Identifying strengths and weaknesses of athletes or teams",
+  "ca": "Identificar els punts forts i febles d'esportistes o equips"
+ },
+ "3422-2": {
+  "en": "Planning, developing and implementing training and practice sessions",
+  "ca": "Planificar, desenvolupar i dur a terme sessions d'entrenament i de pràctica"
+ },
+ "3422-3": {
+  "en": "Developing, planning and co-ordinating competitive schedules and programmes",
+  "ca": "Elaborar, planificar i coordinar calendaris i programes de competició"
+ },
+ "3422-4": {
+  "en": "Motivating and preparing athletes or teams for competitive events or games",
+  "ca": "Motivar i preparar esportistes o equips per a competicions o partits"
+ },
+ "3422-5": {
+  "en": "Formulating competitive strategy, developing game plans and directing athletes and players during games or athletic events",
+  "ca": "Formular l'estratègia de competició, elaborar plans de joc i dirigir esportistes i jugadors i jugadores durant els partits o les proves atlètiques"
+ },
+ "3422-6": {
+  "en": "Analysing and evaluating athletes' or teams' performances and modifying training programmes",
+  "ca": "Analitzar i avaluar el rendiment d'esportistes o equips i modificar els programes d'entrenament"
+ },
+ "3422-7": {
+  "en": "Monitoring and analysing technique and performance, and determining how future improvements can be made",
+  "ca": "Fer el seguiment i l'anàlisi de la tècnica i el rendiment, i determinar com es poden aconseguir millores en el futur"
+ },
+ "3422-8": {
+  "en": "Officiating at sporting events or athletic competitions to maintain standards of play and to ensure that game rules and safety regulations are observed",
+  "ca": "Arbitrar esdeveniments esportius o competicions atlètiques per mantenir el nivell de joc i vetllar pel compliment de les regles del joc i la normativa de seguretat"
+ },
+ "3422-9": {
+  "en": "Recording lapsed time and keeping score during events or competitions",
+  "ca": "Cronometrar el temps transcorregut i portar el marcador durant els esdeveniments o les competicions"
+ },
+ "3422-10": {
+  "en": "Judging the performance of competitors, awarding points, imposing penalties for infractions and determining results",
+  "ca": "Jutjar l'actuació de les persones participants, atorgar punts, imposar sancions per infraccions i determinar els resultats"
+ },
+ "3422-11": {
+  "en": "Compiling scores and other athletic records",
+  "ca": "Recopilar puntuacions i altres registres esportius"
+ },
+ "3423-1": {
+  "en": "Planning and carrying out recreational and fitness activities",
+  "ca": "Planificar i dur a terme activitats recreatives i de condició física"
+ },
+ "3423-2": {
+  "en": "Monitoring recreational, sports or fitness activities to ensure safety and provide emergency or first aid assistance when required",
+  "ca": "Supervisar activitats recreatives, esportives o de condició física per garantir la seguretat i prestar assistència d'emergència o primers auxilis quan calgui"
+ },
+ "3423-3": {
+  "en": "Evaluating and monitoring clients’ abilities and fitness and recommending activities",
+  "ca": "Avaluar i fer el seguiment de les capacitats i la condició física de la clientela i recomanar activitats"
+ },
+ "3423-4": {
+  "en": "Demonstrating and teaching body movements, concepts and skills used in fitness routines and recreational activities",
+  "ca": "Fer demostracions i ensenyar moviments corporals, conceptes i habilitats que s'utilitzen en les rutines de condició física i les activitats recreatives"
+ },
+ "3423-5": {
+  "en": "Instructing in the use of equipment",
+  "ca": "Instruir en l'ús dels equips"
+ },
+ "3423-6": {
+  "en": "Explaining and enforcing safety procedures, rules and regulations",
+  "ca": "Explicar i fer complir els procediments de seguretat, les normes i la normativa"
+ },
+ "3431-1": {
+  "en": "Taking photographs for advertising, or other commercial, industrial or scientific purposes and to illustrate stories and articles in newspapers, magazines and other publications",
+  "ca": "Fer fotografies amb finalitats publicitàries o altres finalitats comercials, industrials o científiques i per il·lustrar notícies i articles de diaris, revistes i altres publicacions"
+ },
+ "3431-2": {
+  "en": "Taking portrait photographs of persons and groups of persons",
+  "ca": "Fer retrats fotogràfics de persones i de grups de persones"
+ },
+ "3431-3": {
+  "en": "Studying requirements of a particular assignment and decide on type of camera, film, lighting and background accessories to be used",
+  "ca": "Estudiar els requisits d'un encàrrec concret i decidir el tipus de càmera, pel·lícula, il·luminació i accessoris de fons que s'han d'utilitzar"
+ },
+ "3431-4": {
+  "en": "Determining picture composition, making technical adjustments to equipment and photograph subject",
+  "ca": "Determinar la composició de la imatge, fer ajustos tècnics als equips i fotografiar el motiu"
+ },
+ "3431-5": {
+  "en": "Operating scanners to transfer photographic images to computers",
+  "ca": "Fer funcionar escàners per transferir imatges fotogràfiques a ordinadors"
+ },
+ "3431-6": {
+  "en": "Operating computers to manipulate photographic images",
+  "ca": "Fer servir ordinadors per tractar imatges fotogràfiques"
+ },
+ "3431-7": {
+  "en": "Adapting existing photographic images to create new digitized images to be included in multimedia products",
+  "ca": "Adaptar imatges fotogràfiques existents per crear imatges digitalitzades noves que s'incloguin en productes multimèdia"
+ },
+ "3431-8": {
+  "en": "Using airbrush, computer or other techniques to create the desired visual effect",
+  "ca": "Fer servir l'aerògraf, l'ordinador o altres tècniques per crear l'efecte visual desitjat"
+ },
+ "3432-1": {
+  "en": "Determining the objectives and constraints of the design brief by consulting with clients and stakeholders",
+  "ca": "Determinar els objectius i les limitacions de l'encàrrec de disseny consultant la clientela i les parts interessades"
+ },
+ "3432-2": {
+  "en": "Researching and analysing spatial, functional, efficiency, safety and aesthetic requirements",
+  "ca": "Estudiar i analitzar els requisits espacials, funcionals, d'eficiència, de seguretat i estètics"
+ },
+ "3432-3": {
+  "en": "Formulating design concepts for the interiors of buildings",
+  "ca": "Formular conceptes de disseny per als interiors d'edificis"
+ },
+ "3432-4": {
+  "en": "Preparing sketches, diagrams, illustrations and plans to communicate design concepts",
+  "ca": "Preparar esbossos, diagrames, il·lustracions i plànols per comunicar els conceptes de disseny"
+ },
+ "3432-5": {
+  "en": "Negotiating design solutions with clients, management, suppliers and construction staff",
+  "ca": "Negociar solucions de disseny amb la clientela, la direcció, els proveïdors i el personal d'obra"
+ },
+ "3432-6": {
+  "en": "Selecting, specifying and recommending functional and aesthetic materials, furniture and products for interiors",
+  "ca": "Seleccionar, especificar i recomanar materials, mobiliari i productes funcionals i estètics per a interiors"
+ },
+ "3432-7": {
+  "en": "Detailing and documenting selected design for construction",
+  "ca": "Detallar i documentar el disseny seleccionat perquè es pugui executar l'obra"
+ },
+ "3432-8": {
+  "en": "Coordinating the construction and the decoration of interiors",
+  "ca": "Coordinar la construcció i la decoració d'interiors"
+ },
+ "3432-9": {
+  "en": "Designing and painting stage scenery",
+  "ca": "Dissenyar i pintar decorats escènics"
+ },
+ "3432-10": {
+  "en": "Designing and decorating show windows and other display areas to promote products and services",
+  "ca": "Dissenyar i decorar aparadors i altres espais d'exposició per promocionar productes i serveis"
+ },
+ "3433-1": {
+  "en": "Mounting and preparing objects for display",
+  "ca": "Muntar i preparar objectes per exposar-los"
+ },
+ "3433-2": {
+  "en": "Designing and arranging exhibit furnishings, display cases and display areas",
+  "ca": "Dissenyar i disposar el mobiliari expositiu, les vitrines i els espais d'exposició"
+ },
+ "3433-3": {
+  "en": "Assisting in setting up lighting and display equipment",
+  "ca": "Col·laborar en la instal·lació de la il·luminació i dels equips d'exposició"
+ },
+ "3433-4": {
+  "en": "Receiving, shipping, packing and unpacking exhibits",
+  "ca": "Rebre, expedir, embalar i desembalar peces d'exposició"
+ },
+ "3433-5": {
+  "en": "Ordering new library materials and maintaining library records and circulation systems",
+  "ca": "Demanar material bibliogràfic nou i mantenir els registres de la biblioteca i els sistemes de préstec"
+ },
+ "3433-6": {
+  "en": "Cataloguing printed and recorded material",
+  "ca": "Catalogar material imprès i enregistrat"
+ },
+ "3433-7": {
+  "en": "Entering data into databases and editing computer records",
+  "ca": "Introduir dades en bases de dades i editar registres informàtics"
+ },
+ "3433-8": {
+  "en": "Operating audiovisual and reprographic equipment",
+  "ca": "Fer funcionar equips audiovisuals i de reprografia"
+ },
+ "3433-9": {
+  "en": "Searching and verifying bibliographic data",
+  "ca": "Cercar i verificar dades bibliogràfiques"
+ },
+ "3434-1": {
+  "en": "Planning and developing recipes and menus, estimating food and labour costs, and ordering food supplies",
+  "ca": "Planificar i elaborar receptes i menús, estimar els costos dels aliments i de la mà d'obra i fer les comandes d'aliments"
+ },
+ "3434-2": {
+  "en": "Monitoring quality of dishes at all stages of preparation and presentation",
+  "ca": "Controlar la qualitat dels plats en totes les fases de preparació i presentació"
+ },
+ "3434-3": {
+  "en": "Discussing food preparation issues with managers, dieticians, kitchen and waiting staff",
+  "ca": "Tractar qüestions de preparació dels aliments amb la direcció, els dietistes i el personal de cuina i de sala"
+ },
+ "3434-4": {
+  "en": "Supervising and coordinating the activities of cooks and other workers engaged in food preparation",
+  "ca": "Supervisar i coordinar les activitats de cuiners i cuineres i d'altre personal que intervé en la preparació dels aliments"
+ },
+ "3434-5": {
+  "en": "Inspecting supplies, equipment, and work areas to ensure conformity to established standards",
+  "ca": "Inspeccionar els subministraments, els equips i les zones de treball per vetllar perquè s'ajustin a les normes establertes"
+ },
+ "3434-6": {
+  "en": "Determining how food should be presented, and creating decorative food displays",
+  "ca": "Determinar com s'han de presentar els aliments i crear presentacions decoratives de menjar"
+ },
+ "3434-7": {
+  "en": "Instructing cooks and other workers in the preparation, cooking, garnishing and presentation of food",
+  "ca": "Instruir cuiners i cuineres i altre personal en la preparació, la cocció, la decoració i la presentació dels aliments"
+ },
+ "3434-8": {
+  "en": "Participating on the recruitment of kitchen staff and monitoring their performance",
+  "ca": "Participar en la selecció del personal de cuina i fer el seguiment del seu rendiment"
+ },
+ "3434-9": {
+  "en": "Preparing, seasoning and cooking speciality foods and complex dishes",
+  "ca": "Preparar, condimentar i cuinar especialitats i plats complexos"
+ },
+ "3434-10": {
+  "en": "Explaining and enforcing hygiene and food safety regulations",
+  "ca": "Explicar i fer complir la normativa d'higiene i de seguretat alimentària"
+ },
+ "3511-1": {
+  "en": "Operating and controlling peripheral and related computer equipment",
+  "ca": "Fer funcionar i controlar perifèrics i altres equips informàtics relacionats"
+ },
+ "3511-2": {
+  "en": "Entering commands, using computer terminal, and activating controls on computer and peripheral equipment to integrate and operate equipment",
+  "ca": "Introduir ordres mitjançant un terminal informàtic i activar els controls de l'ordinador i dels perifèrics per integrar i fer funcionar els equips"
+ },
+ "3511-3": {
+  "en": "Monitoring systems for equipment failure or errors in performance",
+  "ca": "Vigilar els sistemes per detectar avaries dels equips o errors de funcionament"
+ },
+ "3511-4": {
+  "en": "Notifying supervisor or maintenance technician of equipment malfunctions",
+  "ca": "Notificar les avaries dels equips a la persona supervisora o al personal tècnic de manteniment"
+ },
+ "3511-5": {
+  "en": "Responding to programme error messages by finding and correcting problems, escalating the problem to other staff or terminating the programme",
+  "ca": "Respondre als missatges d'error dels programes detectant i corregint els problemes, derivant el problema a altre personal o aturant el programa"
+ },
+ "3511-6": {
+  "en": "Reading job set-up instructions to determine equipment to be used, order of use, material such as disks and paper to be loaded, and control settings",
+  "ca": "Llegir les instruccions de configuració de les tasques per determinar els equips que s'han d'utilitzar, l'ordre d'ús, el material que s'ha de carregar, com ara discos i paper, i els paràmetres de control"
+ },
+ "3511-7": {
+  "en": "Retrieving, separating and sorting programme output as needed, and sending data to specified users",
+  "ca": "Recuperar, separar i classificar els resultats dels programes segons calgui i enviar les dades a les persones usuàries indicades"
+ },
+ "3511-8": {
+  "en": "Loading peripheral equipment, such as printers, with selected materials for operating runs, or overseeing loading of peripheral equipment by peripheral equipment operators",
+  "ca": "Carregar els perifèrics, com ara impressores, amb els materials seleccionats per a les execucions, o supervisar la càrrega dels perifèrics per part del personal operador de perifèrics"
+ },
+ "3512-1": {
+  "en": "Answering user inquiries regarding software or hardware operation to resolve problems",
+  "ca": "Respondre les consultes de les persones usuàries sobre el funcionament del programari o del maquinari per resoldre problemes"
+ },
+ "3512-2": {
+  "en": "Entering commands and observing system functioning to verify correct operations and detect errors",
+  "ca": "Introduir ordres i observar el funcionament del sistema per verificar que funciona correctament i detectar errors"
+ },
+ "3512-3": {
+  "en": "Installing and performing minor repairs to hardware, software or peripheral equipment, following design or installation specifications",
+  "ca": "Instal·lar maquinari, programari o perifèrics i fer-hi reparacions menors, seguint les especificacions de disseny o d'instal·lació"
+ },
+ "3512-4": {
+  "en": "Overseeing the daily performance of communications and computer systems",
+  "ca": "Supervisar el rendiment diari dels sistemes informàtics i de comunicacions"
+ },
+ "3512-5": {
+  "en": "Setting up equipment for employee use and performing or ensuring proper installation of cables, operating systems or appropriate software",
+  "ca": "Preparar equips perquè els faci servir el personal i instal·lar correctament cables, sistemes operatius o el programari adequat, o vetllar perquè s'instal·lin correctament"
+ },
+ "3512-6": {
+  "en": "Maintaining records of daily data communication transactions, problems and remedial actions taken, or installation activities",
+  "ca": "Portar registres de les operacions diàries de comunicació de dades, dels problemes i de les mesures correctores adoptades, o de les activitats d'instal·lació"
+ },
+ "3512-7": {
+  "en": "Emulating or reproducing technical problems encountered by users",
+  "ca": "Emular o reproduir els problemes tècnics que troben les persones usuàries"
+ },
+ "3512-8": {
+  "en": "Consulting user guides, technical manuals and other documents to research and implement solutions",
+  "ca": "Consultar guies d'usuari, manuals tècnics i altres documents per buscar i aplicar solucions"
+ },
+ "3512-9": {
+  "en": "Assisting applications programmers, systems developers and other ICT professionals to develop and test ICT products and services",
+  "ca": "Ajudar el personal de programació d'aplicacions, de desenvolupament de sistemes i altres professionals de les TIC a desenvolupar i provar productes i serveis TIC"
+ },
+ "3513-1": {
+  "en": "Operating, maintaining and troubleshooting network systems",
+  "ca": "Fer funcionar i mantenir sistemes de xarxa i resoldre'n les incidències"
+ },
+ "3513-2": {
+  "en": "Operating and maintaining data communications systems other than networks",
+  "ca": "Fer funcionar i mantenir sistemes de comunicació de dades diferents de les xarxes"
+ },
+ "3513-3": {
+  "en": "Assisting users with network and data communications problems",
+  "ca": "Ajudar les persones usuàries amb problemes de xarxa i de comunicació de dades"
+ },
+ "3513-4": {
+  "en": "Identifying areas needing upgraded equipment and software",
+  "ca": "Identificar els àmbits en què cal actualitzar els equips i el programari"
+ },
+ "3513-5": {
+  "en": "Installing computer hardware, network software, operating system software and applications software",
+  "ca": "Instal·lar maquinari informàtic, programari de xarxa, sistemes operatius i programari d'aplicacions"
+ },
+ "3513-6": {
+  "en": "Performing start up and close down as well as backup and disaster recovery operations for computer networks",
+  "ca": "Fer les operacions d'arrencada i d'aturada, i també les de còpia de seguretat i de recuperació en cas de desastre, de les xarxes informàtiques"
+ },
+ "3514-1": {
+  "en": "Installing, monitoring and supporting the reliability and usability of Internet and Intranet websites or web server hardware or software",
+  "ca": "Instal·lar llocs web d'internet i d'intranet o maquinari o programari de servidors web, supervisar-los i donar suport a la seva fiabilitat i usabilitat"
+ },
+ "3514-2": {
+  "en": "Developing and maintaining documentation, policies and instructions, recording operational procedures and system logs",
+  "ca": "Elaborar i mantenir documentació, polítiques i instruccions, i deixar constància dels procediments operatius i dels registres d'activitat del sistema"
+ },
+ "3514-3": {
+  "en": "Developing, coordinating, implementing and monitoring security measures",
+  "ca": "Elaborar, coordinar, aplicar i supervisar mesures de seguretat"
+ },
+ "3514-4": {
+  "en": "Analysing and making recommendations to enhance performance, including upgrading and acquiring new systems",
+  "ca": "Analitzar el rendiment i fer recomanacions per millorar-lo, incloses l'actualització i l'adquisició de sistemes nous"
+ },
+ "3514-5": {
+  "en": "Liaising with, and providing guidance to, clients and users",
+  "ca": "Coordinar-se amb la clientela i les persones usuàries i orientar-les"
+ },
+ "3514-6": {
+  "en": "Creating and modifying web pages",
+  "ca": "Crear i modificar pàgines web"
+ },
+ "3514-7": {
+  "en": "Performing web server backup and recovery operations",
+  "ca": "Fer operacions de còpia de seguretat i de recuperació de servidors web"
+ },
+ "3521-1": {
+  "en": "Controlling equipment to record sound",
+  "ca": "Controlar equips per enregistrar so"
+ },
+ "3521-2": {
+  "en": "Controlling equipment to edit and mix image and sound recordings to ensure satisfactory quality and to create special image and sound effects",
+  "ca": "Controlar equips per editar i mesclar enregistraments d'imatge i so, per garantir-ne una qualitat satisfactòria i per crear efectes especials d'imatge i so"
+ },
+ "3521-3": {
+  "en": "Applying knowledge of principles and practices of image and sound recording and editing in order to identify and solve problems",
+  "ca": "Aplicar els coneixements de principis i pràctiques d'enregistrament i edició d'imatge i so per detectar i resoldre problemes"
+ },
+ "3521-4": {
+  "en": "Controlling transmitting and broadcast systems and satellite systems for radio and television programmes",
+  "ca": "Controlar els sistemes de transmissió i radiodifusió i els sistemes de satèl·lit per a programes de ràdio i televisió"
+ },
+ "3521-5": {
+  "en": "Controlling radio communications systems, satellite services and multiplex systems on land, sea or in aircraft",
+  "ca": "Controlar sistemes de radiocomunicació, serveis de satèl·lit i sistemes de multiplexatge en terra, al mar o en aeronaus"
+ },
+ "3521-6": {
+  "en": "Applying knowledge of principles and practices of broadcasting, telecommunications terminals and transmissions systems, in order to identify and solve problems",
+  "ca": "Aplicar els coneixements de principis i pràctiques de radiodifusió, terminals de telecomunicacions i sistemes de transmissió per detectar i resoldre problemes"
+ },
+ "3521-7": {
+  "en": "Making emergency repairs to equipment",
+  "ca": "Fer reparacions d'emergència als equips"
+ },
+ "3522-1": {
+  "en": "Providing technical assistance connected with research and the development of telecommunications equipment, or testing prototypes",
+  "ca": "Proporcionar assistència tècnica relacionada amb la recerca i el desenvolupament d'equips de telecomunicacions, o provar prototips"
+ },
+ "3522-2": {
+  "en": "Studying technical material such as blue prints and sketches to determine the method of work to be adopted",
+  "ca": "Estudiar material tècnic, com ara plànols i esbossos, per determinar el mètode de treball que s'ha d'adoptar"
+ },
+ "3522-3": {
+  "en": "Preparing detailed estimates of quantities and costs of materials and labour required for the manufacture and installation of telecommunications equipment, according to the specifications given",
+  "ca": "Preparar estimacions detallades de les quantitats i els costos de materials i de mà d'obra necessaris per a la fabricació i la instal·lació d'equips de telecomunicacions, d'acord amb les especificacions donades"
+ },
+ "3522-4": {
+  "en": "Providing technical supervision of the manufacture, utilization, maintenance and repair of telecommunications systems to ensure satisfactory performance and compliance with specifications and regulations",
+  "ca": "Fer la supervisió tècnica de la fabricació, la utilització, el manteniment i la reparació de sistemes de telecomunicacions per garantir un rendiment satisfactori i el compliment de les especificacions i la normativa"
+ },
+ "3522-5": {
+  "en": "Applying technical knowledge of telecommunications engineering principles and practices in order to identify and solve problems arising in the course of their work",
+  "ca": "Aplicar els coneixements tècnics de principis i pràctiques d'enginyeria de telecomunicacions per detectar i resoldre els problemes que sorgeixen en el curs de la feina"
+ }
+}

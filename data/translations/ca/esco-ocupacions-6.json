@@ -1,0 +1,404 @@
+{
+ "_meta": {
+  "estat": "Traducció pròpia, no oficial, pendent de revisió lingüística.",
+  "metode": "Títols de les ocupacions ESCO de cada grup ISCO-08 (ca) i formes per a la cerca (cerca). Esborrany fet per lots amb assistència d'un model de llenguatge, amb el glossari comú (glossari.json) i l'etiqueta castellana oficial d'ESCO com a context; revisió d'una mostra de 20-25 entrades per lot i validació automàtica.",
+  "font": "ESCO v1.2.1 (API pública, selectedVersion=v1.2.1)",
+  "data": "2026-11-24"
+ },
+ "f5e80af5-eebe-4133-878a-5dc5ef34fe93": {
+  "en": "agronomic crop production team leader",
+  "es": "responsable de equipo de producción agrícola",
+  "ca": "responsable d'equip de producció agrícola"
+ },
+ "b865693a-eb11-44cc-bf6c-38e5b4d7e169": {
+  "en": "arboriculturist",
+  "es": "arboricultor/arboricultora",
+  "ca": "arboricultor o arboricultora",
+  "cerca": [
+   "arboricultor",
+   "arboricultora"
+  ]
+ },
+ "5aeaea2f-6585-4d3d-8f3e-1fdd9903aa32": {
+  "en": "fruit production team leader",
+  "es": "jefe de equipo de producción frutícola/jefa de equipo de producción frutícola",
+  "ca": "cap d'equip de producció de fruita"
+ },
+ "a6af318e-8a3a-4266-a1ef-cf7afe588201": {
+  "en": "hop farmer",
+  "es": "cultivador de lúpulo/cultivadora de lúpulo",
+  "ca": "cultivador o cultivadora de llúpol",
+  "cerca": [
+   "cultivador de llúpol",
+   "cultivadora de llúpol"
+  ]
+ },
+ "c56295bb-ef33-4ccd-a929-59e3dd73f876": {
+  "en": "vineyard cellar master",
+  "es": "bodeguero vinícola/bodeguera vinícola",
+  "ca": "mestre o mestra de celler",
+  "cerca": [
+   "mestre de celler",
+   "mestra de celler",
+   "cellerer",
+   "cellerera"
+  ]
+ },
+ "1fc60ca6-c3ea-4aeb-bf3b-350c0c5e7f93": {
+  "en": "vineyard machinery operator",
+  "es": "operador de máquinas de vendimia/operadora de máquinas de vendimia",
+  "ca": "operador o operadora de maquinària de vinya",
+  "cerca": [
+   "operador de maquinària de vinya",
+   "operadora de maquinària de vinya"
+  ]
+ },
+ "8b304664-ba25-45fe-a5bf-80c727943a86": {
+  "en": "vineyard manager",
+  "es": "gerente de viñedo",
+  "ca": "gerent de vinya",
+  "cerca": [
+   "viticultor",
+   "viticultora"
+  ]
+ },
+ "2104ee38-2fd1-4647-8f60-d2200f069805": {
+  "en": "vineyard supervisor",
+  "es": "supervisor de viñedos/supervisora de viñedos",
+  "ca": "supervisor o supervisora de vinyes",
+  "cerca": [
+   "supervisor de vinyes",
+   "supervisora de vinyes"
+  ]
+ },
+ "a48b9a5a-5ded-482d-8cda-7fd097a32c16": {
+  "en": "groundsman/groundswoman",
+  "es": "técnico de mantenimiento de césped/técnica de mantenimiento de césped",
+  "ca": "tècnic o tècnica de manteniment de gespa",
+  "cerca": [
+   "tècnic de manteniment de gespa",
+   "tècnica de manteniment de gespa",
+   "jardiner de camps esportius",
+   "jardinera de camps esportius"
+  ]
+ },
+ "d36b66f8-c08a-4416-953b-62c271ca7509": {
+  "en": "horticulture production manager",
+  "es": "gestor de cultivos hortícolas/gestora de cultivos hortícolas",
+  "ca": "gestor o gestora de producció hortícola",
+  "cerca": [
+   "gestor de producció hortícola",
+   "gestora de producció hortícola"
+  ]
+ },
+ "8e24c53a-9dc6-46d1-986b-48a93f20df2a": {
+  "en": "horticulture production team leader",
+  "es": "jefe de equipo de producción en horticultura/jefa de equipo de producción en horticultura",
+  "ca": "cap d'equip de producció hortícola"
+ },
+ "98af7387-3974-457a-aa57-5397d1ea3949": {
+  "en": "interior landscaper",
+  "es": "diseñador de espacios verdes interiores/diseñadora de espacios verdes interiores",
+  "ca": "dissenyador o dissenyadora d'espais verds interiors",
+  "cerca": [
+   "dissenyador d'espais verds interiors",
+   "dissenyadora d'espais verds interiors"
+  ]
+ },
+ "e7970c7a-7769-4002-87d3-0a8ea94fdd6f": {
+  "en": "landscape gardener",
+  "es": "jardinero paisajista/jardinera paisajista",
+  "ca": "jardiner o jardinera paisatgista",
+  "cerca": [
+   "jardiner paisatgista",
+   "jardinera paisatgista",
+   "paisatgista"
+  ]
+ },
+ "fa30c1cb-dbc5-409c-8124-7284592b123c": {
+  "en": "tree surgeon",
+  "es": "podador de árboles/podadora de árboles",
+  "ca": "podador o podadora d'arbres",
+  "cerca": [
+   "podador d'arbres",
+   "podadora d'arbres",
+   "arborista"
+  ]
+ },
+ "1b5ccfe7-1cc3-4f02-974c-f852d3faf57e": {
+  "en": "crop production manager",
+  "es": "responsable de producción agrícola",
+  "ca": "responsable de producció agrícola"
+ },
+ "b4ff30f8-073b-4dd8-9128-ecf9d0ff87ba": {
+  "en": "cattle breeder",
+  "es": "ganadero/ganadera",
+  "ca": "ramader o ramadera de boví",
+  "cerca": [
+   "ramader de boví",
+   "ramadera de boví",
+   "ramader",
+   "ramadera"
+  ]
+ },
+ "5734feab-60be-4f11-8e3f-e983ca6fb07a": {
+  "en": "equine yard manager",
+  "es": "gestor de centro ecuestre/gestora de centro ecuestre",
+  "ca": "gestor o gestora de centre eqüestre",
+  "cerca": [
+   "gestor de centre eqüestre",
+   "gestora de centre eqüestre"
+  ]
+ },
+ "15151ba4-fbf2-4fd9-8dde-2abbc6ec362c": {
+  "en": "horse breeder",
+  "es": "criador de caballos/criadora de caballos",
+  "ca": "criador o criadora de cavalls",
+  "cerca": [
+   "criador de cavalls",
+   "criadora de cavalls"
+  ]
+ },
+ "ea3db1b3-7c03-4306-9e3d-7e20eb7f1826": {
+  "en": "pig breeder",
+  "es": "criador de cerdos/criadora de cerdos",
+  "ca": "criador o criadora de porcs",
+  "cerca": [
+   "criador de porcs",
+   "criadora de porcs",
+   "porquer",
+   "porquera"
+  ]
+ },
+ "b2678105-9d5c-403f-b822-274aff706309": {
+  "en": "sheep breeder",
+  "es": "criador de ovinos/criadora de ovinos",
+  "ca": "criador o criadora d'ovelles",
+  "cerca": [
+   "criador d'ovelles",
+   "criadora d'ovelles",
+   "ramader",
+   "ramadera"
+  ]
+ },
+ "2a1190f0-14d5-4ce4-ade0-ef726a1887a0": {
+  "en": "shepherd",
+  "es": "pastor/pastora",
+  "ca": "pastor o pastora",
+  "cerca": [
+   "pastor",
+   "pastora"
+  ]
+ },
+ "d20fd82a-9d99-4335-ad83-87484e297a46": {
+  "en": "poultry breeder",
+  "es": "criador de aves/criadora de aves",
+  "ca": "criador o criadora d'aviram",
+  "cerca": [
+   "criador d'aviram",
+   "criadora d'aviram",
+   "avicultor",
+   "avicultora"
+  ]
+ },
+ "8050a89e-563b-4073-943b-84b0c4286c1f": {
+  "en": "poultry sexer",
+  "es": "sexador avícola/sexadora avícola",
+  "ca": "sexador o sexadora d'aviram",
+  "cerca": [
+   "sexador d'aviram",
+   "sexadora d'aviram"
+  ]
+ },
+ "026401a9-7d56-4d7b-8052-38985ddbeafa": {
+  "en": "bee breeder",
+  "es": "apicultor/apicultora",
+  "ca": "apicultor o apicultora",
+  "cerca": [
+   "apicultor",
+   "apicultora",
+   "abeller",
+   "abellera"
+  ]
+ },
+ "0ee5a71a-3c85-48af-bf81-824d3561737a": {
+  "en": "fur animals breeder",
+  "es": "criador de animales para peletería/criadora de animales para peletería",
+  "ca": "criador o criadora d'animals de pell",
+  "cerca": [
+   "criador d'animals de pell",
+   "criadora d'animals de pell"
+  ]
+ },
+ "4552095e-3396-4831-86ad-4fc34ec39a19": {
+  "en": "farm manager",
+  "es": "gestor de explotación agrícola/gestora de explotación agrícola",
+  "ca": "gestor o gestora d'explotació agrària",
+  "cerca": [
+   "gestor d'explotació agrària",
+   "gestora d'explotació agrària",
+   "pagès",
+   "pagesa"
+  ]
+ },
+ "1c1e86f9-6347-42d6-aa6e-c95b138bf640": {
+  "en": "mixed farmer",
+  "es": "agricultor de producción mixta/agricultora de producción mixta",
+  "ca": "agricultor o agricultora de producció mixta",
+  "cerca": [
+   "agricultor de producció mixta",
+   "agricultora de producció mixta",
+   "pagès",
+   "pagesa"
+  ]
+ },
+ "f489b1ec-3d6c-44b1-b1d7-c6c97db7df30": {
+  "en": "forest ranger",
+  "es": "agente de conservación forestal",
+  "ca": "agent forestal",
+  "cerca": [
+   "agent rural",
+   "guarda forestal"
+  ]
+ },
+ "3206f826-7d53-4180-9797-e94ad9eaf841": {
+  "en": "aquaculture cage technician",
+  "es": "técnico en acuicultura en jaulas/técnica en acuicultura en jaulas",
+  "ca": "tècnic o tècnica d'aqüicultura en gàbies",
+  "cerca": [
+   "tècnic d'aqüicultura en gàbies",
+   "tècnica d'aqüicultura en gàbies"
+  ]
+ },
+ "d85e041f-8306-476e-a2cd-59baa1e61992": {
+  "en": "aquaculture harvesting technician",
+  "es": "técnico en cosecha acuícola/técnica en cosecha acuícola",
+  "ca": "tècnic o tècnica de collita aqüícola",
+  "cerca": [
+   "tècnic de collita aqüícola",
+   "tècnica de collita aqüícola"
+  ]
+ },
+ "02bd7cac-8263-4425-b03d-19001ffe8787": {
+  "en": "aquaculture hatchery manager",
+  "es": "responsable de cultivos acuícolas",
+  "ca": "responsable de criadors aqüícoles"
+ },
+ "e93d5c8d-1219-4c11-91d7-9d0ab8d9c08e": {
+  "en": "aquaculture hatchery technician",
+  "es": "técnico de criadero acuícola/técnica de criadero acuícola",
+  "ca": "tècnic o tècnica de criador aqüícola",
+  "cerca": [
+   "tècnic de criador aqüícola",
+   "tècnica de criador aqüícola"
+  ]
+ },
+ "a8c7004a-e59c-4a4d-9092-2cb4533ffe58": {
+  "en": "aquaculture hatchery worker",
+  "es": "operario de cultivos acuícolas/operaria de cultivos acuícolas",
+  "ca": "operari o operària de criador aqüícola",
+  "cerca": [
+   "operari de criador aqüícola",
+   "operària de criador aqüícola"
+  ]
+ },
+ "e0628770-57f0-4cf2-952e-5b16547db8c1": {
+  "en": "aquaculture husbandry technician",
+  "es": "técnico en zootecnia acuícola/técnica en zootecnia acuícola",
+  "ca": "tècnic o tècnica de producció aqüícola",
+  "cerca": [
+   "tècnic de producció aqüícola",
+   "tècnica de producció aqüícola"
+  ]
+ },
+ "c0a15ec7-10e6-45e7-b69c-b85ff6f4f87f": {
+  "en": "aquaculture husbandry worker",
+  "es": "operario de cultivo acuícola/operaria de cultivo acuícola",
+  "ca": "operari o operària de producció aqüícola",
+  "cerca": [
+   "operari de producció aqüícola",
+   "operària de producció aqüícola"
+  ]
+ },
+ "d4709722-6f17-4bec-a5f4-1b660e6b28b1": {
+  "en": "aquaculture mooring manager",
+  "es": "reparador de estructuras de cultivo en instalaciones acuícolas/reparadora de estructuras de cultivo en instalaciones acuícolas",
+  "ca": "responsable d'amarratges aqüícoles"
+ },
+ "802d3a2f-b966-42e3-94df-683adfcff20c": {
+  "en": "aquaculture rearing technician",
+  "es": "técnico en crianza acuícola/técnica en crianza acuícola",
+  "ca": "tècnic o tècnica de cria aqüícola",
+  "cerca": [
+   "tècnic de cria aqüícola",
+   "tècnica de cria aqüícola"
+  ]
+ },
+ "eaba592d-f3f0-4c7d-b7c0-302b7d0212ce": {
+  "en": "aquaculture recirculation technician",
+  "es": "técnico de circuitos de fluidos en instalaciones acuícolas/técnica de circuitos de fluidos en instalaciones acuícolas",
+  "ca": "tècnic o tècnica de sistemes de recirculació aqüícola",
+  "cerca": [
+   "tècnic de sistemes de recirculació aqüícola",
+   "tècnica de sistemes de recirculació aqüícola"
+  ]
+ },
+ "0d6bb2cc-06b0-481c-b553-2a973be03254": {
+  "en": "water-based aquaculture technician",
+  "es": "técnico en acuicultura con base en el agua/técnica en acuicultura con base en el agua",
+  "ca": "tècnic o tècnica d'aqüicultura en medi aquàtic",
+  "cerca": [
+   "tècnic d'aqüicultura en medi aquàtic",
+   "tècnica d'aqüicultura en medi aquàtic"
+  ]
+ },
+ "270528cf-2bf9-463d-aeaa-d169b1f767c1": {
+  "en": "fisheries boatman",
+  "es": "pescador de bajura/pescadora de bajura",
+  "ca": "mariner o marinera de pesca",
+  "cerca": [
+   "mariner de pesca",
+   "marinera de pesca",
+   "pescador",
+   "pescadora"
+  ]
+ },
+ "24413f38-e457-4de1-bba0-5a02b7282e2c": {
+  "en": "deep-sea fishery worker",
+  "es": "trabajador de pesca de altura/trabajadora de pesca de altura",
+  "ca": "treballador o treballadora de pesca d'altura",
+  "cerca": [
+   "treballador de pesca d'altura",
+   "treballadora de pesca d'altura",
+   "pescador d'altura",
+   "pescadora d'altura"
+  ]
+ },
+ "ff63fa99-c634-4e6f-a693-6a49482952e9": {
+  "en": "fisheries boatmaster",
+  "es": "patrón de pesca/patrona de pesca",
+  "ca": "patró o patrona de pesca",
+  "cerca": [
+   "patró de pesca",
+   "patrona de pesca"
+  ]
+ },
+ "bcead4e9-3697-4831-b62e-ddb83d7d469d": {
+  "en": "fisheries master",
+  "es": "capitán de barco pesquero/capitana de barco pesquero",
+  "ca": "capità o capitana de vaixell de pesca",
+  "cerca": [
+   "capità de vaixell de pesca",
+   "capitana de vaixell de pesca"
+  ]
+ },
+ "c8ee41fc-7a5f-4255-adbd-dcc47cf2a28e": {
+  "en": "hunter",
+  "es": "cazador/cazadora",
+  "ca": "caçador o caçadora",
+  "cerca": [
+   "caçador",
+   "caçadora"
+  ]
+ }
+}

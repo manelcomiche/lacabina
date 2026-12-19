@@ -1,0 +1,327 @@
+/* Shared pieces: tags, notes, the copilot box, empty states, tabs, progress bars, disclosures, stamps, the commitments. */
+
+.tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  border-radius: 6px;
+  padding: 2px 7px;
+  border: 1px solid currentColor;
+  white-space: nowrap;
+  font-family: var(--font-body), system-ui, sans-serif;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0;
+  text-transform: none;
+}
+.tag.persona {
+  color: var(--teal-ink);
+  background: var(--teal-soft);
+}
+.tag.font {
+  color: var(--sky-ink);
+  background: #e3eff5;
+}
+.tag.ia {
+  color: var(--orange-ink);
+  background: var(--orange-soft);
+}
+.tag.sim {
+  color: var(--ink-soft);
+  background: var(--paper-2);
+  border-style: dashed;
+}
+
+/* A tinted box with a thin border all round in its own hue: no coloured edge on one side. */
+.note {
+  border: 1px solid #e2c77f;
+  background: var(--mustard-soft);
+  border-radius: 10px;
+  padding: 9px 12px;
+  margin: 10px 0;
+  font-size: 0.95rem;
+}
+.note.teal {
+  border-color: #9cc8bd;
+  background: var(--teal-soft);
+}
+.note.ink {
+  border-color: #c4c3bf;
+  background: #e7e6e3;
+}
+.turbulence {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+  background: #f6e3df;
+  border-radius: 10px;
+  padding: 8px 10px;
+  margin-top: 8px;
+  font-size: 0.92rem;
+  /* --red on the pink box is 4.29:1; this keeps the same hue at 6:1 (WCAG 1.4.3). */
+  color: #8f3529;
+}
+
+/* The copilot's box. */
+.copilot {
+  display: flex;
+  gap: 11px;
+  align-items: flex-start;
+  background: #fff8ef;
+  border: 1px solid var(--orange-soft);
+  border-radius: 14px;
+  padding: 10px 12px;
+  margin: 8px 0 12px;
+}
+.copilot .avatar {
+  flex: none;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--ink);
+  display: grid;
+  place-items: center;
+}
+.copilot-body {
+  min-width: 0;
+}
+.copilot-text {
+  font-size: 0.92rem;
+}
+.copilot-text p:last-child {
+  margin: 0;
+}
+.ai-meta {
+  color: var(--ink-soft);
+  margin: 6px 0 0;
+  font-family: var(--font-body), system-ui, sans-serif;
+  font-size: 0.82rem;
+  letter-spacing: 0;
+}
+.copilot .who {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--orange-ink);
+  margin-bottom: 2px;
+  font-family: var(--font-body), system-ui, sans-serif;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0;
+  text-transform: none;
+}
+.typing {
+  display: flex;
+  gap: 5px;
+  margin: 6px 0 2px;
+}
+.typing span {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--orange);
+  animation: blink 1s infinite ease-in-out;
+}
+.typing span:nth-child(2) {
+  animation-delay: 0.15s;
+}
+.typing span:nth-child(3) {
+  animation-delay: 0.3s;
+}
+@keyframes blink {
+  0%,
+  100% {
+    opacity: 0.25;
+    transform: translateY(0);
+  }
+  50% {
+    opacity: 1;
+    transform: translateY(-3px);
+  }
+}
+
+/* Empty states. */
+.empty {
+  border: 2px dashed var(--line);
+  border-radius: 14px;
+  text-align: center;
+  color: var(--ink-soft);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 22px 18px;
+  background: rgba(255, 253, 248, 0.6);
+}
+.empty-ico {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--paper-2);
+  display: grid;
+  place-items: center;
+  color: var(--orange-ink);
+}
+.empty-title {
+  margin: 0;
+  color: var(--ink);
+  font-weight: 600;
+}
+.empty-text {
+  margin: 0;
+  font-size: 0.85rem;
+}
+.empty .btn {
+  margin-top: 6px;
+}
+
+.tabs {
+  display: flex;
+  gap: 4px;
+  border-bottom: 1.5px solid var(--line);
+  margin: 12px 0 10px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.tabs button {
+  border: none;
+  background: none;
+  padding: 7px 10px;
+  font-size: 0.84rem;
+  border-bottom: 3px solid transparent;
+  margin-bottom: -1.5px;
+  white-space: nowrap;
+  color: var(--ink-soft);
+}
+.tabs button[aria-selected="true"] {
+  border-color: var(--orange);
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.progress {
+  height: 8px;
+  border-radius: 999px;
+  background: var(--paper-2);
+  overflow: hidden;
+  margin: 6px 0;
+}
+.progress i {
+  display: block;
+  height: 100%;
+  background: linear-gradient(90deg, var(--teal), #4fb3a6);
+  border-radius: inherit;
+  transition: width 0.6s ease;
+}
+
+.disclosure {
+  border: 1px solid var(--line);
+  border-radius: var(--radius-m);
+  padding: 0 14px;
+  margin: 14px 0;
+  background: var(--card-solid);
+}
+.disclosure > summary {
+  cursor: pointer;
+  font-weight: 700;
+}
+.disclosure[open] {
+  padding-bottom: 12px;
+}
+.disclosure p,
+.disclosure li {
+  font-size: 0.95rem;
+}
+
+/* Panels and sections fade in. */
+.fade-in {
+  animation: fade 0.45s ease both;
+}
+@keyframes fade {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+
+/* Stamps. */
+.stamp {
+  display: block;
+  mix-blend-mode: multiply;
+}
+.stamp-in {
+  animation: stampIn 0.55s cubic-bezier(0.2, 1.6, 0.4, 1) both;
+}
+@keyframes stampIn {
+  from {
+    opacity: 0;
+    scale: 2.2;
+  }
+  60% {
+    opacity: 1;
+  }
+  to {
+    scale: 1;
+  }
+}
+.stamp-slot {
+  border: 2px dashed var(--line);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  font-family: var(--font-mono), monospace;
+  font-size: 0.55rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  padding: 10px;
+}
+
+/* Share button feedback (visually hidden until there is a message). */
+.share-msg:not(.on) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.share-msg.on {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--teal-ink);
+}
+
+/* The three commitments before take-off (components/SafetyCommitments.tsx). */
+.commitments {
+  margin: 14px 0 8px;
+  padding: 12px 14px;
+  border-radius: var(--radius-m);
+  background: var(--teal-soft);
+  border: 1px solid #9cc8bd;
+}
+.commitments h2 {
+  font-family: var(--font-body), system-ui, sans-serif;
+  font-size: 0.98rem;
+  font-weight: 700;
+  margin: 0 0 6px;
+}
+.commitments ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 6px;
+}
+.commitments li {
+  display: grid;
+  grid-template-columns: 22px 1fr;
+  gap: 8px;
+  align-items: start;
+  font-size: 0.95rem;
+}
+.commitments-ico {
+  color: var(--teal-ink);
+  padding-top: 2px;
+}

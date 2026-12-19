@@ -1,0 +1,22 @@
+/* Spacing inside the simulator's games; their look (mail, lanes, prompt options) is in styles/pages/vol.css. */
+
+/* The goal of the email, right above it. */
+.intro {
+  margin: 0;
+}
+/* The heading of a debrief, close to its first line. */
+.title {
+  margin-bottom: 4px;
+}
+/* The tower's verdict on a task. */
+.verdict {
+  margin: 10px 0;
+}
+/* "Quina instrucció li donaries a la IA?", between the situation and the options. */
+.question {
+  margin: 8px 0;
+}
+/* A button or a row of buttons under the content of a step. */
+.actions {
+  margin-top: 10px;
+}

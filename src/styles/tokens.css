@@ -1,0 +1,44 @@
+/* Design tokens: colours, type size, radii, shadow and the measures of the shell. */
+
+:root {
+  --paper: #f6efe1;
+  --paper-2: #efe4cf;
+  --card: rgba(251, 247, 238, 0.96);
+  --card-solid: #fffdf8;
+  --ink: #1f2a44;
+  --ink-soft: #4a5468;
+  --line: #d8c9ac;
+  /* Borders that alone identify a control (fields, switches): WCAG 1.4.11 needs 3:1. */
+  --line-strong: #8c7d62;
+  --orange: #e0662b;
+  --orange-ink: #9a4519;
+  --orange-soft: #f7d6c2;
+  /* Darker tones for text and for white text on colour: WCAG 1.4.3 needs 4.5:1. */
+  --orange-strong: #bf4f1c;
+  --teal-ink: #236258;
+  --sky-ink: #2f6a87;
+  --teal: #2e7d74;
+  --teal-soft: #d3e8e2;
+  --mustard: #d9a43c;
+  --mustard-soft: #f5e6bf;
+  --sky: #9cc5d6;
+  --sky-deep: #4f8fb0;
+  --red: #b5483a;
+
+  --fs: 16px;
+  --radius-s: 10px;
+  --radius-m: 14px;
+  --radius-l: 20px;
+  --shadow: 0 1px 0 rgba(31, 42, 68, 0.06), 0 16px 36px -14px rgba(31, 42, 68, 0.32);
+
+  /* The header is one bar (components/shell/header.module.css): the flight path lives inside it. */
+  --top: 64px;
+  --fp: 0px;
+  --chrome: calc(var(--top) + var(--fp));
+  --gap: 18px;
+  --panel-w: clamp(380px, 44vw, 680px);
+  --band: clamp(150px, 26dvh, 250px);
+}
+html[data-large="1"] {
+  --fs: 18.5px;
+}

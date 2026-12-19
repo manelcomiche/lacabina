@@ -1,0 +1,5186 @@
+{
+ "_meta": {
+  "estat": "Traducció pròpia, no oficial, pendent de revisió lingüística.",
+  "metode": "Títols de les ocupacions ESCO de cada grup ISCO-08 (ca) i formes per a la cerca (cerca). Esborrany fet per lots amb assistència d'un model de llenguatge, amb el glossari comú (glossari.json) i l'etiqueta castellana oficial d'ESCO com a context; revisió d'una mostra de 20-25 entrades per lot i validació automàtica.",
+  "font": "ESCO v1.2.1 (API pública, selectedVersion=v1.2.1)",
+  "data": "2026-11-24"
+ },
+ "87775d69-ae88-449e-ad71-6f9875711816": {
+  "en": "chemistry technician",
+  "es": "técnico de laboratorio de industrias químicas/técnica de laboratorio de industrias químicas",
+  "ca": "tècnic o tècnica de laboratori químic",
+  "cerca": [
+   "tècnic de laboratori químic",
+   "tècnica de laboratori químic"
+  ]
+ },
+ "8a87e8b3-aecf-48a7-9837-4e022c3b9bb9": {
+  "en": "chromatographer",
+  "es": "técnico en operaciones de laboratorio especializado en cromatografías/técnica en operaciones de laboratorio especializada en cromatografías",
+  "ca": "tècnic o tècnica en cromatografia",
+  "cerca": [
+   "tècnic en cromatografia",
+   "tècnica en cromatografia",
+   "cromatografista"
+  ]
+ },
+ "33fe4c90-c4fd-4860-bdc5-24fcab16f45a": {
+  "en": "food analyst",
+  "es": "analista de alimentos",
+  "ca": "analista d'aliments"
+ },
+ "fb3f5f35-e6f7-4168-aef2-e4dfb7f2a3ee": {
+  "en": "geology technician",
+  "es": "técnico en geología/técnica en geología",
+  "ca": "tècnic o tècnica en geologia",
+  "cerca": [
+   "tècnic en geologia",
+   "tècnica en geologia"
+  ]
+ },
+ "668943cc-c454-4a1b-a296-2fcb524a6222": {
+  "en": "hydrographic surveying technician",
+  "es": "técnico en estudios hidrográficos/técnica en estudios hidrográficos",
+  "ca": "tècnic o tècnica en estudis hidrogràfics",
+  "cerca": [
+   "tècnic en estudis hidrogràfics",
+   "tècnica en estudis hidrogràfics"
+  ]
+ },
+ "4b8dced3-ac9e-445d-8787-e07daf52e295": {
+  "en": "leather laboratory technician",
+  "es": "técnico de laboratorio para artículos de piel y cuero/técnica de laboratorio para artículos de piel y cuero",
+  "ca": "tècnic o tècnica de laboratori de pell i cuir",
+  "cerca": [
+   "tècnic de laboratori de pell i cuir",
+   "tècnica de laboratori de pell i cuir"
+  ]
+ },
+ "eb00745b-9abb-4bd8-8291-aade48af029d": {
+  "en": "material testing technician",
+  "es": "técnico en ensayo de materiales/técnica en ensayo de materiales",
+  "ca": "tècnic o tècnica d'assaig de materials",
+  "cerca": [
+   "tècnic d'assaig de materials",
+   "tècnica d'assaig de materials"
+  ]
+ },
+ "0d7ae791-653e-4297-9f61-8bad87f61d57": {
+  "en": "meteorology technician",
+  "es": "técnico de meteorología/técnica de meteorología",
+  "ca": "tècnic o tècnica de meteorologia",
+  "cerca": [
+   "tècnic de meteorologia",
+   "tècnica de meteorologia"
+  ]
+ },
+ "e6a3ce2e-c0f2-47a7-937a-61ae9abfe1fa": {
+  "en": "metrology technician",
+  "es": "técnico de metrología/técnica de metrología",
+  "ca": "tècnic o tècnica de metrologia",
+  "cerca": [
+   "tècnic de metrologia",
+   "tècnica de metrologia"
+  ]
+ },
+ "774ad663-2124-4ac2-a287-5fb2e478906e": {
+  "en": "nuclear technician",
+  "es": "técnico de central nuclear/técnica de central nuclear",
+  "ca": "tècnic o tècnica de central nuclear",
+  "cerca": [
+   "tècnic de central nuclear",
+   "tècnica de central nuclear"
+  ]
+ },
+ "a9bcc9e0-5be7-47a0-818b-acad10fe90d9": {
+  "en": "physics technician",
+  "es": "técnico de laboratorio físico/técnica de laboratorio físico",
+  "ca": "tècnic o tècnica de laboratori de física",
+  "cerca": [
+   "tècnic de laboratori de física",
+   "tècnica de laboratori de física"
+  ]
+ },
+ "184e59d7-5646-4fe4-9059-46867ff09574": {
+  "en": "radiation protection technician",
+  "es": "técnico de protección radiológica/técnica de protección radiológica",
+  "ca": "tècnic o tècnica de protecció radiològica",
+  "cerca": [
+   "tècnic de protecció radiològica",
+   "tècnica de protecció radiològica"
+  ]
+ },
+ "b176e5d7-1f94-495c-907f-80a7f61aed59": {
+  "en": "remote sensing technician",
+  "es": "técnico en teledetección/técnica en teledetección",
+  "ca": "tècnic o tècnica en teledetecció",
+  "cerca": [
+   "tècnic en teledetecció",
+   "tècnica en teledetecció"
+  ]
+ },
+ "84cb6e91-ce11-409e-9306-23c9698631af": {
+  "en": "soil surveying technician",
+  "es": "técnico especialista en geología y estudio de la composición y propiedades de los terrenos/técnica especialista en geología y estudio de la composición y propiedades de los terrenos",
+  "ca": "tècnic o tècnica en estudi de sòls",
+  "cerca": [
+   "tècnic en estudi de sòls",
+   "tècnica en estudi de sòls"
+  ]
+ },
+ "6293a718-3fcd-433f-a010-0899821a51b7": {
+  "en": "bridge inspector",
+  "es": "inspector de puentes/inspectora de puentes",
+  "ca": "inspector o inspectora de ponts",
+  "cerca": [
+   "inspector de ponts",
+   "inspectora de ponts"
+  ]
+ },
+ "f0e479d9-7afd-40b1-b60f-b68c400c15fb": {
+  "en": "building inspector",
+  "es": "inspector técnico de edificios/inspectora técnica de edificios",
+  "ca": "inspector o inspectora d'edificis",
+  "cerca": [
+   "inspector d'edificis",
+   "inspectora d'edificis"
+  ]
+ },
+ "0f5cc4eb-925d-4b99-be6d-b0964a253a9a": {
+  "en": "civil engineering technician",
+  "es": "ingeniero técnico civil/ingeniera técnica civil",
+  "ca": "enginyer tècnic o enginyera tècnica civil",
+  "cerca": [
+   "enginyer tècnic civil",
+   "enginyera tècnica civil",
+   "enginyer d'obres públiques",
+   "enginyera d'obres públiques"
+  ]
+ },
+ "f0978ec0-ae7d-4c4a-8f80-3fd200edddac": {
+  "en": "construction quality inspector",
+  "es": "inspector de calidad de la construcción/inspectora de calidad de la construcción",
+  "ca": "inspector o inspectora de qualitat de la construcció",
+  "cerca": [
+   "inspector de qualitat de la construcció",
+   "inspectora de qualitat de la construcció"
+  ]
+ },
+ "326027fc-5408-47cd-9b32-fbe770dbbe80": {
+  "en": "construction quality manager",
+  "es": "especialista en control y aseguramiento de la calidad en la construcción",
+  "ca": "especialista en control de qualitat de la construcció",
+  "cerca": [
+   "responsable de qualitat d'obra"
+  ]
+ },
+ "6d1e2801-3ab0-4d74-ac27-918339e8db64": {
+  "en": "construction safety inspector",
+  "es": "inspector de seguridad de obras de construcción/inspectora de seguridad de obras de construcción",
+  "ca": "inspector o inspectora de seguretat d'obres",
+  "cerca": [
+   "inspector de seguretat d'obres",
+   "inspectora de seguretat d'obres"
+  ]
+ },
+ "3f54ceba-3c4e-4ba1-8ddb-9e49a881a60a": {
+  "en": "construction safety manager",
+  "es": "responsable de seguridad de obras de construcción",
+  "ca": "responsable de seguretat d'obres",
+  "cerca": [
+   "coordinador de seguretat i salut",
+   "coordinadora de seguretat i salut"
+  ]
+ },
+ "41d609a1-62df-4cec-ac71-6434e545a729": {
+  "en": "corrosion technician",
+  "es": "técnico de corrosión/técnica de corrosión",
+  "ca": "tècnic o tècnica de corrosió",
+  "cerca": [
+   "tècnic de corrosió",
+   "tècnica de corrosió"
+  ]
+ },
+ "09e070ce-0afe-40bb-be90-530e5d42cdbd": {
+  "en": "domestic energy assessor",
+  "es": "asesor energético para viviendas/asesora energética para viviendas",
+  "ca": "assessor energètic o assessora energètica d'habitatges",
+  "cerca": [
+   "assessor energètic d'habitatges",
+   "assessora energètica d'habitatges",
+   "certificador energètic",
+   "certificadora energètica"
+  ]
+ },
+ "cbde1a3a-406d-4d17-b30b-03981925035d": {
+  "en": "energy analyst",
+  "es": "auditor energético/auditora energética",
+  "ca": "auditor energètic o auditora energètica",
+  "cerca": [
+   "auditor energètic",
+   "auditora energètica"
+  ]
+ },
+ "c7f5cab7-7cfb-47d7-890c-6b9c00a9eaaf": {
+  "en": "energy assessor",
+  "es": "asesor energético/asesora energética",
+  "ca": "assessor energètic o assessora energètica",
+  "cerca": [
+   "assessor energètic",
+   "assessora energètica"
+  ]
+ },
+ "23a61ff1-c954-4867-b982-a018b535f98b": {
+  "en": "energy conservation officer",
+  "es": "técnico especializado en eficiencia energética en edificios/técnica especializada en eficiencia energética en edificios",
+  "ca": "tècnic o tècnica d'eficiència energètica",
+  "cerca": [
+   "tècnic d'eficiència energètica",
+   "tècnica d'eficiència energètica"
+  ]
+ },
+ "de74eb4e-c95e-425a-9b3a-7be805ec0321": {
+  "en": "energy consultant",
+  "es": "agente en materia de energía",
+  "ca": "consultor energètic o consultora energètica",
+  "cerca": [
+   "consultor energètic",
+   "consultora energètica"
+  ]
+ },
+ "9581c837-fee7-4068-9618-1116fd93d723": {
+  "en": "engineering assistant",
+  "es": "ayudante técnico de ingeniería/ayudante técnica de ingeniería",
+  "ca": "auxiliar tècnic o tècnica d'enginyeria",
+  "cerca": [
+   "auxiliar tècnic d'enginyeria",
+   "auxiliar tècnica d'enginyeria"
+  ]
+ },
+ "c302791c-6864-4ec5-9a6c-2fca38764f0e": {
+  "en": "fire inspector",
+  "es": "inspector de seguridad contra incendios/inspectora de seguridad contra incendios",
+  "ca": "inspector o inspectora de seguretat contra incendis",
+  "cerca": [
+   "inspector de seguretat contra incendis",
+   "inspectora de seguretat contra incendis"
+  ]
+ },
+ "4c9ca706-3973-4926-854d-44011662ca83": {
+  "en": "fire protection technician",
+  "es": "técnico de seguridad contra incendios/técnica de seguridad contra incendios",
+  "ca": "tècnic o tècnica de protecció contra incendis",
+  "cerca": [
+   "tècnic de protecció contra incendis",
+   "tècnica de protecció contra incendis"
+  ]
+ },
+ "adf9257e-78cb-467d-b259-59ed65bd7aed": {
+  "en": "fire safety tester",
+  "es": "especialista en verificación de instalaciones y simulacros contra incendios",
+  "ca": "especialista en verificació d'instal·lacions contra incendis"
+ },
+ "8ae1e637-840b-4be0-a5df-8653375d8949": {
+  "en": "landfill supervisor",
+  "es": "gestor de residuos/gestora de residuos",
+  "ca": "supervisor o supervisora d'abocador",
+  "cerca": [
+   "supervisor d'abocador",
+   "supervisora d'abocador"
+  ]
+ },
+ "755c5c5f-2ee3-4487-94db-30ec2ba2e883": {
+  "en": "rail maintenance technician",
+  "es": "técnico en mantenimiento de material rodante ferroviario/técnica en mantenimiento de material rodante ferroviario",
+  "ca": "tècnic o tècnica de manteniment ferroviari",
+  "cerca": [
+   "tècnic de manteniment ferroviari",
+   "tècnica de manteniment ferroviari"
+  ]
+ },
+ "511c8e9f-b19e-4ae8-9959-c047e7410441": {
+  "en": "railway infrastructure inspector",
+  "es": "inspector de infraestructuras ferroviarias/inspectora de infraestructuras ferroviarias",
+  "ca": "inspector o inspectora d'infraestructures ferroviàries",
+  "cerca": [
+   "inspector d'infraestructures ferroviàries",
+   "inspectora d'infraestructures ferroviàries"
+  ]
+ },
+ "c9a5f7c5-0f8b-4252-9729-5f19c105ef81": {
+  "en": "road maintenance technician",
+  "es": "técnico de mantenimiento de carreteras/técnica de mantenimiento de carreteras",
+  "ca": "tècnic o tècnica de manteniment de carreteres",
+  "cerca": [
+   "tècnic de manteniment de carreteres",
+   "tècnica de manteniment de carreteres"
+  ]
+ },
+ "40260ee8-c94a-4dc8-a562-f9fbc2fe13b1": {
+  "en": "sewerage maintenance technician",
+  "es": "técnico de mantenimiento de redes de saneamiento y alcantarillado/técnica de mantenimiento de redes de saneamiento y alcantarillado",
+  "ca": "tècnic o tècnica de manteniment de clavegueram",
+  "cerca": [
+   "tècnic de manteniment de clavegueram",
+   "tècnica de manteniment de clavegueram"
+  ]
+ },
+ "624986f9-21ef-4cdf-8cf6-8407a337ec2f": {
+  "en": "surveying technician",
+  "es": "topógrafo/topógrafa",
+  "ca": "topògraf o topògrafa",
+  "cerca": [
+   "topògraf",
+   "topògrafa"
+  ]
+ },
+ "13331bd9-0599-47c0-9812-29650c218de3": {
+  "en": "water systems engineering technician",
+  "es": "técnico de ingeniería hidráulica/técnica de ingeniería hidráulica",
+  "ca": "tècnic o tècnica d'enginyeria hidràulica",
+  "cerca": [
+   "tècnic d'enginyeria hidràulica",
+   "tècnica d'enginyeria hidràulica"
+  ]
+ },
+ "41519a6e-d4f1-4991-b821-24c54647949d": {
+  "en": "battery maintenance technician",
+  "es": "técnico de mantenimiento de baterías/técnica de mantenimiento de baterías",
+  "ca": "tècnic o tècnica de manteniment de bateries",
+  "cerca": [
+   "tècnic de manteniment de bateries",
+   "tècnica de manteniment de bateries"
+  ]
+ },
+ "10841c22-0154-48ab-aaca-ce61b9a8e448": {
+  "en": "battery manufacturing technician",
+  "es": "técnico de fabricación de baterías/técnica de fabricación de baterías",
+  "ca": "tècnic o tècnica de fabricació de bateries",
+  "cerca": [
+   "tècnic de fabricació de bateries",
+   "tècnica de fabricació de bateries"
+  ]
+ },
+ "c332af81-4481-4494-9786-aea1f5c5ffcf": {
+  "en": "calibration technician",
+  "es": "técnico de calibración/técnica de calibración",
+  "ca": "tècnic o tècnica de calibratge",
+  "cerca": [
+   "tècnic de calibratge",
+   "tècnica de calibratge"
+  ]
+ },
+ "9aa2a36f-296e-45fe-9798-b7839e0ed389": {
+  "en": "electrical engineering technician",
+  "es": "ingeniero técnico en electricidad/ingeniera técnica en electricidad",
+  "ca": "enginyer tècnic o enginyera tècnica en electricitat",
+  "cerca": [
+   "enginyer tècnic en electricitat",
+   "enginyera tècnica en electricitat"
+  ]
+ },
+ "51c7015c-dc81-4fcb-b15f-619a4656a9fe": {
+  "en": "electromechanical engineering technician",
+  "es": "ingeniero técnico en electromecánica/ingeniera técnica en electromecánica",
+  "ca": "enginyer tècnic o enginyera tècnica en electromecànica",
+  "cerca": [
+   "enginyer tècnic en electromecànica",
+   "enginyera tècnica en electromecànica"
+  ]
+ },
+ "7ef064b1-aab8-4818-a468-8f17acbfd995": {
+  "en": "hydropower technician",
+  "es": "técnico en energía hidráulica/técnica en energía hidráulica",
+  "ca": "tècnic o tècnica en energia hidroelèctrica",
+  "cerca": [
+   "tècnic en energia hidroelèctrica",
+   "tècnica en energia hidroelèctrica"
+  ]
+ },
+ "b5e21e2b-ab0c-4c8d-8277-d98be4ad79c4": {
+  "en": "avionics inspector",
+  "es": "inspector de aviónica/inspectora de aviónica",
+  "ca": "inspector o inspectora d'aviònica",
+  "cerca": [
+   "inspector d'aviònica",
+   "inspectora d'aviònica"
+  ]
+ },
+ "38a7f453-a7f0-45d2-a74d-5b92506e4a21": {
+  "en": "computer hardware engineering technician",
+  "es": "ingeniero técnico en informática especializado en desarrollo de hardware/ingeniera técnica en informática especializada en desarrollo de hardware",
+  "ca": "enginyer tècnic o enginyera tècnica en maquinari informàtic",
+  "cerca": [
+   "enginyer tècnic en maquinari informàtic",
+   "enginyera tècnica en maquinari informàtic",
+   "tècnic de maquinari",
+   "tècnica de maquinari"
+  ]
+ },
+ "becbe3ca-e000-40c0-9f67-5c4035b930ea": {
+  "en": "computer hardware test technician",
+  "es": "técnico de hardware para pruebas y verificación de equipos informáticos/técnica de hardware para pruebas y verificación de equipos informáticos",
+  "ca": "tècnic o tècnica de proves de maquinari informàtic",
+  "cerca": [
+   "tècnic de proves de maquinari informàtic",
+   "tècnica de proves de maquinari informàtic"
+  ]
+ },
+ "27811419-407f-4868-a388-2f7df7aafd91": {
+  "en": "electronics engineering technician",
+  "es": "ingeniero técnico en electrónica/ingeniera técnica en electrónica",
+  "ca": "enginyer tècnic o enginyera tècnica en electrònica",
+  "cerca": [
+   "enginyer tècnic en electrònica",
+   "enginyera tècnica en electrònica"
+  ]
+ },
+ "2bb8adee-2b84-4d7b-84f9-0620bc09ada8": {
+  "en": "instrumentation engineering technician",
+  "es": "ingeniero técnico de instrumentación/ingeniera técnica de instrumentación",
+  "ca": "enginyer tècnic o enginyera tècnica d'instrumentació",
+  "cerca": [
+   "enginyer tècnic d'instrumentació",
+   "enginyera tècnica d'instrumentació"
+  ]
+ },
+ "30641348-f9f2-4fe5-ab8c-fe6ff9931a54": {
+  "en": "medical device engineering technician",
+  "es": "ingeniero técnico especializado en productos sanitarios/ingeniera técnica especializada en productos sanitarios",
+  "ca": "enginyer tècnic o enginyera tècnica de productes sanitaris",
+  "cerca": [
+   "enginyer tècnic de productes sanitaris",
+   "enginyera tècnica de productes sanitaris"
+  ]
+ },
+ "0ea36a48-a27d-4515-b61f-3cab395cf60f": {
+  "en": "microelectronics engineering technician",
+  "es": "ingeniero técnico en microelectrónica/ingeniera técnica en microelectrónica",
+  "ca": "enginyer tècnic o enginyera tècnica en microelectrònica",
+  "cerca": [
+   "enginyer tècnic en microelectrònica",
+   "enginyera tècnica en microelectrònica"
+  ]
+ },
+ "2168e49d-e58a-43ec-a15e-8e173939b255": {
+  "en": "microelectronics maintenance technician",
+  "es": "técnico de mantenimiento de microelectrónica/técnica de mantenimiento de microelectrónica",
+  "ca": "tècnic o tècnica de manteniment de microelectrònica",
+  "cerca": [
+   "tècnic de manteniment de microelectrònica",
+   "tècnica de manteniment de microelectrònica"
+  ]
+ },
+ "26e1add0-da3f-4ed6-aa91-791cb550146f": {
+  "en": "microsystem engineering technician",
+  "es": "ingeniero técnico de microsistemas/ingeniera técnica de microsistemas",
+  "ca": "enginyer tècnic o enginyera tècnica de microsistemes",
+  "cerca": [
+   "enginyer tècnic de microsistemes",
+   "enginyera tècnica de microsistemes"
+  ]
+ },
+ "dcfeb6e4-f39d-49fb-96cd-23292fb3e037": {
+  "en": "optoelectronic engineering technician",
+  "es": "ingeniero técnico en optoelectrónica/ingeniera técnica en optoelectrónica",
+  "ca": "enginyer tècnic o enginyera tècnica en optoelectrònica",
+  "cerca": [
+   "enginyer tècnic en optoelectrònica",
+   "enginyera tècnica en optoelectrònica"
+  ]
+ },
+ "631e504f-0db4-4e03-bf90-3f00d550170f": {
+  "en": "sensor engineering technician",
+  "es": "ingeniero técnico en sensórica/ingeniera técnica en sensórica",
+  "ca": "enginyer tècnic o enginyera tècnica de sensors",
+  "cerca": [
+   "enginyer tècnic de sensors",
+   "enginyera tècnica de sensors"
+  ]
+ },
+ "05a55bb3-68d6-4ff0-83fd-46a68a45a598": {
+  "en": "aerospace engineering technician",
+  "es": "ingeniero técnico aeroespacial/ingeniera técnica aeroespacial",
+  "ca": "enginyer tècnic o enginyera tècnica aeroespacial",
+  "cerca": [
+   "enginyer tècnic aeroespacial",
+   "enginyera tècnica aeroespacial"
+  ]
+ },
+ "ef9c2914-2f3d-464c-ae0a-d02b403dc7e9": {
+  "en": "aircraft engine inspector",
+  "es": "inspector de motores de aeronaves/inspectora de motores de aeronaves",
+  "ca": "inspector o inspectora de motors d'aeronaus",
+  "cerca": [
+   "inspector de motors d'aeronaus",
+   "inspectora de motors d'aeronaus"
+  ]
+ },
+ "b343dd0c-8a83-4e13-a79c-0ac52f526c64": {
+  "en": "aircraft engine tester",
+  "es": "especialista en ensayos y control de calidad de motores de aeronaves/especialista en ensayos y control de calidad de motores de aeronaves",
+  "ca": "especialista en assajos de motors d'aeronaus"
+ },
+ "444c9aa9-578d-4a9a-9949-99ef1bacb20e": {
+  "en": "automotive engineering technician",
+  "es": "ingeniero técnico de automoción/ingeniera técnica de automoción",
+  "ca": "enginyer tècnic o enginyera tècnica d'automoció",
+  "cerca": [
+   "enginyer tècnic d'automoció",
+   "enginyera tècnica d'automoció"
+  ]
+ },
+ "3ce9c89d-6f1a-48b5-942d-386e46e2fd06": {
+  "en": "heating, ventilation, air conditioning and refrigeration engineering technician",
+  "es": "ingeniero técnico de climatización/ingeniera técnica de climatización",
+  "ca": "enginyer tècnic o enginyera tècnica de climatització",
+  "cerca": [
+   "enginyer tècnic de climatització",
+   "enginyera tècnica de climatització",
+   "tècnic de climatització",
+   "tècnica de climatització"
+  ]
+ },
+ "a9b20949-897b-481f-8642-d1f69263baff": {
+  "en": "industrial maintenance supervisor",
+  "es": "supervisor de mantenimiento industrial/supervisora de mantenimiento industrial",
+  "ca": "supervisor o supervisora de manteniment industrial",
+  "cerca": [
+   "supervisor de manteniment industrial",
+   "supervisora de manteniment industrial",
+   "cap de manteniment"
+  ]
+ },
+ "04849c5c-9236-4a75-aabb-11c6d03e459c": {
+  "en": "marine engineering technician",
+  "es": "ingeniero técnico naval/ingeniera técnica naval",
+  "ca": "enginyer tècnic o enginyera tècnica naval",
+  "cerca": [
+   "enginyer tècnic naval",
+   "enginyera tècnica naval"
+  ]
+ },
+ "cd92596c-bd96-4126-8b67-7bf6ed2ca8fb": {
+  "en": "marine mechatronics technician",
+  "es": "técnico en mecatrónica naval/técnica en mecatrónica naval",
+  "ca": "tècnic o tècnica en mecatrònica naval",
+  "cerca": [
+   "tècnic en mecatrònica naval",
+   "tècnica en mecatrònica naval"
+  ]
+ },
+ "384ed128-e86e-4dd8-96ff-b6e6657cb027": {
+  "en": "marine surveyor",
+  "es": "inspector naval/inspectora naval",
+  "ca": "inspector o inspectora naval",
+  "cerca": [
+   "inspector naval",
+   "inspectora naval",
+   "perit naval",
+   "perita naval"
+  ]
+ },
+ "b9296f1a-a68b-4ac7-9904-f2cf1374fbaf": {
+  "en": "material stress analyst",
+  "es": "analista de resistencia de materiales",
+  "ca": "analista de resistència de materials"
+ },
+ "b31e404e-9af6-457d-a58a-208f612eeba3": {
+  "en": "mechanical engineering technician",
+  "es": "ingeniero técnico de mecánica/ingeniera técnica de mecánica",
+  "ca": "enginyer tècnic o enginyera tècnica en mecànica",
+  "cerca": [
+   "enginyer tècnic en mecànica",
+   "enginyera tècnica en mecànica"
+  ]
+ },
+ "edf2e989-d7c5-496e-b365-81fc5cb9eb39": {
+  "en": "mechatronics engineering technician",
+  "es": "ingeniero técnico de mecatrónica/ingeniera técnica de mecatrónica",
+  "ca": "enginyer tècnic o enginyera tècnica en mecatrònica",
+  "cerca": [
+   "enginyer tècnic en mecatrònica",
+   "enginyera tècnica en mecatrònica"
+  ]
+ },
+ "8b490c1a-2f8c-4693-bcfa-ecfc88838a8e": {
+  "en": "motor vehicle engine inspector",
+  "es": "inspector de motores de vehículos/inspectora de motores de vehículos",
+  "ca": "inspector o inspectora de motors de vehicles",
+  "cerca": [
+   "inspector de motors de vehicles",
+   "inspectora de motors de vehicles"
+  ]
+ },
+ "b50ae5f6-3f67-4cc7-92bb-6cec7214bfc4": {
+  "en": "motor vehicle engine tester",
+  "es": "especialista en ensayos y control de calidad de motores de vehículos",
+  "ca": "especialista en assajos de motors de vehicles"
+ },
+ "d2af4f6b-c990-4d8e-bb17-befca23a307a": {
+  "en": "optomechanical engineering technician",
+  "es": "ingeniero técnico de optomecánica/ingeniera técnica de optomecánica",
+  "ca": "enginyer tècnic o enginyera tècnica en optomecànica",
+  "cerca": [
+   "enginyer tècnic en optomecànica",
+   "enginyera tècnica en optomecànica"
+  ]
+ },
+ "3046f16d-1f7d-408f-b9a5-155410fbd2ea": {
+  "en": "pneumatic engineering technician",
+  "es": "ingeniero técnico en sistemas neumáticos/ingeniera técnica en sistemas neumáticos",
+  "ca": "enginyer tècnic o enginyera tècnica en sistemes pneumàtics",
+  "cerca": [
+   "enginyer tècnic en sistemes pneumàtics",
+   "enginyera tècnica en sistemes pneumàtics"
+  ]
+ },
+ "11833a96-fc27-4b03-a53d-892ac891a2bb": {
+  "en": "production engineering technician",
+  "es": "ingeniero técnico de producción/ingeniera técnica de producción",
+  "ca": "enginyer tècnic o enginyera tècnica de producció",
+  "cerca": [
+   "enginyer tècnic de producció",
+   "enginyera tècnica de producció"
+  ]
+ },
+ "8234eee9-1647-460d-8d62-7fe02cb884b0": {
+  "en": "refrigeration air condition and heat pump technician",
+  "es": "técnico de bombas de refrigeración, aire acondicionado y calefacción/técnica de bombas de refrigeración, aire acondicionado y calefacción",
+  "ca": "tècnic o tècnica de refrigeració, aire condicionat i bombes de calor",
+  "cerca": [
+   "tècnic de refrigeració, aire condicionat i bombes de calor",
+   "tècnica de refrigeració, aire condicionat i bombes de calor",
+   "frigorista",
+   "tècnic de climatització",
+   "tècnica de climatització"
+  ]
+ },
+ "84219dd7-eb68-426e-9ec3-431eceb61c96": {
+  "en": "rolling stock engine inspector",
+  "es": "inspector ferroviario de locomotoras/inspectora ferroviaria de locomotoras",
+  "ca": "inspector o inspectora de locomotores",
+  "cerca": [
+   "inspector de locomotores",
+   "inspectora de locomotores"
+  ]
+ },
+ "80a648c5-ecb7-40e6-a4d4-7680291ffa74": {
+  "en": "rolling stock engine tester",
+  "es": "especialista en ensayos y control de calidad de motores de material rodante/especialista en ensayos y control de calidad de motores de material rodante",
+  "ca": "especialista en assajos de motors de material rodant"
+ },
+ "0f2c04f1-9001-4a77-884f-1ea16949f6f6": {
+  "en": "rolling stock engineering technician",
+  "es": "ingeniero técnico de material rodante/ingeniera técnica de material rodante",
+  "ca": "enginyer tècnic o enginyera tècnica de material rodant",
+  "cerca": [
+   "enginyer tècnic de material rodant",
+   "enginyera tècnica de material rodant"
+  ]
+ },
+ "42e9d1c5-76f1-41ef-996e-38d5ac711a31": {
+  "en": "rolling stock inspector",
+  "es": "inspector ferroviario de vagones/inspectora ferroviaria de vagones",
+  "ca": "inspector o inspectora de material rodant",
+  "cerca": [
+   "inspector de material rodant",
+   "inspectora de material rodant",
+   "inspector de vagons",
+   "inspectora de vagons"
+  ]
+ },
+ "da6220cb-21ee-4076-8796-1e922b44c394": {
+  "en": "vessel engine inspector",
+  "es": "inspector de motores de buques y embarcaciones de recreo/inspectora de motores de buques y embarcaciones de recreo",
+  "ca": "inspector o inspectora de motors de vaixells",
+  "cerca": [
+   "inspector de motors de vaixells",
+   "inspectora de motors de vaixells"
+  ]
+ },
+ "e58eadca-e512-4167-96f1-fff980f117e3": {
+  "en": "vessel engine tester",
+  "es": "especialista en ensayos y control de calidad de motores de buques y embarcaciones de recreo/especialista en ensayos y control de calidad de motores de buques y embarcaciones de recreo",
+  "ca": "especialista en assajos de motors de vaixells"
+ },
+ "f7ddb68a-beba-4aa9-b5cb-d174d70ea724": {
+  "en": "welding inspector",
+  "es": "inspector de soldaduras/inspectora de soldaduras",
+  "ca": "inspector o inspectora de soldadures",
+  "cerca": [
+   "inspector de soldadures",
+   "inspectora de soldadures"
+  ]
+ },
+ "00634fc4-802a-461b-8af0-499273756f99": {
+  "en": "asphalt laboratory technician",
+  "es": "técnico de laboratorio de asfaltos/técnica de laboratorio de asfaltos",
+  "ca": "tècnic o tècnica de laboratori d'asfalts",
+  "cerca": [
+   "tècnic de laboratori d'asfalts",
+   "tècnica de laboratori d'asfalts"
+  ]
+ },
+ "35bc3847-58ad-46f5-8921-e58acc2762a6": {
+  "en": "chemical engineering technician",
+  "es": "ingeniero técnico químico/ingeniera técnica química",
+  "ca": "enginyer tècnic químic o enginyera tècnica química",
+  "cerca": [
+   "enginyer tècnic químic",
+   "enginyera tècnica química"
+  ]
+ },
+ "dacaa18b-93f6-48b4-b4f2-cb33e21804e7": {
+  "en": "chemical manufacturing quality technician",
+  "es": "técnico en control de calidad de productos químicos/técnica en control de calidad de productos químicos",
+  "ca": "tècnic o tècnica de control de qualitat de productes químics",
+  "cerca": [
+   "tècnic de control de qualitat de productes químics",
+   "tècnica de control de qualitat de productes químics"
+  ]
+ },
+ "657eeac9-5bb9-449d-a353-aa7d5f47e2b5": {
+  "en": "colour sampling technician",
+  "es": "técnico en tintura de cueros y pieles/técnica en tintura de cueros y pieles",
+  "ca": "tècnic o tècnica de tintura de pells i cuirs",
+  "cerca": [
+   "tècnic de tintura de pells i cuirs",
+   "tècnica de tintura de pells i cuirs",
+   "tintorer",
+   "tintorera"
+  ]
+ },
+ "c95121e9-e9f7-40a9-adcb-6fda1e82bbd2": {
+  "en": "hazardous waste technician",
+  "es": "técnico en gestión de residuos peligrosos/técnica en gestión de residuos peligrosos",
+  "ca": "tècnic o tècnica de gestió de residus perillosos",
+  "cerca": [
+   "tècnic de gestió de residus perillosos",
+   "tècnica de gestió de residus perillosos"
+  ]
+ },
+ "fad4abdf-fe1b-4751-8253-aef40b49afe0": {
+  "en": "desalination technician",
+  "es": "técnico de planta desaladora/técnica de planta desaladora",
+  "ca": "tècnic o tècnica de planta dessalinitzadora",
+  "cerca": [
+   "tècnic de planta dessalinitzadora",
+   "tècnica de planta dessalinitzadora"
+  ]
+ },
+ "e9665bdf-2989-4dc5-9aa9-7b791e489779": {
+  "en": "geotechnician",
+  "es": "técnico en geotecnia/técnica en geotecnia",
+  "ca": "tècnic o tècnica en geotècnia",
+  "cerca": [
+   "tècnic en geotècnia",
+   "tècnica en geotècnia"
+  ]
+ },
+ "06351e17-67c4-44bc-adf7-64b73f92c3b5": {
+  "en": "metallurgical technician",
+  "es": "técnico de metalurgia/técnica de metalurgia",
+  "ca": "tècnic o tècnica de metal·lúrgia",
+  "cerca": [
+   "tècnic de metal·lúrgia",
+   "tècnica de metal·lúrgia"
+  ]
+ },
+ "f83f19ca-b816-484a-b8be-92b7785121ea": {
+  "en": "mine safety officer",
+  "es": "inspector de seguridad minera/inspectora de seguridad minera",
+  "ca": "inspector o inspectora de seguretat minera",
+  "cerca": [
+   "inspector de seguretat minera",
+   "inspectora de seguretat minera"
+  ]
+ },
+ "9ce12690-c3bf-4135-b7a5-b666bb8c68f5": {
+  "en": "mine surveying technician",
+  "es": "ingeniero técnico de minas/ingeniera técnica de minas",
+  "ca": "topògraf o topògrafa de mines",
+  "cerca": [
+   "topògraf de mines",
+   "topògrafa de mines",
+   "enginyer tècnic de mines",
+   "enginyera tècnica de mines"
+  ]
+ },
+ "4cf7be91-fed9-47a7-9ca9-e74c7eb6becb": {
+  "en": "3D printing technician",
+  "es": "técnico en impresión 3D/técnica en impresión 3D",
+  "ca": "tècnic o tècnica d'impressió 3D",
+  "cerca": [
+   "tècnic d'impressió 3D",
+   "tècnica d'impressió 3D"
+  ]
+ },
+ "1c9937fe-5eaa-4f7e-ba31-77e6e7db022c": {
+  "en": "aerospace engineering drafter",
+  "es": "ingeniero técnico aeroespacial especializado en diseño técnico/ingeniera técnica aeroespacial especializada en diseño técnico",
+  "ca": "delineant d'enginyeria aeroespacial"
+ },
+ "364cb5ca-3002-425f-b815-aefa513df78a": {
+  "en": "architectural drafter",
+  "es": "arquitecto técnico especializado en diseño técnico/arquitecta técnica especializada en diseño técnico",
+  "ca": "delineant d'arquitectura",
+  "cerca": [
+   "delineant projectista"
+  ]
+ },
+ "341b405b-12cd-4ece-9b4b-cbfae3551ea3": {
+  "en": "automotive engineering drafter",
+  "es": "ingeniero técnico de automoción especializado en diseño técnico/ingeniera técnica de automoción especializada en diseño técnico",
+  "ca": "delineant d'enginyeria d'automoció"
+ },
+ "30aef4c6-49ca-4464-bf82-78ed88b3eb9b": {
+  "en": "civil drafter",
+  "es": "ingeniero técnico civil especializado en diseño técnico/ingeniera técnica civil especializada en diseño técnico",
+  "ca": "delineant d'obra civil"
+ },
+ "849a656c-8559-4471-91ed-442c42b0b641": {
+  "en": "clothing CAD technician",
+  "es": "técnico de diseño textil asistido por ordenador/técnica de diseño textil asistido por ordenador",
+  "ca": "tècnic o tècnica de disseny de confecció assistit per ordinador",
+  "cerca": [
+   "tècnic de disseny de confecció assistit per ordinador",
+   "tècnica de disseny de confecció assistit per ordinador",
+   "patronista digital"
+  ]
+ },
+ "62979364-6fac-41f2-87ca-202bca19a6ab": {
+  "en": "computer-aided design operator",
+  "es": "operador de diseño de productos asistido por ordenador/operadora de diseño productos asistido por ordenador",
+  "ca": "operador o operadora de disseny assistit per ordinador",
+  "cerca": [
+   "operador de disseny assistit per ordinador",
+   "operadora de disseny assistit per ordinador",
+   "operador CAD",
+   "operadora CAD"
+  ]
+ },
+ "a4869ae9-2dfe-48cc-bd97-f803880f3407": {
+  "en": "drafter",
+  "es": "dibujante técnico/dibujante técnica",
+  "ca": "delineant",
+  "cerca": [
+   "dibuixant tècnic",
+   "dibuixant tècnica"
+  ]
+ },
+ "2515bd46-ccd4-4561-97d1-b9544608a76e": {
+  "en": "electrical drafter",
+  "es": "técnico en diseño de sistemas eléctricos/técnica en diseño de sistemas eléctricos",
+  "ca": "delineant d'instal·lacions elèctriques"
+ },
+ "1e2aaeff-5bf1-4649-9f09-9ebbd5cc3501": {
+  "en": "electromechanical drafter",
+  "es": "técnico en diseño electromecánico/técnica en diseño electromecánico",
+  "ca": "delineant d'electromecànica"
+ },
+ "d849fd2a-5210-434b-a50b-2d92de3a4bac": {
+  "en": "electronics drafter",
+  "es": "técnico en diseño electrónico/técnica en diseño electrónico",
+  "ca": "delineant d'electrònica"
+ },
+ "defbf906-e823-44b4-872f-99406c51022b": {
+  "en": "heating, ventilation, air conditioning (and refrigeration) drafter",
+  "es": "técnico en diseño de instalaciones de climatización/técnica en diseño de instalaciones de climatización",
+  "ca": "delineant d'instal·lacions de climatització"
+ },
+ "2ac509e8-2850-42c3-b11d-d24077a7921b": {
+  "en": "marine engineering drafter",
+  "es": "ingeniero técnico naval especializado en diseño técnico/ingeniera técnica naval especializada en diseño técnico",
+  "ca": "delineant d'enginyeria naval"
+ },
+ "38240cc5-d1d9-4de9-9480-29c51da291eb": {
+  "en": "mechanical engineering drafter",
+  "es": "ingeniero técnico en mecánica especializado en diseño técnico/ingeniera técnica en mecánica especializada en diseño técnico",
+  "ca": "delineant d'enginyeria mecànica"
+ },
+ "91e35fd9-ac59-48ef-8416-c06a201b2da8": {
+  "en": "printed circuit board designer",
+  "es": "diseñador de placas de circuitos impresos/diseñadora de placas de circuitos impresos",
+  "ca": "dissenyador o dissenyadora de plaques de circuit imprès",
+  "cerca": [
+   "dissenyador de plaques de circuit imprès",
+   "dissenyadora de plaques de circuit imprès"
+  ]
+ },
+ "c52129d9-4656-4ce8-ba13-8a72a51d5400": {
+  "en": "product development engineering drafter",
+  "es": "ingeniero técnico en desarrollo de productos especializado en diseño/ingeniera técnica en desarrollo de productos especializada en diseño",
+  "ca": "delineant de desenvolupament de productes"
+ },
+ "3f73120d-cece-4848-9fb4-61fdbaa7eba5": {
+  "en": "rolling stock engineering drafter",
+  "es": "ingeniero técnico de material rodante especializado en diseño técnico/ingeniera técnica de material rodante especializada en diseño técnico",
+  "ca": "delineant de material rodant"
+ },
+ "822bbc2d-bc6a-4fb5-afb8-89170120c6d8": {
+  "en": "airport maintenance technician",
+  "es": "técnico de mantenimiento de aeropuertos/técnica de mantenimiento de aeropuertos",
+  "ca": "tècnic o tècnica de manteniment d'aeroports",
+  "cerca": [
+   "tècnic de manteniment d'aeroports",
+   "tècnica de manteniment d'aeroports"
+  ]
+ },
+ "5791a961-4717-4230-a245-a4082a675f04": {
+  "en": "automation engineering technician",
+  "es": "ingeniero técnico de automatización/ingeniera técnica de automatización",
+  "ca": "enginyer tècnic o enginyera tècnica d'automatització",
+  "cerca": [
+   "enginyer tècnic d'automatització",
+   "enginyera tècnica d'automatització",
+   "tècnic d'automatització",
+   "tècnica d'automatització"
+  ]
+ },
+ "c8ee6499-7613-4c02-9edf-2a0edcf47705": {
+  "en": "aviation safety officer",
+  "es": "inspector de seguridad aérea/inspectora de seguridad aérea",
+  "ca": "inspector o inspectora de seguretat aèria",
+  "cerca": [
+   "inspector de seguretat aèria",
+   "inspectora de seguretat aèria"
+  ]
+ },
+ "08f5481e-9233-4ef2-9e4b-945224879ce5": {
+  "en": "commissioning technician",
+  "es": "técnico de puesta en servicio/técnica de puesta en servicio",
+  "ca": "tècnic o tècnica de posada en servei",
+  "cerca": [
+   "tècnic de posada en servei",
+   "tècnica de posada en servei"
+  ]
+ },
+ "afee6a28-f654-4ac7-a665-f758616bc689": {
+  "en": "food technician",
+  "es": "técnico/técnica de alimentación",
+  "ca": "tècnic o tècnica d'indústries alimentàries",
+  "cerca": [
+   "tècnic d'indústries alimentàries",
+   "tècnica d'indústries alimentàries"
+  ]
+ },
+ "1209b85e-80f1-490f-a7e1-6ad220bb956d": {
+  "en": "footwear product developer",
+  "es": "especialista en desarrollo de productos de calzado/especialista en desarrollo de productos de calzado",
+  "ca": "especialista en desenvolupament de productes de calçat"
+ },
+ "59dae100-fdfe-44bd-8bd8-a0d3cd813ce4": {
+  "en": "footwear production technician",
+  "es": "técnico de producción de calzado/técnica de producción de calzado",
+  "ca": "tècnic o tècnica de producció de calçat",
+  "cerca": [
+   "tècnic de producció de calçat",
+   "tècnica de producció de calçat"
+  ]
+ },
+ "ed976196-3d5d-4121-9367-e1022af603fa": {
+  "en": "footwear quality control laboratory technician",
+  "es": "técnico de laboratorio para el control de calidad del calzado/técnica de laboratorio para el control de calidad del calzado",
+  "ca": "tècnic o tècnica de laboratori de control de qualitat del calçat",
+  "cerca": [
+   "tècnic de laboratori de control de qualitat del calçat",
+   "tècnica de laboratori de control de qualitat del calçat"
+  ]
+ },
+ "8a0c1556-f616-4d41-a03c-8a093a644807": {
+  "en": "footwear quality technician",
+  "es": "técnico de calidad del calzado/técnica de calidad del calzado",
+  "ca": "tècnic o tècnica de qualitat del calçat",
+  "cerca": [
+   "tècnic de qualitat del calçat",
+   "tècnica de qualitat del calçat"
+  ]
+ },
+ "bcc21c63-7eee-4520-8fa7-43eefd389668": {
+  "en": "industrial engineering technician",
+  "es": "ingeniero técnico industrial/ingeniera técnica industrial",
+  "ca": "enginyer tècnic o enginyera tècnica industrial",
+  "cerca": [
+   "enginyer tècnic industrial",
+   "enginyera tècnica industrial",
+   "perit industrial",
+   "perita industrial"
+  ]
+ },
+ "a645b7e5-dfa8-4cce-938f-2d6395a6b51d": {
+  "en": "leather goods manufacturing technician",
+  "es": "técnico en fabricación de artículos de marroquinería/técnica en fabricación de artículos de marroquinería",
+  "ca": "tècnic o tècnica de fabricació d'articles de marroquineria",
+  "cerca": [
+   "tècnic de fabricació d'articles de marroquineria",
+   "tècnica de fabricació d'articles de marroquineria"
+  ]
+ },
+ "45f8504d-24ac-4bcd-8692-a93acc74204c": {
+  "en": "leather goods quality control laboratory technician",
+  "es": "técnico de laboratorio para el control de calidad de artículos de piel y cuero/técnica de laboratorio para el control de calidad de artículos de piel y cuero",
+  "ca": "tècnic o tècnica de laboratori de control de qualitat d'articles de pell i cuir",
+  "cerca": [
+   "tècnic de laboratori de control de qualitat d'articles de pell i cuir",
+   "tècnica de laboratori de control de qualitat d'articles de pell i cuir"
+  ]
+ },
+ "7bf11599-d0bb-4789-9886-55c87f5da449": {
+  "en": "leather goods quality technician",
+  "es": "técnico de control de calidad de artículos de piel y cuero/técnica de control de calidad de artículos de piel y cuero",
+  "ca": "tècnic o tècnica de control de qualitat d'articles de pell i cuir",
+  "cerca": [
+   "tècnic de control de qualitat d'articles de pell i cuir",
+   "tècnica de control de qualitat d'articles de pell i cuir"
+  ]
+ },
+ "418f3a43-a6b2-4101-aaa0-832fe7d82885": {
+  "en": "metal additive manufacturing operator",
+  "es": "operario de fabricación aditiva de metales/operaria de fabricación aditiva de metales",
+  "ca": "operador o operadora de fabricació additiva de metalls",
+  "cerca": [
+   "operador de fabricació additiva de metalls",
+   "operadora de fabricació additiva de metalls",
+   "operador d'impressió 3D de metall",
+   "operadora d'impressió 3D de metall"
+  ]
+ },
+ "1a165cb5-99ff-4a4e-9e08-97a0fb7ed6f8": {
+  "en": "offshore renewable energy technician",
+  "es": "técnico de energía renovable marina/técnica de energía renovable marina",
+  "ca": "tècnic o tècnica d'energies renovables marines",
+  "cerca": [
+   "tècnic d'energies renovables marines",
+   "tècnica d'energies renovables marines"
+  ]
+ },
+ "250d6493-68ab-4d69-ba67-c10293a20f49": {
+  "en": "photonics engineering technician",
+  "es": "ingeniero técnico de fotónica/ingeniera técnica de fotónica",
+  "ca": "enginyer tècnic o enginyera tècnica de fotònica",
+  "cerca": [
+   "enginyer tècnic de fotònica",
+   "enginyera tècnica de fotònica"
+  ]
+ },
+ "8b828b9f-e41a-48d1-9d35-2c4378279a79": {
+  "en": "pipeline compliance coordinator",
+  "es": "coordinador del cumplimiento de los requisitos técnicos y de calidad de infraestructuras de gasoductos y oleoductos/coordinadora del cumplimiento de los requisitos técnicos y de calidad de infraestructuras de gasoductos y oleoductos",
+  "ca": "coordinador o coordinadora de compliment normatiu de gasoductes i oleoductes",
+  "cerca": [
+   "coordinador de compliment normatiu de gasoductes i oleoductes",
+   "coordinadora de compliment normatiu de gasoductes i oleoductes"
+  ]
+ },
+ "53be4843-8f31-4645-b25c-9a5bbb04f6b6": {
+  "en": "process engineering technician",
+  "es": "ingeniero técnico de procesos/ingeniera técnica de procesos",
+  "ca": "enginyer tècnic o enginyera tècnica de processos",
+  "cerca": [
+   "enginyer tècnic de processos",
+   "enginyera tècnica de processos"
+  ]
+ },
+ "42381741-f3a7-4b26-b35c-da6fad9f1cfd": {
+  "en": "product development engineering technician",
+  "es": "ingeniero técnico en diseño y desarrollo de productos/ingeniera técnica en diseño y desarrollo de productos",
+  "ca": "enginyer tècnic o enginyera tècnica de disseny i desenvolupament de productes",
+  "cerca": [
+   "enginyer tècnic de disseny i desenvolupament de productes",
+   "enginyera tècnica de disseny i desenvolupament de productes"
+  ]
+ },
+ "998a0bf4-b1be-42ab-aee5-0096c9be3319": {
+  "en": "quality engineering technician",
+  "es": "ingeniero técnico de control de calidad/ingeniera técnica de control de calidad",
+  "ca": "enginyer tècnic o enginyera tècnica de control de qualitat",
+  "cerca": [
+   "enginyer tècnic de control de qualitat",
+   "enginyera tècnica de control de qualitat"
+  ]
+ },
+ "7833d5cd-873d-4fdd-b2f8-9762d68494a7": {
+  "en": "robotics engineering technician",
+  "es": "ingeniero técnico en robótica/ingeniera técnica en robótica",
+  "ca": "enginyer tècnic o enginyera tècnica en robòtica",
+  "cerca": [
+   "enginyer tècnic en robòtica",
+   "enginyera tècnica en robòtica"
+  ]
+ },
+ "3c0c688b-f7ca-40dc-8222-ab011d4e2449": {
+  "en": "tanning technician",
+  "es": "técnico de curtido/técnica de curtido",
+  "ca": "tècnic o tècnica d'adobatge",
+  "cerca": [
+   "tècnic d'adobatge",
+   "tècnica d'adobatge",
+   "adober",
+   "adobera"
+  ]
+ },
+ "16bc69b8-5abc-49e4-a860-befb734d54d3": {
+  "en": "textile chemical quality technician",
+  "es": "técnico en control de calidad de química textil/técnica en control de calidad de química textil",
+  "ca": "tècnic o tècnica de control de qualitat de química tèxtil",
+  "cerca": [
+   "tècnic de control de qualitat de química tèxtil",
+   "tècnica de control de qualitat de química tèxtil"
+  ]
+ },
+ "745c8bb3-b50b-4380-9377-1b68a6576986": {
+  "en": "textile process controller",
+  "es": "controlador de procesos textiles/controladora de procesos textiles",
+  "ca": "controlador o controladora de processos tèxtils",
+  "cerca": [
+   "controlador de processos tèxtils",
+   "controladora de processos tèxtils"
+  ]
+ },
+ "0663da10-e42c-41e8-992c-07d00ac97bea": {
+  "en": "textile quality technician",
+  "es": "técnico de control de calidad de productos textiles/técnica de control de calidad de productos textiles",
+  "ca": "tècnic o tècnica de control de qualitat de productes tèxtils",
+  "cerca": [
+   "tècnic de control de qualitat de productes tèxtils",
+   "tècnica de control de qualitat de productes tèxtils"
+  ]
+ },
+ "3288a2fe-4934-47c8-ad0b-11b16c9cd461": {
+  "en": "utilities inspector",
+  "es": "inspector de instalaciones y de seguridad industrial/inspectora de instalaciones y de seguridad industrial",
+  "ca": "inspector o inspectora d'instal·lacions i seguretat industrial",
+  "cerca": [
+   "inspector d'instal·lacions i seguretat industrial",
+   "inspectora d'instal·lacions i seguretat industrial"
+  ]
+ },
+ "23993e79-a0a0-4155-9f62-68e14ee65dab": {
+  "en": "mine shift manager",
+  "es": "gerente de explotación minera",
+  "ca": "cap de torn de mina",
+  "cerca": [
+   "cap d'explotació minera"
+  ]
+ },
+ "5c14982e-375d-47c5-9ea1-e9bcf3884643": {
+  "en": "mine supervisor",
+  "es": "supervisor de mina/supervisora de mina",
+  "ca": "supervisor o supervisora de mina",
+  "cerca": [
+   "supervisor de mina",
+   "supervisora de mina"
+  ]
+ },
+ "96e139de-0756-45ad-b512-f7c2109a72b1": {
+  "en": "aircraft assembly supervisor",
+  "es": "supervisor de montaje de aeronaves/supervisora de montaje de aeronaves",
+  "ca": "supervisor o supervisora de muntatge d'aeronaus",
+  "cerca": [
+   "supervisor de muntatge d'aeronaus",
+   "supervisora de muntatge d'aeronaus"
+  ]
+ },
+ "c7ee21d5-9a13-4cf8-a3b9-292eefd37f7a": {
+  "en": "animal feed supervisor",
+  "es": "supervisor de alimentación animal/supervisora de alimentación animal",
+  "ca": "supervisor o supervisora de fabricació de pinsos",
+  "cerca": [
+   "supervisor de fabricació de pinsos",
+   "supervisora de fabricació de pinsos"
+  ]
+ },
+ "f5aa06b0-745e-4eb1-b050-3e15d11e5eb5": {
+  "en": "chemical processing supervisor",
+  "es": "supervisor de procesos químicos/supervisora de procesos químicos",
+  "ca": "supervisor o supervisora de processos químics",
+  "cerca": [
+   "supervisor de processos químics",
+   "supervisora de processos químics"
+  ]
+ },
+ "040f62f5-d570-4d3f-b732-c8ea4afc2738": {
+  "en": "container equipment assembly supervisor",
+  "es": "supervisor de montaje de equipamiento de contenedores/supervisora de montaje de equipamiento de contenedores",
+  "ca": "supervisor o supervisora de muntatge d'equips de contenidors",
+  "cerca": [
+   "supervisor de muntatge d'equips de contenidors",
+   "supervisora de muntatge d'equips de contenidors"
+  ]
+ },
+ "952c766a-db5c-42b2-809d-d14cbb02cdb6": {
+  "en": "dairy processing technician",
+  "es": "técnico de procesamiento de productos lácteos/técnica de procesamiento de productos lácteos",
+  "ca": "tècnic o tècnica d'elaboració de productes lactis",
+  "cerca": [
+   "tècnic d'elaboració de productes lactis",
+   "tècnica d'elaboració de productes lactis",
+   "tècnic d'indústria làctia",
+   "tècnica d'indústria làctia"
+  ]
+ },
+ "5baffa9d-1607-4665-be94-662bad26b9ff": {
+  "en": "distillery supervisor",
+  "es": "supervisor de destilería/supervisora de destilería",
+  "ca": "supervisor o supervisora de destil·leria",
+  "cerca": [
+   "supervisor de destil·leria",
+   "supervisora de destil·leria"
+  ]
+ },
+ "aeae4491-91b2-4029-9648-364e0bc4ecff": {
+  "en": "electrical equipment production supervisor",
+  "es": "supervisor de producción de equipo eléctrico/supervisora de producción de equipo eléctrico",
+  "ca": "supervisor o supervisora de producció d'equips elèctrics",
+  "cerca": [
+   "supervisor de producció d'equips elèctrics",
+   "supervisora de producció d'equips elèctrics"
+  ]
+ },
+ "83191970-020d-4350-b2e0-be971533d286": {
+  "en": "electronics production supervisor",
+  "es": "supervisor de producción de equipo electrónico/supervisora de producción de equipo electrónico",
+  "ca": "supervisor o supervisora de producció d'equips electrònics",
+  "cerca": [
+   "supervisor de producció d'equips electrònics",
+   "supervisora de producció d'equips electrònics"
+  ]
+ },
+ "623958d6-775c-4586-b928-86582d9d1b69": {
+  "en": "food production planner",
+  "es": "planificador/planificadora de producción de alimentos",
+  "ca": "planificador o planificadora de producció alimentària",
+  "cerca": [
+   "planificador de producció alimentària",
+   "planificadora de producció alimentària"
+  ]
+ },
+ "95d69048-3a4b-4cce-a155-584aaecfe403": {
+  "en": "footwear assembly supervisor",
+  "es": "supervisor de montaje de calzado/supervisora de montaje de calzado",
+  "ca": "supervisor o supervisora de muntatge de calçat",
+  "cerca": [
+   "supervisor de muntatge de calçat",
+   "supervisora de muntatge de calçat"
+  ]
+ },
+ "a659968d-0804-4357-bc60-735e4d41e65c": {
+  "en": "footwear production supervisor",
+  "es": "supervisor de producción de calzado/supervisora de producción de calzado",
+  "ca": "supervisor o supervisora de producció de calçat",
+  "cerca": [
+   "supervisor de producció de calçat",
+   "supervisora de producció de calçat"
+  ]
+ },
+ "b12b14fd-5b74-40c6-afd9-dd35b34e27ed": {
+  "en": "industrial assembly supervisor",
+  "es": "supervisor de montaje industrial/supervisora de montaje industrial",
+  "ca": "supervisor o supervisora de muntatge industrial",
+  "cerca": [
+   "supervisor de muntatge industrial",
+   "supervisora de muntatge industrial"
+  ]
+ },
+ "0e68f523-3206-4896-b725-44150dd22057": {
+  "en": "leather goods production supervisor",
+  "es": "supervisor de fabricación de prendas y marroquinería de piel y cuero/supervisora de fabricación de prendas y marroquinería de piel y cuero",
+  "ca": "supervisor o supervisora de producció d'articles de pell i cuir",
+  "cerca": [
+   "supervisor de producció d'articles de pell i cuir",
+   "supervisora de producció d'articles de pell i cuir"
+  ]
+ },
+ "2cec9e4a-5a37-4cb1-a8b7-2e8d94766417": {
+  "en": "machine operator supervisor",
+  "es": "supervisor de operadores de máquinas/supervisora de operadores de máquinas",
+  "ca": "supervisor o supervisora de personal operador de màquines",
+  "cerca": [
+   "supervisor de personal operador de màquines",
+   "supervisora de personal operador de màquines"
+  ]
+ },
+ "37f7677a-97d1-420b-a8b0-09339472121f": {
+  "en": "machinery assembly supervisor",
+  "es": "supervisor de montaje de maquinaria/supervisora de montaje de maquinaria",
+  "ca": "supervisor o supervisora de muntatge de maquinària",
+  "cerca": [
+   "supervisor de muntatge de maquinària",
+   "supervisora de muntatge de maquinària"
+  ]
+ },
+ "c4046ba8-cfe0-4748-beac-22e865962d75": {
+  "en": "malt house supervisor",
+  "es": "supervisor de maltería/supervisora de maltería",
+  "ca": "supervisor o supervisora de planta de maltatge",
+  "cerca": [
+   "supervisor de planta de maltatge",
+   "supervisora de planta de maltatge"
+  ]
+ },
+ "7db415ec-0437-4a5e-95ea-622ea9f13dd0": {
+  "en": "metal production supervisor",
+  "es": "supervisor del procesamiento de metales/supervisora del procesamiento de metales",
+  "ca": "supervisor o supervisora de producció de metalls",
+  "cerca": [
+   "supervisor de producció de metalls",
+   "supervisora de producció de metalls"
+  ]
+ },
+ "e2c38c87-2bcf-492a-a78e-3be9480481cc": {
+  "en": "motor vehicle assembly supervisor",
+  "es": "supervisor de montaje de vehículos de motor/supervisora de montaje de vehículos de motor",
+  "ca": "supervisor o supervisora de muntatge de vehicles de motor",
+  "cerca": [
+   "supervisor de muntatge de vehicles de motor",
+   "supervisora de muntatge de vehicles de motor"
+  ]
+ },
+ "432cd69f-6323-4147-94f2-342de3cb0a65": {
+  "en": "optical instrument production supervisor",
+  "es": "supervisor de fabricación de instrumentos ópticos/supervisora de fabricación de instrumentos ópticos",
+  "ca": "supervisor o supervisora de producció d'instruments òptics",
+  "cerca": [
+   "supervisor de producció d'instruments òptics",
+   "supervisora de producció d'instruments òptics"
+  ]
+ },
+ "6ebe4e2e-7deb-4923-8b47-ca6fc03fa13a": {
+  "en": "paper mill supervisor",
+  "es": "supervisor de industria papelera/supervisora de industria papelera",
+  "ca": "supervisor o supervisora de fàbrica de paper",
+  "cerca": [
+   "supervisor de fàbrica de paper",
+   "supervisora de fàbrica de paper"
+  ]
+ },
+ "4568a282-3904-4dfc-a6ec-e847b3ca90e8": {
+  "en": "plastic and rubber products manufacturing supervisor",
+  "es": "supervisor de industrias de transformación de plásticos y caucho/supervisora de industrias de transformación de plásticos y caucho",
+  "ca": "supervisor o supervisora de fabricació de productes de plàstic i cautxú",
+  "cerca": [
+   "supervisor de fabricació de productes de plàstic i cautxú",
+   "supervisora de fabricació de productes de plàstic i cautxú"
+  ]
+ },
+ "16bf6d6f-64ec-4f80-9070-f81a7b179d53": {
+  "en": "precision mechanics supervisor",
+  "es": "supervisor de mecánica de precisión/supervisora de mecánica de precisión",
+  "ca": "supervisor o supervisora de mecànica de precisió",
+  "cerca": [
+   "supervisor de mecànica de precisió",
+   "supervisora de mecànica de precisió"
+  ]
+ },
+ "4b536ea7-ebac-4f75-8356-94eb639f1ecc": {
+  "en": "print studio supervisor",
+  "es": "supervisor de procesos de impresión y encuadernación/supervisora de procesos de impresión y encuadernación",
+  "ca": "supervisor o supervisora de taller d'impressió",
+  "cerca": [
+   "supervisor de taller d'impressió",
+   "supervisora de taller d'impressió",
+   "supervisor d'arts gràfiques",
+   "supervisora d'arts gràfiques"
+  ]
+ },
+ "40517ed4-2769-4283-a15b-4b0d939bd2d3": {
+  "en": "production supervisor",
+  "es": "supervisor de producción/supervisora de producción",
+  "ca": "supervisor o supervisora de producció",
+  "cerca": [
+   "supervisor de producció",
+   "supervisora de producció",
+   "cap de producció",
+   "encarregat de producció",
+   "encarregada de producció"
+  ]
+ },
+ "dc54d531-70b5-4301-bc75-da76c2dfac1a": {
+  "en": "rolling stock assembly supervisor",
+  "es": "supervisor de montaje de material rodante/supervisora de montaje de material rodante",
+  "ca": "supervisor o supervisora de muntatge de material rodant",
+  "cerca": [
+   "supervisor de muntatge de material rodant",
+   "supervisora de muntatge de material rodant"
+  ]
+ },
+ "202e1870-77d7-4efa-bf2c-7a032af30b7e": {
+  "en": "vessel assembly supervisor",
+  "es": "supervisor de montaje de buques y embarcaciones de recreo/supervisora de montaje de buques y embarcaciones de recreo",
+  "ca": "supervisor o supervisora de muntatge de vaixells",
+  "cerca": [
+   "supervisor de muntatge de vaixells",
+   "supervisora de muntatge de vaixells"
+  ]
+ },
+ "139fba7b-6c1f-40ee-8acf-78f97e57c905": {
+  "en": "waste management supervisor",
+  "es": "supervisor de gestión de residuos/supervisora de gestión de residuos",
+  "ca": "supervisor o supervisora de gestió de residus",
+  "cerca": [
+   "supervisor de gestió de residus",
+   "supervisora de gestió de residus"
+  ]
+ },
+ "e34b93ec-5e11-4858-ba1e-e245c4c39cec": {
+  "en": "wood assembly supervisor",
+  "es": "supervisor de montaje de industria de la madera/supervisora de montaje de industria de la madera",
+  "ca": "supervisor o supervisora de muntatge de productes de fusta",
+  "cerca": [
+   "supervisor de muntatge de productes de fusta",
+   "supervisora de muntatge de productes de fusta"
+  ]
+ },
+ "bdfd018a-aae1-407e-a88c-471e50b0695d": {
+  "en": "wood production supervisor",
+  "es": "supervisor de producción de industria de la madera/supervisora de producción de industria de la madera",
+  "ca": "supervisor o supervisora de producció de la indústria de la fusta",
+  "cerca": [
+   "supervisor de producció de la indústria de la fusta",
+   "supervisora de producció de la indústria de la fusta"
+  ]
+ },
+ "046574a1-9bb3-4a80-8a7b-83dc7db1dae2": {
+  "en": "bricklaying supervisor",
+  "es": "capataz de construcción",
+  "ca": "supervisor o supervisora de paleteria",
+  "cerca": [
+   "supervisor de paleteria",
+   "supervisora de paleteria",
+   "encarregat d'obra",
+   "encarregada d'obra",
+   "capatàs d'obra"
+  ]
+ },
+ "05ebeb56-6ceb-488d-ba91-ed15088efc8e": {
+  "en": "bridge construction supervisor",
+  "es": "supervisor de construcción de puentes/supervisora de construcción de puentes",
+  "ca": "supervisor o supervisora de construcció de ponts",
+  "cerca": [
+   "supervisor de construcció de ponts",
+   "supervisora de construcció de ponts"
+  ]
+ },
+ "87580fa5-39d2-4b7e-9274-b744e684f17c": {
+  "en": "carpenter supervisor",
+  "es": "supervisor de carpintería en obra/supervisora de carpintería en obra",
+  "ca": "supervisor o supervisora de fusteria d'obra",
+  "cerca": [
+   "supervisor de fusteria d'obra",
+   "supervisora de fusteria d'obra"
+  ]
+ },
+ "20db07fc-cc02-46aa-a4fc-b3c73ba8fa8f": {
+  "en": "concrete finisher supervisor",
+  "es": "supervisor de operaciones de hormigón/supervisora de operaciones de hormigón",
+  "ca": "supervisor o supervisora d'acabats de formigó",
+  "cerca": [
+   "supervisor d'acabats de formigó",
+   "supervisora d'acabats de formigó"
+  ]
+ },
+ "0dd7e6cd-2e5a-4fae-9ce0-6a3622d4019f": {
+  "en": "construction general supervisor",
+  "es": "supervisor general de construcción/supervisora general de construcción",
+  "ca": "supervisor o supervisora general d'obra",
+  "cerca": [
+   "supervisor general d'obra",
+   "supervisora general d'obra",
+   "encarregat general d'obra",
+   "encarregada general d'obra",
+   "cap d'obra"
+  ]
+ },
+ "6a67114c-60a3-4cec-af26-c7df6fe6e9b5": {
+  "en": "construction painting supervisor",
+  "es": "supervisor de pintura en obra/supervisora de pintura en obra",
+  "ca": "supervisor o supervisora de pintura d'obra",
+  "cerca": [
+   "supervisor de pintura d'obra",
+   "supervisora de pintura d'obra"
+  ]
+ },
+ "2ea3070e-3d0b-4de6-b5bd-fe4a04649b04": {
+  "en": "construction scaffolding supervisor",
+  "es": "supervisor de estructuras de andamios/supervisora de estructuras de andamios",
+  "ca": "supervisor o supervisora de bastides",
+  "cerca": [
+   "supervisor de bastides",
+   "supervisora de bastides"
+  ]
+ },
+ "b206a740-c7eb-407d-9cdb-93502368c4d8": {
+  "en": "crane crew supervisor",
+  "es": "supervisor de operaciones con grúas en obra/supervisora de operaciones con grúas en obra",
+  "ca": "supervisor o supervisora d'operacions amb grues",
+  "cerca": [
+   "supervisor d'operacions amb grues",
+   "supervisora d'operacions amb grues"
+  ]
+ },
+ "9defc0f8-3eed-4a56-80e1-d534983aff4f": {
+  "en": "demolition supervisor",
+  "es": "supervisor de demolición/supervisora de demolición",
+  "ca": "supervisor o supervisora de demolicions",
+  "cerca": [
+   "supervisor de demolicions",
+   "supervisora de demolicions"
+  ]
+ },
+ "57d1be2e-c476-43fb-b014-fa58602cac95": {
+  "en": "dismantling supervisor",
+  "es": "supervisor de desmantelamiento de equipos industriales y edificios/supervisora de desmantelamiento de equipos industriales y edificios",
+  "ca": "supervisor o supervisora de desmantellament",
+  "cerca": [
+   "supervisor de desmantellament",
+   "supervisora de desmantellament"
+  ]
+ },
+ "71e4891f-48a6-435f-8897-208969fb4e44": {
+  "en": "dredging supervisor",
+  "es": "supervisor de dragado/supervisora de dragado",
+  "ca": "supervisor o supervisora de dragatge",
+  "cerca": [
+   "supervisor de dragatge",
+   "supervisora de dragatge"
+  ]
+ },
+ "8862c29b-3810-4fbc-85c7-c9ee87535f73": {
+  "en": "electrical supervisor",
+  "es": "supervisor de instalaciones eléctricas/supervisora de instalaciones eléctricas",
+  "ca": "supervisor o supervisora d'instal·lacions elèctriques",
+  "cerca": [
+   "supervisor d'instal·lacions elèctriques",
+   "supervisora d'instal·lacions elèctriques"
+  ]
+ },
+ "ceb9910a-1174-4926-82c9-5afee2bd3702": {
+  "en": "glass installation supervisor",
+  "es": "supervisor de instalaciones de cristal y vidrio/supervisora de instalaciones de cristal y vidrio",
+  "ca": "supervisor o supervisora d'instal·lació de vidre",
+  "cerca": [
+   "supervisor d'instal·lació de vidre",
+   "supervisora d'instal·lació de vidre"
+  ]
+ },
+ "0181835d-dd00-49e2-9fc4-e1382a65957f": {
+  "en": "insulation supervisor",
+  "es": "supervisor de instalaciones de aislamiento/supervisora de instalaciones de aislamiento",
+  "ca": "supervisor o supervisora d'aïllaments",
+  "cerca": [
+   "supervisor d'aïllaments",
+   "supervisora d'aïllaments"
+  ]
+ },
+ "2e85b540-4a92-47f3-bc8c-0699c51692d1": {
+  "en": "lift installation supervisor",
+  "es": "supervisor de instalaciones de ascensores/supervisora de instalaciones de ascensores",
+  "ca": "supervisor o supervisora d'instal·lació d'ascensors",
+  "cerca": [
+   "supervisor d'instal·lació d'ascensors",
+   "supervisora d'instal·lació d'ascensors"
+  ]
+ },
+ "18fbb1f8-eceb-4bf4-8fc7-932b8f6130cd": {
+  "en": "paperhanger supervisor",
+  "es": "supervisor de empapelado/supervisora de empapelado",
+  "ca": "supervisor o supervisora de col·locació de paper pintat",
+  "cerca": [
+   "supervisor de col·locació de paper pintat",
+   "supervisora de col·locació de paper pintat"
+  ]
+ },
+ "aecb033a-2be8-459c-bbdc-87bbae922894": {
+  "en": "plastering supervisor",
+  "es": "supervisor de trabajos en yeso y escayola/supervisora de trabajos en yeso y escayola",
+  "ca": "supervisor o supervisora de treballs de guix i escaiola",
+  "cerca": [
+   "supervisor de treballs de guix i escaiola",
+   "supervisora de treballs de guix i escaiola"
+  ]
+ },
+ "0763c810-8ac6-4e39-867d-780a11af26e0": {
+  "en": "plumbing supervisor",
+  "es": "supervisor de obras de fontanería/supervisora de obras de fontanería",
+  "ca": "supervisor o supervisora de lampisteria",
+  "cerca": [
+   "supervisor de lampisteria",
+   "supervisora de lampisteria",
+   "supervisor de fontaneria",
+   "supervisora de fontaneria"
+  ]
+ },
+ "1e55f5e3-2f02-434b-997b-9a9f3eb745e8": {
+  "en": "power lines supervisor",
+  "es": "supervisor de tendido eléctrico/supervisora de tendido eléctrico",
+  "ca": "supervisor o supervisora de línies elèctriques",
+  "cerca": [
+   "supervisor de línies elèctriques",
+   "supervisora de línies elèctriques"
+  ]
+ },
+ "2a226be5-6157-49e9-bd4b-e3b46d55c082": {
+  "en": "rail construction supervisor",
+  "es": "supervisor de obras de construcción y mantenimiento de infraestructuras ferroviarias/supervisora de obras de construcción y mantenimiento de infraestructuras ferroviarias",
+  "ca": "supervisor o supervisora d'obres ferroviàries",
+  "cerca": [
+   "supervisor d'obres ferroviàries",
+   "supervisora d'obres ferroviàries"
+  ]
+ },
+ "7c205166-d862-45fc-90e5-58a3aa3721dd": {
+  "en": "road construction supervisor",
+  "es": "supervisor de obras viales/supervisora de obras viales",
+  "ca": "supervisor o supervisora d'obres de carreteres",
+  "cerca": [
+   "supervisor d'obres de carreteres",
+   "supervisora d'obres de carreteres"
+  ]
+ },
+ "66dc9349-6ca3-4ce4-9865-40686234d752": {
+  "en": "roofing supervisor",
+  "es": "supervisor de obras de instalación de tejados/supervisora de obras de instalación de tejados",
+  "ca": "supervisor o supervisora de cobertes",
+  "cerca": [
+   "supervisor de cobertes",
+   "supervisora de cobertes",
+   "supervisor de teulades",
+   "supervisora de teulades"
+  ]
+ },
+ "2b318e09-1a5d-4d7f-85a7-fe78945fe917": {
+  "en": "sewer construction supervisor",
+  "es": "supervisor de obras de alcantarillado/supervisora de obras de alcantarillado",
+  "ca": "supervisor o supervisora d'obres de clavegueram",
+  "cerca": [
+   "supervisor d'obres de clavegueram",
+   "supervisora d'obres de clavegueram"
+  ]
+ },
+ "a603fdd9-31e7-424a-883a-e9f6bf88085a": {
+  "en": "structural ironwork supervisor",
+  "es": "supervisor de obras de estructuras metálicas/supervisora de obras de estructuras metálicas",
+  "ca": "supervisor o supervisora d'estructures metàl·liques",
+  "cerca": [
+   "supervisor d'estructures metàl·liques",
+   "supervisora d'estructures metàl·liques"
+  ]
+ },
+ "8249697a-3dc8-417d-9acf-3a7e0864069a": {
+  "en": "terrazzo setter supervisor",
+  "es": "supervisor de obras de instalación de suelos/supervisora de obras de instalación de suelos",
+  "ca": "supervisor o supervisora de paviments de terratzo",
+  "cerca": [
+   "supervisor de paviments de terratzo",
+   "supervisora de paviments de terratzo"
+  ]
+ },
+ "18cff178-4ef0-46c9-a6e5-f6f38179cdcb": {
+  "en": "tiling supervisor",
+  "es": "supervisor de obras de alicatado/supervisora de obras de alicatado",
+  "ca": "supervisor o supervisora d'enrajolat",
+  "cerca": [
+   "supervisor d'enrajolat",
+   "supervisora d'enrajolat"
+  ]
+ },
+ "e575efca-c3e4-43fe-8c46-327d310f795e": {
+  "en": "underwater construction supervisor",
+  "es": "supervisor de construcción subacuática/supervisora de construcción subacuática",
+  "ca": "supervisor o supervisora de construcció subaquàtica",
+  "cerca": [
+   "supervisor de construcció subaquàtica",
+   "supervisora de construcció subaquàtica"
+  ]
+ },
+ "60d77070-2cf4-4883-b44d-91e8ce54db86": {
+  "en": "water conservation technician supervisor",
+  "es": "supervisor de sistemas de conservación de recursos hídricos/supervisora de sistemas de conservación de recursos hídricos",
+  "ca": "supervisor o supervisora de sistemes de conservació de l'aigua",
+  "cerca": [
+   "supervisor de sistemes de conservació de l'aigua",
+   "supervisora de sistemes de conservació de l'aigua"
+  ]
+ },
+ "74332fd0-4a50-464e-9116-98fa9b8127ac": {
+  "en": "electrical power distributor",
+  "es": "responsable técnico de redes y centros de distribución de energía eléctrica/responsable técnica de redes y centros de distribución de energía eléctrica",
+  "ca": "responsable tècnic o tècnica de distribució d'energia elèctrica",
+  "cerca": [
+   "responsable tècnic de distribució d'energia elèctrica",
+   "responsable tècnica de distribució d'energia elèctrica"
+  ]
+ },
+ "7cdeb653-8f3d-4921-832b-b95f9d700a86": {
+  "en": "electrical transmission system operator",
+  "es": "operador de sistemas de transmisión eléctrica/operadora de sistemas de transmisión eléctrica",
+  "ca": "operador o operadora de sistemes de transport d'electricitat",
+  "cerca": [
+   "operador de sistemes de transport d'electricitat",
+   "operadora de sistemes de transport d'electricitat"
+  ]
+ },
+ "16b974f4-cb8c-436c-8c05-a16957c40131": {
+  "en": "fossil-fuel power plant operator",
+  "es": "operador de central de combustible fósil/operadora de central de combustible fósil",
+  "ca": "operador o operadora de central de combustibles fòssils",
+  "cerca": [
+   "operador de central de combustibles fòssils",
+   "operadora de central de combustibles fòssils",
+   "operador de central tèrmica",
+   "operadora de central tèrmica"
+  ]
+ },
+ "c3959398-a5d7-4b26-abcf-ef7af87e5822": {
+  "en": "geothermal power plant operator",
+  "es": "operador de central geotérmica/operadora de central geotérmica",
+  "ca": "operador o operadora de central geotèrmica",
+  "cerca": [
+   "operador de central geotèrmica",
+   "operadora de central geotèrmica"
+  ]
+ },
+ "12938d1a-eeb2-4b1e-a22b-f0bebeadfb73": {
+  "en": "hydroelectric plant operator",
+  "es": "operador de central hidroeléctrica/operadora de central hidroeléctrica",
+  "ca": "operador o operadora de central hidroelèctrica",
+  "cerca": [
+   "operador de central hidroelèctrica",
+   "operadora de central hidroelèctrica"
+  ]
+ },
+ "b2eacfdf-5de5-4e8c-a8cb-3d32e201c210": {
+  "en": "nuclear reactor operator",
+  "es": "operador de reactor en central nuclear/operadora de reactor en central nuclear",
+  "ca": "operador o operadora de reactor nuclear",
+  "cerca": [
+   "operador de reactor nuclear",
+   "operadora de reactor nuclear"
+  ]
+ },
+ "47af27c4-5b45-4cce-ba01-4e96f8cf97b9": {
+  "en": "offshore renewable energy plant operator",
+  "es": "operario de planta de energía renovable marina/operaria de planta de energía renovable marina",
+  "ca": "operador o operadora de planta d'energia renovable marina",
+  "cerca": [
+   "operador de planta d'energia renovable marina",
+   "operadora de planta d'energia renovable marina"
+  ]
+ },
+ "a32187fa-bc37-4fc2-8e89-296632bfc271": {
+  "en": "onshore wind farm technician",
+  "es": "técnico de parques eólicos en tierra/técnica de parques eólicos en tierra",
+  "ca": "tècnic o tècnica de parcs eòlics terrestres",
+  "cerca": [
+   "tècnic de parcs eòlics terrestres",
+   "tècnica de parcs eòlics terrestres",
+   "tècnic eòlic",
+   "tècnica eòlica"
+  ]
+ },
+ "f33a70bd-c5b6-495d-8e0c-5e2c6e56d93e": {
+  "en": "power plant control room operator",
+  "es": "operador de sala de control en central nuclear/operadora de sala de control en central nuclear",
+  "ca": "operador o operadora de sala de control de central elèctrica",
+  "cerca": [
+   "operador de sala de control de central elèctrica",
+   "operadora de sala de control de central elèctrica"
+  ]
+ },
+ "72381086-cb6e-455e-a40b-ccb26550aab6": {
+  "en": "power production plant operator",
+  "es": "operador en instalaciones de producción de energía/operadora en instalaciones de producción de energía",
+  "ca": "operador o operadora de planta de producció d'energia",
+  "cerca": [
+   "operador de planta de producció d'energia",
+   "operadora de planta de producció d'energia"
+  ]
+ },
+ "6d823dbb-4008-4fb7-b98d-f9d934478647": {
+  "en": "solar power plant operator",
+  "es": "operador de central solar fotovoltaica/operadora de central solar fotovoltaica",
+  "ca": "operador o operadora de central solar",
+  "cerca": [
+   "operador de central solar",
+   "operadora de central solar"
+  ]
+ },
+ "aac62c63-b6bf-4387-8ba3-75a487f25824": {
+  "en": "steam turbine operator",
+  "es": "operador de turbinas de vapor/operadora de turbinas de vapor",
+  "ca": "operador o operadora de turbines de vapor",
+  "cerca": [
+   "operador de turbines de vapor",
+   "operadora de turbines de vapor"
+  ]
+ },
+ "3e626058-f669-4503-84ec-6ae1a6077a61": {
+  "en": "incinerator operator",
+  "es": "operador de planta de incineración de residuos/operadora de planta de incineración de residuos",
+  "ca": "operador o operadora d'incineradora",
+  "cerca": [
+   "operador d'incineradora",
+   "operadora d'incineradora"
+  ]
+ },
+ "1b48fbd2-688f-4ba9-b430-86b2ae273724": {
+  "en": "liquid waste treatment plant operator",
+  "es": "operador de planta de tratamiento de residuos líquidos/operadora de planta de tratamiento de residuos líquidos",
+  "ca": "operador o operadora de planta de tractament de residus líquids",
+  "cerca": [
+   "operador de planta de tractament de residus líquids",
+   "operadora de planta de tractament de residus líquids"
+  ]
+ },
+ "fd6a1c18-b0ff-419f-a36a-e05957452d55": {
+  "en": "solid waste operator",
+  "es": "operador de planta de tratamiento de residuos sólidos/operadora de planta de tratamiento de residuos sólidos",
+  "ca": "operador o operadora de planta de tractament de residus sòlids",
+  "cerca": [
+   "operador de planta de tractament de residus sòlids",
+   "operadora de planta de tractament de residus sòlids"
+  ]
+ },
+ "d43e9693-7087-412c-b54c-e9068012630a": {
+  "en": "wastewater treatment operator",
+  "es": "operador de planta de tratamiento de aguas residuales/operadora de planta de tratamiento de aguas residuales",
+  "ca": "operador o operadora d'estació depuradora d'aigües residuals",
+  "cerca": [
+   "operador d'estació depuradora d'aigües residuals",
+   "operadora d'estació depuradora d'aigües residuals",
+   "operador de depuradora",
+   "operadora de depuradora"
+  ]
+ },
+ "d99e2022-cbe1-4aaa-8f9d-7db129d61f0c": {
+  "en": "wastewater treatment technician",
+  "es": "técnico de planta de tratamiento de aguas residuales/técnica de planta de tratamiento de aguas residuales",
+  "ca": "tècnic o tècnica de depuradora d'aigües residuals",
+  "cerca": [
+   "tècnic de depuradora d'aigües residuals",
+   "tècnica de depuradora d'aigües residuals",
+   "tècnic d'EDAR",
+   "tècnica d'EDAR"
+  ]
+ },
+ "7f800e7d-9d86-406a-9116-b5eca7526869": {
+  "en": "water plant technician",
+  "es": "técnico de planta de aguas/técnica de planta de aguas",
+  "ca": "tècnic o tècnica de planta d'aigua",
+  "cerca": [
+   "tècnic de planta d'aigua",
+   "tècnica de planta d'aigua",
+   "tècnic de potabilitzadora",
+   "tècnica de potabilitzadora"
+  ]
+ },
+ "1ab184b6-de00-4476-ba1d-c6a71c668be3": {
+  "en": "water treatment systems operator",
+  "es": "operador de sistemas de tratamiento de aguas/operadora de sistemas de tratamiento de aguas",
+  "ca": "operador o operadora de sistemes de tractament d'aigua",
+  "cerca": [
+   "operador de sistemes de tractament d'aigua",
+   "operadora de sistemes de tractament d'aigua"
+  ]
+ },
+ "235ce16a-1ef7-4535-a82e-e371213c392b": {
+  "en": "air separation plant operator",
+  "es": "operador de planta de separación del aire/operadora de planta de separación del aire",
+  "ca": "operador o operadora de planta de separació d'aire",
+  "cerca": [
+   "operador de planta de separació d'aire",
+   "operadora de planta de separació d'aire"
+  ]
+ },
+ "6eb85dd0-1188-4081-bf54-1345fb5de3ca": {
+  "en": "biogas technician",
+  "es": "técnico de planta de biogás/técnica de planta de biogás",
+  "ca": "tècnic o tècnica de planta de biogàs",
+  "cerca": [
+   "tècnic de planta de biogàs",
+   "tècnica de planta de biogàs"
+  ]
+ },
+ "b21aac17-8237-4264-bc2c-0e315346fd8f": {
+  "en": "chemical plant control room operator",
+  "es": "operador de sala de control de planta química/operadora de sala de control de planta química",
+  "ca": "operador o operadora de sala de control de planta química",
+  "cerca": [
+   "operador de sala de control de planta química",
+   "operadora de sala de control de planta química"
+  ]
+ },
+ "a241eff8-309b-43ae-8890-ac4cfbd3067c": {
+  "en": "chemical processing plant controller",
+  "es": "controlador de instalaciones de procesamiento de productos químicos/controladora de instalaciones de procesamiento de productos químicos",
+  "ca": "controlador o controladora de planta de processament químic",
+  "cerca": [
+   "controlador de planta de processament químic",
+   "controladora de planta de processament químic"
+  ]
+ },
+ "cbdbe324-81fe-48da-a8f7-0106dd94a05b": {
+  "en": "gas processing plant supervisor",
+  "es": "supervisor de planta de tratamiento de gas/supervisora de planta de tratamiento de gas",
+  "ca": "supervisor o supervisora de planta de tractament de gas",
+  "cerca": [
+   "supervisor de planta de tractament de gas",
+   "supervisora de planta de tractament de gas"
+  ]
+ },
+ "f1c8c186-bef9-4d72-9257-90fc4f992ab7": {
+  "en": "gas station operator",
+  "es": "operador de instalación de gas/operadora de instalación de gas",
+  "ca": "operador o operadora d'estació de compressió de gas",
+  "cerca": [
+   "operador d'estació de compressió de gas",
+   "operadora d'estació de compressió de gas"
+  ]
+ },
+ "47ae3ed9-e03c-450e-9ea8-aab317545adc": {
+  "en": "gas processing plant control room operator",
+  "es": "operador de sala de control de planta de tratamiento de gas/operadora de sala de control de tratamiento de gas",
+  "ca": "operador o operadora de sala de control de planta de tractament de gas",
+  "cerca": [
+   "operador de sala de control de planta de tractament de gas",
+   "operadora de sala de control de planta de tractament de gas"
+  ]
+ },
+ "d26a941d-443a-4301-a648-3cb3a4427775": {
+  "en": "gas processing plant operator",
+  "es": "operador de planta de tratamiento de gas/operadora de planta de tratamiento de gas",
+  "ca": "operador o operadora de planta de tractament de gas",
+  "cerca": [
+   "operador de planta de tractament de gas",
+   "operadora de planta de tractament de gas"
+  ]
+ },
+ "217e7ae2-605d-4225-afd2-6319c2408116": {
+  "en": "oil refinery control room operator",
+  "es": "operador de sala de control de refinería de petróleo/operadora de sala de control de refinería de petróleo",
+  "ca": "operador o operadora de sala de control de refineria de petroli",
+  "cerca": [
+   "operador de sala de control de refineria de petroli",
+   "operadora de sala de control de refineria de petroli"
+  ]
+ },
+ "026a5233-cad9-4b1d-8852-22c2685ab34e": {
+  "en": "petroleum pump system operator",
+  "es": "operador de equipo en estación de bombeo de petróleo/operadora de equipo en estación de bombeo de petróleo",
+  "ca": "operador o operadora d'estació de bombament de petroli",
+  "cerca": [
+   "operador d'estació de bombament de petroli",
+   "operadora d'estació de bombament de petroli"
+  ]
+ },
+ "7afeee90-5672-470d-b061-24ffaafb2fc9": {
+  "en": "refinery shift manager",
+  "es": "gerente de refinería",
+  "ca": "cap de torn de refineria"
+ },
+ "528e63a7-91be-4477-be2f-69ce82deb726": {
+  "en": "metal furnace operator",
+  "es": "operador de hornos de fusión de metales/operadora de hornos de fusión de metales",
+  "ca": "operador o operadora de forns de fusió de metalls",
+  "cerca": [
+   "operador de forns de fusió de metalls",
+   "operadora de forns de fusió de metalls"
+  ]
+ },
+ "f3b99acc-b212-45cf-bb4f-7b83cc6f0d71": {
+  "en": "bacteriology technician",
+  "es": "técnico en laboratorio bacteriológico/técnica en laboratorio bacteriológico",
+  "ca": "tècnic o tècnica de laboratori de bacteriologia",
+  "cerca": [
+   "tècnic de laboratori de bacteriologia",
+   "tècnica de laboratori de bacteriologia"
+  ]
+ },
+ "95324a4a-a5ea-4d89-8ede-4422ccb46a28": {
+  "en": "biochemistry technician",
+  "es": "técnico en bioquímica/técnica en bioquímica",
+  "ca": "tècnic o tècnica en bioquímica",
+  "cerca": [
+   "tècnic en bioquímica",
+   "tècnica en bioquímica"
+  ]
+ },
+ "31cc4199-703c-4f8a-9b46-a2070a6d35df": {
+  "en": "biology technician",
+  "es": "técnico en biología/técnica en biología",
+  "ca": "tècnic o tècnica en biologia",
+  "cerca": [
+   "tècnic en biologia",
+   "tècnica en biologia"
+  ]
+ },
+ "0da75680-fbf9-44d8-802a-ac12eb425a34": {
+  "en": "biotechnical technician",
+  "es": "técnico en biotecnología/técnica en biotecnología",
+  "ca": "tècnic o tècnica en biotecnologia",
+  "cerca": [
+   "tècnic en biotecnologia",
+   "tècnica en biotecnologia"
+  ]
+ },
+ "2c5ae1b4-c3ca-4882-b7ce-e346ae5b5b00": {
+  "en": "botanical technician",
+  "es": "técnico en botánica/técnica en botánica",
+  "ca": "tècnic o tècnica en botànica",
+  "cerca": [
+   "tècnic en botànica",
+   "tècnica en botànica"
+  ]
+ },
+ "4fef1907-cf82-413b-841a-02ef57e299a6": {
+  "en": "scientific laboratory technician",
+  "es": "técnico de laboratorio en ciencias de la vida/técnica de laboratorio en ciencias de la vida",
+  "ca": "tècnic o tècnica de laboratori científic",
+  "cerca": [
+   "tècnic de laboratori científic",
+   "tècnica de laboratori científic",
+   "tècnic de laboratori",
+   "tècnica de laboratori"
+  ]
+ },
+ "ff4c28e2-66b1-4ae7-9053-fba8ec3428be": {
+  "en": "zoology technician",
+  "es": "técnico en zoología/técnica en zoología",
+  "ca": "tècnic o tècnica en zoologia",
+  "cerca": [
+   "tècnic en zoologia",
+   "tècnica en zoologia"
+  ]
+ },
+ "1f8314c2-01bd-4af4-babc-04d7034591b8": {
+  "en": "agricultural technician",
+  "es": "técnico agrícola/técnica agrícola",
+  "ca": "tècnic o tècnica agrícola",
+  "cerca": [
+   "tècnic agrícola",
+   "tècnica agrícola"
+  ]
+ },
+ "f9cbdeb4-1559-4d45-b2d7-edf8aebe400b": {
+  "en": "aquaculture quality supervisor",
+  "es": "supervisor de calidad en la acuicultura/supervisora de calidad en la acuicultura",
+  "ca": "supervisor o supervisora de qualitat en aqüicultura",
+  "cerca": [
+   "supervisor de qualitat en aqüicultura",
+   "supervisora de qualitat en aqüicultura"
+  ]
+ },
+ "ac036ea7-883a-4265-96d5-c02bbe6667e1": {
+  "en": "aquaculture site supervisor",
+  "es": "supervisor de establecimiento de acuicultura/supervisora de establecimiento de acuicultura",
+  "ca": "supervisor o supervisora d'explotació aqüícola",
+  "cerca": [
+   "supervisor d'explotació aqüícola",
+   "supervisora d'explotació aqüícola",
+   "supervisor de piscifactoria",
+   "supervisora de piscifactoria"
+  ]
+ },
+ "b9e51ff4-d7fb-4653-bc72-65086ffc6e65": {
+  "en": "viticulture adviser",
+  "es": "asesor técnico vitícola/asesora técnica vitícola",
+  "ca": "assessor o assessora de viticultura",
+  "cerca": [
+   "assessor de viticultura",
+   "assessora de viticultura",
+   "tècnic vitícola",
+   "tècnica vitícola"
+  ]
+ },
+ "fbf3aefb-70ff-440b-8724-bac3ed5e2c93": {
+  "en": "forestry technician",
+  "es": "técnico forestal/técnica forestal",
+  "ca": "tècnic o tècnica forestal",
+  "cerca": [
+   "tècnic forestal",
+   "tècnica forestal"
+  ]
+ },
+ "340b04fd-6312-47e5-80ff-28222a343864": {
+  "en": "fisheries engineering technician",
+  "es": "técnico en ingeniería pesquera/técnica en ingeniería pesquera",
+  "ca": "tècnic o tècnica d'enginyeria pesquera",
+  "cerca": [
+   "tècnic d'enginyeria pesquera",
+   "tècnica d'enginyeria pesquera"
+  ]
+ },
+ "cd19e8d1-6abd-4c99-a9bb-85e7c30aca31": {
+  "en": "marine chief engineer",
+  "es": "ingeniero jefe naval/ingeniera jefe naval",
+  "ca": "cap de màquines",
+  "cerca": [
+   "enginyer en cap naval",
+   "enginyera en cap naval"
+  ]
+ },
+ "9dbbeb2c-0d51-4c03-8ef6-8dfa7360db22": {
+  "en": "ship assistant engineer",
+  "es": "ingeniero técnico naval/ingeniera técnica naval",
+  "ca": "oficial de màquines"
+ },
+ "6ce86c90-36cc-43ef-a1e0-885d8151f976": {
+  "en": "ship duty engineer",
+  "es": "ingeniero naval especializado en maquinaria y sistemas eléctricos/ingeniera naval especializada en maquinaria y sistemas eléctricos",
+  "ca": "oficial de màquines de guàrdia"
+ },
+ "e3df1f82-3df9-41e5-8487-635e184653d1": {
+  "en": "deck officer",
+  "es": "oficial de puente",
+  "ca": "oficial de pont",
+  "cerca": [
+   "oficial de coberta"
+  ]
+ },
+ "6474e4d4-e3a6-4e88-83ee-971ebbf954e9": {
+  "en": "helmsman",
+  "es": "timonel",
+  "ca": "timoner o timonera",
+  "cerca": [
+   "timoner",
+   "timonera"
+  ]
+ },
+ "1ff5cf0d-e81f-4287-ba00-096816b16777": {
+  "en": "maritime pilot",
+  "es": "piloto de la marina mercante",
+  "ca": "pilot de la marina mercant",
+  "cerca": [
+   "pràctic",
+   "pràctica",
+   "pilot de vaixell"
+  ]
+ },
+ "17e39591-7137-4960-94c8-8169f7a5d67b": {
+  "en": "officer of the watch",
+  "es": "oficial de guardia",
+  "ca": "oficial de guàrdia"
+ },
+ "f2a416b8-c7e4-49ee-964d-a49f6af79b84": {
+  "en": "ship captain",
+  "es": "capitán de buque/capitana de buque",
+  "ca": "capità o capitana de vaixell",
+  "cerca": [
+   "capità de vaixell",
+   "capitana de vaixell"
+  ]
+ },
+ "ee646fa1-3f09-4e43-9275-3aa958ca00ae": {
+  "en": "skipper",
+  "es": "capitán de barco en el transporte fluvial/capitana de barco en el transporte fluvial",
+  "ca": "patró o patrona de vaixell",
+  "cerca": [
+   "patró de vaixell",
+   "patrona de vaixell",
+   "patró d'embarcació",
+   "patrona d'embarcació"
+  ]
+ },
+ "81a1e1f5-cce3-444d-bfc3-9771236d57cd": {
+  "en": "aircraft maintenance engineer",
+  "es": "ingeniero de mantenimiento de aeronaves/ingeniera de mantenimiento de aeronaves",
+  "ca": "enginyer o enginyera de manteniment d'aeronaus",
+  "cerca": [
+   "enginyer de manteniment d'aeronaus",
+   "enginyera de manteniment d'aeronaus",
+   "mecànic d'avions",
+   "mecànica d'avions"
+  ]
+ },
+ "9a4ba556-e72b-49c2-834c-d6a03a2fc906": {
+  "en": "aircraft pilot",
+  "es": "piloto de aviación",
+  "ca": "pilot d'aviació",
+  "cerca": [
+   "aviador",
+   "aviadora"
+  ]
+ },
+ "522c55ca-ee4a-407d-9fc6-f810c5266523": {
+  "en": "airline transport pilot",
+  "es": "piloto de aerolínea",
+  "ca": "pilot de línia aèria"
+ },
+ "d4edb527-2e5d-440c-9f8c-cd5caa9cc4d6": {
+  "en": "astronaut",
+  "es": "astronauta",
+  "ca": "astronauta"
+ },
+ "807a1ac3-4f56-41f3-a68c-d653d558eb0a": {
+  "en": "co-pilot",
+  "es": "copiloto",
+  "ca": "copilot"
+ },
+ "523ab5a0-5e72-418d-9d61-a6126a446123": {
+  "en": "commercial pilot",
+  "es": "piloto de línea comercial",
+  "ca": "pilot comercial"
+ },
+ "27a88c48-1d09-4a8c-a82a-a61ea16476d9": {
+  "en": "drone pilot",
+  "es": "piloto de drones",
+  "ca": "pilot de drons"
+ },
+ "b3b32930-05f0-4b2e-93bf-34d1e3f89a3b": {
+  "en": "flight instructor",
+  "es": "instructor de vuelo/instructora de vuelo",
+  "ca": "instructor o instructora de vol",
+  "cerca": [
+   "instructor de vol",
+   "instructora de vol"
+  ]
+ },
+ "476420bb-2577-4f79-ad32-186f19c4fd02": {
+  "en": "helicopter pilot",
+  "es": "piloto de helicóptero",
+  "ca": "pilot d'helicòpter"
+ },
+ "8a42240b-2b5c-4f6f-8787-f0547fbc46c5": {
+  "en": "private pilot",
+  "es": "piloto privado",
+  "ca": "pilot privat o privada",
+  "cerca": [
+   "pilot privat",
+   "pilot privada"
+  ]
+ },
+ "d48d4949-73a2-40d7-8350-329cda6b5a9a": {
+  "en": "second officer",
+  "es": "segundo oficial/segunda oficial",
+  "ca": "segon o segona oficial",
+  "cerca": [
+   "segon oficial",
+   "segona oficial"
+  ]
+ },
+ "4be03a63-0423-4e50-acbf-aec405bb0741": {
+  "en": "aeronautical information service officer",
+  "es": "técnico de servicios de información aeronáutica/técnica de servicios de información aeronáutica",
+  "ca": "tècnic o tècnica de serveis d'informació aeronàutica",
+  "cerca": [
+   "tècnic de serveis d'informació aeronàutica",
+   "tècnica de serveis d'informació aeronàutica"
+  ]
+ },
+ "f470b785-643c-46f9-8b31-6085427ab7b8": {
+  "en": "aeronautical information specialist",
+  "es": "especialista en información aeronáutica",
+  "ca": "especialista en informació aeronàutica"
+ },
+ "3c2da05f-eb24-41f7-8307-46c96660fee0": {
+  "en": "air traffic controller",
+  "es": "controlador de tráfico aéreo/controladora de tráfico aéreo",
+  "ca": "controlador o controladora de trànsit aeri",
+  "cerca": [
+   "controlador de trànsit aeri",
+   "controladora de trànsit aeri",
+   "controlador aeri",
+   "controladora aèria"
+  ]
+ },
+ "9967986b-570d-4db1-a179-aad7d1623ea8": {
+  "en": "airport operations officer",
+  "es": "director de operaciones aeroportuarias/directora de operaciones aeroportuarias",
+  "ca": "responsable d'operacions aeroportuàries"
+ },
+ "b0473a10-e3de-480c-a841-171f2356a074": {
+  "en": "aviation inspector",
+  "es": "inspector de aviación/inspectora de aviación",
+  "ca": "inspector o inspectora d'aviació",
+  "cerca": [
+   "inspector d'aviació",
+   "inspectora d'aviació"
+  ]
+ },
+ "e53e1bd8-7316-4fab-9338-c6a66f50e5b7": {
+  "en": "flight operations officer",
+  "es": "técnico superior en operaciones aeroportuarias/técnica superior en operaciones aeroportuarias",
+  "ca": "tècnic o tècnica d'operacions de vol",
+  "cerca": [
+   "tècnic d'operacions de vol",
+   "tècnica d'operacions de vol"
+  ]
+ },
+ "0022f466-426c-41a4-ac96-a235c945cf97": {
+  "en": "air traffic safety technician",
+  "es": "técnico de seguridad aérea/técnica de seguridad aérea",
+  "ca": "tècnic o tècnica de seguretat del trànsit aeri",
+  "cerca": [
+   "tècnic de seguretat del trànsit aeri",
+   "tècnica de seguretat del trànsit aeri"
+  ]
+ },
+ "57a73b7c-cf10-4852-b067-c25833fa149e": {
+  "en": "clinical perfusion scientist",
+  "es": "perfusionista",
+  "ca": "perfusionista"
+ },
+ "e139b0a3-3bc5-4c33-bfbf-51ac20ac12fa": {
+  "en": "radiation therapist",
+  "es": "radioterapeuta",
+  "ca": "tècnic o tècnica de radioteràpia",
+  "cerca": [
+   "tècnic de radioteràpia",
+   "tècnica de radioteràpia",
+   "radioterapeuta"
+  ]
+ },
+ "0044c991-c26f-4261-a213-4bd1c0564a4c": {
+  "en": "medical laboratory assistant",
+  "es": "auxiliar de laboratorio de análisis clínicos",
+  "ca": "auxiliar de laboratori clínic"
+ },
+ "82b5c6dc-6a4d-4415-80d8-5cfedfc54de7": {
+  "en": "clinical trial assistant",
+  "es": "asistente de ensayos clínicos",
+  "ca": "auxiliar d'assajos clínics"
+ },
+ "c1a86d6d-7785-43e1-994b-958eba58fff7": {
+  "en": "pharmacy assistant",
+  "es": "técnico auxiliar de farmacia/técnica auxiliar de farmacia",
+  "ca": "tècnic o tècnica en farmàcia",
+  "cerca": [
+   "tècnic en farmàcia",
+   "tècnica en farmàcia",
+   "auxiliar de farmàcia"
+  ]
+ },
+ "521bbfd5-c179-46e3-879b-e74bd6db367c": {
+  "en": "audiology technician",
+  "es": "técnico en audiología protésica/técnica en audiología protésica",
+  "ca": "tècnic o tècnica en audiologia protètica",
+  "cerca": [
+   "tècnic en audiologia protètica",
+   "tècnica en audiologia protètica",
+   "audioprotesista"
+  ]
+ },
+ "929b5c9d-2fbf-44f2-980d-2ac6c0dc212f": {
+  "en": "prosthetist-orthotist",
+  "es": "ortoprotésicos",
+  "ca": "tècnic o tècnica en ortopròtesis",
+  "cerca": [
+   "tècnic en ortopròtesis",
+   "tècnica en ortopròtesis",
+   "ortopèdic",
+   "ortopèdica",
+   "ortoprotesista"
+  ]
+ },
+ "30194ac4-93b8-4450-8a15-f6f7cbe351cb": {
+  "en": "maternity support worker",
+  "es": "asistente de matrona",
+  "ca": "auxiliar de llevadora",
+  "cerca": [
+   "ajudant de llevadora"
+  ]
+ },
+ "463558cd-6e02-43a8-a675-d4e65af70431": {
+  "en": "herbal therapist",
+  "es": "fitoterapeuta",
+  "ca": "fitoterapeuta",
+  "cerca": [
+   "herbolari",
+   "herbolària"
+  ]
+ },
+ "289c7385-2342-4a4e-b0b1-7b2e977aea79": {
+  "en": "alternative animal therapist",
+  "es": "especialista en terapias alternativas para animales",
+  "ca": "especialista en teràpies alternatives per a animals"
+ },
+ "15cc27b1-7358-48ed-9fb8-69ffe9f1fc98": {
+  "en": "animal artificial insemination technician",
+  "es": "técnico de inseminación artificial de animales/técnica de inseminación artificial de animales",
+  "ca": "tècnic o tècnica d'inseminació artificial d'animals",
+  "cerca": [
+   "tècnic d'inseminació artificial d'animals",
+   "tècnica d'inseminació artificial d'animals"
+  ]
+ },
+ "319f9864-7f13-4b0c-a827-d50295e239ad": {
+  "en": "animal embryo transfer technician",
+  "es": "técnico de reproducción asistida animal por transferencia de embriones/técnica de reproducción asistida animal por transferencia de embriones",
+  "ca": "tècnic o tècnica de transferència d'embrions d'animals",
+  "cerca": [
+   "tècnic de transferència d'embrions d'animals",
+   "tècnica de transferència d'embrions d'animals"
+  ]
+ },
+ "32ef07df-1b0a-439a-916e-8289eb9f4895": {
+  "en": "equine dental technician",
+  "es": "técnico dental equino/técnica dental equina",
+  "ca": "tècnic o tècnica en odontologia equina",
+  "cerca": [
+   "tècnic en odontologia equina",
+   "tècnica en odontologia equina",
+   "dentista equí"
+  ]
+ },
+ "24f1eb3a-e99c-4c38-9bda-ba2ba6bf9fa4": {
+  "en": "veterinary nurse",
+  "es": "asistente de atención veterinaria",
+  "ca": "auxiliar de veterinària",
+  "cerca": [
+   "auxiliar veterinari",
+   "auxiliar veterinària",
+   "ATV"
+  ]
+ },
+ "99ebf2c2-1811-4c77-b2e6-7008cba29ea0": {
+  "en": "veterinary technician",
+  "es": "técnico veterinario/técnica veterinaria",
+  "ca": "tècnic o tècnica en veterinària",
+  "cerca": [
+   "tècnic en veterinària",
+   "tècnica en veterinària",
+   "tècnic veterinari",
+   "tècnica veterinària"
+  ]
+ },
+ "bdc74965-1d1a-4f8e-a490-9cf71f494e02": {
+  "en": "dental chairside assistant",
+  "es": "auxiliar de odontología",
+  "ca": "auxiliar d'odontologia",
+  "cerca": [
+   "auxiliar de clínica dental",
+   "auxiliar de dentista"
+  ]
+ },
+ "6219f0ef-6414-4d01-9221-41ac25dcb409": {
+  "en": "clinical coder",
+  "es": "técnico/a de codificación de documentación sanitaria",
+  "ca": "tècnic o tècnica de codificació de documentació sanitària",
+  "cerca": [
+   "tècnic de codificació de documentació sanitària",
+   "tècnica de codificació de documentació sanitària",
+   "codificador clínic",
+   "codificadora clínica"
+  ]
+ },
+ "14eb2c85-fce5-40b6-bcd0-46ac99994b0d": {
+  "en": "medical records clerk",
+  "es": "auxiliar en documentación y administración sanitaria",
+  "ca": "auxiliar de documentació i administració sanitàries",
+  "cerca": [
+   "administratiu sanitari",
+   "administrativa sanitària"
+  ]
+ },
+ "983c2816-a339-4817-97f4-151a9ff3e64d": {
+  "en": "medical records manager",
+  "es": "responsable en documentación y administración sanitaria",
+  "ca": "responsable de documentació i administració sanitàries"
+ },
+ "32ac76f6-20a0-469e-8cac-e68634087dd3": {
+  "en": "picture archiving and communication systems administrator",
+  "es": "administrador de sistemas de archivo y transmisión de imágenes/administradora de sistemas de archivo y transmisión de imágenes",
+  "ca": "administrador o administradora de sistemes d'arxivament i transmissió d'imatges",
+  "cerca": [
+   "administrador de sistemes d'arxivament i transmissió d'imatges",
+   "administradora de sistemes d'arxivament i transmissió d'imatges",
+   "administrador PACS",
+   "administradora PACS"
+  ]
+ },
+ "92be1fac-97c4-4d4d-ada7-f6aa07d6f316": {
+  "en": "waiting list coordinator",
+  "es": "coordinador de listas de espera en centros sanitarios/coordinadora de listas de espera en centros sanitarios",
+  "ca": "coordinador o coordinadora de llistes d'espera",
+  "cerca": [
+   "coordinador de llistes d'espera",
+   "coordinadora de llistes d'espera"
+  ]
+ },
+ "c7ad889f-10fc-4346-b740-bd479ad82b47": {
+  "en": "community health worker",
+  "es": "trabajador/trabajadora social en educación sanitaria y promoción de la salud",
+  "ca": "agent de salut comunitària",
+  "cerca": [
+   "promotor de salut",
+   "promotora de salut"
+  ]
+ },
+ "b560456a-bc4d-41a9-94c8-bf8636147246": {
+  "en": "first aid instructor",
+  "es": "instructor de primeros auxilios/instructor de primeros auxilios",
+  "ca": "instructor o instructora de primers auxilis",
+  "cerca": [
+   "instructor de primers auxilis",
+   "instructora de primers auxilis",
+   "monitor de primers auxilis",
+   "monitora de primers auxilis"
+  ]
+ },
+ "1084e2d6-b153-4090-8065-c9231f71d4f0": {
+  "en": "optical technician",
+  "es": "técnico en optometría/técnica en optometría",
+  "ca": "tècnic o tècnica en òptica",
+  "cerca": [
+   "tècnic en òptica",
+   "tècnica en òptica",
+   "tècnic òptic",
+   "tècnica òptica"
+  ]
+ },
+ "6e0e068b-cd5c-4400-8899-54056087fa14": {
+  "en": "optician",
+  "es": "óptico/óptica",
+  "ca": "òptic o òptica",
+  "cerca": [
+   "òptic",
+   "òptica",
+   "òptic optometrista",
+   "òptica optometrista"
+  ]
+ },
+ "9487f835-b5a9-4742-8ecf-35520911e28c": {
+  "en": "massage therapist",
+  "es": "masajistas terapéuticos",
+  "ca": "massatgista terapèutic o massatgista terapèutica",
+  "cerca": [
+   "massatgista terapèutic",
+   "massatgista terapèutica",
+   "massatgista",
+   "quiromassatgista"
+  ]
+ },
+ "f88124d7-ee7e-4d21-9036-0658b496c119": {
+  "en": "physiotherapy assistant",
+  "es": "auxiliar de fisioterapia",
+  "ca": "auxiliar de fisioteràpia"
+ },
+ "b01affdd-c8a9-4121-bc50-a5be17f014eb": {
+  "en": "shiatsu practitioner",
+  "es": "masajista terapéutico de shiatsu",
+  "ca": "terapeuta de shiatsu",
+  "cerca": [
+   "massatgista de shiatsu"
+  ]
+ },
+ "ceda6443-e1dd-4890-b018-42318e3abac2": {
+  "en": "sophrologist",
+  "es": "sofrólogo/sofróloga",
+  "ca": "sofròleg o sofròloga",
+  "cerca": [
+   "sofròleg",
+   "sofròloga"
+  ]
+ },
+ "0c041d1e-1841-4acb-b0a1-2c387a61bf65": {
+  "en": "doctors' surgery assistant",
+  "es": "auxiliar de enfermería en consulta médica",
+  "ca": "auxiliar d'infermeria de consulta mèdica",
+  "cerca": [
+   "auxiliar de consulta"
+  ]
+ },
+ "a092cb70-f3e3-4224-98a3-b97c0114de77": {
+  "en": "environmental health inspector",
+  "es": "inspector de salud ambiental/inspectora de salud ambiental",
+  "ca": "inspector o inspectora de salut ambiental",
+  "cerca": [
+   "inspector de salut ambiental",
+   "inspectora de salut ambiental"
+  ]
+ },
+ "c872187a-079b-413b-8503-7b5dd92abb88": {
+  "en": "food regulatory advisor",
+  "es": "técnico especialista en legislación alimentaria/técnica especialista en legislación alimentaria",
+  "ca": "assessor o assessora en normativa alimentària",
+  "cerca": [
+   "assessor en normativa alimentària",
+   "assessora en normativa alimentària"
+  ]
+ },
+ "7d8b3c73-20f8-467e-91e4-00378673a2cd": {
+  "en": "food safety inspector",
+  "es": "inspector de seguridad alimentaria/inspectora de seguridad alimentaria",
+  "ca": "inspector o inspectora de seguretat alimentària",
+  "cerca": [
+   "inspector de seguretat alimentària",
+   "inspectora de seguretat alimentària"
+  ]
+ },
+ "b3867d0a-e902-4d88-b0c2-3e0d2cf35c83": {
+  "en": "hazardous materials inspector",
+  "es": "inspector de seguridad para materiales peligrosos/inspectora de seguridad para materiales peligrosos",
+  "ca": "inspector o inspectora de materials perillosos",
+  "cerca": [
+   "inspector de materials perillosos",
+   "inspectora de materials perillosos"
+  ]
+ },
+ "de0856fe-21fa-46d6-88ee-f99d3b4946bc": {
+  "en": "hazardous waste inspector",
+  "es": "inspector de seguridad para residuos peligrosos/inspectora de seguridad para residuos peligrosos",
+  "ca": "inspector o inspectora de residus perillosos",
+  "cerca": [
+   "inspector de residus perillosos",
+   "inspectora de residus perillosos"
+  ]
+ },
+ "2b31f745-f04f-4d2c-9692-4715e1448f80": {
+  "en": "health and safety inspector",
+  "es": "inspector de seguridad e higiene en el trabajo/inspectora de seguridad e higiene en el trabajo",
+  "ca": "inspector o inspectora de seguretat i higiene en el treball",
+  "cerca": [
+   "inspector de seguretat i higiene en el treball",
+   "inspectora de seguretat i higiene en el treball"
+  ]
+ },
+ "43d49e27-302b-439d-bce6-86555527edb5": {
+  "en": "healthcare inspector",
+  "es": "Inspector de sanidad/inspectora de sanidad",
+  "ca": "inspector o inspectora de sanitat",
+  "cerca": [
+   "inspector de sanitat",
+   "inspectora de sanitat",
+   "inspector sanitari",
+   "inspectora sanitària"
+  ]
+ },
+ "a41acf2b-fb87-496f-aec3-7c5fdc5e9211": {
+  "en": "industrial waste inspector",
+  "es": "inspector de seguridad para residuos industriales/inspectora de seguridad para residuos industriales",
+  "ca": "inspector o inspectora de residus industrials",
+  "cerca": [
+   "inspector de residus industrials",
+   "inspectora de residus industrials"
+  ]
+ },
+ "673f3266-ab1a-447d-9b28-fc5838dc07e3": {
+  "en": "occupational health and safety inspector",
+  "es": "inspector de seguridad y salud en el trabajo/inspectora de seguridad y salud en el trabajo",
+  "ca": "inspector o inspectora de seguretat i salut laborals",
+  "cerca": [
+   "inspector de seguretat i salut laborals",
+   "inspectora de seguretat i salut laborals",
+   "tècnic de prevenció de riscos laborals",
+   "tècnica de prevenció de riscos laborals",
+   "inspector de treball"
+  ]
+ },
+ "1b422c31-f242-46b5-bbdc-aa63885e4b5c": {
+  "en": "transport health and safety inspector",
+  "es": "inspector de salud y seguridad en el transporte/inspectora de salud y seguridad en el transporte",
+  "ca": "inspector o inspectora de seguretat i salut en el transport",
+  "cerca": [
+   "inspector de seguretat i salut en el transport",
+   "inspectora de seguretat i salut en el transport"
+  ]
+ },
+ "64e909ad-1bd0-493c-a8dc-1afbed0c9c2f": {
+  "en": "emergency ambulance driver",
+  "es": "conductor de ambulancia/conductora de ambulancia",
+  "ca": "conductor o conductora d'ambulància",
+  "cerca": [
+   "conductor d'ambulància",
+   "conductora d'ambulància",
+   "tècnic en emergències sanitàries",
+   "tècnica en emergències sanitàries",
+   "TES"
+  ]
+ },
+ "0b5dfc02-b825-4445-811d-d39ed442657e": {
+  "en": "paramedic in emergency responses",
+  "es": "enfermero especializado en atención de urgencias/enfermera especializada en atención de urgencias",
+  "ca": "paramèdic o paramèdica d'emergències",
+  "cerca": [
+   "paramèdic d'emergències",
+   "paramèdica d'emergències",
+   "infermer d'urgències",
+   "infermera d'urgències",
+   "TES"
+  ]
+ },
+ "16e65196-3449-4c88-b379-0aa98f43db2b": {
+  "en": "anaesthetic technician",
+  "es": "enfermero anestesista/enfermera anestesista",
+  "ca": "tècnic o tècnica d'anestèsia",
+  "cerca": [
+   "tècnic d'anestèsia",
+   "tècnica d'anestèsia",
+   "infermer anestesista",
+   "infermera anestesista"
+  ]
+ },
+ "d1b8c046-3867-423a-84fd-41f7be3a6d29": {
+  "en": "assistant clinical psychologist",
+  "es": "ayudante de psicólogo clínico",
+  "ca": "ajudant de psicologia clínica",
+  "cerca": [
+   "auxiliar de psicologia"
+  ]
+ },
+ "66ca3643-e6f3-4c75-9300-40d813185b3e": {
+  "en": "chiropractic assistant",
+  "es": "ayudante de quiropráctico",
+  "ca": "ajudant de quiropràctica"
+ },
+ "c56bb750-db0b-487b-89f4-82dee6dcab09": {
+  "en": "covid tester",
+  "es": "realizador de pruebas del coronavirus / realizadora de pruebas del coronavirus",
+  "ca": "tècnic o tècnica de proves de la covid",
+  "cerca": [
+   "tècnic de proves de la covid",
+   "tècnica de proves de la covid",
+   "tècnic de PCR",
+   "tècnica de PCR"
+  ]
+ },
+ "68bc2af1-96ea-4ec2-8b2f-5cde76472135": {
+  "en": "dietetic technician",
+  "es": "técnico en dietética/técnica en dietética",
+  "ca": "tècnic o tècnica en dietètica",
+  "cerca": [
+   "tècnic en dietètica",
+   "tècnica en dietètica",
+   "dietista"
+  ]
+ },
+ "7b8b6118-6876-4a71-81a6-4b5fa9bfa221": {
+  "en": "respiratory therapy technician",
+  "es": "técnico/técnica en terapias respiratorias",
+  "ca": "tècnic o tècnica en teràpies respiratòries",
+  "cerca": [
+   "tècnic en teràpies respiratòries",
+   "tècnica en teràpies respiratòries"
+  ]
+ },
+ "abae06d8-525f-4a2d-8bbd-67b559aad8f2": {
+  "en": "temperature screener",
+  "es": "controlador de la temperatura/controladora de la temperatura",
+  "ca": "controlador o controladora de temperatura",
+  "cerca": [
+   "controlador de temperatura",
+   "controladora de temperatura"
+  ]
+ },
+ "e20eee17-4876-4f21-a0cb-5d7f40c63cd8": {
+  "en": "asset manager",
+  "es": "gestor de activos/gestora de activos",
+  "ca": "gestor o gestora d'actius",
+  "cerca": [
+   "gestor d'actius",
+   "gestora d'actius"
+  ]
+ },
+ "1f305576-f57c-42c7-a139-728c72393cd4": {
+  "en": "energy trader",
+  "es": "operador del mercado eléctrico/operadora del mercado eléctrico",
+  "ca": "operador o operadora del mercat elèctric",
+  "cerca": [
+   "operador del mercat elèctric",
+   "operadora del mercat elèctric",
+   "trader d'energia"
+  ]
+ },
+ "c01cdf85-3ce0-4d12-ae86-e4e63493fafa": {
+  "en": "financial broker",
+  "es": "mediador financiero/mediadora financiera",
+  "ca": "mediador financer o mediadora financera",
+  "cerca": [
+   "mediador financer",
+   "mediadora financera"
+  ]
+ },
+ "60bc7374-9fa1-4bbd-b936-2676fca0bfb6": {
+  "en": "financial trader",
+  "es": "operador financiero/operadora financiera",
+  "ca": "operador financer o operadora financera",
+  "cerca": [
+   "operador financer",
+   "operadora financera",
+   "trader"
+  ]
+ },
+ "fadb09c5-db84-4240-9fd6-68b4c0abeed5": {
+  "en": "foreign exchange broker",
+  "es": "agente de cambio",
+  "ca": "agent de canvi de divises"
+ },
+ "05a06850-d465-481e-9d68-792d4ad1da3e": {
+  "en": "foreign exchange trader",
+  "es": "cambista de divisas",
+  "ca": "operador o operadora de divises",
+  "cerca": [
+   "operador de divises",
+   "operadora de divises",
+   "canvista"
+  ]
+ },
+ "fc81b573-e0ea-4466-8560-c2bb278c314a": {
+  "en": "futures trader",
+  "es": "operador en el mercado de futuros/operadora en el mercado de futuros",
+  "ca": "operador o operadora del mercat de futurs",
+  "cerca": [
+   "operador del mercat de futurs",
+   "operadora del mercat de futurs"
+  ]
+ },
+ "c9839843-6cac-4564-8aa7-de4a5b9b62e1": {
+  "en": "mutual fund broker",
+  "es": "mediador de fondos de inversión colectiva/mediadora de fondos de inversión colectiva",
+  "ca": "mediador o mediadora de fons d'inversió",
+  "cerca": [
+   "mediador de fons d'inversió",
+   "mediadora de fons d'inversió"
+  ]
+ },
+ "c0463fbe-7914-48ac-84ec-abaee1a7f292": {
+  "en": "securities broker",
+  "es": "intermediario de títulos valores/intermediaria de títulos valores",
+  "ca": "intermediari o intermediària de valors",
+  "cerca": [
+   "intermediari de valors",
+   "intermediària de valors"
+  ]
+ },
+ "4bc4170d-f4df-44e4-a3be-394242ae3017": {
+  "en": "securities trader",
+  "es": "operador de títulos valores/operadora de títulos valores",
+  "ca": "operador o operadora de valors",
+  "cerca": [
+   "operador de valors",
+   "operadora de valors"
+  ]
+ },
+ "8a3498c7-470a-4067-b48e-f330d9b702e8": {
+  "en": "securities underwriter",
+  "es": "suscriptor de títulos valores/suscriptora de títulos valores",
+  "ca": "subscriptor o subscriptora d'emissions de valors",
+  "cerca": [
+   "subscriptor d'emissions de valors",
+   "subscriptora d'emissions de valors"
+  ]
+ },
+ "8ec6b513-3d44-4e94-b187-d55734a587a4": {
+  "en": "stock broker",
+  "es": "corredor de cambio y bolsa/corredora de cambio y bolsa",
+  "ca": "corredor o corredora de borsa",
+  "cerca": [
+   "corredor de borsa",
+   "corredora de borsa",
+   "agent de borsa",
+   "broker"
+  ]
+ },
+ "3b6d4443-4518-4fb3-ae44-188a958e328d": {
+  "en": "stock trader",
+  "es": "operador del mercado bursátil/operadora del mercado bursátil",
+  "ca": "operador o operadora de borsa",
+  "cerca": [
+   "operador de borsa",
+   "operadora de borsa",
+   "borsista"
+  ]
+ },
+ "5e4d156a-1f05-4b2c-b0f0-5abb82d52ed6": {
+  "en": "bank account manager",
+  "es": "empleado bancario especializado en asesoramiento sobre cuentas bancarias/empleada bancaria especializada en asesoramiento sobre cuentas bancarias",
+  "ca": "gestor o gestora de comptes bancaris",
+  "cerca": [
+   "gestor de comptes bancaris",
+   "gestora de comptes bancaris",
+   "gestor bancari",
+   "gestora bancària"
+  ]
+ },
+ "1a87e487-6761-4374-b6db-100ac5a9ad5a": {
+  "en": "credit adviser",
+  "es": "asesor crediticio/asesora crediticia",
+  "ca": "assessor o assessora de crèdit",
+  "cerca": [
+   "assessor de crèdit",
+   "assessora de crèdit"
+  ]
+ },
+ "075e4d25-74b3-46fb-9b6e-6b53cdb196e7": {
+  "en": "credit analyst",
+  "es": "analista de créditos",
+  "ca": "analista de crèdit"
+ },
+ "32fafe2c-0099-4852-889e-46614ce9a9ae": {
+  "en": "credit manager",
+  "es": "director del departamento de créditos en entidad bancaria/directora del departamento de créditos en entidad bancaria",
+  "ca": "director o directora del departament de crèdits",
+  "cerca": [
+   "director del departament de crèdits",
+   "directora del departament de crèdits"
+  ]
+ },
+ "b3ce981c-5b32-4de2-8e53-502a6357b2bc": {
+  "en": "credit risk analyst",
+  "es": "analista de riesgo crediticio",
+  "ca": "analista de risc de crèdit"
+ },
+ "8e185c49-704e-49c0-8584-a7e0b618f628": {
+  "en": "loan officer",
+  "es": "empleado bancario especializado en concesión de préstamos/empleada bancaria especializada en concesión de préstamos",
+  "ca": "gestor o gestora de préstecs",
+  "cerca": [
+   "gestor de préstecs",
+   "gestora de préstecs"
+  ]
+ },
+ "3f277813-3cab-4c5d-bfeb-613e449b31c5": {
+  "en": "mortgage broker",
+  "es": "intermediario financiero para préstamos hipotecarios/intermediaria financiera para préstamos hipotecarios",
+  "ca": "intermediari o intermediària de préstecs hipotecaris",
+  "cerca": [
+   "intermediari de préstecs hipotecaris",
+   "intermediària de préstecs hipotecaris"
+  ]
+ },
+ "ab5a5073-453c-4a93-aff7-345a19f8b954": {
+  "en": "mortgage loan underwriter",
+  "es": "supervisor de préstamos hipotecarios/supervisora de préstamos hipotecarios",
+  "ca": "analista de préstecs hipotecaris"
+ },
+ "c227dcff-dd84-487e-a171-da3d919129bb": {
+  "en": "student financial support coordinator",
+  "es": "coordinador de becas estudiantiles/coordinadora de becas estudiantiles",
+  "ca": "coordinador o coordinadora d'ajuts a l'estudi",
+  "cerca": [
+   "coordinador d'ajuts a l'estudi",
+   "coordinadora d'ajuts a l'estudi",
+   "coordinador de beques",
+   "coordinadora de beques"
+  ]
+ },
+ "bfe142b9-a049-4d41-89c4-fd2f34ac56b6": {
+  "en": "accounting assistant",
+  "es": "técnico medio en contabilidad/técnica media en contabilidad",
+  "ca": "tècnic o tècnica de comptabilitat",
+  "cerca": [
+   "tècnic de comptabilitat",
+   "tècnica de comptabilitat",
+   "auxiliar de comptabilitat",
+   "auxiliar comptable"
+  ]
+ },
+ "c3aae59e-1441-4b3e-bdd1-6da50dc7cf42": {
+  "en": "bookkeeper",
+  "es": "administrativo contable/administrativa contable",
+  "ca": "administratiu comptable o administrativa comptable",
+  "cerca": [
+   "administratiu comptable",
+   "administrativa comptable",
+   "comptable",
+   "tenidor de llibres"
+  ]
+ },
+ "bb4ca5c1-879d-44e8-840d-24f320206bff": {
+  "en": "grants administrator",
+  "es": "gestor de subvenciones y ayudas/gestora de subvenciones y ayudas",
+  "ca": "gestor o gestora de subvencions i ajuts",
+  "cerca": [
+   "gestor de subvencions i ajuts",
+   "gestora de subvencions i ajuts"
+  ]
+ },
+ "160c1469-bbb6-48d3-b2a7-db8b30d724b5": {
+  "en": "actuarial assistant",
+  "es": "asistente de actuario",
+  "ca": "auxiliar actuarial",
+  "cerca": [
+   "ajudant d'actuari"
+  ]
+ },
+ "d2e63d7e-2605-4af1-bb7d-b1ed9ad08825": {
+  "en": "statistical assistant",
+  "es": "asistente estadístico/asistente estadística",
+  "ca": "auxiliar d'estadística"
+ },
+ "2339733d-5a37-4031-b587-db28848e4958": {
+  "en": "foreclosure specialist",
+  "es": "especialista en ejecución de hipotecas",
+  "ca": "especialista en execucions hipotecàries"
+ },
+ "f87779ae-7389-44e7-b155-16e87904857e": {
+  "en": "gemmologist",
+  "es": "gemólogo/gemóloga",
+  "ca": "gemmòleg o gemmòloga",
+  "cerca": [
+   "gemmòleg",
+   "gemmòloga"
+  ]
+ },
+ "01a83071-6533-4675-b2da-f0c6d02669f5": {
+  "en": "insurance claims handler",
+  "es": "supervisor de seguros/supervisora de seguros",
+  "ca": "tramitador o tramitadora de sinistres",
+  "cerca": [
+   "tramitador de sinistres",
+   "tramitadora de sinistres",
+   "tramitador d'assegurances",
+   "tramitadora d'assegurances"
+  ]
+ },
+ "a2b81132-2147-4c8e-b250-e6290ed906ea": {
+  "en": "insurance fraud investigator",
+  "es": "investigador de fraudes a seguros/investigadora de fraudes a seguros",
+  "ca": "investigador o investigadora de fraus d'assegurances",
+  "cerca": [
+   "investigador de fraus d'assegurances",
+   "investigadora de fraus d'assegurances"
+  ]
+ },
+ "e91bc34c-0c4f-4ac9-8e2f-8f337d75f9ca": {
+  "en": "loss adjuster",
+  "es": "técnico en seguros especializado en tramitación y gestión de reclamaciones/técnica en seguros especializada en tramitación y gestión de reclamaciones",
+  "ca": "perit o perita d'assegurances",
+  "cerca": [
+   "perit d'assegurances",
+   "perita d'assegurances",
+   "taxador de sinistres",
+   "taxadora de sinistres"
+  ]
+ },
+ "e93b3b49-12e1-4b47-991c-dd4b0aec17d8": {
+  "en": "personal property appraiser",
+  "es": "tasador de bienes personales/tasadora de bienes personales",
+  "ca": "taxador o taxadora de béns mobles",
+  "cerca": [
+   "taxador de béns mobles",
+   "taxadora de béns mobles"
+  ]
+ },
+ "afc5a0f4-42e5-4bfb-910c-2b54b44f99c5": {
+  "en": "property appraiser",
+  "es": "tasador de inmuebles/tasadora de inmuebles",
+  "ca": "taxador o taxadora d'immobles",
+  "cerca": [
+   "taxador d'immobles",
+   "taxadora d'immobles",
+   "perit taxador",
+   "perita taxadora"
+  ]
+ },
+ "bbefa1b2-521e-4d87-a7ad-9bbd0b32e271": {
+  "en": "real estate surveyor",
+  "es": "tasador de bienes inmuebles para tributación/tasadora de bienes inmuebles para tributación",
+  "ca": "taxador o taxadora d'immobles amb finalitats tributàries",
+  "cerca": [
+   "taxador d'immobles amb finalitats tributàries",
+   "taxadora d'immobles amb finalitats tributàries"
+  ]
+ },
+ "a198de8c-24b1-4002-982f-a57ae6d6c19c": {
+  "en": "insurance broker",
+  "es": "corredor de seguros/corredora de seguros",
+  "ca": "corredor o corredora d'assegurances",
+  "cerca": [
+   "corredor d'assegurances",
+   "corredora d'assegurances"
+  ]
+ },
+ "7bcafcd7-3f35-4a72-849c-c92b334927fd": {
+  "en": "insurance risk consultant",
+  "es": "consultor de riesgos para aseguradoras/consultora de riesgos para aseguradoras",
+  "ca": "consultor o consultora de riscos d'assegurances",
+  "cerca": [
+   "consultor de riscos d'assegurances",
+   "consultora de riscos d'assegurances"
+  ]
+ },
+ "e937449a-d9e0-4ab7-9ea5-4d3ac673be6d": {
+  "en": "insurance underwriter",
+  "es": "analista de riesgos en aseguradoras",
+  "ca": "subscriptor o subscriptora d'assegurances",
+  "cerca": [
+   "subscriptor d'assegurances",
+   "subscriptora d'assegurances",
+   "analista de riscos"
+  ]
+ },
+ "4975c4cc-a89f-4ea8-82aa-501258dfb2f9": {
+  "en": "property insurance underwriter",
+  "es": "asesor de seguros/asesora de seguros",
+  "ca": "subscriptor o subscriptora d'assegurances patrimonials",
+  "cerca": [
+   "subscriptor d'assegurances patrimonials",
+   "subscriptora d'assegurances patrimonials",
+   "assessor d'assegurances",
+   "assessora d'assegurances"
+  ]
+ },
+ "14031d4a-6e99-442f-b4fe-18262b6432b2": {
+  "en": "commercial sales representative",
+  "es": "representante comercial",
+  "ca": "representant comercial",
+  "cerca": [
+   "comercial",
+   "agent comercial"
+  ]
+ },
+ "4c6b3657-316e-43b5-872a-ea763411190d": {
+  "en": "electricity sales representative",
+  "es": "comercial de compañías eléctricas",
+  "ca": "comercial d'electricitat",
+  "cerca": [
+   "venedor d'electricitat",
+   "venedora d'electricitat"
+  ]
+ },
+ "ff3a164d-4045-4511-a472-49093dabf9fc": {
+  "en": "renewable energy sales representative",
+  "es": "comercial de compañías eléctricas de energías renovables",
+  "ca": "comercial d'energies renovables"
+ },
+ "bb95ef58-9139-4967-bfc1-da8386a4e672": {
+  "en": "ICT buyer",
+  "es": "comprador de TIC/compradora de TIC",
+  "ca": "comprador o compradora de TIC",
+  "cerca": [
+   "comprador de TIC",
+   "compradora de TIC"
+  ]
+ },
+ "cc844eb8-c81d-40ff-af3d-119700e60f23": {
+  "en": "costume buyer",
+  "es": "comprador de tejidos y material de confección/compradora de tejidos y material de confección",
+  "ca": "comprador o compradora de vestuari",
+  "cerca": [
+   "comprador de vestuari",
+   "compradora de vestuari"
+  ]
+ },
+ "095169ac-feee-4fcf-bff7-222ab6d84bc4": {
+  "en": "green coffee buyer",
+  "es": "comprador/compradora de café verde",
+  "ca": "comprador o compradora de cafè verd",
+  "cerca": [
+   "comprador de cafè verd",
+   "compradora de cafè verd"
+  ]
+ },
+ "dbdc9f7b-31c6-4f21-a9c5-48253bb69c08": {
+  "en": "purchase planner",
+  "es": "encargado de aprovisionamiento de mercaderías/encargada de aprovisionamiento de mercaderías",
+  "ca": "planificador o planificadora de compres",
+  "cerca": [
+   "planificador de compres",
+   "planificadora de compres",
+   "encarregat d'aprovisionament",
+   "encarregada d'aprovisionament"
+  ]
+ },
+ "29fa406d-de89-4515-be8d-0fe7bda993f1": {
+  "en": "purchaser",
+  "es": "jefe de compras/jefa de compras",
+  "ca": "comprador o compradora",
+  "cerca": [
+   "comprador",
+   "compradora",
+   "cap de compres",
+   "responsable de compres"
+  ]
+ },
+ "9b3c6dd8-4d3b-4a12-8bb8-55bb2e92c3a6": {
+  "en": "set buyer",
+  "es": "responsable de compras de decoración, utilería y atrezo escénicos",
+  "ca": "comprador o compradora de decorats i atrezzo",
+  "cerca": [
+   "comprador de decorats i atrezzo",
+   "compradora de decorats i atrezzo",
+   "responsable de compres d'escenografia"
+  ]
+ },
+ "d08b4700-758c-467d-ab77-d5a8029c4070": {
+  "en": "standalone public buyer",
+  "es": "comprador público independiente/compradora pública independiente",
+  "ca": "comprador públic independent o compradora pública independent",
+  "cerca": [
+   "comprador públic independent",
+   "compradora pública independent"
+  ]
+ },
+ "fd1c4e94-25aa-4020-b0ef-0cf5aaf2e4d2": {
+  "en": "textile sourcing merchandiser",
+  "es": "técnico en procesos de confección industrial especializado en compra de materias primas para la fabricación de tejidos/técnica en procesos de confección industrial especializada en compra de materias primas para la fabricación de tejidos",
+  "ca": "tècnic o tècnica de compres de matèries primeres tèxtils",
+  "cerca": [
+   "tècnic de compres de matèries primeres tèxtils",
+   "tècnica de compres de matèries primeres tèxtils"
+  ]
+ },
+ "c3dc576e-2a58-4481-9b6f-9853067af8ea": {
+  "en": "timber trader",
+  "es": "negociante de madera",
+  "ca": "comerciant de fusta"
+ },
+ "2af80b12-a73a-4cc2-8af1-d26a1e60738d": {
+  "en": "commodity broker",
+  "es": "intermediario de comercio/intermediaria de comercio",
+  "ca": "intermediari o intermediària de matèries primeres",
+  "cerca": [
+   "intermediari de matèries primeres",
+   "intermediària de matèries primeres"
+  ]
+ },
+ "e4cdfa86-c3b1-41f1-a4e2-384c73d03bd3": {
+  "en": "commodity trader",
+  "es": "operador en materias primas/operadora en materias primas",
+  "ca": "operador o operadora de matèries primeres",
+  "cerca": [
+   "operador de matèries primeres",
+   "operadora de matèries primeres"
+  ]
+ },
+ "4b72d306-9781-434d-8522-1fcaf892cdce": {
+  "en": "non-vessel operating common carrier",
+  "es": "transitario en operaciones NVOCC/ transitaria en operaciones NVOCC",
+  "ca": "transitari o transitària NVOCC",
+  "cerca": [
+   "transitari NVOCC",
+   "transitària NVOCC"
+  ]
+ },
+ "94adbb11-1c90-4092-ae91-781e8a55865d": {
+  "en": "shipbroker",
+  "es": "agente marítimo",
+  "ca": "corredor o corredora de vaixells",
+  "cerca": [
+   "corredor de vaixells",
+   "corredora de vaixells",
+   "agent marítim",
+   "agent marítima"
+  ]
+ },
+ "e40e4a07-4246-4c6f-a51c-89d35b6fe75e": {
+  "en": "waste broker",
+  "es": "intermediario en la gestión de residuos/intermediaria en la gestión de residuos",
+  "ca": "intermediari o intermediària de residus",
+  "cerca": [
+   "intermediari de residus",
+   "intermediària de residus"
+  ]
+ },
+ "3ac7fbb4-91b2-4d4d-abc8-7a6c55ed648f": {
+  "en": "wholesale merchant",
+  "es": "mayorista",
+  "ca": "majorista",
+  "cerca": [
+   "comerciant a l'engròs",
+   "distribuïdor",
+   "distribuïdora"
+  ]
+ },
+ "eb6e7100-446f-407c-a764-2d65f3ffc7eb": {
+  "en": "wholesale merchant in agricultural machinery and equipment",
+  "es": "mayorista de maquinaria y equipo agrícola",
+  "ca": "majorista de maquinària i equips agrícoles"
+ },
+ "8c0524b8-f878-4c68-8293-698d07c1807c": {
+  "en": "wholesale merchant in agricultural raw materials, seeds and animal feeds",
+  "es": "mayorista de materias primas agrícolas, semillas y piensos",
+  "ca": "majorista de matèries primeres agrícoles, llavors i pinsos"
+ },
+ "e0904e3f-d3e7-4313-8ff9-3facf9fce70d": {
+  "en": "wholesale merchant in beverages",
+  "es": "mayorista de bebidas",
+  "ca": "majorista de begudes"
+ },
+ "c7ffc270-7bd2-4bb1-a51a-4766170d7935": {
+  "en": "wholesale merchant in chemical products",
+  "es": "mayorista de productos químicos",
+  "ca": "majorista de productes químics"
+ },
+ "933a0762-1201-4855-909c-94403f6867a9": {
+  "en": "wholesale merchant in china and other glassware",
+  "es": "mayorista de productos de vidrio y cerámica",
+  "ca": "majorista de porcellana i vidre"
+ },
+ "ceb1a21b-a6d5-49eb-a3f3-d53fec25d5f8": {
+  "en": "wholesale merchant in clothing and footwear",
+  "es": "mayorista de productos textiles, de confección y de calzado",
+  "ca": "majorista de roba i calçat"
+ },
+ "6fc25650-e69b-43c7-b4d5-3ca95acd7696": {
+  "en": "wholesale merchant in coffee, tea, cocoa and spices",
+  "es": "mayorista de café, té, cacao y especias",
+  "ca": "majorista de cafè, te, cacau i espècies"
+ },
+ "35d4ab0d-5a2a-4ed8-b8ba-7169314168f5": {
+  "en": "wholesale merchant in computer peripheral equipment and software",
+  "es": "comerciante mayorista de equipos periféricos y programas informáticos",
+  "ca": "majorista d'equips perifèrics i programari"
+ },
+ "5a2d0031-5dfd-46e8-8eb4-cf1d03876940": {
+  "en": "wholesale merchant in dairy products and edible oils",
+  "es": "mayorista de productos lácteos y aceites comestibles",
+  "ca": "majorista de productes lactis i olis comestibles"
+ },
+ "a0872ef2-ecf2-476d-8390-3e81ae45a411": {
+  "en": "wholesale merchant in electrical household appliances",
+  "es": "mayorista de aparatos electrodomésticos",
+  "ca": "majorista d'electrodomèstics"
+ },
+ "2dcd3361-4c9b-4feb-a561-62257d6b31dd": {
+  "en": "wholesale merchant in electronic and telecommunications equipment and parts",
+  "es": "mayorista de equipos electrónicos y de telecomunicaciones y sus componentes",
+  "ca": "majorista d'equips i components electrònics i de telecomunicacions"
+ },
+ "2ee57107-08c6-4963-bdde-f2ee514e06d5": {
+  "en": "wholesale merchant in fish crustaceans and molluscs",
+  "es": "mayorista de pescado, crustáceos y moluscos",
+  "ca": "majorista de peix, crustacis i mol·luscs"
+ },
+ "f3da16bd-157d-4a48-8a49-33809a8b5d96": {
+  "en": "wholesale merchant in flowers and plants",
+  "es": "mayorista de flores y plantas",
+  "ca": "majorista de flors i plantes"
+ },
+ "fd882949-aad7-42ff-825e-00d49a5ec469": {
+  "en": "wholesale merchant in fruit and vegetables",
+  "es": "mayorista de frutas y verduras",
+  "ca": "majorista de fruita i verdura"
+ },
+ "6648103b-6984-4880-b8c3-eacb9b0d2bc9": {
+  "en": "wholesale merchant in furniture, carpets and lighting equipment",
+  "es": "mayorista de muebles, alfombras y aparatos de iluminación",
+  "ca": "majorista de mobles, catifes i aparells d'il·luminació"
+ },
+ "a5a4e4d6-e705-4b38-96b5-225f8ab01f2c": {
+  "en": "wholesale merchant in hardware, plumbing and heating equipment and supplies",
+  "es": "mayorista de componentes y equipos de ferretería, fontanería y calefacción",
+  "ca": "majorista de ferreteria, lampisteria i equips de calefacció"
+ },
+ "3f0093ab-651b-401a-b542-bba84ff46deb": {
+  "en": "wholesale merchant in hides, skins and leather products",
+  "es": "mayorista de artículos de piel y cuero",
+  "ca": "majorista de pells i articles de cuir"
+ },
+ "1739b07b-7e8f-4dcb-bc59-b5ae18f30077": {
+  "en": "wholesale merchant in household goods",
+  "es": "mayorista de artículos del hogar",
+  "ca": "majorista d'articles per a la llar"
+ },
+ "de50b422-8700-4153-955c-131c3d277738": {
+  "en": "wholesale merchant in live animals",
+  "es": "mayorista de animales vivos",
+  "ca": "majorista d'animals vius"
+ },
+ "98fa571c-dc8f-438f-909f-f426ec322c72": {
+  "en": "wholesale merchant in machine tools",
+  "es": "mayorista de máquinas herramienta",
+  "ca": "majorista de màquines eina"
+ },
+ "650c4c7b-8cd8-4671-a38e-6e37e45e0c8e": {
+  "en": "wholesale merchant in machinery, industrial equipment, ships and aircraft",
+  "es": "mayorista en maquinaria, equipos industriales, buques y aeronaves",
+  "ca": "majorista de maquinària, equips industrials, vaixells i aeronaus"
+ },
+ "58db35e3-fe1f-44d2-8a9e-ab652fc1cec2": {
+  "en": "wholesale merchant in meat and meat products",
+  "es": "mayorista de carne y productos cárnicos",
+  "ca": "majorista de carn i productes carnis"
+ },
+ "b94e2f4c-6604-46a9-bc72-160fc9d2cf36": {
+  "en": "wholesale merchant in metals and metal ores",
+  "es": "mayorista de metales y minerales metálicos",
+  "ca": "majorista de metalls i minerals metàl·lics"
+ },
+ "aaeb2402-2ab3-411f-9a44-8ff4dd092de6": {
+  "en": "wholesale merchant in mining, construction and civil engineering machinery",
+  "es": "mayorista de maquinaria de minería, construcción e ingeniería civil",
+  "ca": "majorista de maquinària per a mineria, construcció i enginyeria civil"
+ },
+ "a486b6eb-207c-4aae-ad0b-397d0744b16f": {
+  "en": "wholesale merchant in office furniture",
+  "es": "mayorista de mobiliario de oficina",
+  "ca": "majorista de mobiliari d'oficina"
+ },
+ "7fddf2b5-1ba7-4327-86f9-e5da8ddb28a6": {
+  "en": "wholesale merchant in office machinery and equipment",
+  "es": "mayorista de maquinaria y equipo de oficina",
+  "ca": "majorista de maquinària i equips d'oficina"
+ },
+ "0a7b874b-e5c0-4dea-8b88-dadba9efee1d": {
+  "en": "wholesale merchant in perfume and cosmetics",
+  "es": "mayorista de perfumes y productos cosméticos",
+  "ca": "majorista de perfumeria i cosmètica"
+ },
+ "484ca14a-8e11-4ae1-ba9c-901cd86df56b": {
+  "en": "wholesale merchant in pharmaceutical goods",
+  "es": "mayorista de productos farmacéuticos",
+  "ca": "majorista de productes farmacèutics"
+ },
+ "6c2b32b4-2f62-4288-a359-3406022c3610": {
+  "en": "wholesale merchant in sugar, chocolate and sugar confectionery",
+  "es": "mayorista de azúcar, chocolate y productos de confitería",
+  "ca": "majorista de sucre, xocolata i confiteria"
+ },
+ "6e6b62d7-4c9c-482a-9d59-7e20de0d8527": {
+  "en": "wholesale merchant in textile industry machinery",
+  "es": "mayorista de maquinaria para la industria textil",
+  "ca": "majorista de maquinària per a la indústria tèxtil"
+ },
+ "a1ccbfc4-3afd-4408-8e5a-41832cdef511": {
+  "en": "wholesale merchant in textiles and textile semi-finished and raw materials",
+  "es": "mayorista de tejidos, materias primas textiles y productos semiacabados textiles",
+  "ca": "majorista de teixits, matèries primeres tèxtils i productes tèxtils semielaborats"
+ },
+ "c871b431-2bef-4824-a504-50b60cf633f7": {
+  "en": "wholesale merchant in tobacco products",
+  "es": "mayorista de productos del tabaco",
+  "ca": "majorista de productes del tabac"
+ },
+ "789a1a35-8e03-42da-857f-4216c4d2ac68": {
+  "en": "wholesale merchant in waste and scrap",
+  "es": "mayorista de residuos y chatarra",
+  "ca": "majorista de residus i ferralla"
+ },
+ "8022c821-1ed0-414e-b440-63cc88943a89": {
+  "en": "wholesale merchant in watches and jewellery",
+  "es": "mayorista de productos de relojería y joyería",
+  "ca": "majorista de rellotgeria i joieria"
+ },
+ "d372e2e4-714a-4127-bb82-6b53eb817410": {
+  "en": "wholesale merchant in wood and construction materials",
+  "es": "mayorista de madera y materiales de construcción",
+  "ca": "majorista de fusta i materials de construcció"
+ },
+ "a3ef0728-7540-4676-ad18-cf0a7913b3ce": {
+  "en": "customs and excise officer",
+  "es": "agente y comisionista de aduanas",
+  "ca": "agent de duanes i impostos especials",
+  "cerca": [
+   "duaner",
+   "duanera"
+  ]
+ },
+ "39803100-c338-4f01-ad2c-085d488920ca": {
+  "en": "forwarding manager",
+  "es": "director de logística/directora de logística",
+  "ca": "director o directora d'expedicions",
+  "cerca": [
+   "director d'expedicions",
+   "directora d'expedicions",
+   "director de logística",
+   "directora de logística",
+   "transitari"
+  ]
+ },
+ "61b859ed-24d8-48cf-9c1b-67d7a6c62bb5": {
+  "en": "import export specialist",
+  "es": "especialista en importación y exportación",
+  "ca": "especialista en importació i exportació",
+  "cerca": [
+   "tècnic de comerç exterior",
+   "tècnica de comerç exterior"
+  ]
+ },
+ "916d989e-0c5b-4c35-8d43-62ba65bebd30": {
+  "en": "import export specialist in agricultural machinery and equipment",
+  "es": "especialista en importación y exportación de maquinaria y equipo agrícola",
+  "ca": "especialista en importació i exportació de maquinària i equips agrícoles"
+ },
+ "322635c9-3d93-4280-a359-0b693df21e93": {
+  "en": "import export specialist in agricultural raw materials, seeds and animal feeds",
+  "es": "especialista en importación y exportación de materias primas agrícolas, semillas, piensos y forrajes",
+  "ca": "especialista en importació i exportació de matèries primeres agrícoles, llavors i pinsos"
+ },
+ "3d2637f9-e56a-4769-b3a9-e413f95c20db": {
+  "en": "import export specialist in beverages",
+  "es": "especialista en importación y exportación de bebidas",
+  "ca": "especialista en importació i exportació de begudes"
+ },
+ "e95ea9ec-3ac6-4a2d-a3cc-f9e8829cf15e": {
+  "en": "import export specialist in chemical products",
+  "es": "especialista en importación y exportación de productos químicos",
+  "ca": "especialista en importació i exportació de productes químics"
+ },
+ "dc6c0b28-adf7-4558-a987-2ef1506ef2d1": {
+  "en": "import export specialist in china and other glassware",
+  "es": "especialista en importación y exportación de productos de vidrio y cerámica",
+  "ca": "especialista en importació i exportació de porcellana i vidre"
+ },
+ "aa8fdeff-ab03-4b99-bdba-2f7a1a5c8946": {
+  "en": "import export specialist in clothing and footwear",
+  "es": "especialista en importación y exportación de calzado y prendas de vestir",
+  "ca": "especialista en importació i exportació de roba i calçat"
+ },
+ "f3d2074e-3f44-45b0-b896-5ee5629a23c1": {
+  "en": "import export specialist in coffee, tea, cocoa and spices",
+  "es": "especialista en importación y exportación de café, té, cacao y especias",
+  "ca": "especialista en importació i exportació de cafè, te, cacau i espècies"
+ },
+ "83b30677-6468-4a04-b20c-15daf6bc8fb5": {
+  "en": "import export specialist in computers, peripheral equipment and software",
+  "es": "especialista en importación y exportación de ordenadores, equipos periféricos y programas informáticos",
+  "ca": "especialista en importació i exportació d'ordinadors, equips perifèrics i programari"
+ },
+ "f738f568-b4ff-4f23-acb7-5f99d9a3b393": {
+  "en": "import export specialist in dairy products and edible oils",
+  "es": "especialista en importación y exportación de productos lácteos y aceites comestibles",
+  "ca": "especialista en importació i exportació de productes lactis i olis comestibles"
+ },
+ "e763dfa6-924d-493b-892a-6435e0cffe70": {
+  "en": "import export specialist in electrical household appliances",
+  "es": "especialista en importación y exportación de aparatos electrodomésticos",
+  "ca": "especialista en importació i exportació d'electrodomèstics"
+ },
+ "d694b54f-208a-4154-9fe1-d3d335992467": {
+  "en": "import export specialist in electronic and telecommunications equipment",
+  "es": "especialista en importación y exportación de equipos electrónicos y de telecomunicaciones y sus componentes",
+  "ca": "especialista en importació i exportació d'equips electrònics i de telecomunicacions"
+ },
+ "b789dae6-6c77-4f46-9253-098c424c92f2": {
+  "en": "import export specialist in fish, crustaceans and molluscs",
+  "es": "especialista en importación y exportación de pescado, crustáceos y moluscos",
+  "ca": "especialista en importació i exportació de peix, crustacis i mol·luscs"
+ },
+ "3f2e63fb-dc50-4370-9f6a-85ddc338dcde": {
+  "en": "import export specialist in flowers and plants",
+  "es": "especialista en importación y exportación de flores y plantas",
+  "ca": "especialista en importació i exportació de flors i plantes"
+ },
+ "39b4e367-94b5-49fe-bcd7-4b116865ca59": {
+  "en": "import export specialist in fruit and vegetables",
+  "es": "especialista en importación y exportación de frutas y verduras",
+  "ca": "especialista en importació i exportació de fruita i verdura"
+ },
+ "99d97310-29ea-443e-96a1-892c8d86ce54": {
+  "en": "import export specialist in furniture, carpets and lighting equipment",
+  "es": "especialista en importación y exportación de muebles, alfombras y aparatos de iluminación",
+  "ca": "especialista en importació i exportació de mobles, catifes i aparells d'il·luminació"
+ },
+ "3ae7c42b-7929-402f-bcbc-882b8679abf4": {
+  "en": "import export specialist in hardware, plumbing and heating equipment",
+  "es": "especialista en importación y exportación de componentes y equipos de ferretería, fontanería y calefacción",
+  "ca": "especialista en importació i exportació de ferreteria, lampisteria i equips de calefacció"
+ },
+ "f97dedb0-da68-4fc3-8bcc-3f4025ccacd3": {
+  "en": "import export specialist in hides, skins and leather products",
+  "es": "especialista en importación y exportación de artículos de piel y cuero",
+  "ca": "especialista en importació i exportació de pells i articles de cuir"
+ },
+ "64421dde-df97-4c42-a25a-b3bc55b39ad6": {
+  "en": "import export specialist in household goods",
+  "es": "especialista en importación y exportación de artículos del hogar",
+  "ca": "especialista en importació i exportació d'articles per a la llar"
+ },
+ "8099a96a-753b-49fc-a36a-d70b8aa9fdcf": {
+  "en": "import export specialist in live animals",
+  "es": "especialista en importación y exportación de animales vivos",
+  "ca": "especialista en importació i exportació d'animals vius"
+ },
+ "ef937393-3382-438d-b570-399d44b5a41c": {
+  "en": "import export specialist in machine tools",
+  "es": "especialista en importación y exportación de máquinas herramientas",
+  "ca": "especialista en importació i exportació de màquines eina"
+ },
+ "b53209fa-ba54-4a7a-b71c-bcc8014053ec": {
+  "en": "import export specialist in machinery, industrial equipment, ships and aircraft",
+  "es": "especialista en importación y exportación de maquinaria, equipos industriales, buques y aeronaves",
+  "ca": "especialista en importació i exportació de maquinària, equips industrials, vaixells i aeronaus"
+ },
+ "33cd8ff4-62f2-4a3f-b053-6e009ecef6da": {
+  "en": "import export specialist in meat and meat products",
+  "es": "especialista en importación y exportación de carne y productos cárnicos",
+  "ca": "especialista en importació i exportació de carn i productes carnis"
+ },
+ "e7117cdc-ee3d-45b0-9680-6b3a60c7c9b3": {
+  "en": "import export specialist in metals and metal ores",
+  "es": "especialista en importación y exportación de metales y minerales metálicos",
+  "ca": "especialista en importació i exportació de metalls i minerals metàl·lics"
+ },
+ "ba1e5427-46e0-4b6c-b196-5312d136dd3b": {
+  "en": "import export specialist in mining, construction, civil engineering machinery",
+  "es": "especialista en importación y exportación de maquinaria de la minería, construcción e ingeniería civil",
+  "ca": "especialista en importació i exportació de maquinària per a mineria, construcció i enginyeria civil"
+ },
+ "621b7aa1-b678-49ee-8caa-91b496f8bc5b": {
+  "en": "import export specialist in office furniture",
+  "es": "especialista en importación y exportación de mobiliario de oficina",
+  "ca": "especialista en importació i exportació de mobiliari d'oficina"
+ },
+ "c143d51a-5267-41a8-a73b-9022cf74c495": {
+  "en": "import export specialist in office machinery and equipment",
+  "es": "especialista en importación y exportación de maquinaria y equipos de oficina",
+  "ca": "especialista en importació i exportació de maquinària i equips d'oficina"
+ },
+ "ddac39cf-5d8b-416a-b24b-9ce3a8a4a668": {
+  "en": "import export specialist in perfume and cosmetics",
+  "es": "especialista en importación y exportación de productos de perfumería y cosmética",
+  "ca": "especialista en importació i exportació de perfumeria i cosmètica"
+ },
+ "98588703-5f5c-41c6-a240-3411b6518b83": {
+  "en": "import export specialist in pharmaceutical goods",
+  "es": "experto en importación y exportación de productos farmacéuticos/experta en importación y exportación de productos farmacéuticos",
+  "ca": "especialista en importació i exportació de productes farmacèutics"
+ },
+ "72d4b5a3-5458-41e5-8b4e-cb4fb3fd0fbc": {
+  "en": "import export specialist in sugar, chocolate and sugar confectionery",
+  "es": "especialista en importación y exportación de azúcar, chocolate y productos de confitería",
+  "ca": "especialista en importació i exportació de sucre, xocolata i confiteria"
+ },
+ "f34cad67-3cd9-4d31-8dde-e439ac720136": {
+  "en": "import export specialist in textile industry machinery",
+  "es": "especialista en importación y exportación de maquinaria para la industria textil",
+  "ca": "especialista en importació i exportació de maquinària per a la indústria tèxtil"
+ },
+ "e1fdd92c-46bd-45a0-8672-7f500c950cb0": {
+  "en": "import export specialist in textiles and textile semi-finished and raw materials",
+  "es": "especialista en importación y exportación de textiles",
+  "ca": "especialista en importació i exportació de teixits, matèries primeres tèxtils i productes tèxtils semielaborats"
+ },
+ "d907b046-682b-45fa-bdd0-d2ed7a382670": {
+  "en": "import export specialist in tobacco products",
+  "es": "especialista en importación y exportación de productos del tabaco",
+  "ca": "especialista en importació i exportació de productes del tabac"
+ },
+ "d3ac4c05-79e2-42da-b8c6-e55765aee381": {
+  "en": "import export specialist in waste and scrap",
+  "es": "especialista en importación y exportación de residuos y chatarra",
+  "ca": "especialista en importació i exportació de residus i ferralla"
+ },
+ "891af43e-0946-4fa9-8115-a2b9be849cb0": {
+  "en": "import export specialist in watches and jewellery",
+  "es": "experto en importación y exportación de joyería/experta en importación y exportación de joyería",
+  "ca": "especialista en importació i exportació de rellotgeria i joieria"
+ },
+ "31f49d76-b2e4-4313-aeba-90650258dda9": {
+  "en": "import export specialist in wood and construction materials",
+  "es": "especialista en importación y exportación de madera y materiales de construcción",
+  "ca": "especialista en importació i exportació de fusta i materials de construcció"
+ },
+ "56fa783a-cca4-42ef-8862-1fb6e43f215c": {
+  "en": "international forwarding operations coordinator",
+  "es": "coordinador de operaciones de transporte internacional/coordinadora de operaciones de transporte internacional",
+  "ca": "coordinador o coordinadora d'operacions de transport internacional",
+  "cerca": [
+   "coordinador d'operacions de transport internacional",
+   "coordinadora d'operacions de transport internacional"
+  ]
+ },
+ "8bc845cb-0702-47e4-aabc-4036032b0a8d": {
+  "en": "shipping agent",
+  "es": "consignatario/consignataria",
+  "ca": "consignatari o consignatària de vaixells",
+  "cerca": [
+   "consignatari de vaixells",
+   "consignatària de vaixells",
+   "agent marítim",
+   "agent marítima"
+  ]
+ },
+ "84931290-ad27-45ad-b611-9556c5facbdb": {
+  "en": "event assistant",
+  "es": "asistente de organización de eventos",
+  "ca": "auxiliar d'organització d'esdeveniments"
+ },
+ "1b38a27d-ef98-4d9f-b1b2-8c109bf47e79": {
+  "en": "event manager",
+  "es": "organizador de conferencias y eventos/organizadora de conferencias y eventos",
+  "ca": "organitzador o organitzadora d'esdeveniments",
+  "cerca": [
+   "organitzador d'esdeveniments",
+   "organitzadora d'esdeveniments",
+   "organitzador de congressos",
+   "organitzadora de congressos",
+   "event manager"
+  ]
+ },
+ "be54b8da-bc71-40f0-b150-45c5e0769375": {
+  "en": "venue director",
+  "es": "responsable de eventos",
+  "ca": "director o directora de recinte d'esdeveniments",
+  "cerca": [
+   "director de recinte d'esdeveniments",
+   "directora de recinte d'esdeveniments",
+   "responsable d'esdeveniments"
+  ]
+ },
+ "35bedc78-1c15-4db7-9c6d-c55e9b5c7b54": {
+  "en": "venue programmer",
+  "es": "gestor cultural/gestora cultural",
+  "ca": "programador o programadora cultural",
+  "cerca": [
+   "programador cultural",
+   "programadora cultural",
+   "gestor cultural",
+   "gestora cultural"
+  ]
+ },
+ "6662e56e-bc3d-4d9b-bed2-79d510d7c4ff": {
+  "en": "wedding planner",
+  "es": "organizador de bodas/organizadora de bodas",
+  "ca": "organitzador o organitzadora de casaments",
+  "cerca": [
+   "organitzador de casaments",
+   "organitzadora de casaments",
+   "wedding planner"
+  ]
+ },
+ "42a96d07-1e1d-49ae-9399-c1f4be27ddea": {
+  "en": "employment agent",
+  "es": "agente de empleo",
+  "ca": "agent d'ocupació",
+  "cerca": [
+   "tècnic d'inserció laboral",
+   "tècnica d'inserció laboral"
+  ]
+ },
+ "dd935705-d703-40ba-9ba7-2a8a2b7651b4": {
+  "en": "housing manager",
+  "es": "administrador de fincas/administradora de fincas",
+  "ca": "gestor o gestora d'habitatges",
+  "cerca": [
+   "gestor d'habitatges",
+   "gestora d'habitatges",
+   "administrador de finques",
+   "administradora de finques"
+  ]
+ },
+ "d261a6a4-7ea7-4295-a84e-f4b1a56990d7": {
+  "en": "letting agent",
+  "es": "agente inmobiliario especializado en alquiler de propiedades/agente inmobiliaria especializada en alquiler de propiedades",
+  "ca": "agent de lloguers immobiliaris",
+  "cerca": [
+   "agent immobiliari",
+   "agent immobiliària"
+  ]
+ },
+ "b915ab4a-f7b1-44bc-a5a4-585e91d31dfd": {
+  "en": "property acquisitions manager",
+  "es": "agente inmobiliario especializado en compraventa/agente inmobiliaria especializada en compraventa",
+  "ca": "gestor o gestora d'adquisicions immobiliàries",
+  "cerca": [
+   "gestor d'adquisicions immobiliàries",
+   "gestora d'adquisicions immobiliàries"
+  ]
+ },
+ "8ec8df02-e9dd-43b7-b416-5846ae0414ab": {
+  "en": "real estate agent",
+  "es": "agente inmobiliario/agente inmobiliaria",
+  "ca": "agent immobiliari o immobiliària",
+  "cerca": [
+   "agent immobiliari",
+   "agent immobiliària",
+   "API"
+  ]
+ },
+ "7e46c066-2b98-4eaf-bed6-9848c79902e0": {
+  "en": "real estate investor",
+  "es": "inversor inmobiliario/inversora inmobiliaria",
+  "ca": "inversor immobiliari o inversora immobiliària",
+  "cerca": [
+   "inversor immobiliari",
+   "inversora immobiliària"
+  ]
+ },
+ "cee31c49-abe9-4f29-ad10-5eefe63f2a57": {
+  "en": "real estate leasing manager",
+  "es": "gestor de arrendamientos/gestora de arrendamientos",
+  "ca": "gestor o gestora d'arrendaments immobiliaris",
+  "cerca": [
+   "gestor d'arrendaments immobiliaris",
+   "gestora d'arrendaments immobiliaris"
+  ]
+ },
+ "0f5b4653-50b2-413a-826d-39d447480c21": {
+  "en": "real estate manager",
+  "es": "director de agencia inmobiliaria/directora de agencia inmobiliaria",
+  "ca": "director o directora d'agència immobiliària",
+  "cerca": [
+   "director d'agència immobiliària",
+   "directora d'agència immobiliària"
+  ]
+ },
+ "b42d8731-386b-4d34-a824-4b736feee1e5": {
+  "en": "title closer",
+  "es": "asesor jurídico en transacciones inmobiliarias/asesora jurídica en transacciones inmobiliarias",
+  "ca": "assessor jurídic o assessora jurídica en transaccions immobiliàries",
+  "cerca": [
+   "assessor jurídic en transaccions immobiliàries",
+   "assessora jurídica en transaccions immobiliàries"
+  ]
+ },
+ "f5332f2d-3119-4194-8b5c-d0a5d97f55ef": {
+  "en": "advertising sales agent",
+  "es": "comercial de espacios publicitarios",
+  "ca": "comercial d'espais publicitaris",
+  "cerca": [
+   "agent de publicitat"
+  ]
+ },
+ "f1ecc3c4-8212-4386-871a-6fda1b5b4d91": {
+  "en": "auctioneer",
+  "es": "subastador/subastadora",
+  "ca": "subhastador o subhastadora",
+  "cerca": [
+   "subhastador",
+   "subhastadora"
+  ]
+ },
+ "5a8835bf-65c7-48e3-ab2f-7ad98b3fdb59": {
+  "en": "intellectual property consultant",
+  "es": "consultor sobre propiedad intelectual/consultora sobre propiedad intelectual",
+  "ca": "consultor o consultora en propietat intel·lectual",
+  "cerca": [
+   "consultor en propietat intel·lectual",
+   "consultora en propietat intel·lectual"
+  ]
+ },
+ "21ae429f-a152-46a6-a73c-9ec65c7803f0": {
+  "en": "promoter",
+  "es": "organizador de espectáculos/organizadora de espectáculos",
+  "ca": "promotor o promotora d'espectacles",
+  "cerca": [
+   "promotor d'espectacles",
+   "promotora d'espectacles"
+  ]
+ },
+ "1da55a33-09b3-4ac7-818e-2a0fea68cecc": {
+  "en": "publishing rights manager",
+  "es": "agente de la propiedad intelectual",
+  "ca": "gestor o gestora de drets d'edició",
+  "cerca": [
+   "gestor de drets d'edició",
+   "gestora de drets d'edició",
+   "agent literari",
+   "agent literària"
+  ]
+ },
+ "2049d7ef-9ebe-41ae-b8b5-e97b77ee58a2": {
+  "en": "relocation officer",
+  "es": "consultor de traslado de empresas/consultora de traslado de empresas",
+  "ca": "consultor o consultora de trasllats",
+  "cerca": [
+   "consultor de trasllats",
+   "consultora de trasllats",
+   "gestor de reubicació",
+   "gestora de reubicació"
+  ]
+ },
+ "c85e39a4-2c40-413f-a171-45907ecdd599": {
+  "en": "talent agent",
+  "es": "representante artístico y deportivo",
+  "ca": "representant artístic o artística",
+  "cerca": [
+   "representant artístic",
+   "representant artística",
+   "agent artístic",
+   "agent artística",
+   "mànager"
+  ]
+ },
+ "3ae4fd99-814a-4d06-a7db-5ee680c22e26": {
+  "en": "tourism contract negotiator",
+  "es": "responsable de contratación turística",
+  "ca": "negociador o negociadora de contractes turístics",
+  "cerca": [
+   "negociador de contractes turístics",
+   "negociadora de contractes turístics"
+  ]
+ },
+ "30ca97f4-a4fd-4189-a781-ac08f6b09b78": {
+  "en": "call centre analyst",
+  "es": "analista de datos en centro de llamadas",
+  "ca": "analista de centre d'atenció telefònica",
+  "cerca": [
+   "analista de call center"
+  ]
+ },
+ "580c98d4-fb97-4597-864c-54140f058f1b": {
+  "en": "call centre quality auditor",
+  "es": "analista de calidad en centro de llamadas",
+  "ca": "auditor o auditora de qualitat de centre d'atenció telefònica",
+  "cerca": [
+   "auditor de qualitat de centre d'atenció telefònica",
+   "auditora de qualitat de centre d'atenció telefònica"
+  ]
+ },
+ "6aa78e46-ce22-421f-8a75-e915ac63c9d0": {
+  "en": "call centre supervisor",
+  "es": "supervisor de centro de llamadas/supervisora de centro de llamadas",
+  "ca": "supervisor o supervisora de centre d'atenció telefònica",
+  "cerca": [
+   "supervisor de centre d'atenció telefònica",
+   "supervisora de centre d'atenció telefònica",
+   "supervisor de call center",
+   "supervisora de call center"
+  ]
+ },
+ "9d2aae3e-cbfe-409f-86cc-7cef9cd0435a": {
+  "en": "contact centre supervisor",
+  "es": "supervisor de centro de atención al cliente/supervisora de centro de atención al cliente",
+  "ca": "supervisor o supervisora de centre de contacte",
+  "cerca": [
+   "supervisor de centre de contacte",
+   "supervisora de centre de contacte",
+   "supervisor d'atenció al client",
+   "supervisora d'atenció al client"
+  ]
+ },
+ "af355ac4-dd89-44df-99a6-bba70202d6fe": {
+  "en": "data entry supervisor",
+  "es": "supervisor de operaciones de introducción de datos/supervisora de operaciones de introducción de datos",
+  "ca": "supervisor o supervisora d'introducció de dades",
+  "cerca": [
+   "supervisor d'introducció de dades",
+   "supervisora d'introducció de dades"
+  ]
+ },
+ "0deaceea-69d8-4304-bc80-0b3d0491a241": {
+  "en": "field survey manager",
+  "es": "responsable de estudios de campo",
+  "ca": "responsable d'estudis de camp"
+ },
+ "6e6839b6-099c-4802-906e-7f2c8203ee69": {
+  "en": "office manager",
+  "es": "director de departamento de administración/directora de departamento de administración",
+  "ca": "cap d'oficina",
+  "cerca": [
+   "responsable d'administració",
+   "office manager"
+  ]
+ },
+ "578470d7-1848-44cd-a769-96cdd64b2c37": {
+  "en": "civil registrar",
+  "es": "empleado administrativo de registro civil/empleada administrativa de registro civil",
+  "ca": "encarregat o encarregada del registre civil",
+  "cerca": [
+   "encarregat del registre civil",
+   "encarregada del registre civil",
+   "funcionari del registre civil",
+   "funcionària del registre civil"
+  ]
+ },
+ "0264b794-3771-47aa-a675-78bf13b62ee7": {
+  "en": "legal administrative assistant",
+  "es": "empleado administrativo en el ámbito jurídico-legal/empleada administrativo en el ámbito jurídico-legal",
+  "ca": "administratiu o administrativa de l'àmbit jurídic",
+  "cerca": [
+   "administratiu de l'àmbit jurídic",
+   "administrativa de l'àmbit jurídic",
+   "administratiu de despatx d'advocats",
+   "administrativa de despatx d'advocats"
+  ]
+ },
+ "044d78cc-f62f-4532-83a5-8e04f2889652": {
+  "en": "administrative assistant",
+  "es": "empleado administrativo/empleada administrativa",
+  "ca": "assistent administratiu o administrativa",
+  "cerca": [
+   "assistent administratiu",
+   "assistent administrativa",
+   "administratiu",
+   "administrativa",
+   "auxiliar administrativa"
+  ]
+ },
+ "ac60ed89-da6d-4f1a-93ee-1031789c7796": {
+  "en": "court reporter",
+  "es": "taquígrafo de tribunal/taquígrafa de tribunal",
+  "ca": "taquígraf o taquígrafa judicial",
+  "cerca": [
+   "taquígraf judicial",
+   "taquígrafa judicial",
+   "estenotipista"
+  ]
+ },
+ "bcba793e-44fe-45eb-b0fb-56772529cbab": {
+  "en": "editorial assistant",
+  "es": "asistente editorial",
+  "ca": "assistent editorial",
+  "cerca": [
+   "auxiliar editorial"
+  ]
+ },
+ "55b4faa3-286f-4fc8-ac67-8bbb97d08820": {
+  "en": "education administrator",
+  "es": "administrador de centro educativo/administradora de centro educativo",
+  "ca": "administrador o administradora de centre educatiu",
+  "cerca": [
+   "administrador de centre educatiu",
+   "administradora de centre educatiu"
+  ]
+ },
+ "2a04a1df-a3b9-403e-a245-e7f93fdddd44": {
+  "en": "executive assistant",
+  "es": "asistente de dirección",
+  "ca": "assistent de direcció",
+  "cerca": [
+   "secretari de direcció",
+   "secretària de direcció"
+  ]
+ },
+ "1d6fbb43-f4c7-4839-8099-55eae5d424a5": {
+  "en": "fundraising assistant",
+  "es": "asistente administrativo para campañas de recaudación de fondos/asistente administrativa para campañas de recaudación de fondos",
+  "ca": "assistent de captació de fons"
+ },
+ "fcaab37b-ada2-4832-a2fd-9d64362e0280": {
+  "en": "international student exchange coordinator",
+  "es": "coordinador de programas internacionales de intercambio de alumnos/coordinadora de programas internacionales de intercambio de alumnos",
+  "ca": "coordinador o coordinadora de programes internacionals d'intercanvi d'estudiants",
+  "cerca": [
+   "coordinador de programes internacionals d'intercanvi d'estudiants",
+   "coordinadora de programes internacionals d'intercanvi d'estudiants"
+  ]
+ },
+ "8cce40c1-4479-47e7-b5fc-c976631d919f": {
+  "en": "management assistant",
+  "es": "asistente de gestión",
+  "ca": "assistent de gestió"
+ },
+ "c9b2b0a7-0adc-4ca7-bf7c-dc95e18aeac7": {
+  "en": "procurement support officer",
+  "es": "responsable de apoyo a la contratación",
+  "ca": "tècnic o tècnica de suport a la contractació",
+  "cerca": [
+   "tècnic de suport a la contractació",
+   "tècnica de suport a la contractació"
+  ]
+ },
+ "5ccb2c34-e860-43a5-9869-342487518115": {
+  "en": "project support officer",
+  "es": "responsable de apoyo para proyectos",
+  "ca": "tècnic o tècnica de suport a projectes",
+  "cerca": [
+   "tècnic de suport a projectes",
+   "tècnica de suport a projectes"
+  ]
+ },
+ "42c769cd-4c60-4bac-94d2-29a492b82b74": {
+  "en": "scopist",
+  "es": "corrector de textos taquigráficos de tribunales/correctora de textos taquigráficos de tribunales",
+  "ca": "corrector o correctora de transcripcions judicials",
+  "cerca": [
+   "corrector de transcripcions judicials",
+   "correctora de transcripcions judicials"
+  ]
+ },
+ "c8b296be-54ae-48cf-be21-031fa8457937": {
+  "en": "supply chain assistant",
+  "es": "asistente ejecutivo para la cadena de suministro/asistente ejecutiva para la cadena de suministro",
+  "ca": "assistent de la cadena de subministrament"
+ },
+ "045f05f2-4ff8-46b2-9d08-e12a81657498": {
+  "en": "medical administrative assistant",
+  "es": "administrativo de centro médico/administrativa de centro médico",
+  "ca": "administratiu o administrativa de centre mèdic",
+  "cerca": [
+   "administratiu de centre mèdic",
+   "administrativa de centre mèdic",
+   "administratiu sanitari",
+   "administrativa sanitària"
+  ]
+ },
+ "8c8b5cba-14b2-4728-b22c-eb90f1786e00": {
+  "en": "medical practice manager",
+  "es": "gerente de centro hospitalario",
+  "ca": "gerent de centre mèdic"
+ },
+ "5d5fde2c-47ce-4dcd-99f0-ba651b7b908f": {
+  "en": "medical transcriptionist",
+  "es": "transcriptor médico/transcriptora médica",
+  "ca": "transcriptor mèdic o transcriptora mèdica",
+  "cerca": [
+   "transcriptor mèdic",
+   "transcriptora mèdica"
+  ]
+ },
+ "5f16819d-50b9-475b-a2d8-607ee6d99a9d": {
+  "en": "customs officer",
+  "es": "inspector de aduanas/inspectora de aduanas",
+  "ca": "inspector o inspectora de duanes",
+  "cerca": [
+   "inspector de duanes",
+   "inspectora de duanes",
+   "duaner",
+   "duanera"
+  ]
+ },
+ "933d02c0-3dfa-418f-9c2d-470b525cc42c": {
+  "en": "hand luggage inspector",
+  "es": "controlador de equipaje de mano/controladora de equipaje de mano",
+  "ca": "controlador o controladora d'equipatge de mà",
+  "cerca": [
+   "controlador d'equipatge de mà",
+   "controladora d'equipatge de mà"
+  ]
+ },
+ "6296faea-1909-4943-b0e0-662b43ad855d": {
+  "en": "immigration officer",
+  "es": "agente de inmigración",
+  "ca": "agent d'immigració"
+ },
+ "4a39fddb-17e7-4431-be03-613edab8d1c8": {
+  "en": "tax compliance officer",
+  "es": "agente tributario/agente tributaria",
+  "ca": "agent tributari o tributària",
+  "cerca": [
+   "agent tributari",
+   "agent tributària"
+  ]
+ },
+ "c766198e-5b9c-4c85-9fef-be27c783ab19": {
+  "en": "tax inspector",
+  "es": "inspector de Hacienda/inspectora de Hacienda",
+  "ca": "inspector o inspectora d'Hisenda",
+  "cerca": [
+   "inspector d'Hisenda",
+   "inspectora d'Hisenda",
+   "inspector tributari",
+   "inspectora tributària"
+  ]
+ },
+ "6724e558-2d75-4116-a473-91a4c14d4c69": {
+  "en": "pensions administrator",
+  "es": "administrador de pensiones/administradora de pensiones",
+  "ca": "administrador o administradora de pensions",
+  "cerca": [
+   "administrador de pensions",
+   "administradora de pensions",
+   "gestor de pensions",
+   "gestora de pensions"
+  ]
+ },
+ "2c83f279-a1d1-4c9f-a6aa-5e5ee1850e46": {
+  "en": "social security inspector",
+  "es": "inspector de la Seguridad Social/inspectora de la Seguridad Social",
+  "ca": "inspector o inspectora de la Seguretat Social",
+  "cerca": [
+   "inspector de la Seguretat Social",
+   "inspectora de la Seguretat Social"
+  ]
+ },
+ "4d750b7f-f40d-447c-ba90-f5fb0ee9ef27": {
+  "en": "social security officer",
+  "es": "técnico en prestaciones sociales/técnica en prestaciones sociales",
+  "ca": "tècnic o tècnica en prestacions socials",
+  "cerca": [
+   "tècnic en prestacions socials",
+   "tècnica en prestacions socials"
+  ]
+ },
+ "e19fe26f-0759-4bb1-af71-5bbecf3df69f": {
+  "en": "immigration adviser",
+  "es": "asesor sobre temas de inmigración/asesora sobre temas de inmigración",
+  "ca": "assessor o assessora en immigració",
+  "cerca": [
+   "assessor en immigració",
+   "assessora en immigració"
+  ]
+ },
+ "39c89133-bd2a-45db-b3eb-529b94daeeaf": {
+  "en": "licensing officer",
+  "es": "tramitador de permisos y licencias/tramitadora de permisos y licencias",
+  "ca": "tramitador o tramitadora de permisos i llicències",
+  "cerca": [
+   "tramitador de permisos i llicències",
+   "tramitadora de permisos i llicències"
+  ]
+ },
+ "aaf732b5-ee19-4c82-a08f-700fb98f5ca7": {
+  "en": "passport officer",
+  "es": "agente de control de pasaportes",
+  "ca": "agent de control de passaports"
+ },
+ "3cee6bea-4a19-4511-9bbb-fdf820857555": {
+  "en": "criminal investigator",
+  "es": "agente de investigación criminal",
+  "ca": "agent d'investigació criminal"
+ },
+ "3880e9e8-bc2b-48d9-8afc-a0f258c1c4b0": {
+  "en": "police detective",
+  "es": "inspector de policía/inspectora de policía",
+  "ca": "inspector o inspectora de policia",
+  "cerca": [
+   "inspector de policia",
+   "inspectora de policia",
+   "investigador policial",
+   "investigadora policial"
+  ]
+ },
+ "ce2b8609-34c7-40d3-a4f7-581c76bd258a": {
+  "en": "police inspector",
+  "es": "comisario de policía/comisaria de policía",
+  "ca": "comissari o comissària de policia",
+  "cerca": [
+   "comissari de policia",
+   "comissària de policia"
+  ]
+ },
+ "715b902f-b1b6-4366-afc6-ddb8ab715229": {
+  "en": "agricultural inspector",
+  "es": "inspector agropecuario/inspectora agropecuaria",
+  "ca": "inspector o inspectora agrícola",
+  "cerca": [
+   "inspector agrícola",
+   "inspectora agrícola"
+  ]
+ },
+ "cb60beab-7afb-4e99-8162-221abea68e6d": {
+  "en": "consumer rights advisor",
+  "es": "asesor sobre derechos del consumidor/asesora sobre derechos del consumidor",
+  "ca": "assessor o assessora en drets de consum",
+  "cerca": [
+   "assessor en drets de consum",
+   "assessora en drets de consum"
+  ]
+ },
+ "c3fc5265-6333-483f-9339-b4b860efa08d": {
+  "en": "fisheries observer",
+  "es": "observador de pesca/observadora de pesca",
+  "ca": "observador o observadora de pesca",
+  "cerca": [
+   "observador de pesca",
+   "observadora de pesca"
+  ]
+ },
+ "6c7d333a-b2a9-4325-b25b-566d1ecc956d": {
+  "en": "forestry inspector",
+  "es": "inspector forestal/inspectora forestal",
+  "ca": "inspector o inspectora forestal",
+  "cerca": [
+   "inspector forestal",
+   "inspectora forestal"
+  ]
+ },
+ "50609eb5-9957-4cbf-9b91-6f46ce49cfad": {
+  "en": "freight inspector",
+  "es": "inspector de carga y flete/inspectora de carga y flete",
+  "ca": "inspector o inspectora de càrregues",
+  "cerca": [
+   "inspector de càrregues",
+   "inspectora de càrregues"
+  ]
+ },
+ "379a4f3f-4985-4764-8b2f-037946da855d": {
+  "en": "gaming inspector",
+  "es": "inspector de juegos de azar/inspectora de juegos de azar",
+  "ca": "inspector o inspectora de jocs d'atzar",
+  "cerca": [
+   "inspector de jocs d'atzar",
+   "inspectora de jocs d'atzar"
+  ]
+ },
+ "27c5097e-a2a3-4b2e-82a6-3b874ebfb092": {
+  "en": "marine cargo inspector",
+  "es": "inspector de buque de carga/inspectora de buque de carga",
+  "ca": "inspector o inspectora de càrrega marítima",
+  "cerca": [
+   "inspector de càrrega marítima",
+   "inspectora de càrrega marítima"
+  ]
+ },
+ "d9f67d41-5e35-49c1-82a4-05ed94fbc3ab": {
+  "en": "weights and measures inspector",
+  "es": "inspector de pesos y medidas/inspectora de pesos y medidas",
+  "ca": "inspector o inspectora de pesos i mesures",
+  "cerca": [
+   "inspector de pesos i mesures",
+   "inspectora de pesos i mesures",
+   "inspector de metrologia",
+   "inspectora de metrologia"
+  ]
+ },
+ "bac62d45-bb74-45fa-9b38-a3ebf2095212": {
+  "en": "case administrator",
+  "es": "letrado de la Administración de Justicia para gestión procesal y administrativa/letrada de la Administración de Justicia para gestión procesal y administrativa",
+  "ca": "lletrat o lletrada de l'Administració de Justícia",
+  "cerca": [
+   "lletrat de l'Administració de Justícia",
+   "lletrada de l'Administració de Justícia",
+   "secretari judicial",
+   "secretària judicial"
+  ]
+ },
+ "a9411821-4f54-406e-ba37-4c6e5a39f9fe": {
+  "en": "conveyance clerk",
+  "es": "empleado responsable de transmisiones patrimoniales/empleada responsable de transmisiones patrimoniales",
+  "ca": "empleat o empleada de transmissions patrimonials",
+  "cerca": [
+   "empleat de transmissions patrimonials",
+   "empleada de transmissions patrimonials"
+  ]
+ },
+ "a7f63810-a21a-4e7e-8aa2-6637d14ea3c1": {
+  "en": "court administrative officer",
+  "es": "empleado de tramitación judicial/empleada de tramitación judicial",
+  "ca": "funcionari o funcionària de tramitació processal",
+  "cerca": [
+   "funcionari de tramitació processal",
+   "funcionària de tramitació processal",
+   "tramitador processal",
+   "tramitadora processal"
+  ]
+ },
+ "5e175ee2-6b07-4f1d-8f5e-962c36ab7bb6": {
+  "en": "court bailiff",
+  "es": "auxiliar judicial",
+  "ca": "auxiliar judicial"
+ },
+ "0f63619d-63ea-4345-81f5-4673353fe8d2": {
+  "en": "court clerk",
+  "es": "gestor procesal/gestora procesal",
+  "ca": "gestor o gestora processal",
+  "cerca": [
+   "gestor processal",
+   "gestora processal"
+  ]
+ },
+ "b471350e-23ce-4789-a821-5500b28cffe1": {
+  "en": "court enforcement officer",
+  "es": "agente judicial",
+  "ca": "agent judicial",
+  "cerca": [
+   "agent d'execució judicial"
+  ]
+ },
+ "f634ce9b-68a5-4a8a-af4a-ed13fc0deba9": {
+  "en": "justice of the peace",
+  "es": "juez de paz",
+  "ca": "jutge o jutgessa de pau",
+  "cerca": [
+   "jutge de pau",
+   "jutgessa de pau"
+  ]
+ },
+ "929ef41d-afd0-4d5a-b85b-69eab68fa368": {
+  "en": "legal assistant",
+  "es": "asistente jurídico/asistente jurídica",
+  "ca": "assistent jurídic o jurídica",
+  "cerca": [
+   "assistent jurídic",
+   "assistent jurídica",
+   "paralegal"
+  ]
+ },
+ "771a47c9-9cf4-4368-9752-2a1ea5a783d7": {
+  "en": "private detective",
+  "es": "detective privado",
+  "ca": "detectiu privat o detectiva privada",
+  "cerca": [
+   "detectiu privat",
+   "detectiva privada"
+  ]
+ },
+ "71c3a49a-e55e-42ce-bd3f-31f37d3cfab6": {
+  "en": "store detective",
+  "es": "vigilante de seguridad en centros comerciales",
+  "ca": "vigilant de seguretat de centre comercial",
+  "cerca": [
+   "vigilant de botiga"
+  ]
+ },
+ "c6239b9e-5973-4b0a-a2ed-4c4b41331e04": {
+  "en": "adult community care worker",
+  "es": "cuidador de comunidades de adultos/cuidadora de comunidades de adultos",
+  "ca": "cuidador o cuidadora de persones adultes a la comunitat",
+  "cerca": [
+   "cuidador de persones adultes a la comunitat",
+   "cuidadora de persones adultes a la comunitat"
+  ]
+ },
+ "f4525ed8-54eb-4a3b-90db-55cc01b0d9fd": {
+  "en": "care home worker",
+  "es": "cuidador residencial/cuidadora residencial",
+  "ca": "cuidador o cuidadora de residència",
+  "cerca": [
+   "cuidador de residència",
+   "cuidadora de residència",
+   "gerocultor",
+   "gerocultora"
+  ]
+ },
+ "2ae76ccc-f02e-4eb6-b693-fff70ba8f409": {
+  "en": "child welfare worker",
+  "es": "trabajador de asistencia social a la infancia/trabajadora de asistencia social a la infancia",
+  "ca": "treballador o treballadora de protecció de la infància",
+  "cerca": [
+   "treballador de protecció de la infància",
+   "treballadora de protecció de la infància"
+  ]
+ },
+ "92df4ee3-bce3-45f6-a693-597df1b96f43": {
+  "en": "crisis helpline operator",
+  "es": "operador de línea telefónica de ayuda de emergencia/operadora de línea telefónica de ayuda de emergencia",
+  "ca": "operador o operadora de línia d'ajuda en crisi",
+  "cerca": [
+   "operador de línia d'ajuda en crisi",
+   "operadora de línia d'ajuda en crisi"
+  ]
+ },
+ "9c55aa23-e3f2-4c00-8c90-5ed5204951a3": {
+  "en": "disability support worker",
+  "es": "cuidador de personas con discapacidad/cuidadora de personas con discapacidad",
+  "ca": "cuidador o cuidadora de persones amb discapacitat",
+  "cerca": [
+   "cuidador de persones amb discapacitat",
+   "cuidadora de persones amb discapacitat"
+  ]
+ },
+ "4c89c65c-4e35-44e3-8fa0-5d73e9e15325": {
+  "en": "family support worker",
+  "es": "trabajador de apoyo a las familias/trabajadora de apoyo a las familias",
+  "ca": "treballador o treballadora de suport a les famílies",
+  "cerca": [
+   "treballador de suport a les famílies",
+   "treballadora de suport a les famílies",
+   "educador familiar",
+   "educadora familiar"
+  ]
+ },
+ "1f5932eb-b36d-44e1-a063-7aa9e228af51": {
+  "en": "foster care support worker",
+  "es": "profesional de apoyo en acogimiento familiar",
+  "ca": "professional de suport a l'acolliment familiar"
+ },
+ "4edbde9f-218e-49c7-812f-c45262fb4128": {
+  "en": "housing support worker",
+  "es": "trabajador de apoyo en alojamiento/trabajadora de apoyo en alojamiento",
+  "ca": "treballador o treballadora de suport a l'habitatge",
+  "cerca": [
+   "treballador de suport a l'habitatge",
+   "treballadora de suport a l'habitatge"
+  ]
+ },
+ "021663ca-a367-472e-a1f0-6d8ab5b2d860": {
+  "en": "legal guardian",
+  "es": "tutor legal/tutora legal",
+  "ca": "tutor o tutora legal",
+  "cerca": [
+   "tutor legal",
+   "tutora legal"
+  ]
+ },
+ "fc85156e-4f0b-46c4-ba66-a3b17318d932": {
+  "en": "life coach",
+  "es": "entrenador de vida/entrenadora de vida",
+  "ca": "coach de vida",
+  "cerca": [
+   "coach personal"
+  ]
+ },
+ "5a9acd29-666c-4ca1-b10e-e086584a526b": {
+  "en": "mental health support worker",
+  "es": "trabajador de apoyo en salud mental/trabajadora de apoyo en salud mental",
+  "ca": "treballador o treballadora de suport en salut mental",
+  "cerca": [
+   "treballador de suport en salut mental",
+   "treballadora de suport en salut mental"
+  ]
+ },
+ "4d7d2628-1405-4ff2-b5b5-bd0d57ed9bbd": {
+  "en": "residential childcare worker",
+  "es": "cuidador de residencia infantil/cuidadora de residencia infantil",
+  "ca": "cuidador o cuidadora de centre residencial infantil",
+  "cerca": [
+   "cuidador de centre residencial infantil",
+   "cuidadora de centre residencial infantil",
+   "educador social",
+   "educadora social"
+  ]
+ },
+ "78f474ae-c154-4206-ad0f-d8a00e9c541e": {
+  "en": "residential home adult care worker",
+  "es": "cuidador en residencia de adultos/cuidadora en residencia de adultos",
+  "ca": "cuidador o cuidadora de residència de persones adultes",
+  "cerca": [
+   "cuidador de residència de persones adultes",
+   "cuidadora de residència de persones adultes"
+  ]
+ },
+ "50743f62-3d5b-4ef6-b706-00d2b1adfcc3": {
+  "en": "residential home older adult care worker",
+  "es": "trabajador social en residencia de personas mayores/trabajadora social en residencia de personas mayores",
+  "ca": "cuidador o cuidadora de residència de gent gran",
+  "cerca": [
+   "cuidador de residència de gent gran",
+   "cuidadora de residència de gent gran",
+   "gerocultor",
+   "gerocultora"
+  ]
+ },
+ "6667bf29-a3e3-4513-a71b-82c67206045b": {
+  "en": "residential home young people care worker",
+  "es": "cuidador en centro de menores/cuidadora en centro de menores",
+  "ca": "cuidador o cuidadora de centre de menors",
+  "cerca": [
+   "cuidador de centre de menors",
+   "cuidadora de centre de menors",
+   "educador de centre de menors",
+   "educadora de centre de menors"
+  ]
+ },
+ "8d703e8f-1e57-4246-8a6b-cb87a760d4ab": {
+  "en": "social care worker",
+  "es": "trabajador social/trabajadora social",
+  "ca": "treballador o treballadora de serveis socials",
+  "cerca": [
+   "treballador de serveis socials",
+   "treballadora de serveis socials",
+   "treballador social",
+   "treballadora social"
+  ]
+ },
+ "4fa660b3-ab97-4a99-ad73-ce3c2612f2c3": {
+  "en": "social work assistant",
+  "es": "auxiliar de trabajo social",
+  "ca": "auxiliar de treball social"
+ },
+ "1f13d8c3-f601-4d3b-adc8-c8d52e0c15d5": {
+  "en": "volunteer mentor",
+  "es": "mentor para voluntarios/mentora para voluntarios",
+  "ca": "mentor o mentora de voluntariat",
+  "cerca": [
+   "mentor de voluntariat",
+   "mentora de voluntariat"
+  ]
+ },
+ "33ae2ba9-9835-410f-8ea6-e5ac991f5975": {
+  "en": "monk/nun",
+  "es": "monje/monja",
+  "ca": "monjo o monja",
+  "cerca": [
+   "monjo",
+   "monja"
+  ]
+ },
+ "665266cb-50dd-44a5-a920-ab04c67e251a": {
+  "en": "pastoral worker",
+  "es": "agente pastoral",
+  "ca": "agent de pastoral"
+ },
+ "082c234c-0dda-490a-b5af-757c3e48da90": {
+  "en": "professional athlete",
+  "es": "atleta profesional",
+  "ca": "esportista professional",
+  "cerca": [
+   "atleta professional"
+  ]
+ },
+ "58f3f9fc-c9f6-4e14-bedf-a71ace5f27c5": {
+  "en": "artistic coach",
+  "es": "entrenador artístico/entrenadora artística",
+  "ca": "entrenador artístic o entrenadora artística",
+  "cerca": [
+   "entrenador artístic",
+   "entrenadora artística"
+  ]
+ },
+ "0af6fc82-8e5e-46c6-a4ca-a672ecf7704c": {
+  "en": "boxing instructor",
+  "es": "entrenador de boxeo/entrenadora de boxeo",
+  "ca": "entrenador o entrenadora de boxa",
+  "cerca": [
+   "entrenador de boxa",
+   "entrenadora de boxa"
+  ]
+ },
+ "3b43dafb-8c6b-4906-9fe5-bc218aacad55": {
+  "en": "football coach",
+  "es": "entrenador de fútbol/entrenadora de fútbol",
+  "ca": "entrenador o entrenadora de futbol",
+  "cerca": [
+   "entrenador de futbol",
+   "entrenadora de futbol"
+  ]
+ },
+ "09c2b506-cefa-4ba3-b868-a9c2bc4fc6f1": {
+  "en": "golf instructor",
+  "es": "entrenador de golf/entrenadora de golf",
+  "ca": "professor o professora de golf",
+  "cerca": [
+   "professor de golf",
+   "professora de golf",
+   "entrenador de golf",
+   "entrenadora de golf"
+  ]
+ },
+ "29df0797-c66d-4e54-a5e1-45b18cecf052": {
+  "en": "ice-skating coach",
+  "es": "entrenador de patinaje sobre hielo/entrenadora de patinaje sobre hielo",
+  "ca": "entrenador o entrenadora de patinatge sobre gel",
+  "cerca": [
+   "entrenador de patinatge sobre gel",
+   "entrenadora de patinatge sobre gel"
+  ]
+ },
+ "5a80044b-9b2f-40eb-a210-0c1c3c958e0e": {
+  "en": "lifeguard instructor",
+  "es": "instructor de socorrismo/instructora de socorrismo",
+  "ca": "instructor o instructora de socorrisme",
+  "cerca": [
+   "instructor de socorrisme",
+   "instructora de socorrisme"
+  ]
+ },
+ "812276dd-95ea-428b-b05e-a61c4089063c": {
+  "en": "ski instructor",
+  "es": "profesor de esquí/profesora de esquí",
+  "ca": "professor o professora d'esquí",
+  "cerca": [
+   "professor d'esquí",
+   "professora d'esquí",
+   "monitor d'esquí",
+   "monitora d'esquí"
+  ]
+ },
+ "776837b1-6f6b-4014-8330-d56918303e93": {
+  "en": "snowboard instructor",
+  "es": "monitor de snowboard/monitora de snowboard",
+  "ca": "monitor o monitora de surf de neu",
+  "cerca": [
+   "monitor de surf de neu",
+   "monitora de surf de neu",
+   "monitor de snowboard",
+   "monitora de snowboard"
+  ]
+ },
+ "3e9c1262-4fe2-4eb1-bf94-4fe64498393a": {
+  "en": "sports coach",
+  "es": "entrenador deportivo/entrenadora deportiva",
+  "ca": "entrenador esportiu o entrenadora esportiva",
+  "cerca": [
+   "entrenador esportiu",
+   "entrenadora esportiva"
+  ]
+ },
+ "11695786-9fb7-4895-b161-0480419107e4": {
+  "en": "sports instructor",
+  "es": "monitor deportivo/monitora deportiva",
+  "ca": "monitor esportiu o monitora esportiva",
+  "cerca": [
+   "monitor esportiu",
+   "monitora esportiva"
+  ]
+ },
+ "388155cc-7ab8-46c7-8051-aefc7b276c84": {
+  "en": "sports official",
+  "es": "árbitro profesional/árbitra profesional",
+  "ca": "àrbitre o àrbitra",
+  "cerca": [
+   "àrbitre",
+   "àrbitra",
+   "jutge esportiu",
+   "jutgessa esportiva"
+  ]
+ },
+ "62975936-0853-4a5d-9f59-bf943aca3cc6": {
+  "en": "swimming teacher",
+  "es": "profesor de natación/profesora de natación",
+  "ca": "professor o professora de natació",
+  "cerca": [
+   "professor de natació",
+   "professora de natació",
+   "monitor de natació",
+   "monitora de natació"
+  ]
+ },
+ "b3086ad2-1f3c-4a60-9bdb-8b4746989d4b": {
+  "en": "tennis coach",
+  "es": "entrenador de tenis/entrenadora de tenis",
+  "ca": "entrenador o entrenadora de tennis",
+  "cerca": [
+   "entrenador de tennis",
+   "entrenadora de tennis"
+  ]
+ },
+ "234be692-befb-41df-bdf0-e1b2f4eaf5e7": {
+  "en": "activity leader",
+  "es": "monitor de ocio y tiempo libre/monitora de ocio y tiempo libre",
+  "ca": "monitor o monitora de lleure",
+  "cerca": [
+   "monitor de lleure",
+   "monitora de lleure",
+   "monitor de temps lliure",
+   "monitora de temps lliure"
+  ]
+ },
+ "4dceca8d-9faf-487b-b342-c9d7dc209533": {
+  "en": "assistant outdoor animator",
+  "es": "auxiliar de animador de actividades al aire libre/auxiliar de animadora de actividades al aire libre",
+  "ca": "auxiliar d'animació d'activitats a l'aire lliure"
+ },
+ "c784c2db-e636-429f-8492-3191790a58d7": {
+  "en": "fitness instructor",
+  "es": "monitor de fitness/monitora de fitness",
+  "ca": "monitor o monitora de fitness",
+  "cerca": [
+   "monitor de fitness",
+   "monitora de fitness",
+   "monitor de gimnàs",
+   "monitora de gimnàs"
+  ]
+ },
+ "0c3672ed-450b-4fcd-a3d0-579a10004486": {
+  "en": "horse riding instructor",
+  "es": "profesor de equitación/profesora de equitación",
+  "ca": "professor o professora d'equitació",
+  "cerca": [
+   "professor d'equitació",
+   "professora d'equitació",
+   "monitor d'equitació",
+   "monitora d'equitació"
+  ]
+ },
+ "88c55070-444a-45db-abe3-7b95c40bc9ec": {
+  "en": "leisure attendant",
+  "es": "encargado de centro de ocio/encargada de centro de ocio",
+  "ca": "encarregat o encarregada de centre de lleure",
+  "cerca": [
+   "encarregat de centre de lleure",
+   "encarregada de centre de lleure"
+  ]
+ },
+ "86e8e172-234d-4e85-b9ae-6a4aecc2c321": {
+  "en": "mountain guide",
+  "es": "guía de montaña",
+  "ca": "guia de muntanya"
+ },
+ "6e298596-882b-4687-a0cf-3eb37f8fd328": {
+  "en": "outdoor activities coordinator",
+  "es": "coordinador de actividades al aire libre/coordinadora de actividades al aire libre",
+  "ca": "coordinador o coordinadora d'activitats a l'aire lliure",
+  "cerca": [
+   "coordinador d'activitats a l'aire lliure",
+   "coordinadora d'activitats a l'aire lliure"
+  ]
+ },
+ "55af6be8-039a-419c-b278-55b3f7d9ef92": {
+  "en": "outdoor activities instructor",
+  "es": "monitor de actividades al aire libre/monitora de actividades al aire libre",
+  "ca": "monitor o monitora d'activitats a l'aire lliure",
+  "cerca": [
+   "monitor d'activitats a l'aire lliure",
+   "monitora d'activitats a l'aire lliure"
+  ]
+ },
+ "67d8c64f-e0d9-4e0b-be8b-510f9e20e698": {
+  "en": "outdoor animator",
+  "es": "animador de actividades al aire libre/animadora de actividades al aire libre",
+  "ca": "animador o animadora d'activitats a l'aire lliure",
+  "cerca": [
+   "animador d'activitats a l'aire lliure",
+   "animadora d'activitats a l'aire lliure"
+  ]
+ },
+ "f7177f79-63e7-4944-8896-044056b62523": {
+  "en": "personal trainer",
+  "es": "entrenador personal/entrenadora personal",
+  "ca": "entrenador o entrenadora personal",
+  "cerca": [
+   "entrenador personal",
+   "entrenadora personal"
+  ]
+ },
+ "3e6488b6-3ca5-46b9-b380-5cd251d24824": {
+  "en": "pilates teacher",
+  "es": "profesor de pilates/profesora de pilates",
+  "ca": "professor o professora de pilates",
+  "cerca": [
+   "professor de pilates",
+   "professora de pilates",
+   "instructor de pilates",
+   "instructora de pilates"
+  ]
+ },
+ "a1b32703-a2e5-4e0a-910f-7cdd0293b52d": {
+  "en": "specialised outdoor animator",
+  "es": "animador de actividades al aire libre especializado/animadora de actividades al aire libre especializada",
+  "ca": "animador especialitzat o animadora especialitzada en activitats a l'aire lliure",
+  "cerca": [
+   "animador especialitzat en activitats a l'aire lliure",
+   "animadora especialitzada en activitats a l'aire lliure"
+  ]
+ },
+ "394bdd9b-3ee8-43a9-b943-442ce146bb21": {
+  "en": "sport therapist",
+  "es": "terapeuta deportivo/terapeuta deportiva",
+  "ca": "terapeuta esportiu o esportiva",
+  "cerca": [
+   "terapeuta esportiu",
+   "terapeuta esportiva"
+  ]
+ },
+ "52a769ab-c899-4e8c-b31d-e5c2a01f32e3": {
+  "en": "survival instructor",
+  "es": "instructor de técnicas de supervivencia/instructora de técnicas de supervivencia",
+  "ca": "instructor o instructora de supervivència",
+  "cerca": [
+   "instructor de supervivència",
+   "instructora de supervivència"
+  ]
+ },
+ "66542dd6-05a6-4d9e-97ff-3f4858c31ff9": {
+  "en": "photographer",
+  "es": "fotógrafo/fotógrafa",
+  "ca": "fotògraf o fotògrafa",
+  "cerca": [
+   "fotògraf",
+   "fotògrafa"
+  ]
+ },
+ "480d2853-db07-43d4-847f-7ffdd8d368f5": {
+  "en": "photojournalist",
+  "es": "fotoperiodista",
+  "ca": "fotoperiodista",
+  "cerca": [
+   "reporter gràfic",
+   "reportera gràfica"
+  ]
+ },
+ "73e776fb-4d99-4031-bad4-7716f121155d": {
+  "en": "interior designer",
+  "es": "diseñador de interiores/diseñadora de interiores",
+  "ca": "dissenyador o dissenyadora d'interiors",
+  "cerca": [
+   "dissenyador d'interiors",
+   "dissenyadora d'interiors",
+   "interiorista"
+  ]
+ },
+ "773e5ea3-235b-4e72-afc5-290dd841eed8": {
+  "en": "interior planner",
+  "es": "especialista en planificación de interiores",
+  "ca": "especialista en planificació d'interiors"
+ },
+ "f1fcad3b-fdf0-444a-81b0-e50e96f8966a": {
+  "en": "merchandiser",
+  "es": "técnico en posicionamiento y presentación de productos en el punto de venta/técnica en posicionamiento y presentación de productos en el punto de venta",
+  "ca": "tècnic o tècnica de marxandatge",
+  "cerca": [
+   "tècnic de marxandatge",
+   "tècnica de marxandatge",
+   "merchandiser"
+  ]
+ },
+ "88760821-9df4-47a6-a1c2-ac08b9759396": {
+  "en": "miniature set designer",
+  "es": "maquetista escénico/maquetista escénica",
+  "ca": "maquetista d'escenografia"
+ },
+ "4ed36f4c-9d5b-4a01-bf59-7f3c7844ce95": {
+  "en": "scenic painter",
+  "es": "pintor escénico/pintora escénica",
+  "ca": "pintor o pintora d'escenografia",
+  "cerca": [
+   "pintor d'escenografia",
+   "pintora d'escenografia"
+  ]
+ },
+ "34e1c889-0fd1-4d1f-aba9-3b6263ae667a": {
+  "en": "set builder",
+  "es": "constructor de decorados/constructora de decorados",
+  "ca": "constructor o constructora de decorats",
+  "cerca": [
+   "constructor de decorats",
+   "constructora de decorats"
+  ]
+ },
+ "874a2080-a9b6-46a9-8662-c9b7d4208f73": {
+  "en": "set designer",
+  "es": "diseñador de decorados/diseñadora de decorados",
+  "ca": "escenògraf o escenògrafa",
+  "cerca": [
+   "escenògraf",
+   "escenògrafa",
+   "dissenyador de decorats",
+   "dissenyadora de decorats"
+  ]
+ },
+ "35eb0aa6-b40d-449d-9390-719be8912277": {
+  "en": "visual merchandiser",
+  "es": "visual merchandiser",
+  "ca": "aparadorista",
+  "cerca": [
+   "visual merchandiser",
+   "escaparatista"
+  ]
+ },
+ "6040c941-ab83-44b2-84e7-5cbfa1eafcdc": {
+  "en": "art handler",
+  "es": "técnico de manipulación y traslado de obras de arte/técnica de manipulación y traslado de obras de arte",
+  "ca": "tècnic o tècnica de manipulació i trasllat d'obres d'art",
+  "cerca": [
+   "tècnic de manipulació i trasllat d'obres d'art",
+   "tècnica de manipulació i trasllat d'obres d'art"
+  ]
+ },
+ "4e4a1aa1-ca53-406e-9ca6-889d4621a0ed": {
+  "en": "big data archive librarian",
+  "es": "encargado de los archivos de macrodatos/encargada de los archivos de macrodatos",
+  "ca": "bibliotecari o bibliotecària d'arxius de macrodades",
+  "cerca": [
+   "bibliotecari d'arxius de macrodades",
+   "bibliotecària d'arxius de macrodades"
+  ]
+ },
+ "a78d8e2b-fe31-447f-8694-38ed7198d143": {
+  "en": "taxidermist",
+  "es": "taxidermista",
+  "ca": "taxidermista",
+  "cerca": [
+   "dissecador",
+   "dissecadora"
+  ]
+ },
+ "1009be17-7efd-45f1-a033-566bf179c588": {
+  "en": "chef",
+  "es": "chef",
+  "ca": "xef",
+  "cerca": [
+   "cap de cuina",
+   "cuiner",
+   "cuinera"
+  ]
+ },
+ "01484951-15e6-4b88-a20f-1201868d36a0": {
+  "en": "head chef",
+  "es": "jefe de cocina/jefa de cocina",
+  "ca": "cap de cuina",
+  "cerca": [
+   "xef"
+  ]
+ },
+ "b10dc548-10e1-4447-8406-5101ff170bbf": {
+  "en": "head pastry chef",
+  "es": "chef de pastelería",
+  "ca": "cap de pastisseria",
+  "cerca": [
+   "xef pastisser",
+   "xef pastissera"
+  ]
+ },
+ "8f10ea9b-bfdf-4a4c-9fa7-b6e02daa93e5": {
+  "en": "pastry chef",
+  "es": "repostero jefe/repostera jefa",
+  "ca": "xef pastisser o pastissera",
+  "cerca": [
+   "xef pastisser",
+   "xef pastissera",
+   "pastisser",
+   "pastissera"
+  ]
+ },
+ "a256838b-0843-4ad2-a2fb-4531f94e63d8": {
+  "en": "private chef",
+  "es": "jefe de cocina a domicilio/jefa de cocina a domicilio",
+  "ca": "xef a domicili",
+  "cerca": [
+   "cuiner a domicili",
+   "cuinera a domicili",
+   "xef privat"
+  ]
+ },
+ "9729c0f3-c9bc-482e-ac59-a82ec3b67ba3": {
+  "en": "data centre operator",
+  "es": "operador de centro de datos/operadora de centro de datos",
+  "ca": "operador o operadora de centre de dades",
+  "cerca": [
+   "operador de centre de dades",
+   "operadora de centre de dades"
+  ]
+ },
+ "aaeec9a7-dc57-4485-890c-86b3eef735f9": {
+  "en": "ICT help desk agent",
+  "es": "agente del servicio de asistencia de TIC",
+  "ca": "agent del servei d'assistència TIC",
+  "cerca": [
+   "tècnic de suport",
+   "tècnica de suport",
+   "helpdesk"
+  ]
+ },
+ "1242d99a-47f1-4a62-b884-33746db8a6ca": {
+  "en": "ICT help desk manager",
+  "es": "gestor de servicio de asistencia de TIC/gestora de servicio de asistencia de TIC",
+  "ca": "gestor o gestora del servei d'assistència TIC",
+  "cerca": [
+   "gestor del servei d'assistència TIC",
+   "gestora del servei d'assistència TIC"
+  ]
+ },
+ "a44a1dc5-be08-4840-8bd5-770c4ac1ca6d": {
+  "en": "ICT security technician",
+  "es": "técnico de seguridad de TIC/técnica de seguridad de TIC",
+  "ca": "tècnic o tècnica de seguretat TIC",
+  "cerca": [
+   "tècnic de seguretat TIC",
+   "tècnica de seguretat TIC",
+   "tècnic de ciberseguretat",
+   "tècnica de ciberseguretat"
+  ]
+ },
+ "3e7bf729-4442-4b9f-ad5e-83111963795c": {
+  "en": "ICT technician",
+  "es": "técnico de TIC/técnica de TIC",
+  "ca": "tècnic o tècnica TIC",
+  "cerca": [
+   "tècnic TIC",
+   "tècnica TIC",
+   "tècnic informàtic",
+   "tècnica informàtica"
+  ]
+ },
+ "64c7d461-152c-477f-a8e2-c2c537e9d617": {
+  "en": "ICT network technician",
+  "es": "técnico de redes de TIC/técnica de redes de TIC",
+  "ca": "tècnic o tècnica de xarxes TIC",
+  "cerca": [
+   "tècnic de xarxes TIC",
+   "tècnica de xarxes TIC",
+   "tècnic de xarxes",
+   "tècnica de xarxes"
+  ]
+ },
+ "591c5063-69ce-4551-ba60-e2304111130f": {
+  "en": "aviation data communications manager",
+  "es": "responsable de comunicaciones de datos aeronáuticos",
+  "ca": "responsable de comunicacions de dades aeronàutiques"
+ },
+ "dc8ef7da-d2c0-4474-96a0-6d0385eeec1e": {
+  "en": "webmaster",
+  "es": "administrador de webs/administradora de webs",
+  "ca": "administrador o administradora de llocs web",
+  "cerca": [
+   "administrador de llocs web",
+   "administradora de llocs web",
+   "webmaster"
+  ]
+ },
+ "7642cbcc-9839-47fb-b2cf-d4bb831d6c93": {
+  "en": "audio-visual technician",
+  "es": "técnico audiovisual/técnica audiovisual",
+  "ca": "tècnic o tècnica audiovisual",
+  "cerca": [
+   "tècnic audiovisual",
+   "tècnica audiovisual"
+  ]
+ },
+ "4d102082-8d43-4c59-81ab-08a7509f3c40": {
+  "en": "boom operator",
+  "es": "perchista",
+  "ca": "perxista",
+  "cerca": [
+   "operador de perxa",
+   "operadora de perxa"
+  ]
+ },
+ "fe4a72af-6206-4d86-90c1-b5fb4b5ba2b2": {
+  "en": "broadcast technician",
+  "es": "técnico de televisión o radiodifusión/técnica de televisión o radiodifusión",
+  "ca": "tècnic o tècnica de radiodifusió",
+  "cerca": [
+   "tècnic de radiodifusió",
+   "tècnica de radiodifusió",
+   "tècnic de ràdio i televisió",
+   "tècnica de ràdio i televisió"
+  ]
+ },
+ "6fed206a-ac4d-492b-a81a-5a3a0f2b67bc": {
+  "en": "camera operator",
+  "es": "operador de cámara/operadora de cámara",
+  "ca": "operador o operadora de càmera",
+  "cerca": [
+   "operador de càmera",
+   "operadora de càmera",
+   "càmera"
+  ]
+ },
+ "47e4135b-95d1-4462-920c-afcbd7c4d9be": {
+  "en": "performance rental technician",
+  "es": "técnico de equipos de alquiler para espectáculos/técnica de equipos de alquiler para espectáculos",
+  "ca": "tècnic o tècnica d'equips de lloguer per a espectacles",
+  "cerca": [
+   "tècnic d'equips de lloguer per a espectacles",
+   "tècnica d'equips de lloguer per a espectacles"
+  ]
+ },
+ "061f56c6-36eb-4aa7-b5ef-98b7a569da1c": {
+  "en": "performance video operator",
+  "es": "operador de vídeo/operadora de vídeo",
+  "ca": "operador o operadora de vídeo per a espectacles",
+  "cerca": [
+   "operador de vídeo per a espectacles",
+   "operadora de vídeo per a espectacles"
+  ]
+ },
+ "dce6a68c-8a05-4c26-85d4-6fbc43e7d822": {
+  "en": "projectionist",
+  "es": "proyeccionista",
+  "ca": "projeccionista"
+ },
+ "aa50ae49-1e40-4ba9-959f-22a11ff172b4": {
+  "en": "recording studio technician",
+  "es": "técnico de estudio de grabación/técnica de estudio de grabación",
+  "ca": "tècnic o tècnica d'estudi d'enregistrament",
+  "cerca": [
+   "tècnic d'estudi d'enregistrament",
+   "tècnica d'estudi d'enregistrament"
+  ]
+ },
+ "790c8dca-f624-4bdc-ac16-27bc13ead188": {
+  "en": "sound designer",
+  "es": "diseñador de sonido/diseñadora de sonido",
+  "ca": "dissenyador o dissenyadora de so",
+  "cerca": [
+   "dissenyador de so",
+   "dissenyadora de so"
+  ]
+ },
+ "36095ccd-c62d-4f1f-8af7-1fd10618b044": {
+  "en": "sound editor",
+  "es": "editor de sonido/editora de sonido",
+  "ca": "editor o editora de so",
+  "cerca": [
+   "editor de so",
+   "editora de so"
+  ]
+ },
+ "239707a0-4754-4f4b-80b6-6b1ef5657aed": {
+  "en": "sound mastering engineer",
+  "es": "técnico de masterización/técnica de masterización",
+  "ca": "enginyer o enginyera de masterització",
+  "cerca": [
+   "enginyer de masterització",
+   "enginyera de masterització",
+   "tècnic de masterització",
+   "tècnica de masterització"
+  ]
+ },
+ "0da2ee5c-b480-498f-97a8-a292a0f4c54c": {
+  "en": "sound operator",
+  "es": "operador de sonido/operadora de sonido",
+  "ca": "operador o operadora de so",
+  "cerca": [
+   "operador de so",
+   "operadora de so",
+   "tècnic de so",
+   "tècnica de so"
+  ]
+ },
+ "a59feab2-9bc9-4b25-97cf-995998164502": {
+  "en": "video technician",
+  "es": "técnico de vídeo/técnica de vídeo",
+  "ca": "tècnic o tècnica de vídeo",
+  "cerca": [
+   "tècnic de vídeo",
+   "tècnica de vídeo"
+  ]
+ },
+ "d84bf1d7-ef99-40c4-a407-3791d6531b44": {
+  "en": "telecommunications engineering technician",
+  "es": "técnico en ingeniería de las telecomunicaciones/técnica en ingeniería de las telecomunicaciones",
+  "ca": "tècnic o tècnica en enginyeria de telecomunicacions",
+  "cerca": [
+   "tècnic en enginyeria de telecomunicacions",
+   "tècnica en enginyeria de telecomunicacions"
+  ]
+ }
+}

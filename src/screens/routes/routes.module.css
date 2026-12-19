@@ -1,0 +1,222 @@
+/* Routes (/rutes): the city map strip on phones, the departures board and the way from a route to its resources.
+   Uses the design tokens (styles/tokens.css). No coloured stripes on one side: whole borders or backgrounds only. */
+
+/* ---------- phones and portrait tablets: the city map gets a taller strip ----------
+   The shell puts the 3D canvas in a strip above the panel (--band). On this page the map is the
+   point, so the strip is about twice the usual height; it still folds away while the person scrolls
+   the panel (AppShell) and leaves the room to the panel on short screens. */
+@media (min-height: 561px) {
+  :global(.shell[data-layout="band"][data-3d="1"]):has(.page) {
+    --band: clamp(250px, 42dvh, 420px);
+  }
+}
+
+/* ---------- summary above the board: destination and chosen route ---------- */
+.summary {
+  display: grid;
+  gap: 4px;
+  margin: 2px 0 12px;
+  padding: 10px 14px;
+  border: 1.5px solid var(--line);
+  border-radius: 12px;
+  background: var(--card-solid);
+}
+.summary a,
+.linkBtn {
+  font: inherit;
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+}
+/* Inline links and buttons in running text: the line height gives them a comfortable target. */
+.summary p {
+  margin: 0;
+  line-height: 1.9;
+}
+.summary :global(svg) {
+  vertical-align: -2px;
+}
+
+/* ---------- departures board ---------- */
+.board {
+  background: #10151f;
+  border-radius: 12px;
+  padding: 8px;
+  color: #f2d27a;
+  box-shadow: inset 0 0 0 2px #2a3140;
+  container-type: inline-size;
+}
+.head {
+  display: grid;
+  grid-template-columns: 3.6em minmax(0, 1fr) auto;
+  gap: 12px;
+  padding: 2px 12px 4px;
+  color: #a3aabb;
+  font-size: 0.8rem;
+}
+.rows {
+  display: grid;
+  gap: 4px;
+}
+.row {
+  display: grid;
+  grid-template-columns: 3.6em minmax(0, 1fr) auto;
+  gap: 12px;
+  align-items: center;
+  width: 100%;
+  min-height: 48px;
+  padding: 9px 12px;
+  border: none;
+  border-radius: 8px;
+  background: #181f2c;
+  color: inherit;
+  text-align: left;
+}
+.row:hover {
+  background: #1f2838;
+}
+.row[aria-pressed="true"] {
+  background: #2a2213;
+  box-shadow: inset 0 0 0 1.5px #f2d27a;
+}
+.time {
+  font-family: var(--font-mono), monospace;
+  font-size: 0.92rem;
+  letter-spacing: 0.04em;
+}
+.main {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+.dst {
+  color: var(--paper);
+  font-size: 1rem;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+.meta {
+  font-family: var(--font-mono), monospace;
+  font-size: 0.8rem;
+  letter-spacing: 0.03em;
+  color: #e9cf8f;
+}
+.flap {
+  white-space: pre;
+}
+.st {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #a3aabb;
+  white-space: nowrap;
+}
+.st.go {
+  color: #ffb27a;
+}
+.st.done {
+  color: #7fd3a8;
+}
+/* Three soft blinks (under 5 s, WCAG 2.2.2) when a route starts boarding; none with reduced motion. */
+@media (prefers-reduced-motion: no-preference) {
+  :global(html:not([data-motion="0"])) .st.go {
+    animation: boarding 1.4s 3;
+  }
+}
+@keyframes boarding {
+  50% {
+    opacity: 0.45;
+  }
+}
+/* Narrow boards (phones, 200 % zoom): the status moves under the name. */
+@container (max-width: 330px) {
+  .head,
+  .row {
+    grid-template-columns: 3.2em minmax(0, 1fr);
+    gap: 10px;
+  }
+  .head span:last-child {
+    display: none;
+  }
+  .st {
+    grid-column: 2;
+  }
+}
+
+/* The note under the board: alphabetical order, no ranking. */
+.order {
+  margin: 6px 0 0;
+}
+
+/* ---------- the chosen route ---------- */
+.detail {
+  margin-top: 16px;
+  scroll-margin-top: 8px;
+}
+.detail:focus {
+  outline: none;
+}
+.title {
+  font-size: 1.3rem;
+  line-height: 1.25;
+  margin: 0;
+}
+.sub {
+  margin: 2px 0 10px;
+  color: var(--ink-soft);
+  font-size: 0.92rem;
+}
+/* From the route to where to learn what is missing: always in view, not only in the third tab. */
+.learn {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 14px;
+  margin: 0 0 4px;
+  padding: 12px 14px;
+  border: 1.5px solid var(--teal);
+  border-radius: 12px;
+  background: var(--teal-soft);
+}
+.learn p {
+  flex: 1 1 220px;
+  margin: 0;
+}
+.learn p :global(svg) {
+  vertical-align: -3px;
+  margin-right: 4px;
+  color: var(--teal-ink);
+}
+/* The tabs, brought into view by «Mira'ls» with a little air above. */
+.tablist {
+  scroll-margin-top: 8px;
+}
+/* «Què portes»: the sentence on top, the note under the skills and the job market line. */
+.shares {
+  margin: 0 0 8px;
+}
+.sealedNote {
+  margin: 4px 0 0;
+}
+.market {
+  margin-top: 10px;
+}
+.h3 {
+  font-size: 1.05rem;
+  margin: 14px 0 8px;
+}
+.h3:first-child {
+  margin-top: 4px;
+}
+/* "See it on the map": only where the map is a strip above the panel (phones) and 3D is on. */
+.onMap {
+  display: none;
+}
+:global(.shell[data-layout="band"][data-3d="1"]) .onMap {
+  display: inline-flex;
+  margin-top: 12px;
+}

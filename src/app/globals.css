@@ -1,0 +1,26 @@
+/* Global styles of LaCabina, imported in cascade order: a later file may refine an earlier one
+   (same specificity, later wins), so keep the order. pages/ holds the global classes of each page
+   (a step of the journey is named after its screen in src/screens); styles that belong to one
+   component or screen live next to it as a CSS module. */
+@import "../styles/tokens.css";
+@import "../styles/base.css";
+@import "../styles/typography.css";
+@import "../styles/layout.css";
+@import "../styles/menu.css";
+@import "../styles/buttons.css";
+@import "../styles/forms.css";
+@import "../styles/components.css";
+@import "../styles/briefing.css";
+@import "../styles/pages/home.css";
+@import "../styles/pages/job.css";
+@import "../styles/pages/cockpit.css";
+@import "../styles/pages/skills.css";
+@import "../styles/pages/destination.css";
+@import "../styles/pages/routes.css";
+@import "../styles/pages/simulator.css";
+@import "../styles/pages/passport.css";
+@import "../styles/pages/questionnaires.css";
+@import "../styles/pages/info.css";
+@import "../styles/pages/blog.css";
+@import "../styles/preferences.css";
+@import "../styles/print.css";

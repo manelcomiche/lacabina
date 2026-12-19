@@ -1,0 +1,131 @@
+/* Headings and text classes: lede, muted, small, eyebrow, step labels, section labels. */
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display), serif;
+  font-weight: 650;
+  letter-spacing: -0.015em;
+  line-height: 1.12;
+  margin: 0 0 8px;
+}
+h1 {
+  font-size: clamp(1.45rem, 2.4vw + 0.4rem, 2.25rem);
+}
+
+/* Section headings are h2 for document outline; they read as small titles. */
+h2,
+h3 {
+  font-size: 1.08rem;
+}
+p {
+  margin: 0 0 10px;
+}
+
+.lede {
+  color: var(--ink-soft);
+  margin-bottom: 6px;
+  font-size: 1rem;
+}
+.muted {
+  color: var(--ink-soft);
+  font-size: 0.92rem;
+}
+.small {
+  font-size: 0.92rem;
+}
+
+.eyebrow {
+  margin: 0 0 6px;
+}
+.eyebrow,
+.panel-top .eyebrow {
+  font-family: var(--font-body), system-ui, sans-serif;
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--orange-ink);
+  white-space: normal;
+  overflow: visible;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2px 6px;
+}
+.step-min {
+  font-weight: 400;
+  color: var(--ink-soft);
+}
+.step-opt {
+  display: inline-block;
+  padding: 1px 8px;
+  border-radius: 999px;
+  border: 1.5px solid currentColor;
+  font-size: 0.8rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.section-label {
+  font-family: var(--font-body), system-ui, sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--ink);
+  margin: 16px 0 8px;
+}
+.section-label .muted {
+  font-weight: 400;
+}
+.field-label {
+  display: block;
+  font-weight: 700;
+  margin: 12px 0 2px;
+}
+.foot-note {
+  font-size: 0.88rem;
+  color: var(--ink-soft);
+}
+
+/* Small labels across the app: body font, sentence case and a readable size (stamps and the logo keep their art). */
+.landing-kicker,
+.q-step,
+.logbook header,
+.logbook th,
+.site-credit .credit-logo,
+.map-hint,
+.occ-k,
+.cart .meta,
+.strip-k,
+.lane-tag,
+.pp-stats small,
+.blog-table th {
+  font-family: var(--font-body), system-ui, sans-serif;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+/* Band layout: phones and portrait tablets (see layout.css). */
+@media (max-width: 759px), (max-aspect-ratio: 85/100) {
+  h1 {
+    font-size: clamp(1.3rem, 5.6vw, 1.75rem);
+  }
+}
+
+/* Short laptop screens. */
+@media (max-height: 820px) and (min-width: 760px) and (min-aspect-ratio: 85/100) {
+  h1 {
+    font-size: clamp(1.35rem, 1.6vw + 0.5rem, 1.85rem);
+  }
+}
+
+/* Very short screens (landscape phones). */
+@media (max-height: 520px) and (min-aspect-ratio: 85/100) {
+  .lede {
+    display: none;
+  }
+}

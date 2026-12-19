@@ -1,0 +1,34 @@
+# Local test of the self-hosted image. Reference of the options that are
+# replicated in Coolify: keep both in step (read-only root, tmpfs mounts,
+# dropped capabilities, no-new-privileges, memory/CPU/PID limits, own network).
+#
+#   cp .env.example .env        # optional: without MUNITO_API_KEY = demo mode
+#   docker compose up --build
+#   curl http://localhost:3000/api/health   # → {"ok":true}
+
+services:
+  lacabina:
+    build: .
+    image: lacabina:local
+    ports:
+      - "127.0.0.1:3000:3000"
+    env_file:
+      - path: .env          # not versioned; runtime variables only
+        required: false
+    read_only: true
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=32m
+      - /app/.next/cache:rw,noexec,nosuid,size=64m
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    mem_limit: 1g
+    memswap_limit: 1g
+    cpus: 1.0
+    pids_limit: 256
+    networks:
+      - lacabina
+
+networks:
+  lacabina: {}

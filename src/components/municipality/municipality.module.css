@@ -1,0 +1,130 @@
+/* «On vius?» and the local employment service card, in its three places. No coloured stripes: whole borders only. */
+
+/* ---------- the select ---------- */
+.select {
+  width: 100%;
+  max-width: 100%;
+  min-height: 44px;
+  border: 1.5px solid var(--line-strong);
+  background: var(--card-solid);
+  border-radius: 12px;
+  padding: 8px 12px;
+  font: inherit;
+  color: var(--ink);
+}
+.select:focus-visible {
+  border-color: var(--ink);
+}
+
+/* field: on its own, in a column (a route's resources). */
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.fieldLabel {
+  font-weight: 700;
+}
+.fieldNote {
+  margin: 0;
+  font-size: 0.88rem;
+  color: var(--ink-soft);
+}
+.fieldNote :global(svg) {
+  vertical-align: -2px;
+}
+
+/* filter: next to the filters of /recursos, with a label like theirs. */
+.filterLabel {
+  display: block;
+  font-family: var(--font-mono), monospace;
+  font-size: 0.66rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  margin: 0 0 4px;
+  padding: 0;
+}
+.filterNote {
+  margin: 4px 0 0;
+}
+
+/* compact: one more option of the flight plan, in its small type. */
+.compactLabel {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin: 4px 0 3px;
+}
+.compactSelect {
+  font: inherit;
+  font-size: 0.88rem;
+  padding: 6px 8px;
+  border: 1.5px solid var(--line);
+  border-radius: 8px;
+  background: var(--card-solid);
+  max-width: 100%;
+}
+.compactNote {
+  font-size: 0.8rem;
+  margin: 4px 0 0;
+}
+
+/* ---------- the service card ---------- */
+.card {
+  margin-top: 4px;
+  border: 1.5px solid var(--teal);
+  background: var(--teal-soft);
+  border-radius: 12px;
+  padding: 11px 14px;
+}
+.title {
+  font-size: 1rem;
+  line-height: 1.3;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.title a {
+  text-underline-offset: 3px;
+}
+.title :global(svg) {
+  margin-left: 5px;
+  vertical-align: -2px;
+}
+.town {
+  margin: 2px 0 0;
+  color: var(--teal-ink);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+.text {
+  margin: 6px 0 0;
+}
+.note {
+  margin: 6px 0 0;
+  font-size: 0.88rem;
+  color: var(--ink-soft);
+}
+.soc {
+  margin: 4px 0 0;
+  font-size: 0.92rem;
+}
+
+/* On /recursos the card sits among the resource cards, in their smaller type. */
+.filterCard {
+  margin-top: 10px;
+  padding: 10px 13px;
+  font-size: 0.86rem;
+}
+.filterCard .title {
+  font-size: 0.98rem;
+}
+.filterCard .town {
+  font-size: 0.8rem;
+}
+.filterCard .note {
+  font-size: 0.8rem;
+}
+.filterSoc {
+  margin: 8px 0 0;
+}

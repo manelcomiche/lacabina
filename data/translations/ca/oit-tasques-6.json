@@ -1,0 +1,712 @@
+{
+ "_meta": {
+  "estat": "Traducció pròpia, no oficial, pendent de revisió lingüística.",
+  "metode": "Esborrany fet per lots amb assistència d'un model de llenguatge i el glossari comú (glossari.json); revisió d'una mostra de 20 tasques per lot. Les traduccions ja publicades a src/lib/instruments.ts es mantenen.",
+  "font": "OIT WP140, Final_Scores_ISCO08_Gmyrek_et_al_2025.xlsx, commit ce5fc25",
+  "data": "2026-11-24"
+ },
+ "6111-1": {
+  "en": "Monitoring market activity and conditions, determining types and quantities of crops to be grown, and planning and coordinating production accordingly",
+  "ca": "Fer el seguiment de l'activitat i les condicions del mercat, determinar els tipus i les quantitats de conreus que s'han de produir, i planificar i coordinar la producció en conseqüència"
+ },
+ "6111-2": {
+  "en": "Preparing soil by hand or machine, and spreading fertilizers and manure",
+  "ca": "Preparar el sòl a mà o amb màquines, i escampar fertilitzants i fems"
+ },
+ "6111-3": {
+  "en": "Selecting and sowing seeds, and planting seedlings",
+  "ca": "Seleccionar i sembrar llavors, i plantar plançons"
+ },
+ "6111-4": {
+  "en": "Maintaining crops by cultivating soil, by transplanting, pruning or thinning plants, and by setting up and operating irrigation equipment",
+  "ca": "Mantenir els conreus treballant el sòl, trasplantant, podant o aclarint les plantes, i instal·lant i fent funcionar equips de reg"
+ },
+ "6111-5": {
+  "en": "Controlling weeds, pests and diseases by applying herbicides and pesticides",
+  "ca": "Controlar les males herbes, les plagues i les malalties aplicant herbicides i pesticides"
+ },
+ "6111-6": {
+  "en": "Harvesting crops and destroying diseased or superfluous crops",
+  "ca": "Collir els conreus i destruir els que estan malalts o sobren"
+ },
+ "6111-7": {
+  "en": "Inspecting, cleaning, grading, packaging, storing and loading crops for sale or delivery to market",
+  "ca": "Inspeccionar, netejar, classificar, envasar, emmagatzemar i carregar la collita per vendre-la o portar-la al mercat"
+ },
+ "6111-8": {
+  "en": "Tending working animals and maintaining farm buildings, structures, equipment and water supply systems",
+  "ca": "Tenir cura dels animals de treball i mantenir els edificis, les estructures, els equips i els sistemes de subministrament d'aigua de l'explotació"
+ },
+ "6111-9": {
+  "en": "Storing and carrying out some processing of produce",
+  "ca": "Emmagatzemar la producció i fer-ne alguna transformació"
+ },
+ "6111-10": {
+  "en": "Promoting and marketing products, arranging the sale, purchase and transportation of produce and supplies and maintaining and evaluating records of farm activities and transactions",
+  "ca": "Promocionar i comercialitzar els productes, organitzar la venda, la compra i el transport de la producció i dels subministraments, i portar i avaluar registres de les activitats i les transaccions de l'explotació"
+ },
+ "6111-11": {
+  "en": "Training and supervising workers in crop production, maintenance duties and health and safety precautions, and hiring and discharging workers and contractors",
+  "ca": "Formar i supervisar el personal treballador en la producció de conreus, les tasques de manteniment i les precaucions de seguretat i salut, i contractar i acomiadar personal treballador i contractistes"
+ },
+ "6112-1": {
+  "en": "Monitoring market activity and conditions, determining types and quantities of crops to be grown, and planning and coordinating production accordingly",
+  "ca": "Fer el seguiment de l'activitat i les condicions del mercat, determinar els tipus i les quantitats de conreus que s'han de produir, i planificar i coordinar la producció en conseqüència"
+ },
+ "6112-2": {
+  "en": "Preparing soil by hand or machine, and spreading fertilizers and manure",
+  "ca": "Preparar el sòl a mà o amb màquines, i escampar fertilitzants i fems"
+ },
+ "6112-3": {
+  "en": "Selecting and sowing seeds, and planting seedlings",
+  "ca": "Seleccionar i sembrar llavors, i plantar plançons"
+ },
+ "6112-4": {
+  "en": "Maintaining crops by cultivating soil, by transplanting, pruning or thinning trees and shrubs, and by setting up and operating irrigation equipment",
+  "ca": "Mantenir els conreus treballant el sòl, trasplantant, podant o aclarint els arbres i els arbusts, i instal·lant i fent funcionar equips de reg"
+ },
+ "6112-5": {
+  "en": "Controlling weeds, pests and diseases by applying herbicides and pesticides",
+  "ca": "Controlar les males herbes, les plagues i les malalties aplicant herbicides i pesticides"
+ },
+ "6112-6": {
+  "en": "Tending trees or bushes, collecting sap and harvesting crops",
+  "ca": "Tenir cura dels arbres o dels arbusts, recollir-ne la saba i collir els conreus"
+ },
+ "6112-7": {
+  "en": "Inspecting, cleaning, grading, packaging, storing and loading crops for sale or delivery to market",
+  "ca": "Inspeccionar, netejar, classificar, envasar, emmagatzemar i carregar la collita per vendre-la o portar-la al mercat"
+ },
+ "6112-8": {
+  "en": "Tending working animals and maintaining farm buildings, structures, equipment and water supply systems",
+  "ca": "Tenir cura dels animals de treball i mantenir els edificis, les estructures, els equips i els sistemes de subministrament d'aigua de l'explotació"
+ },
+ "6112-9": {
+  "en": "Storing and carrying out some processing of produce",
+  "ca": "Emmagatzemar la producció i fer-ne alguna transformació"
+ },
+ "6112-10": {
+  "en": "Promoting and marketing products, arranging the sale, purchase and transportation of produce and supplies and maintaining and evaluating records of farm activities and transactions",
+  "ca": "Promocionar i comercialitzar els productes, organitzar la venda, la compra i el transport de la producció i dels subministraments, i portar i avaluar registres de les activitats i les transaccions de l'explotació"
+ },
+ "6112-11": {
+  "en": "Training and supervising workers in crop production, maintenance duties, and health and safety precautions, and hiring and discharging workers and contractors",
+  "ca": "Formar i supervisar el personal treballador en la producció de conreus, les tasques de manteniment i les precaucions de seguretat i salut, i contractar i acomiadar personal treballador i contractistes"
+ },
+ "6113-1": {
+  "en": "Monitoring market activity and conditions determining kinds and amounts of vegetables, horticultural and nursery products to be grown, and planning and coordinating production accordingly",
+  "ca": "Fer el seguiment de l'activitat i les condicions del mercat per determinar els tipus i les quantitats d'hortalisses i de productes hortícoles i de viver que s'han de produir, i planificar i coordinar la producció en conseqüència"
+ },
+ "6113-2": {
+  "en": "Preparing land by conditioning soil, levelling ground and installing and operating irrigation and drainage systems",
+  "ca": "Preparar el terreny condicionant el sòl, anivellant-lo i instal·lant i fent funcionar sistemes de reg i de drenatge"
+ },
+ "6113-3": {
+  "en": "Planting trees, hedges, garden plants and grass",
+  "ca": "Plantar arbres, bardisses, plantes de jardí i gespa"
+ },
+ "6113-4": {
+  "en": "Pruning and trimming trees, shrubs and hedges, installing plant supports and protection, and rolling, mowing, aerating and edging lawns",
+  "ca": "Podar i retallar arbres, arbusts i bardisses, instal·lar suports i proteccions per a les plantes, i passar el corró, segar, airejar i perfilar la gespa"
+ },
+ "6113-5": {
+  "en": "Constructing features and facilities within gardens, such as paths or paved areas, walls, rockeries, garden beds, ponds and water features, sheds and fences",
+  "ca": "Construir elements i instal·lacions dins dels jardins, com ara camins o zones pavimentades, murs, rocalles, parterres, estanys i fonts, coberts i tanques"
+ },
+ "6113-6": {
+  "en": "Checking the health of plants and trees, identifying and treating weeds, pests and diseases, and applying mulch and fertilizers",
+  "ca": "Comprovar l'estat de salut de les plantes i dels arbres, identificar i tractar les males herbes, les plagues i les malalties, i aplicar encoixinats i fertilitzants"
+ },
+ "6113-7": {
+  "en": "Producing saplings, bulbs and seeds and raising plants from seeds or cuttings",
+  "ca": "Produir plançons, bulbs i llavors, i fer créixer plantes a partir de llavors o d'esqueixos"
+ },
+ "6113-8": {
+  "en": "Harvesting crops and inspecting, cleaning, grading, packaging, storing and loading products for sale or delivery to market",
+  "ca": "Collir els conreus i inspeccionar, netejar, classificar, envasar, emmagatzemar i carregar els productes per vendre'ls o portar-los al mercat"
+ },
+ "6113-9": {
+  "en": "Maintaining buildings, greenhouses and other structures, equipment and water supply systems",
+  "ca": "Mantenir els edificis, els hivernacles i altres estructures, els equips i els sistemes de subministrament d'aigua"
+ },
+ "6113-10": {
+  "en": "Storing and carrying out some processing of produce",
+  "ca": "Emmagatzemar la producció i fer-ne alguna transformació"
+ },
+ "6113-11": {
+  "en": "Promoting and marketing products, arranging the sale, purchase and transportation of produce and supplies, and maintaining and evaluating records of activities and transactions",
+  "ca": "Promocionar i comercialitzar els productes, organitzar la venda, la compra i el transport de la producció i dels subministraments, i portar i avaluar registres de les activitats i les transaccions"
+ },
+ "6113-12": {
+  "en": "Training and supervising workers in production, maintenance duties, and health and safety precautions, and hiring and discharging workers and contractors",
+  "ca": "Formar i supervisar el personal treballador en la producció, les tasques de manteniment i les precaucions de seguretat i salut, i contractar i acomiadar personal treballador i contractistes"
+ },
+ "6114-1": {
+  "en": "Monitoring market activity and conditions, determining types and quantities of crops to be grown, and planning and coordinating production accordingly",
+  "ca": "Fer el seguiment de l'activitat i les condicions del mercat, determinar els tipus i les quantitats de conreus que s'han de produir, i planificar i coordinar la producció en conseqüència"
+ },
+ "6114-2": {
+  "en": "Preparing soil by hand or machine, and spreading fertilizers and manure",
+  "ca": "Preparar el sòl a mà o amb màquines, i escampar fertilitzants i fems"
+ },
+ "6114-3": {
+  "en": "Selecting and sowing seeds, and planting seedlings",
+  "ca": "Seleccionar i sembrar llavors, i plantar plançons"
+ },
+ "6114-4": {
+  "en": "Maintaining crops by cultivating soil, by transplanting, pruning or thinning crops, trees and shrubs, and by setting up and operating irrigation equipment",
+  "ca": "Mantenir els conreus treballant el sòl, trasplantant, podant o aclarint els conreus, els arbres i els arbusts, i instal·lant i fent funcionar equips de reg"
+ },
+ "6114-5": {
+  "en": "Growing flowers and vegetables by intensive cultivation",
+  "ca": "Conrear flors i hortalisses en cultiu intensiu"
+ },
+ "6114-6": {
+  "en": "Producing saplings, bulbs and seeds",
+  "ca": "Produir plançons, bulbs i llavors"
+ },
+ "6114-7": {
+  "en": "Harvesting crops and inspecting, cleaning, grading, packaging, storing and loading products for sale or delivery to market",
+  "ca": "Collir els conreus i inspeccionar, netejar, classificar, envasar, emmagatzemar i carregar els productes per vendre'ls o portar-los al mercat"
+ },
+ "6114-8": {
+  "en": "Tending working animals and maintaining farm buildings, structures, equipment and water supply systems",
+  "ca": "Tenir cura dels animals de treball i mantenir els edificis, les estructures, els equips i els sistemes de subministrament d'aigua de l'explotació"
+ },
+ "6114-9": {
+  "en": "Storing and carrying out some processing of produce",
+  "ca": "Emmagatzemar la producció i fer-ne alguna transformació"
+ },
+ "6114-10": {
+  "en": "Promoting and marketing products, arranging the sale, purchase and transportation of produce and supplies and maintaining and evaluating records of activities and transactions",
+  "ca": "Promocionar i comercialitzar els productes, organitzar la venda, la compra i el transport de la producció i dels subministraments, i portar i avaluar registres de les activitats i les transaccions"
+ },
+ "6114-11": {
+  "en": "Training and supervising workers in production, maintenance duties and health and safety precautions, and hiring and discharging workers and contractors",
+  "ca": "Formar i supervisar el personal treballador en la producció, les tasques de manteniment i les precaucions de seguretat i salut, i contractar i acomiadar personal treballador i contractistes"
+ },
+ "6121-1": {
+  "en": "Monitoring market activity and conditions, determining kinds and amounts of stock to produce, planning and coordinating production accordingly",
+  "ca": "Fer el seguiment de l'activitat i les condicions del mercat, determinar els tipus i les quantitats de bestiar que s'han de produir, i planificar i coordinar la producció en conseqüència"
+ },
+ "6121-2": {
+  "en": "Cultivating pastures and providing and monitoring fodder and water supplies to maintain appropriate nutritional levels and condition of livestock",
+  "ca": "Conrear pastures, i proporcionar farratge i aigua i controlar-ne el subministrament per mantenir el bestiar en un estat i un nivell nutricional adequats"
+ },
+ "6121-3": {
+  "en": "Monitoring and examining animals to detect illness, injury or disease, and to check physical condition such as rate of weight gain",
+  "ca": "Vigilar i examinar els animals per detectar indisposicions, lesions o malalties i comprovar-ne l'estat físic, com ara el ritme d'augment de pes"
+ },
+ "6121-4": {
+  "en": "Grooming, marking, clipping, trimming, drenching and/or castrating animals and shearing coats to collect hair or wool",
+  "ca": "Raspallar, marcar, tallar el pèl, retallar, administrar tractaments per via oral o castrar els animals, i esquilar-los per obtenir-ne el pèl o la llana"
+ },
+ "6121-5": {
+  "en": "Herding livestock to pastures for grazing or to scales, sheds, vehicles, or other enclosures",
+  "ca": "Conduir el bestiar a les pastures per pasturar o a les bàscules, els coberts, els vehicles o altres tancats"
+ },
+ "6121-6": {
+  "en": "Milking animals by hand or using milking machines",
+  "ca": "Munyir els animals a mà o amb màquines de munyir"
+ },
+ "6121-7": {
+  "en": "Mixing feed, additives, and medicines in prescribed portions and distributing or hand feeding to animals for consumption",
+  "ca": "Barrejar pinsos, additius i medicaments en les dosis prescrites, i distribuir-los o donar-los a mà als animals perquè se'ls mengin"
+ },
+ "6121-8": {
+  "en": "Performing duties related to livestock reproduction, such as breeding, artificial insemination and helping with animal births",
+  "ca": "Fer tasques relacionades amb la reproducció del bestiar, com ara la cria, la inseminació artificial i l'assistència en els parts"
+ },
+ "6121-9": {
+  "en": "Maintaining and cleaning farm buildings, machinery, equipment and structures",
+  "ca": "Mantenir i netejar els edificis, la maquinària, els equips i les estructures de l'explotació"
+ },
+ "6121-10": {
+  "en": "Slaughtering and skinning animals and preparing them for market",
+  "ca": "Sacrificar i escorxar els animals i preparar-los per al mercat"
+ },
+ "6121-11": {
+  "en": "Storing and carrying out some processing of animal and dairy produce",
+  "ca": "Emmagatzemar productes animals i lactis i fer-ne alguna transformació"
+ },
+ "6121-12": {
+  "en": "Promoting and marketing products, arranging the sale, purchase and transportation of livestock, produce and supplies, and maintaining and evaluating records of farm activities and transactions",
+  "ca": "Promocionar i comercialitzar els productes, organitzar la venda, la compra i el transport del bestiar, de la producció i dels subministraments, i portar i avaluar registres de les activitats i les transaccions de l'explotació"
+ },
+ "6121-13": {
+  "en": "Training and supervising workers in animal care procedures, maintenance duties, and health and safety precautions, and hiring and discharging workers and contractors",
+  "ca": "Formar i supervisar el personal treballador en els procediments de cura dels animals, les tasques de manteniment i les precaucions de seguretat i salut, i contractar i acomiadar personal treballador i contractistes"
+ },
+ "6122-1": {
+  "en": "Monitoring market activity, planning and coordinating production accordingly, maintaining and evaluating records of farming activities",
+  "ca": "Fer el seguiment de l'activitat del mercat, planificar i coordinar la producció en conseqüència, i portar i avaluar registres de les activitats de l'explotació"
+ },
+ "6122-2": {
+  "en": "Growing and purchasing feed and other supplies needed to maintain appropriate nutritional levels and condition of poultry",
+  "ca": "Produir i comprar pinso i altres subministraments necessaris per mantenir l'aviram en un estat i un nivell nutricional adequats"
+ },
+ "6122-3": {
+  "en": "Monitoring and examining poultry to detect illness, injury, or disease and to check physical condition, such as rate of weight gain, and removing weak, ill and dead poultry from flock",
+  "ca": "Vigilar i examinar l'aviram per detectar indisposicions, lesions o malalties i comprovar-ne l'estat físic, com ara el ritme d'augment de pes, i retirar de l'estol les aus febles, malaltes i mortes"
+ },
+ "6122-4": {
+  "en": "Mixing feed and feed additives and filling feed and water containers",
+  "ca": "Barrejar pinsos i additius per a pinsos, i omplir les menjadores i els abeuradors"
+ },
+ "6122-5": {
+  "en": "Vaccinating poultry via drinking water, injection or dusting of air",
+  "ca": "Vacunar l'aviram per mitjà de l'aigua de beure, per injecció o per nebulització a l'aire"
+ },
+ "6122-6": {
+  "en": "Collecting and storing eggs and packaging them for sale or delivery to market",
+  "ca": "Recollir i emmagatzemar ous i envasar-los per vendre'ls o portar-los al mercat"
+ },
+ "6122-7": {
+  "en": "Determining sex of chicks and facilitating breeding, artificial insemination and hatching of eggs",
+  "ca": "Determinar el sexe dels pollets i facilitar la reproducció, la inseminació artificial i la incubació dels ous"
+ },
+ "6122-8": {
+  "en": "Renting or investing in, and maintaining and cleaning, farm buildings, machinery, equipment and structures",
+  "ca": "Llogar edificis, maquinària, equips i estructures de l'explotació o invertir-hi, i mantenir-los i netejar-los"
+ },
+ "6122-9": {
+  "en": "Slaughtering and dressing poultry for sale or delivery to market",
+  "ca": "Sacrificar l'aviram i preparar-ne les canals per vendre-les o portar-les al mercat"
+ },
+ "6122-10": {
+  "en": "Storing and carrying out some processing of produce",
+  "ca": "Emmagatzemar la producció i fer-ne alguna transformació"
+ },
+ "6122-11": {
+  "en": "Arranging the sale, purchase and transportation stock, produce and supplies",
+  "ca": "Organitzar la venda, la compra i el transport dels animals, de la producció i dels subministraments"
+ },
+ "6122-12": {
+  "en": "Training and supervising workers in poultry production procedures, maintenance duties and health and safety precautions, and hiring and discharging workers and contractors",
+  "ca": "Formar i supervisar el personal treballador en els procediments de producció avícola, les tasques de manteniment i les precaucions de seguretat i salut, i contractar i acomiadar personal treballador i contractistes"
+ },
+ "6123-1": {
+  "en": "Monitoring market activity and conditions, determining kinds and amounts of insect products to produce, and planning and coordinating production accordingly",
+  "ca": "Fer el seguiment de l'activitat i les condicions del mercat, determinar els tipus i les quantitats de productes d'insectes que s'han de produir, i planificar i coordinar la producció en conseqüència"
+ },
+ "6123-2": {
+  "en": "Purchasing insects and growing or purchasing feed and other supplies",
+  "ca": "Comprar insectes, i produir o comprar aliment i altres subministraments"
+ },
+ "6123-3": {
+  "en": "Breeding, raising and tending insects and collecting their products",
+  "ca": "Reproduir, criar i cuidar insectes i recollir-ne els productes"
+ },
+ "6123-4": {
+  "en": "Renting or investing in, and maintaining and cleaning buildings, machinery, equipment and structures",
+  "ca": "Llogar edificis, maquinària, equips i estructures o invertir-hi, i mantenir-los i netejar-los"
+ },
+ "6123-5": {
+  "en": "Storing and carrying out some processing of produce",
+  "ca": "Emmagatzemar la producció i fer-ne alguna transformació"
+ },
+ "6123-6": {
+  "en": "Arranging the sale, purchase and transportation of stock, produce and supplies, and maintaining and evaluating records of farming activities",
+  "ca": "Organitzar la venda, la compra i el transport dels animals, de la producció i dels subministraments, i portar i avaluar registres de les activitats de l'explotació"
+ },
+ "6123-7": {
+  "en": "Training and supervising workers in production procedures, maintenance duties, and health and safety precautions, and hiring and discharging workers and contractors",
+  "ca": "Formar i supervisar el personal treballador en els procediments de producció, les tasques de manteniment i les precaucions de seguretat i salut, i contractar i acomiadar personal treballador i contractistes"
+ },
+ "6129-1": {
+  "en": "Monitoring market activity and conditions, determining kinds and amounts of products to produce, planning and coordinating production accordingly",
+  "ca": "Fer el seguiment de l'activitat i les condicions del mercat, determinar els tipus i les quantitats de productes que s'han de produir, i planificar i coordinar la producció en conseqüència"
+ },
+ "6129-2": {
+  "en": "Raising, feeding and tending animals",
+  "ca": "Criar, alimentar i cuidar animals"
+ },
+ "6129-3": {
+  "en": "Monitoring and examining animals to detect illness, injury, or disease, and to check physical condition such as rate of weight gain",
+  "ca": "Vigilar i examinar els animals per detectar indisposicions, lesions o malalties i comprovar-ne l'estat físic, com ara el ritme d'augment de pes"
+ },
+ "6129-4": {
+  "en": "Performing duties related to animal reproduction, such as breeding, artificial insemination and helping with animal births",
+  "ca": "Fer tasques relacionades amb la reproducció dels animals, com ara la cria, la inseminació artificial i l'assistència en els parts"
+ },
+ "6129-5": {
+  "en": "Renting or investing in, and maintaining and cleaning buildings, machinery, equipment and structures",
+  "ca": "Llogar edificis, maquinària, equips i estructures o invertir-hi, i mantenir-los i netejar-los"
+ },
+ "6129-6": {
+  "en": "Slaughtering and skinning animals and preparing animal products for market",
+  "ca": "Sacrificar i escorxar els animals i preparar els productes animals per al mercat"
+ },
+ "6129-7": {
+  "en": "Storing and carrying out some processing of produce",
+  "ca": "Emmagatzemar la producció i fer-ne alguna transformació"
+ },
+ "6129-8": {
+  "en": "Promoting and marketing products, arranging the sale, purchase and transportation of stock, produce and supplies, and maintaining and evaluating records of activities and transactions",
+  "ca": "Promocionar i comercialitzar els productes, organitzar la venda, la compra i el transport dels animals, de la producció i dels subministraments, i portar i avaluar registres de les activitats i les transaccions"
+ },
+ "6129-9": {
+  "en": "Training and supervising workers in animal care procedures, maintenance duties, and health and safety precautions",
+  "ca": "Formar i supervisar el personal treballador en els procediments de cura dels animals, les tasques de manteniment i les precaucions de seguretat i salut"
+ },
+ "6130-1": {
+  "en": "Monitoring market activity and conditions, determining kinds and amounts of crops to be grown and animals to be raised, and planning and coordinating production accordingly",
+  "ca": "Fer el seguiment de l'activitat i les condicions del mercat, determinar els tipus i les quantitats de conreus que s'han de produir i d'animals que s'han de criar, i planificar i coordinar la producció en conseqüència"
+ },
+ "6130-2": {
+  "en": "Purchasing seeds, fertilizer and other supplies",
+  "ca": "Comprar llavors, fertilitzants i altres subministraments"
+ },
+ "6130-3": {
+  "en": "Performing operations such as land preparation, sowing, planting, cultivating and harvesting crops",
+  "ca": "Fer operacions com ara la preparació del terreny, la sembra, la plantació, el conreu i la collita"
+ },
+ "6130-4": {
+  "en": "Producing or buying fodder and other food supplies",
+  "ca": "Produir o comprar farratge i altres aliments per als animals"
+ },
+ "6130-5": {
+  "en": "Breeding, raising and tending animals",
+  "ca": "Reproduir, criar i cuidar animals"
+ },
+ "6130-6": {
+  "en": "Killing and skinning animals, and preparing animals or animal products for market",
+  "ca": "Sacrificar i escorxar els animals, i preparar els animals o els productes animals per al mercat"
+ },
+ "6130-7": {
+  "en": "Renting or investing in, and maintaining and cleaning farm buildings, machinery, equipment and structures",
+  "ca": "Llogar edificis, maquinària, equips i estructures de l'explotació o invertir-hi, i mantenir-los i netejar-los"
+ },
+ "6130-8": {
+  "en": "Storing and carrying out some processing of produce",
+  "ca": "Emmagatzemar la producció i fer-ne alguna transformació"
+ },
+ "6130-9": {
+  "en": "Promoting and marketing products, arranging the sale, purchase and transportation of livestock, produce and supplies, and maintaining and evaluating records of farm activities and transactions",
+  "ca": "Promocionar i comercialitzar els productes, organitzar la venda, la compra i el transport del bestiar, de la producció i dels subministraments, i portar i avaluar registres de les activitats i les transaccions de l'explotació"
+ },
+ "6130-10": {
+  "en": "Training and supervising workers in animal care procedures, maintenance duties and health and safety precautions, and hiring and discharging workers and contractors",
+  "ca": "Formar i supervisar el personal treballador en els procediments de cura dels animals, les tasques de manteniment i les precaucions de seguretat i salut, i contractar i acomiadar personal treballador i contractistes"
+ },
+ "6210-1": {
+  "en": "Assessing sites for reforestation, selecting seedlings and planting trees using manual planting tools and establishing and caring for forest stands",
+  "ca": "Avaluar terrenys per a la reforestació, seleccionar plançons i plantar arbres amb eines de plantació manuals, i establir masses forestals i tenir-ne cura"
+ },
+ "6210-2": {
+  "en": "Locating trees to be felled and estimating volume of timber",
+  "ca": "Localitzar els arbres que s'han de tallar i estimar el volum de fusta"
+ },
+ "6210-3": {
+  "en": "Operating chainsaw and other power saws to thin young forest stands, trim, top and fell trees and saw them into logs",
+  "ca": "Fer servir motoserres i altres serres mecàniques per aclarir masses forestals joves, podar, escapçar i abatre arbres i serrar-los en troncs"
+ },
+ "6210-4": {
+  "en": "Shaping rough wooden products from logs at felling site",
+  "ca": "Fer productes de fusta en brut a partir dels troncs al mateix lloc de tala"
+ },
+ "6210-5": {
+  "en": "Stacking logs and loading them in chutes or floating them down rivers",
+  "ca": "Apilar troncs i carregar-los en canals de lliscament o transportar-los riu avall per flotació"
+ },
+ "6210-6": {
+  "en": "Keeping watch to detect forest fires, participating in firefighting operations, completing firefighting reports and maintaining firefighting equipment",
+  "ca": "Vigilar per detectar incendis forestals, participar en operacions d'extinció, emplenar informes d'extinció i mantenir els equips d'extinció d'incendis"
+ },
+ "6210-7": {
+  "en": "Controlling weeds and undergrowth in regenerating forest stands using manual tools and chemicals",
+  "ca": "Controlar les males herbes i el sotabosc de les masses forestals en regeneració amb eines manuals i productes químics"
+ },
+ "6210-8": {
+  "en": "Operating and maintaining a skidder, bulldozer or other prime mover to pull a variety of scarification or site preparation equipment over areas to be regenerated",
+  "ca": "Fer funcionar i mantenir un tractor arrossegador, un buldòzer o un altre vehicle tractor per arrossegar diversos equips d'escarificació o de preparació del terreny per les zones que s'han de regenerar"
+ },
+ "6210-9": {
+  "en": "Collecting seed cones, pruning trees, assisting in planting surveys and marking trees for subsequent operations",
+  "ca": "Recollir pinyes per obtenir-ne llavors, podar arbres, ajudar en els estudis de plantació i marcar arbres per a operacions posteriors"
+ },
+ "6210-10": {
+  "en": "Training and supervising other workers in forestry procedures, including forestry labourers and plant operators",
+  "ca": "Formar i supervisar altre personal en els procediments forestals, inclosos els peons i peones forestals i els operadors i operadores de maquinària"
+ },
+ "6221-1": {
+  "en": "Breeding, raising and cultivating fish, mussels, oysters and other forms of aquatic life as cash crops or for release into freshwater or saltwater",
+  "ca": "Reproduir, criar i cultivar peixos, musclos, ostres i altres organismes aquàtics com a producció comercial o per alliberar-los en aigua dolça o salada"
+ },
+ "6221-2": {
+  "en": "Collecting and recording growth, production and environmental data",
+  "ca": "Recollir i registrar dades de creixement, de producció i ambientals"
+ },
+ "6221-3": {
+  "en": "Conducting and supervising stock examinations in order to identify diseases or parasites",
+  "ca": "Fer i supervisar exàmens dels exemplars en cultiu per identificar malalties o paràsits"
+ },
+ "6221-4": {
+  "en": "Monitoring environments to ensure maintenance of optimum conditions for aquatic life",
+  "ca": "Controlar el medi per garantir que es mantenen les condicions òptimes per a la vida aquàtica"
+ },
+ "6221-5": {
+  "en": "Directing and monitoring trapping and spawning of fish, egg incubation and fry rearing, applying knowledge of management and fish culturing techniques",
+  "ca": "Dirigir i supervisar la captura i la posta dels peixos, la incubació dels ous i la cria dels alevins, aplicant coneixements de gestió i de tècniques de piscicultura"
+ },
+ "6221-6": {
+  "en": "Cleaning, freezing, icing or salting catch on- or offshore, and preparing fish and other products for shipment",
+  "ca": "Netejar, congelar, conservar en gel o salar les captures en terra o al mar, i preparar el peix i altres productes per a l'expedició"
+ },
+ "6221-7": {
+  "en": "Maintaining buildings, tanks, machinery, boats and other equipment",
+  "ca": "Mantenir edificis, tancs, maquinària, embarcacions i altres equips"
+ },
+ "6221-8": {
+  "en": "Delivering or marketing products",
+  "ca": "Distribuir o comercialitzar els productes"
+ },
+ "6221-9": {
+  "en": "Renting or investing in buildings, equipment and machinery, and purchasing food and other supplies",
+  "ca": "Llogar edificis, equips i maquinària o invertir-hi, i comprar aliment i altres subministraments"
+ },
+ "6221-10": {
+  "en": "Supervising and training aquaculture and fish hatchery support workers",
+  "ca": "Supervisar i formar el personal auxiliar d'aqüicultura i de centres d'incubació de peixos"
+ },
+ "6222-1": {
+  "en": "Preparing and repairing nets and other fishing gear and equipment",
+  "ca": "Preparar i reparar xarxes i altres arts i equips de pesca"
+ },
+ "6222-2": {
+  "en": "Selecting area for fishing, plotting courses and computing navigational positions using compass, charts and other aids",
+  "ca": "Seleccionar la zona de pesca, traçar rumbs i calcular posicions de navegació amb brúixola, cartes nàutiques i altres instruments"
+ },
+ "6222-3": {
+  "en": "Operating fishing vessels to, from and at fishing grounds",
+  "ca": "Governar embarcacions de pesca en els trajectes cap als caladors i des d'aquests, i en els mateixos caladors"
+ },
+ "6222-4": {
+  "en": "Baiting, setting, operating and hauling in fishing gear by hand or using hoisting equipment",
+  "ca": "Esquerar, calar, fer funcionar i recollir els arts de pesca a mà o amb equips d'elevació"
+ },
+ "6222-5": {
+  "en": "Gathering various forms of aquatic life from shores and shallow waters",
+  "ca": "Recollir diversos organismes aquàtics de la costa i d'aigües poc profundes"
+ },
+ "6222-6": {
+  "en": "Maintaining engine fishing gear and other on-board equipment",
+  "ca": "Mantenir el motor, els arts de pesca i altres equips de bord"
+ },
+ "6222-7": {
+  "en": "Keeping records of transactions, fishing activities, weather and sea conditions and estimating costs and budgets",
+  "ca": "Portar registres de les transaccions, de les activitats de pesca i de les condicions meteorològiques i del mar, i estimar costos i pressupostos"
+ },
+ "6222-8": {
+  "en": "Sorting, and storing catch in holds with salt and ice",
+  "ca": "Triar les captures i emmagatzemar-les a la bodega amb sal i gel"
+ },
+ "6222-9": {
+  "en": "Removing catches from fishing equipment, measuring them to ensure compliance with legal size and returning undesirable or illegal catches to the water",
+  "ca": "Treure les captures dels equips de pesca, mesurar-les per comprovar que tenen la talla legal i retornar a l'aigua les captures no desitjades o il·legals"
+ },
+ "6222-10": {
+  "en": "Directing fishing operations, and supervising fishing crew members",
+  "ca": "Dirigir les operacions de pesca i supervisar els membres de la tripulació"
+ },
+ "6223-1": {
+  "en": "Preparing and repairing nets and other fishing gear and equipment",
+  "ca": "Preparar i reparar xarxes i altres arts i equips de pesca"
+ },
+ "6223-2": {
+  "en": "Commanding and operating fishing vessels to, from and at deep-sea fishing grounds",
+  "ca": "Comandar i governar embarcacions de pesca en els trajectes cap als caladors d'altura i des d'aquests, i en els mateixos caladors"
+ },
+ "6223-3": {
+  "en": "Determining areas for fishing, plotting courses and computing navigational positions using compass, charts, tables and other aids",
+  "ca": "Determinar les zones de pesca, traçar rumbs i calcular posicions de navegació amb brúixola, cartes nàutiques, taules i altres instruments"
+ },
+ "6223-4": {
+  "en": "Steering vessels and operating navigational instruments and electronic fishing aids",
+  "ca": "Governar les embarcacions i fer funcionar els instruments de navegació i els equips electrònics d'ajuda a la pesca"
+ },
+ "6223-5": {
+  "en": "Directing fishing operations and supervising crew activities",
+  "ca": "Dirigir les operacions de pesca i supervisar les activitats de la tripulació"
+ },
+ "6223-6": {
+  "en": "Recording fishing progress and activities, as well as weather and sea conditions, on the ship's log",
+  "ca": "Registrar el desenvolupament i les activitats de pesca, així com les condicions meteorològiques i del mar, al diari de navegació"
+ },
+ "6223-7": {
+  "en": "Baiting, setting and hauling in fishing gear",
+  "ca": "Esquerar, calar i recollir els arts de pesca"
+ },
+ "6223-8": {
+  "en": "Cleaning, freezing, icing or salting catch on- or offshore",
+  "ca": "Netejar, congelar, conservar en gel o salar les captures en terra o al mar"
+ },
+ "6223-9": {
+  "en": "Selecting and training vessel crews",
+  "ca": "Seleccionar i formar les tripulacions"
+ },
+ "6224-1": {
+  "en": "Setting traps to catch mammals, birds or reptiles",
+  "ca": "Parar trampes per capturar mamífers, ocells o rèptils"
+ },
+ "6224-2": {
+  "en": "Killing trapped or free mammals, birds or reptiles with firearms or other weapons",
+  "ca": "Matar mamífers, ocells o rèptils atrapats o en llibertat amb armes de foc o altres armes"
+ },
+ "6224-3": {
+  "en": "Skinning and otherwise treating killed mammals, birds or reptiles to obtain desired products for sale or delivery",
+  "ca": "Escorxar i tractar d'altres maneres els mamífers, ocells o rèptils abatuts per obtenir-ne els productes desitjats per vendre'ls o lliurar-los"
+ },
+ "6224-4": {
+  "en": "Delivering or selling trapped live mammals, birds or reptiles",
+  "ca": "Lliurar o vendre mamífers, ocells o rèptils vius capturats"
+ },
+ "6224-5": {
+  "en": "Repairing and maintaining equipment",
+  "ca": "Reparar i mantenir els equips"
+ },
+ "6310-1": {
+  "en": "Preparing the soil and sowing, planting, tending and harvesting field crops",
+  "ca": "Preparar el sòl i sembrar, plantar, cuidar i collir conreus extensius"
+ },
+ "6310-2": {
+  "en": "Growing vegetables, fruit and other tree and shrub crops",
+  "ca": "Conrear hortalisses, fruita i altres conreus d'arbres i arbusts"
+ },
+ "6310-3": {
+  "en": "Fetching water and gathering firewood",
+  "ca": "Anar a buscar aigua i recollir llenya"
+ },
+ "6310-4": {
+  "en": "Storing for later use and carrying out some processing of produce",
+  "ca": "Emmagatzemar la producció per a un ús posterior i fer-ne alguna transformació"
+ },
+ "6310-5": {
+  "en": "Building and maintaining houses and other shelters",
+  "ca": "Construir i mantenir habitatges i altres refugis"
+ },
+ "6310-6": {
+  "en": "Making tools, clothes and utensils for use by the household",
+  "ca": "Fer eines, roba i estris per a ús de la llar"
+ },
+ "6310-7": {
+  "en": "Selling or bartering some products at local markets",
+  "ca": "Vendre o intercanviar alguns productes als mercats locals"
+ },
+ "6320-1": {
+  "en": "Cultivating pastures, or managing grazing lands, and monitoring feed and water supplies needed to maintain condition of livestock",
+  "ca": "Conrear pastures o gestionar terres de pastura, i controlar el subministrament d'aliment i d'aigua necessari per mantenir el bestiar en bon estat"
+ },
+ "6320-2": {
+  "en": "Monitoring and examining animals to detect illness, injury or disease, and to check physical condition",
+  "ca": "Vigilar i examinar els animals per detectar indisposicions, lesions o malalties i comprovar-ne l'estat físic"
+ },
+ "6320-3": {
+  "en": "Grooming and marking animals and shearing coats to collect hair or wool",
+  "ca": "Raspallar i marcar els animals, i esquilar-los per obtenir-ne el pèl o la llana"
+ },
+ "6320-4": {
+  "en": "Herding or leading livestock to pastures, grazing land and water supplies",
+  "ca": "Conduir o guiar el bestiar a les pastures, les terres de pastura i els punts d'aigua"
+ },
+ "6320-5": {
+  "en": "Raising, tending, feeding and milking animals or draining blood from them",
+  "ca": "Criar, cuidar, alimentar i munyir els animals o extreure'ls sang"
+ },
+ "6320-6": {
+  "en": "Breeding animals and helping with animal births",
+  "ca": "Encarregar-se de la reproducció dels animals i ajudar en els parts"
+ },
+ "6320-7": {
+  "en": "Slaughtering and skinning animals and preparing them and their products for consumption or sale",
+  "ca": "Sacrificar i escorxar els animals, i preparar-los, juntament amb els seus productes, per al consum o la venda"
+ },
+ "6320-8": {
+  "en": "Carrying out some processing of animal products",
+  "ca": "Fer alguna transformació dels productes animals"
+ },
+ "6320-9": {
+  "en": "Building and maintaining houses and other shelters",
+  "ca": "Construir i mantenir habitatges i altres refugis"
+ },
+ "6320-10": {
+  "en": "Making tools, clothes and utensils for use by the household",
+  "ca": "Fer eines, roba i estris per a ús de la llar"
+ },
+ "6320-11": {
+  "en": "Fetching water and gathering firewood",
+  "ca": "Anar a buscar aigua i recollir llenya"
+ },
+ "6320-12": {
+  "en": "Buying, bartering and selling animals and some products",
+  "ca": "Comprar, intercanviar i vendre animals i alguns productes"
+ },
+ "6330-1": {
+  "en": "Preparing the soil and sowing, planting, tending and harvesting field crops",
+  "ca": "Preparar el sòl i sembrar, plantar, cuidar i collir conreus extensius"
+ },
+ "6330-2": {
+  "en": "Growing vegetables, fruit and other tree and shrub crops",
+  "ca": "Conrear hortalisses, fruita i altres conreus d'arbres i arbusts"
+ },
+ "6330-3": {
+  "en": "Gathering wild fruits and medicinal and other plants",
+  "ca": "Recollir fruits silvestres i plantes medicinals i d'altres tipus"
+ },
+ "6330-4": {
+  "en": "Breeding, tending and feeding animals and poultry mainly to obtain meat, eggs, milk, hair, skin or other products",
+  "ca": "Criar, cuidar i alimentar animals i aviram principalment per obtenir-ne carn, ous, llet, pèl, pell o altres productes"
+ },
+ "6330-5": {
+  "en": "Fetching water and gathering firewood",
+  "ca": "Anar a buscar aigua i recollir llenya"
+ },
+ "6330-6": {
+  "en": "Storing produce for later use and carrying out some processing of produce",
+  "ca": "Emmagatzemar la producció per a un ús posterior i fer-ne alguna transformació"
+ },
+ "6330-7": {
+  "en": "Building and maintaining houses and other shelters",
+  "ca": "Construir i mantenir habitatges i altres refugis"
+ },
+ "6330-8": {
+  "en": "Making tools, clothes and utensils for use by the household",
+  "ca": "Fer eines, roba i estris per a ús de la llar"
+ },
+ "6330-9": {
+  "en": "Selling or bartering some products at local markets",
+  "ca": "Vendre o intercanviar alguns productes als mercats locals"
+ },
+ "6340-1": {
+  "en": "Gathering wild fruits, roots and medicinal and other plants",
+  "ca": "Recollir fruits silvestres, arrels i plantes medicinals i d'altres tipus"
+ },
+ "6340-2": {
+  "en": "Hunting or trapping animals mainly to obtain meat, milk, hair, skin or other products",
+  "ca": "Caçar animals o capturar-los amb trampes principalment per obtenir-ne carn, llet, pèl, pell o altres productes"
+ },
+ "6340-3": {
+  "en": "Fetching water and gathering firewood",
+  "ca": "Anar a buscar aigua i recollir llenya"
+ },
+ "6340-4": {
+  "en": "Catching fish and gathering other forms of aquatic life",
+  "ca": "Pescar i recollir altres organismes aquàtics"
+ },
+ "6340-5": {
+  "en": "Storing or carrying out some processing of their produce",
+  "ca": "Emmagatzemar la pròpia producció o fer-ne alguna transformació"
+ },
+ "6340-6": {
+  "en": "Building and maintaining houses and other shelters",
+  "ca": "Construir i mantenir habitatges i altres refugis"
+ },
+ "6340-7": {
+  "en": "Making tools, clothes and utensils for use by the household",
+  "ca": "Fer eines, roba i estris per a ús de la llar"
+ },
+ "6340-8": {
+  "en": "Selling or bartering some products at local markets",
+  "ca": "Vendre o intercanviar alguns productes als mercats locals"
+ }
+}

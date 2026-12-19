@@ -1,0 +1,13 @@
+# LF in the repository and in every checkout, whatever the platform.
+* text=auto eol=lf
+
+*.png binary
+*.jpg binary
+*.ico binary
+*.pdf binary
+
+# Generated data (data/README.md, scripts/build-routes.mjs): collapsed in diffs, left out of the language stats.
+src/data/instruments.json linguist-generated
+public/data/isco/** linguist-generated
+src/lib/isco-codes.ts linguist-generated
+src/lib/atlas-ids.ts linguist-generated

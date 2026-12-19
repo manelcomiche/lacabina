@@ -1,0 +1,375 @@
+/* The optional final questionnaires on the passport (final check, thermometer, SUS) and the invitation to them. */
+
+/* Invitation to the landing, after the content of a passport tab: a compact tinted block
+   (border all round), text first and the two actions on one line under it. */
+.landing-invite {
+  display: grid;
+  grid-template-columns: 40px minmax(0, 1fr);
+  gap: 10px 12px;
+  align-items: start;
+  margin: 20px 0;
+  padding: 14px 16px;
+  border: 1px solid #9cc8bd;
+  border-radius: var(--radius-m);
+  background: var(--teal-soft);
+}
+.landing-invite-ico {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--card-solid);
+  color: var(--teal-ink);
+  display: grid;
+  place-items: center;
+  transform: rotate(18deg);
+}
+.landing-invite-text p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--ink);
+}
+.landing-invite-text .landing-invite-title {
+  font-weight: 700;
+  font-size: 0.98rem;
+  margin-bottom: 2px;
+}
+.landing-invite-actions {
+  grid-column: 2;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.landing {
+  margin: 2px 0 10px;
+}
+.landing h2 {
+  scroll-margin-top: 12px;
+}
+.landing-kicker,
+.q-step {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0 0 4px;
+  color: var(--orange-ink);
+}
+.q-step {
+  color: var(--teal-ink);
+  margin-bottom: 6px;
+}
+.landing-head h2 {
+  margin: 0 0 6px;
+  font-size: 1.22rem;
+  line-height: 1.2;
+}
+.landing-why {
+  margin: 0 0 10px;
+  font-size: 0.9rem;
+  color: var(--ink-soft);
+  max-width: 62ch;
+}
+.landing-why a {
+  color: var(--ink);
+  text-underline-offset: 2px;
+}
+.landing-meta {
+  list-style: none;
+  margin: 0 0 12px;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.landing-meta li {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 10px 3px 8px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--card-solid);
+  font-size: 0.78rem;
+  color: var(--ink);
+}
+.landing-meta svg {
+  color: var(--ink-soft);
+}
+.landing-steps {
+  list-style: none;
+  margin: 0 0 4px;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 6px;
+}
+.landing-steps li {
+  display: grid;
+  grid-template-columns: 26px 1fr;
+  gap: 8px;
+  align-items: center;
+  padding: 7px 10px;
+  border: 1.5px solid var(--line);
+  border-radius: var(--radius-s);
+  background: var(--card-solid);
+}
+.landing-steps b {
+  display: block;
+  font-size: 0.84rem;
+  line-height: 1.2;
+}
+.landing-steps small {
+  display: block;
+  font-size: 0.72rem;
+  color: var(--ink-soft);
+}
+.landing-dot {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  border: 1.5px solid var(--line-strong);
+  font-family: var(--font-mono), monospace;
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+.landing-steps li[data-state="answered"] {
+  border-color: var(--teal);
+  background: var(--teal-soft);
+}
+.landing-steps li[data-state="answered"] .landing-dot {
+  background: var(--teal);
+  border-color: var(--teal);
+  color: #fff;
+}
+.landing-steps li[data-state="skipped"] {
+  border-style: dashed;
+}
+.landing .questionnaire {
+  margin: 12px 0;
+}
+
+.questionnaire .q-title {
+  margin: 0 0 6px;
+}
+.q-list {
+  margin: 8px 0 0;
+  padding-left: 20px;
+  display: grid;
+  gap: 10px;
+}
+.q-list.plain {
+  list-style: none;
+  padding-left: 0;
+}
+.q-list p {
+  margin: 0 0 5px;
+}
+.q-choices,
+.thermo-scale {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.q-choices .pill-toggle:disabled,
+.thermo-scale .pill-toggle:disabled {
+  opacity: 0.45;
+}
+.q-why {
+  margin: 6px 0 0 !important;
+  font-size: 0.82rem;
+  color: var(--ink-soft);
+}
+.q-thanks {
+  margin: 8px 0 0;
+  color: var(--ink-soft);
+}
+.thermo .btn.tiny {
+  margin-top: 8px;
+}
+
+/* Thermometer and SUS: a quiet base card (border all round, soft shadow), not a yellow warning note. */
+.note.questionnaire:not(.teal) {
+  background: var(--card-solid);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-m);
+  box-shadow:
+    0 1px 0 rgba(31, 42, 68, 0.04),
+    0 12px 26px -20px rgba(31, 42, 68, 0.5);
+}
+.q-count {
+  margin: 8px 0 0;
+  font-family: var(--font-mono), monospace;
+  font-size: 0.72rem;
+  color: var(--teal-ink);
+}
+.q-done {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 10px;
+  margin: 12px 0;
+  padding: 9px 12px;
+  border-radius: var(--radius-s);
+  background: var(--teal-soft);
+  font-size: 0.88rem;
+}
+.q-done p {
+  margin: 0;
+  flex: 1 1 200px;
+}
+.q-done-dot {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: var(--teal);
+  color: #fff;
+  font-size: 0.8rem;
+  flex: none;
+}
+.q-meter {
+  display: block;
+  height: 4px;
+  border-radius: 2px;
+  background: var(--paper-2);
+  overflow: hidden;
+}
+.q-meter i {
+  display: block;
+  height: 100%;
+  background: var(--teal);
+  transition: width 0.2s ease;
+}
+.q-left {
+  margin: 0;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--orange-ink);
+}
+.q-left:empty {
+  display: none;
+}
+
+/* SUS: one row of dots per statement. */
+.likert {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+}
+.likert legend {
+  padding: 0;
+  margin-bottom: 5px;
+}
+.likert-scale {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.likert-end {
+  font-size: 0.7rem;
+  color: var(--ink-soft);
+  flex: 1 1 0;
+  min-width: 0;
+  line-height: 1.15;
+}
+.likert-end:last-child {
+  text-align: right;
+}
+.likert-dot {
+  position: relative;
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 34px;
+  height: 34px;
+  border: 1.5px solid var(--line);
+  border-radius: 50%;
+  background: var(--card-solid);
+  font-size: 0.82rem;
+  cursor: pointer;
+}
+.likert-dot input {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+.likert-dot:has(input:checked) {
+  background: var(--teal);
+  border-color: var(--teal);
+  color: #fff;
+}
+.likert-dot:has(input:focus-visible) {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+.likert[data-missing] legend {
+  color: var(--orange-ink);
+  font-weight: 600;
+}
+.likert[data-missing] .likert-dot {
+  border-color: var(--orange);
+}
+.likert-dot:hover {
+  border-color: var(--teal);
+}
+
+/* SUS: once started, the send bar stays within reach at the bottom while answering the ten statements. */
+.sus-actions.sticky {
+  position: sticky;
+  bottom: 0;
+}
+.sus-actions {
+  margin: 12px -12px -9px;
+  padding: 8px 12px 10px;
+  background: var(--card-solid);
+  border-top: 1px solid var(--line);
+  border-radius: 0 0 10px 0;
+  display: grid;
+  gap: 6px;
+}
+
+/* Opt-out of the anonymous counters (/privacitat): the checkbox, and the note when the browser already says no. */
+.metrics-optout {
+  margin: 10px 0;
+}
+.metrics-optout .consent {
+  margin: 0;
+}
+.metrics-optout p {
+  margin: 6px 0 0;
+}
+
+@media (max-width: 560px) {
+  .landing-invite {
+    grid-template-columns: 34px minmax(0, 1fr);
+    padding: 12px 14px;
+  }
+  .landing-invite-ico {
+    width: 34px;
+    height: 34px;
+  }
+  .landing-invite-actions {
+    grid-column: 1 / -1;
+  }
+  .landing-steps {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+  .landing-steps li {
+    padding: 5px 10px;
+  }
+  .landing-steps li > span:last-child {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0 8px;
+  }
+}

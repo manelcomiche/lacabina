@@ -1,0 +1,321 @@
+/* The flight path in the header (FlightStrip.tsx): the full track with a named waypoint per step,
+   or the compact instrument where the names do not fit. --n, --p and --f come from the component. */
+
+.strip {
+  --y: 23px; /* the track's height from the top of the bar */
+  flex: 1;
+  min-width: 0;
+  align-self: stretch;
+  position: relative;
+}
+.full {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: stretch;
+  gap: 16px;
+}
+/* Hidden but laid out: FlightStrip measures it to know when the names fit again. */
+.strip[data-mode="compact"] .full {
+  visibility: hidden;
+  pointer-events: none;
+}
+.route {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+}
+/* The waypoints sit in the middle of equal columns: the track runs from the first to the last. */
+.rail,
+.flown {
+  position: absolute;
+  left: calc(50% / var(--n));
+  pointer-events: none;
+}
+.rail {
+  right: calc(50% / var(--n));
+  top: calc(var(--y) - 1px);
+  border-top: 2px dashed var(--line-strong);
+  opacity: 0.75;
+}
+.flown {
+  top: calc(var(--y) - 1.5px);
+  height: 3px;
+  border-radius: 2px;
+  width: calc((100% - 100% / var(--n)) * var(--f));
+  background: var(--orange);
+  transition: width 0.8s ease;
+}
+.plane {
+  position: absolute;
+  z-index: 2;
+  top: var(--y);
+  left: calc(50% / var(--n) + (100% - 100% / var(--n)) * var(--p));
+  display: grid;
+  color: var(--ink);
+  transform: translate(calc(-100% - 15px), -50%);
+  transition: left 0.8s ease;
+  pointer-events: none;
+}
+/* A paper halo, so the plane reads over the orange track. */
+.plane path,
+.miniPlane path,
+.detourPlane path {
+  stroke: var(--paper);
+  stroke-width: 2.4px;
+  stroke-linejoin: round;
+  paint-order: stroke;
+}
+.wps {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(var(--n), minmax(0, 1fr));
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.wp {
+  display: flex;
+  min-width: 0;
+}
+.wpLink {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  margin: 4px 1px;
+  padding: calc(var(--y) - 12px - 4px) 3px 0;
+  border-radius: 10px;
+  color: var(--ink-soft);
+  text-decoration: none;
+}
+.mark {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 24px;
+}
+.dot {
+  display: grid;
+  place-items: center;
+  width: 19px;
+  height: 19px;
+  border-radius: 50%;
+  border: 1.5px solid var(--line-strong);
+  background: var(--paper);
+  color: var(--ink-soft);
+  font-size: 0.66rem;
+  font-weight: 700;
+  line-height: 1;
+  transition:
+    border-color 0.15s,
+    background-color 0.3s;
+}
+.dot[data-done] {
+  border-color: var(--orange-strong);
+  background: var(--orange-strong);
+  color: #fff;
+}
+.wp[data-s="now"] .dot {
+  width: 24px;
+  height: 24px;
+  border: 2.5px solid var(--ink);
+  background: var(--paper);
+  color: var(--ink);
+  font-size: 0.74rem;
+  font-weight: 800;
+  box-shadow: 0 0 0 4px rgba(224, 102, 43, 0.22);
+}
+.name {
+  display: block;
+  max-width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+  font-size: 0.8rem;
+  line-height: 1.25;
+}
+.wp[data-s="done"] .name {
+  color: var(--ink);
+}
+.wp[data-s="now"] .name {
+  color: var(--ink);
+  font-weight: 700;
+}
+.wpLink:hover .name {
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.wpLink:hover .dot {
+  border-color: var(--orange-strong);
+}
+.wpLink:focus-visible {
+  outline-offset: 0;
+}
+
+/* On an optional page: the plane leaves the track for a marker at its end. */
+.detour {
+  flex: none;
+  align-self: center;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin: 0;
+  padding: 5px 14px 5px 10px;
+  border: 1.5px dashed var(--orange-strong);
+  border-radius: 16px;
+  background: rgba(247, 214, 194, 0.4);
+  color: var(--orange-ink);
+  font-size: 0.82rem;
+  font-weight: 700;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+/* Two short lines instead of one long one: the waypoints keep the room for their names. */
+.detourText small {
+  display: block;
+  font-size: 0.74rem;
+  font-weight: 600;
+}
+.detourPlane {
+  display: inline-grid;
+  color: var(--orange-strong);
+  transform: rotate(-28deg);
+}
+
+/* ---------- flight path, compact: dots, the plane and the step in words ---------- */
+.compact {
+  position: absolute;
+  inset: 0;
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  min-width: 0;
+}
+.strip[data-mode="compact"] .compact {
+  display: flex;
+}
+.mini {
+  position: relative;
+  flex: none;
+  height: 12px;
+  width: calc((var(--n) - 1) * 18px);
+  margin: 0 24px;
+}
+.miniRail {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: calc(50% - 0.75px);
+  border-top: 1.5px dashed var(--line-strong);
+}
+.miniFlown {
+  position: absolute;
+  left: 0;
+  top: calc(50% - 1.25px);
+  height: 2.5px;
+  width: calc(100% * var(--f));
+  border-radius: 2px;
+  background: var(--orange);
+}
+.miniDot {
+  position: absolute;
+  top: 50%;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  border: 1.5px solid var(--line-strong);
+  background: var(--paper);
+  transform: translate(-50%, -50%);
+}
+.miniDot[data-s="done"] {
+  border-color: var(--orange-strong);
+  background: var(--orange-strong);
+}
+.miniDot[data-s="now"] {
+  width: 13px;
+  height: 13px;
+  border: 2.5px solid var(--ink);
+}
+.miniPlane {
+  position: absolute;
+  z-index: 1;
+  top: 50%;
+  left: calc(100% * var(--p));
+  display: grid;
+  color: var(--ink);
+  transform: translate(calc(-100% - 8px), -50%);
+}
+.now {
+  max-width: 100%;
+  margin: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  font-size: 0.8rem;
+  line-height: 1.25;
+  color: var(--ink-soft);
+}
+.now b {
+  color: var(--ink);
+}
+.now .detourPlane {
+  vertical-align: -2px;
+}
+/* Wide but not wide enough for the names (a narrow window, an optional page): one line, larger. */
+@media (min-width: 760px) and (min-aspect-ratio: 85/100) and (min-height: 521px) {
+  .compact {
+    flex-direction: row;
+    gap: 16px;
+  }
+  .mini {
+    width: calc((var(--n) - 1) * 26px);
+    margin: 0 0 0 26px;
+  }
+  .miniDot {
+    width: 11px;
+    height: 11px;
+  }
+  .miniDot[data-s="now"] {
+    width: 16px;
+    height: 16px;
+  }
+  .now {
+    font-size: 0.9rem;
+  }
+}
+
+/* Very short screens (landscape phones, a laptop zoomed in): the compact flight path. */
+@media (max-width: 759px), (max-aspect-ratio: 85/100), (max-height: 520px) {
+  .strip .full {
+    display: none;
+  }
+  .strip .compact {
+    display: flex;
+  }
+}
+@media (max-width: 360px) {
+  .mini {
+    width: calc((var(--n) - 1) * 14px);
+  }
+}
+
+/* Windows high contrast: backgrounds are dropped, so the flown track and the steps done keep
+   a system colour (done = filled, to do = outlined still reads without colour). */
+@media (forced-colors: active) {
+  .flown,
+  .miniFlown,
+  .dot[data-done],
+  .miniDot[data-s="done"] {
+    forced-color-adjust: none;
+    background: CanvasText;
+    border-color: CanvasText;
+    color: Canvas;
+  }
+}

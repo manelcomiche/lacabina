@@ -1,0 +1,237 @@
+/* Step «Cabina» (/lectura): the instrument strip (one dial per task) and the task cards.
+   Cards keep the base card (thin border all round, paper, rounded) with no coloured edge:
+   the level is a tinted pill with words and a four-step meter, never colour alone. */
+
+/* ---------- instrument strip ---------- */
+.summary {
+  margin: 4px 0 18px;
+}
+.summary h2 {
+  margin: 0 0 8px;
+}
+.summary > p {
+  margin: 8px 0 0;
+}
+.ipanel {
+  position: relative;
+  border-radius: 16px;
+  padding: 10px 10px 0;
+  background: linear-gradient(180deg, #24304d, #1a2238);
+  box-shadow:
+    inset 0 2px 0 rgba(255, 255, 255, 0.06),
+    0 10px 22px -14px rgba(0, 0, 0, 0.6);
+  color: #e9e3d4;
+}
+.ipanel::before {
+  content: "";
+  position: absolute;
+  inset: 4px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  pointer-events: none;
+}
+.gauges {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(86px, 1fr));
+  gap: 4px;
+}
+.gauge {
+  width: 100%;
+  min-height: 44px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: 6px 4px 8px;
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+  color: var(--paper);
+  text-align: center;
+  transition: background-color 0.15s ease;
+}
+.gauge:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+.gauge:focus-visible {
+  outline: 3px solid var(--orange);
+  outline-offset: 0;
+}
+.gauge > span:first-child {
+  display: block;
+  line-height: 0;
+  margin-bottom: 2px;
+}
+.gLabel {
+  font-size: 0.84rem;
+  font-weight: 700;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+.gLevel {
+  font-size: 0.78rem;
+  line-height: 1.2;
+  /* 8.9:1 on the panel's navy */
+  color: #c9cfdb;
+}
+
+/* Legend and count: the same short names as the dials, and how many tasks sit at each level. */
+.legend {
+  list-style: none;
+  margin: 8px -10px 0;
+  padding: 9px 16px 11px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 18px;
+  font-size: 0.84rem;
+  color: #e9e3d4;
+}
+.legend li {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.legend li[data-zero] {
+  /* 6.6:1 on the panel's navy */
+  color: #aab3c5;
+}
+.legend i {
+  width: 11px;
+  height: 11px;
+  border-radius: 3px;
+  flex: none;
+}
+.legend i.none {
+  background: transparent;
+  border: 1.5px dashed #aab3c5;
+}
+
+/* ---------- task card ---------- */
+.card {
+  min-width: 0;
+  padding: 16px 16px 8px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-m);
+  background: var(--card-solid);
+  box-shadow:
+    0 1px 0 rgba(31, 42, 68, 0.04),
+    0 12px 26px -20px rgba(31, 42, 68, 0.5);
+  scroll-margin-top: 14px;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+/* Reached from its dial: a short ring shows which card it is. */
+.card[data-flash] {
+  border-color: var(--ink);
+  box-shadow:
+    0 0 0 3px var(--orange-soft),
+    0 12px 26px -20px rgba(31, 42, 68, 0.5);
+}
+.card h3 {
+  font-size: 1.1rem;
+  line-height: 1.25;
+  margin: 0 0 10px;
+}
+.card h3:focus {
+  outline: none;
+}
+.card h3:focus-visible {
+  outline: 2px dashed var(--line-strong);
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+.level {
+  margin: 0;
+}
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  max-width: 100%;
+  padding: 4px 13px 4px 9px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--lv, var(--line)) 22%, var(--card-solid));
+  color: var(--ink);
+  font-size: 0.92rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+.meter {
+  display: inline-flex;
+  flex: none;
+  gap: 3px;
+}
+.meter i {
+  width: 11px;
+  height: 11px;
+  border-radius: 3px;
+  border: 1.5px solid rgba(31, 42, 68, 0.55);
+  background: transparent;
+}
+.meter i.on {
+  background: var(--lv);
+  border-color: rgba(31, 42, 68, 0.75);
+}
+.plain {
+  margin: 8px 0 0;
+  font-size: 0.98rem;
+}
+.unread {
+  margin: 0;
+  font-size: 0.98rem;
+  color: var(--ink-soft);
+}
+
+/* «Què continua sent teu»: a soft inset box inside the card. */
+.still {
+  display: grid;
+  grid-template-columns: 28px 1fr;
+  gap: 10px;
+  align-items: start;
+  margin: 12px 0 0;
+  padding: 10px 12px;
+  border-radius: var(--radius-s);
+  background: var(--paper);
+  box-shadow: inset 0 1px 2px rgba(31, 42, 68, 0.07);
+  font-size: 0.95rem;
+}
+.still p {
+  margin: 3px 0 0;
+}
+.stillIco {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: var(--card-solid);
+  color: var(--teal-ink);
+  box-shadow: 0 0 0 1px var(--line);
+}
+.card :global(.turbulence) {
+  margin-top: 12px;
+}
+.card :global(.copilot),
+.card :global(.card-actions) {
+  margin-top: 12px;
+}
+
+/* «D'on surt»: the lines of the crosswalk and of the ILO source. */
+.refLine {
+  margin: 6px 0 0;
+}
+.refFoot {
+  margin: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card,
+  .gauge {
+    transition: none;
+  }
+}

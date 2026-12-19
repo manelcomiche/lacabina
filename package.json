@@ -1,0 +1,77 @@
+{
+  "name": "lacabina",
+  "version": "1.0.0-beta.1",
+  "private": true,
+  "description": "Helps workers see how generative AI affects their occupation, task by task, with public ILO, ESCO and Eloundou et al. data.",
+  "keywords": [
+    "generative-ai",
+    "future-of-work",
+    "occupations",
+    "isco-08",
+    "esco",
+    "ilo",
+    "career-guidance",
+    "catalan",
+    "nextjs"
+  ],
+  "homepage": "https://lacabina.cat",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/manelcomiche/lacabina.git"
+  },
+  "license": "EUPL-1.2",
+  "author": "Manel Comiche",
+  "scripts": {
+    "dev": "next dev --turbopack",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "typecheck": "node -e \"fs.rmSync('.next/types', { recursive: true, force: true })\" && next typegen && tsc --noEmit",
+    "verify": "npm run lint && npm run typecheck && npm run build",
+    "check:flights": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/check-flights.mjs",
+    "check:occupations": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/check-occupations.mjs",
+    "check:routes": "node scripts/build-routes.mjs --check",
+    "check:links": "node scripts/check-links.mjs",
+    "check:unused": "knip",
+    "qa:flow": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/flow-test.mjs",
+    "qa:layout": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/check-layout.mjs",
+    "qa:a11y": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/a11y-check.mjs",
+    "qa:passport": "node scripts/check-passport.mjs",
+    "qa:courses": "node scripts/check-courses.mjs",
+    "eval:bench": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/bench-copilot.mjs",
+    "eval:bias": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/bias-test.mjs",
+    "gen:routes": "node scripts/build-routes.mjs",
+    "gen:og": "node scripts/og-professionals.mjs",
+    "gen:design-shots": "node scripts/design-shots.mjs",
+    "report:metrics": "node scripts/metrics-report.mjs"
+  },
+  "dependencies": {
+    "@react-three/drei": "10.7.9",
+    "@react-three/fiber": "9.8.2",
+    "jspdf": "4.2.1",
+    "next": "15.5.29",
+    "react": "19.1.10",
+    "react-dom": "19.1.10",
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.10.2",
+    "@eslint/eslintrc": "^3",
+    "@types/node": "^26",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@types/three": "0.180.0",
+    "eslint": "^9",
+    "eslint-config-next": "15.5.29",
+    "knip": "6.55.0",
+    "playwright": "^1.55.1",
+    "typescript": "^5"
+  },
+  "overrides": {
+    "postcss": "8.5.31",
+    "sharp": "0.35.5"
+  },
+  "engines": {
+    "node": "26.x"
+  }
+}

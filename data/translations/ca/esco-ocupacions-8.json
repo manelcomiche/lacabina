@@ -1,0 +1,3242 @@
+{
+ "_meta": {
+  "estat": "Traducció pròpia, no oficial, pendent de revisió lingüística.",
+  "metode": "Títols de les ocupacions ESCO de cada grup ISCO-08 (ca) i formes per a la cerca (cerca). Esborrany fet per lots amb assistència d'un model de llenguatge, amb el glossari comú (glossari.json) i l'etiqueta castellana oficial d'ESCO com a context; revisió d'una mostra de 20-25 entrades per lot i validació automàtica.",
+  "font": "ESCO v1.2.1 (API pública, selectedVersion=v1.2.1)",
+  "data": "2026-11-24"
+ },
+ "4542ff68-f809-4ba1-857c-fd26d0914eaa": {
+  "en": "dewatering technician",
+  "es": "técnico de drenaje/técnica de drenaje",
+  "ca": "tècnic o tècnica de drenatge",
+  "cerca": [
+   "tècnic de drenatge",
+   "tècnica de drenatge",
+   "tècnic de desguàs",
+   "tècnica de desguàs"
+  ]
+ },
+ "364e61ab-1631-4fe1-a170-e88797aad6f9": {
+  "en": "driller",
+  "es": "barrenero/barrenera",
+  "ca": "barrinaire",
+  "cerca": [
+   "perforador",
+   "perforadora"
+  ]
+ },
+ "4a215d87-8363-4db2-a661-3c0d816b2a70": {
+  "en": "surface miner",
+  "es": "operador de superficie en minería/operadora de superficie en minería",
+  "ca": "miner o minera de superfície",
+  "cerca": [
+   "miner de superfície",
+   "minera de superfície",
+   "miner a cel obert",
+   "minera a cel obert"
+  ]
+ },
+ "425f4904-3a7a-4ad0-ac5b-42b38392f768": {
+  "en": "underground heavy equipment operator",
+  "es": "operador de equipo pesado subterráneo/operadora de equipo pesado subterráneo",
+  "ca": "operador o operadora de maquinària pesant subterrània",
+  "cerca": [
+   "operador de maquinària pesant subterrània",
+   "operadora de maquinària pesant subterrània"
+  ]
+ },
+ "4cdfac8c-b000-4279-985e-31bc1fbe2447": {
+  "en": "underground miner",
+  "es": "minero de minería subterránea/minera de minería subterránea",
+  "ca": "miner o minera de mineria subterrània",
+  "cerca": [
+   "miner de mineria subterrània",
+   "minera de mineria subterrània",
+   "miner",
+   "minera"
+  ]
+ },
+ "bcb7efae-2374-4ea7-a8e7-a77e4c6ecfc8": {
+  "en": "mineral crushing operator",
+  "es": "operador de trituradora de minerales/operadora de trituradora de minerales",
+  "ca": "operador o operadora de trituradora de minerals",
+  "cerca": [
+   "operador de trituradora de minerals",
+   "operadora de trituradora de minerals"
+  ]
+ },
+ "66d22b81-1b5e-42a1-b904-ac67b4a896c6": {
+  "en": "mineral processing operator",
+  "es": "operador de procesamiento de minerales/operadora de procesamiento de minerales",
+  "ca": "operador o operadora de tractament de minerals",
+  "cerca": [
+   "operador de tractament de minerals",
+   "operadora de tractament de minerals"
+  ]
+ },
+ "610bee9f-d7f0-4b18-918e-f2a4a91f8912": {
+  "en": "stone driller",
+  "es": "operador de perforadora de rocas/operadora de perforadora de rocas",
+  "ca": "operador o operadora de perforadora de roques",
+  "cerca": [
+   "operador de perforadora de roques",
+   "operadora de perforadora de roques",
+   "barrinaire"
+  ]
+ },
+ "3e9c6f2a-dc20-4366-aeb9-99dffd635b4c": {
+  "en": "stone planer",
+  "es": "operador de máquina de labrar piedra/operadora de máquina de labrar piedra",
+  "ca": "operador o operadora de màquina de treballar la pedra",
+  "cerca": [
+   "operador de màquina de treballar la pedra",
+   "operadora de màquina de treballar la pedra",
+   "picapedrer",
+   "picapedrera"
+  ]
+ },
+ "41d4be58-3111-48b5-814a-83117983dd16": {
+  "en": "derrickhand",
+  "es": "enganchador en torre perforadora/enganchadora en torre perforadora",
+  "ca": "enganxador o enganxadora de torre de perforació",
+  "cerca": [
+   "enganxador de torre de perforació",
+   "enganxadora de torre de perforació"
+  ]
+ },
+ "622b1d5e-bf14-4ec0-b83e-3bfcf8dff624": {
+  "en": "drill operator",
+  "es": "operador de perforación/operadora de perforación",
+  "ca": "operador o operadora de perforació",
+  "cerca": [
+   "operador de perforació",
+   "operadora de perforació",
+   "perforador",
+   "perforadora"
+  ]
+ },
+ "d3c1c718-a093-4e2e-80a0-2bd331266a8b": {
+  "en": "oil rig motorhand",
+  "es": "motorista de brigada de perforación",
+  "ca": "motorista de brigada de perforació"
+ },
+ "2a7d4b37-e831-4e20-827c-0682fe7e370e": {
+  "en": "pipeline pump operator",
+  "es": "operador de bombeo de oleoductos y gasoductos/operador de bombeo de oleoductos y gasoductos",
+  "ca": "operador o operadora de bombament d'oleoductes i gasoductes",
+  "cerca": [
+   "operador de bombament d'oleoductes i gasoductes",
+   "operadora de bombament d'oleoductes i gasoductes"
+  ]
+ },
+ "8d765d88-c8d6-406e-8dfe-e37c5aa89be6": {
+  "en": "roughneck",
+  "es": "peón de perforación/peona de perforación",
+  "ca": "peó o peona de perforació",
+  "cerca": [
+   "peó de perforació",
+   "peona de perforació"
+  ]
+ },
+ "86c49d9c-b37d-4a14-8e9d-d0357005a48d": {
+  "en": "roustabout",
+  "es": "peón/peona",
+  "ca": "peó o peona de plataforma petroliera",
+  "cerca": [
+   "peó de plataforma petroliera",
+   "peona de plataforma petroliera"
+  ]
+ },
+ "5d549551-d94a-4e98-8444-d6608d70c8d8": {
+  "en": "tool pusher",
+  "es": "encargado de equipo de perforación/encargada de equipo de perforación",
+  "ca": "encarregat o encarregada d'equip de perforació",
+  "cerca": [
+   "encarregat d'equip de perforació",
+   "encarregada d'equip de perforació",
+   "cap de perforació"
+  ]
+ },
+ "7a0afb5e-f118-449a-82bd-d8b9230fd49f": {
+  "en": "tunnel boring machine operator",
+  "es": "operador de tuneladora/operadora de tuneladora",
+  "ca": "operador o operadora de tuneladora",
+  "cerca": [
+   "operador de tuneladora",
+   "operadora de tuneladora"
+  ]
+ },
+ "46bbecf4-368a-44a8-9262-dcd775ae2c46": {
+  "en": "well-digger",
+  "es": "excavador de pozos/excavadora de pozos",
+  "ca": "excavador o excavadora de pous",
+  "cerca": [
+   "excavador de pous",
+   "excavadora de pous",
+   "pouaire"
+  ]
+ },
+ "2fa8c1fc-e722-4985-9822-f5d8174248cf": {
+  "en": "asphalt plant operator",
+  "es": "operador de fábrica de asfalto/operadora de fábrica de asfalto",
+  "ca": "operador o operadora de planta d'asfalt",
+  "cerca": [
+   "operador de planta d'asfalt",
+   "operadora de planta d'asfalt"
+  ]
+ },
+ "990738f4-587c-4045-a10f-e3c1c019220e": {
+  "en": "block machine operator",
+  "es": "operador de máquina para elaborar prefabricados de hormigón/operadora de máquina para elaborar prefabricados de hormigón",
+  "ca": "operador o operadora de màquina de blocs de formigó",
+  "cerca": [
+   "operador de màquina de blocs de formigó",
+   "operadora de màquina de blocs de formigó"
+  ]
+ },
+ "86da9311-1f7a-40bb-af65-ed2a7178fcae": {
+  "en": "concrete products machine operator",
+  "es": "operador de máquina para elaborar productos de hormigón/operadora de máquina para elaborar productos de hormigón",
+  "ca": "operador o operadora de màquina de productes de formigó",
+  "cerca": [
+   "operador de màquina de productes de formigó",
+   "operadora de màquina de productes de formigó"
+  ]
+ },
+ "8fdce434-caaa-42c7-a77c-7ba8d1cbc4be": {
+  "en": "electrolytic cell maker",
+  "es": "constructor de cuba electrolítica/constructora de cuba electrolítica",
+  "ca": "constructor o constructora de cubes electrolítiques",
+  "cerca": [
+   "constructor de cubes electrolítiques",
+   "constructora de cubes electrolítiques"
+  ]
+ },
+ "8d3fd879-986d-42e7-bf67-c3c415592fe3": {
+  "en": "precast moulder",
+  "es": "operador de moldeo de prefabricados de hormigón/operadora de moldeo de prefabricados de hormigón",
+  "ca": "emmotllador o emmotlladora de prefabricats de formigó",
+  "cerca": [
+   "emmotllador de prefabricats de formigó",
+   "emmotlladora de prefabricats de formigó"
+  ]
+ },
+ "0477b9b0-8d2d-4eec-aaad-bac11092e98b": {
+  "en": "slate mixer",
+  "es": "operador de máquinas mezcladoras de pizarra/operadora de máquinas mezcladoras de pizarra",
+  "ca": "operador o operadora de mescladora de pissarra",
+  "cerca": [
+   "operador de mescladora de pissarra",
+   "operadora de mescladora de pissarra"
+  ]
+ },
+ "c453886f-a8f0-434c-be0e-e6a12c49954f": {
+  "en": "stone polisher",
+  "es": "pulidor de piedra/pulidora de piedra",
+  "ca": "polidor o polidora de pedra",
+  "cerca": [
+   "polidor de pedra",
+   "polidora de pedra",
+   "marbrista"
+  ]
+ },
+ "a001cf0d-b0eb-420a-a110-9408448ba8b8": {
+  "en": "stone splitter",
+  "es": "operador de máquinas cortadoras de piedra/operadora de máquinas cortadoras de piedra",
+  "ca": "operador o operadora de màquina de partir pedra",
+  "cerca": [
+   "operador de màquina de partir pedra",
+   "operadora de màquina de partir pedra",
+   "picapedrer",
+   "picapedrera"
+  ]
+ },
+ "25206eaa-04da-4fd6-bac7-173d7eb142dc": {
+  "en": "casting machine operator",
+  "es": "operador de máquina de colada/operadora de máquina de colada",
+  "ca": "operador o operadora de màquina de colada",
+  "cerca": [
+   "operador de màquina de colada",
+   "operadora de màquina de colada",
+   "fonedor",
+   "fonedora"
+  ]
+ },
+ "a0f9903e-2ba5-4b9d-bb0a-a8646db15221": {
+  "en": "extrusion machine operator",
+  "es": "operador de máquina extrusora/operadora de máquina extrusora",
+  "ca": "operador o operadora d'extrusora",
+  "cerca": [
+   "operador d'extrusora",
+   "operadora d'extrusora"
+  ]
+ },
+ "57b89801-0e43-4b19-bf29-ef9a51d65155": {
+  "en": "metal annealer",
+  "es": "operador de horno de templado y recocción de metales/operadora de horno de templado y recocción de metales",
+  "ca": "operador o operadora de forn de recuita de metalls",
+  "cerca": [
+   "operador de forn de recuita de metalls",
+   "operadora de forn de recuita de metalls",
+   "recuitador",
+   "recuitadora"
+  ]
+ },
+ "000e93a3-d956-4e45-aacb-f12c83fedf84": {
+  "en": "metal drawing machine operator",
+  "es": "operador de máquina perfiladora de metal/operadora de máquina perfiladora de metal",
+  "ca": "operador o operadora de màquina trefiladora",
+  "cerca": [
+   "operador de màquina trefiladora",
+   "operadora de màquina trefiladora",
+   "trefilador",
+   "trefiladora"
+  ]
+ },
+ "6dbca2aa-f83b-4567-a4e7-b9a21fb948bf": {
+  "en": "metal rolling mill operator",
+  "es": "operador de laminación de metales/operadora de laminación de metales",
+  "ca": "operador o operadora de laminador de metalls",
+  "cerca": [
+   "operador de laminador de metalls",
+   "operadora de laminador de metalls",
+   "laminador",
+   "laminadora"
+  ]
+ },
+ "c2d5daae-8f8a-45b1-8e76-3284b84ce195": {
+  "en": "spring maker",
+  "es": "tornero de espiral/tornera de espiral",
+  "ca": "fabricant de molles"
+ },
+ "7664f3e6-b469-4e1a-b52c-8a7ac866eb5a": {
+  "en": "wire weaving machine operator",
+  "es": "operador de máquinas para fabricar tela metálica/operadora de máquinas para fabricar tela metálica",
+  "ca": "operador o operadora de màquina de teixir tela metàl·lica",
+  "cerca": [
+   "operador de màquina de teixir tela metàl·lica",
+   "operadora de màquina de teixir tela metàl·lica"
+  ]
+ },
+ "3c0af499-39f6-4468-9ba4-b13a26d5f888": {
+  "en": "abrasive blasting operator",
+  "es": "operador de proyección de abrasivos/operadora de proyección de abrasivos",
+  "ca": "operador o operadora de projecció d'abrasius",
+  "cerca": [
+   "operador de projecció d'abrasius",
+   "operadora de projecció d'abrasius",
+   "operador de sorrejat",
+   "operadora de sorrejat"
+  ]
+ },
+ "e9f0b7ae-c848-464e-af9d-55eb87a592e0": {
+  "en": "anodising machine operator",
+  "es": "operador de máquinas de anodización/operadora de máquinas de anodización",
+  "ca": "operador o operadora de màquina d'anoditzar",
+  "cerca": [
+   "operador de màquina d'anoditzar",
+   "operadora de màquina d'anoditzar"
+  ]
+ },
+ "02b5b7b0-b856-4ac7-924c-8c35c7880b2a": {
+  "en": "coating machine operator",
+  "es": "operador de máquina recubridora de metales/operadora de máquina recubridora de metales",
+  "ca": "operador o operadora de màquina de recobriment de metalls",
+  "cerca": [
+   "operador de màquina de recobriment de metalls",
+   "operadora de màquina de recobriment de metalls"
+  ]
+ },
+ "4b6b09e6-e1f6-46d8-b16a-d3522c367983": {
+  "en": "cylindrical grinder operator",
+  "es": "operador de pulidora cilíndrica/operadora de pulidora cilíndrica",
+  "ca": "operador o operadora de rectificadora cilíndrica",
+  "cerca": [
+   "operador de rectificadora cilíndrica",
+   "operadora de rectificadora cilíndrica"
+  ]
+ },
+ "862ed9e5-96ec-410d-a0fd-5206a05a7954": {
+  "en": "deburring machine operator",
+  "es": "operador de máquinas rebabadoras/operadora de máquinas rebabadoras",
+  "ca": "operador o operadora de màquina de desbarbar",
+  "cerca": [
+   "operador de màquina de desbarbar",
+   "operadora de màquina de desbarbar",
+   "desbarbador",
+   "desbarbadora"
+  ]
+ },
+ "ce5b1eb1-5862-4f00-a813-0f90aecd5ef5": {
+  "en": "dip tank operator",
+  "es": "operador de máquinas recubridoras de metales por inmersión/operadora de máquinas recubridoras de metales por inmersión",
+  "ca": "operador o operadora de recobriment per immersió",
+  "cerca": [
+   "operador de recobriment per immersió",
+   "operadora de recobriment per immersió"
+  ]
+ },
+ "bb2933e9-f6ec-4ab0-b2ea-3cc34cf56d18": {
+  "en": "electroplating machine operator",
+  "es": "operador de máquinas de galvanización/operadora de máquinas de galvanización",
+  "ca": "operador o operadora de màquina de galvanització",
+  "cerca": [
+   "operador de màquina de galvanització",
+   "operadora de màquina de galvanització",
+   "galvanitzador",
+   "galvanitzadora"
+  ]
+ },
+ "066fe11d-10e4-4fec-bd27-3e78797500b9": {
+  "en": "enameller",
+  "es": "esmaltador/esmaltadora",
+  "ca": "esmaltador o esmaltadora",
+  "cerca": [
+   "esmaltador",
+   "esmaltadora"
+  ]
+ },
+ "4f5e4fb1-58bd-4abd-bb06-4af9203a1518": {
+  "en": "filing machine operator",
+  "es": "operador de máquina limadora/operadora de máquina limadora",
+  "ca": "operador o operadora de màquina llimadora",
+  "cerca": [
+   "operador de màquina llimadora",
+   "operadora de màquina llimadora"
+  ]
+ },
+ "b322bb4c-bbef-45c2-bd7e-00a97c3ab268": {
+  "en": "rustproofer",
+  "es": "operador de protección anticorrosiva/operadora de protección anticorrosiva",
+  "ca": "operador o operadora de protecció anticorrosiva",
+  "cerca": [
+   "operador de protecció anticorrosiva",
+   "operadora de protecció anticorrosiva"
+  ]
+ },
+ "4a1d28b0-eca5-4c0a-a49d-ce974e7d04ce": {
+  "en": "surface grinding machine operator",
+  "es": "operador de máquina pulidora de superficie/operadora de máquina pulidora de superficie",
+  "ca": "operador o operadora de rectificadora de superfícies",
+  "cerca": [
+   "operador de rectificadora de superfícies",
+   "operadora de rectificadora de superfícies"
+  ]
+ },
+ "1c5ec3d2-a241-4ba2-ba20-e4da565383a6": {
+  "en": "tumbling machine operator",
+  "es": "operador de máquinas pulidoras de tambor/operadora de máquinas pulidoras de tambor",
+  "ca": "operador o operadora de màquina de polir de tambor",
+  "cerca": [
+   "operador de màquina de polir de tambor",
+   "operadora de màquina de polir de tambor"
+  ]
+ },
+ "25eca7d1-e8ea-4f9d-b922-c532d971e17c": {
+  "en": "anaerobic digestion plant operator",
+  "es": "operador de planta de digestión anaerobia/operadora de planta de digestión anaerobia",
+  "ca": "operador o operadora de planta de digestió anaeròbia",
+  "cerca": [
+   "operador de planta de digestió anaeròbia",
+   "operadora de planta de digestió anaeròbia",
+   "operador de planta de biogàs",
+   "operadora de planta de biogàs"
+  ]
+ },
+ "782ced63-e234-42a4-a7bd-a2d9a12ee61a": {
+  "en": "capsule filling machine operator",
+  "es": "operador de máquinas encapsuladoras de medicamentos/operadora de máquinas encapsuladoras de medicamentos",
+  "ca": "operador o operadora de màquina d'encapsular medicaments",
+  "cerca": [
+   "operador de màquina d'encapsular medicaments",
+   "operadora de màquina d'encapsular medicaments"
+  ]
+ },
+ "5b3ef95b-7d99-4af9-b2d0-41c6bc33f58c": {
+  "en": "chemical mixer",
+  "es": "operador de mezcladora de sustancias químicas/operadora de mezcladora de sustancias químicas",
+  "ca": "operador o operadora de mescladora de productes químics",
+  "cerca": [
+   "operador de mescladora de productes químics",
+   "operadora de mescladora de productes químics"
+  ]
+ },
+ "8f71761e-6fa5-4237-a240-4d0c7feff026": {
+  "en": "coking furnace operator",
+  "es": "operador de horno de coque/operadora de horno de coque",
+  "ca": "operador o operadora de forn de coc",
+  "cerca": [
+   "operador de forn de coc",
+   "operadora de forn de coc"
+  ]
+ },
+ "ff5210a5-2ea9-43b4-bebc-8d565f928eaa": {
+  "en": "cosmetics production machine operator",
+  "es": "operador de máquinas para fabricar cosméticos/operadora de máquinas para fabricar cosméticos",
+  "ca": "operador o operadora de màquines de fabricació de cosmètics",
+  "cerca": [
+   "operador de màquines de fabricació de cosmètics",
+   "operadora de màquines de fabricació de cosmètics"
+  ]
+ },
+ "310ad9e0-ffc9-4980-b47c-1e856a404eff": {
+  "en": "distillation operator",
+  "es": "operador de destilación de petróleo/operadora de destilación de petróleo",
+  "ca": "operador o operadora de destil·lació",
+  "cerca": [
+   "operador de destil·lació",
+   "operadora de destil·lació"
+  ]
+ },
+ "d3382c5a-589f-453d-a6d8-d28695057079": {
+  "en": "fermenter operator",
+  "es": "operador de fermentador/operadora de fermentador",
+  "ca": "operador o operadora de fermentador",
+  "cerca": [
+   "operador de fermentador",
+   "operadora de fermentador"
+  ]
+ },
+ "81f8ea60-41d4-434a-b0fc-f870e83e7e27": {
+  "en": "fertiliser mixer",
+  "es": "operador de máquinas para fabricar abonos/operadora de máquinas para fabricar abonos",
+  "ca": "operador o operadora de mescladora d'adobs",
+  "cerca": [
+   "operador de mescladora d'adobs",
+   "operadora de mescladora d'adobs"
+  ]
+ },
+ "21a42cfb-68c7-4f84-bdd7-81de07a6fff3": {
+  "en": "gauger",
+  "es": "operador de sistemas de bombeo de petróleo/operadora de sistemas de bombeo de petróleo",
+  "ca": "operador o operadora d'aforament de tancs de petroli",
+  "cerca": [
+   "operador d'aforament de tancs de petroli",
+   "operadora d'aforament de tancs de petroli",
+   "aforador",
+   "aforadora"
+  ]
+ },
+ "0dae04a4-fa4c-40d3-8518-122cc0f7bfcf": {
+  "en": "granulator machine operator",
+  "es": "operador de máquina granuladora de comprimidos medicamentosos/operadora de máquina granuladora de comprimidos medicamentosos",
+  "ca": "operador o operadora de màquina granuladora",
+  "cerca": [
+   "operador de màquina granuladora",
+   "operadora de màquina granuladora"
+  ]
+ },
+ "237e21f1-a7fa-4273-91eb-28e7b5d72f60": {
+  "en": "lacquer maker",
+  "es": "operador de máquinas para fabricar lacas/operadora de máquinas para fabricar lacas",
+  "ca": "operador o operadora de fabricació de laques",
+  "cerca": [
+   "operador de fabricació de laques",
+   "operadora de fabricació de laques"
+  ]
+ },
+ "0d61e7e7-afde-49ca-b554-4633842be030": {
+  "en": "lime kiln operator",
+  "es": "operador de horno de cal/operadora de horno de cal",
+  "ca": "operador o operadora de forn de calç",
+  "cerca": [
+   "operador de forn de calç",
+   "operadora de forn de calç",
+   "forner de calç",
+   "fornera de calç"
+  ]
+ },
+ "7c64479f-7a76-49e9-ac42-bd925f2bf99d": {
+  "en": "mine control room operator",
+  "es": "operador de sala de control de minería/operadora de sala de control de minería",
+  "ca": "operador o operadora de sala de control de mineria",
+  "cerca": [
+   "operador de sala de control de mineria",
+   "operadora de sala de control de mineria"
+  ]
+ },
+ "30cdbb0a-4f62-4d0e-811c-72e3f95d017b": {
+  "en": "nitrator operator",
+  "es": "operador de nitrificación/operadora de nitrificación",
+  "ca": "operador o operadora de nitració",
+  "cerca": [
+   "operador de nitració",
+   "operadora de nitració"
+  ]
+ },
+ "bfdc096e-e450-424d-9340-46968047ed68": {
+  "en": "nitroglycerin neutraliser",
+  "es": "operador de neutralización de nitroglicerina/operadora de neutralización de nitroglicerina",
+  "ca": "operador o operadora de neutralització de nitroglicerina",
+  "cerca": [
+   "operador de neutralització de nitroglicerina",
+   "operadora de neutralització de nitroglicerina"
+  ]
+ },
+ "01da600c-ddb3-4a37-95e9-5301b459ae90": {
+  "en": "nitroglycerin separator operator",
+  "es": "operador de separación de nitroglicerina/operadora de separación de nitroglicerina",
+  "ca": "operador o operadora de separació de nitroglicerina",
+  "cerca": [
+   "operador de separació de nitroglicerina",
+   "operadora de separació de nitroglicerina"
+  ]
+ },
+ "0152b59d-5005-470c-9273-ef321477d8dc": {
+  "en": "nonwoven filament machine operator",
+  "es": "operador de máquinas de preparación de fibras, hilado y devanado /operadora de máquinas de preparación de fibras, hilado y devanado",
+  "ca": "operador o operadora de màquina de filaments no teixits",
+  "cerca": [
+   "operador de màquina de filaments no teixits",
+   "operadora de màquina de filaments no teixits"
+  ]
+ },
+ "8b273f5e-bdc5-4b73-80bd-3e324a20309b": {
+  "en": "paint mixer",
+  "es": "operador de máquina mezcladora de pintura/operadora de máquina mezcladora de pintura",
+  "ca": "operador o operadora de mescladora de pintura",
+  "cerca": [
+   "operador de mescladora de pintura",
+   "operadora de mescladora de pintura"
+  ]
+ },
+ "d5ad1da5-cf69-4508-9148-a5338f4ffe0e": {
+  "en": "perfume production machine operator",
+  "es": "operador de máquinas para fabricar perfumes/operadora de máquinas para fabricar perfumes",
+  "ca": "operador o operadora de màquines de fabricació de perfums",
+  "cerca": [
+   "operador de màquines de fabricació de perfums",
+   "operadora de màquines de fabricació de perfums"
+  ]
+ },
+ "165f32b8-756a-4ef3-87f1-83fbbdc60db7": {
+  "en": "pesticide mixer",
+  "es": "operador de máquinas para fabricar plaguicidas/operadora de máquinas para fabricar plaguicidas",
+  "ca": "operador o operadora de mescladora de plaguicides",
+  "cerca": [
+   "operador de mescladora de plaguicides",
+   "operadora de mescladora de plaguicides"
+  ]
+ },
+ "c93d58bd-3aa6-4de4-812d-010542f1dec8": {
+  "en": "pill maker operator",
+  "es": "operador de máquinas de elaborar comprimidos y pastillas/operadora de máquinas de elaborar comprimidos y pastillas",
+  "ca": "operador o operadora de màquina de fer comprimits",
+  "cerca": [
+   "operador de màquina de fer comprimits",
+   "operadora de màquina de fer comprimits"
+  ]
+ },
+ "3a67544c-919f-4051-b812-c08e69eec3fd": {
+  "en": "plodder operator",
+  "es": "operador de máquinas para la compresión del jabón/operadora de máquinas para la compresión del jabón",
+  "ca": "operador o operadora de màquina de compressió de sabó",
+  "cerca": [
+   "operador de màquina de compressió de sabó",
+   "operadora de màquina de compressió de sabó"
+  ]
+ },
+ "1999bdfa-f9c4-4a0b-8565-0305108ca65e": {
+  "en": "pyrotechnics drying room attendant",
+  "es": "asistente de secadero de pirotecnia",
+  "ca": "operari o operària d'assecador de pirotècnia",
+  "cerca": [
+   "operari d'assecador de pirotècnia",
+   "operària d'assecador de pirotècnia"
+  ]
+ },
+ "29a36f21-da45-4a01-b015-cac4445e5025": {
+  "en": "soap chipper",
+  "es": "operador de picado de jabón/operadora de picado de jabón",
+  "ca": "operador o operadora de picat de sabó",
+  "cerca": [
+   "operador de picat de sabó",
+   "operadora de picat de sabó"
+  ]
+ },
+ "34c191ec-e3e3-4746-ae10-7ff4306a2794": {
+  "en": "soap drier operator",
+  "es": "operador de secado del jabón/operadora de secado del jabón",
+  "ca": "operador o operadora d'assecatge de sabó",
+  "cerca": [
+   "operador d'assecatge de sabó",
+   "operadora d'assecatge de sabó"
+  ]
+ },
+ "39e06c20-d262-44f9-a6a8-a0f3ba9e887c": {
+  "en": "soap maker",
+  "es": "maestro jabonero/maestra jabonera",
+  "ca": "saboner o sabonera",
+  "cerca": [
+   "saboner",
+   "sabonera",
+   "mestre saboner",
+   "mestra sabonera"
+  ]
+ },
+ "c7c3f05b-319b-4aa7-891e-78106f875de2": {
+  "en": "soap tower operator",
+  "es": "operador de control de la fabricación de jabón/operadora de control de la fabricación de jabón",
+  "ca": "operador o operadora de torre de fabricació de sabó",
+  "cerca": [
+   "operador de torre de fabricació de sabó",
+   "operadora de torre de fabricació de sabó"
+  ]
+ },
+ "ee37a4a5-5360-4e94-a749-a2b8ead08500": {
+  "en": "tracer powder blender",
+  "es": "mezclador de explosivos iniciadores/mezcladora de explosivos iniciadores",
+  "ca": "mesclador o mescladora de pólvora traçadora",
+  "cerca": [
+   "mesclador de pólvora traçadora",
+   "mescladora de pólvora traçadora"
+  ]
+ },
+ "c76566f1-97a1-43e9-a7d8-155db0e56987": {
+  "en": "varnish maker",
+  "es": "operador de máquinas para fabricar barnices/operadora de máquinas para fabricar barnices",
+  "ca": "operador o operadora de fabricació de vernissos",
+  "cerca": [
+   "operador de fabricació de vernissos",
+   "operadora de fabricació de vernissos"
+  ]
+ },
+ "daa6197d-dba6-49b5-8223-b31b7a126e4e": {
+  "en": "wax bleacher",
+  "es": "operador de blanqueo de cera/operadora de blanqueo de cera",
+  "ca": "operador o operadora de blanqueig de cera",
+  "cerca": [
+   "operador de blanqueig de cera",
+   "operadora de blanqueig de cera"
+  ]
+ },
+ "b4f08f2e-3c97-4484-9094-446a17dad802": {
+  "en": "motion picture film developer",
+  "es": "técnico de revelado de laboratorio cinematográfico/técnica de revelado de laboratorio cinematográfico",
+  "ca": "tècnic o tècnica de revelatge cinematogràfic",
+  "cerca": [
+   "tècnic de revelatge cinematogràfic",
+   "tècnica de revelatge cinematogràfic"
+  ]
+ },
+ "7180a7be-68cd-4636-8c12-706722ad8862": {
+  "en": "photographic developer",
+  "es": "técnico de revelado de laboratorio fotográfico/técnica de revelado de laboratorio fotográfico",
+  "ca": "tècnic o tècnica de revelatge fotogràfic",
+  "cerca": [
+   "tècnic de revelatge fotogràfic",
+   "tècnica de revelatge fotogràfic",
+   "revelador de fotografies",
+   "reveladora de fotografies"
+  ]
+ },
+ "8edc768c-0bc6-4d65-b559-50f9fb2cc93f": {
+  "en": "V-belt builder",
+  "es": "confeccionador de correas trapezoidales/confeccionadora de correas trapezoidales",
+  "ca": "confeccionador o confeccionadora de corretges trapezoïdals",
+  "cerca": [
+   "confeccionador de corretges trapezoïdals",
+   "confeccionadora de corretges trapezoïdals"
+  ]
+ },
+ "e80cee57-3672-4aaf-8ca7-53b90771c364": {
+  "en": "V-belt coverer",
+  "es": "operador de recubrimiento de correas trapezoidales/operadora de recubrimiento de correas trapezoidales",
+  "ca": "operador o operadora de recobriment de corretges trapezoïdals",
+  "cerca": [
+   "operador de recobriment de corretges trapezoïdals",
+   "operadora de recobriment de corretges trapezoïdals"
+  ]
+ },
+ "6ccb925a-264a-4e00-aa3a-503e53c5db2b": {
+  "en": "V-belt finisher",
+  "es": "operador de acabado de correas trapezoidales/operadora de acabado de correas trapezoidales",
+  "ca": "operador o operadora d'acabat de corretges trapezoïdals",
+  "cerca": [
+   "operador d'acabat de corretges trapezoïdals",
+   "operadora d'acabat de corretges trapezoïdals"
+  ]
+ },
+ "8d2df08e-0b2e-4837-8096-66595bbaab15": {
+  "en": "belt builder",
+  "es": "operador de fabricación de bandas y correas de caucho/operadora de fabricación de bandas y correas de caucho",
+  "ca": "operador o operadora de fabricació de corretges de cautxú",
+  "cerca": [
+   "operador de fabricació de corretges de cautxú",
+   "operadora de fabricació de corretges de cautxú"
+  ]
+ },
+ "fcab4bb1-c05b-43e3-98d8-f60b13c152f2": {
+  "en": "coagulation operator",
+  "es": "operador de coagulación del caucho/operadora de coagulación del caucho",
+  "ca": "operador o operadora de coagulació del cautxú",
+  "cerca": [
+   "operador de coagulació del cautxú",
+   "operadora de coagulació del cautxú"
+  ]
+ },
+ "e7ef8a86-6acd-458d-bf48-634b8fd28950": {
+  "en": "foam rubber mixer",
+  "es": "operador de máquina mezcladora de espuma de caucho/operadora de máquina mezcladora de espuma de caucho",
+  "ca": "operador o operadora de mescladora d'escuma de cautxú",
+  "cerca": [
+   "operador de mescladora d'escuma de cautxú",
+   "operadora de mescladora d'escuma de cautxú"
+  ]
+ },
+ "5bf823c5-d3fd-46f6-9577-9331de10759f": {
+  "en": "rubber cutting machine tender",
+  "es": "operador de máquina cortadora de caucho/operadora de máquina cortadora de caucho",
+  "ca": "operador o operadora de màquina de tallar cautxú",
+  "cerca": [
+   "operador de màquina de tallar cautxú",
+   "operadora de màquina de tallar cautxú"
+  ]
+ },
+ "df433613-4856-4e50-9be5-7a0ec0f4260a": {
+  "en": "rubber dipping machine operator",
+  "es": "operador de máquina de inmersión para caucho/operadora de máquina de inmersión para caucho",
+  "ca": "operador o operadora de màquina d'immersió de cautxú",
+  "cerca": [
+   "operador de màquina d'immersió de cautxú",
+   "operadora de màquina d'immersió de cautxú"
+  ]
+ },
+ "b0c6f284-f3ed-4820-a62e-4e87869f5a3e": {
+  "en": "rubber products machine operator",
+  "es": "operador de máquinas para fabricar productos de caucho/operadora de máquinas para fabricar productos de caucho",
+  "ca": "operador o operadora de màquines de productes de cautxú",
+  "cerca": [
+   "operador de màquines de productes de cautxú",
+   "operadora de màquines de productes de cautxú"
+  ]
+ },
+ "0fc6c577-7d5d-4bcd-8ce8-4a4114d6a809": {
+  "en": "sectional belt mould assembler",
+  "es": "operador de moldeo de correas trapezoidales/operadora de moldeo de correas trapezoidales",
+  "ca": "muntador o muntadora de motlles de corretges",
+  "cerca": [
+   "muntador de motlles de corretges",
+   "muntadora de motlles de corretges"
+  ]
+ },
+ "2430774f-d92a-40e4-817d-d03dd5a33207": {
+  "en": "tyre builder",
+  "es": "confeccionador de neumáticos/confeccionadora de neumáticos",
+  "ca": "confeccionador o confeccionadora de pneumàtics",
+  "cerca": [
+   "confeccionador de pneumàtics",
+   "confeccionadora de pneumàtics"
+  ]
+ },
+ "121bd198-af39-4fac-8249-b384910f7bd7": {
+  "en": "tyre vulcaniser",
+  "es": "vulcanizador de neumáticos/vulcanizadora de neumáticos",
+  "ca": "vulcanitzador o vulcanitzadora de pneumàtics",
+  "cerca": [
+   "vulcanitzador de pneumàtics",
+   "vulcanitzadora de pneumàtics"
+  ]
+ },
+ "8b98dbc3-11f7-4720-86de-dcecee368be1": {
+  "en": "blow moulding machine operator",
+  "es": "operador de máquinas de moldear plástico por soplado/operadora de máquinas de moldear plástico por soplado",
+  "ca": "operador o operadora de màquina d'emmotllament per bufat",
+  "cerca": [
+   "operador de màquina d'emmotllament per bufat",
+   "operadora de màquina d'emmotllament per bufat"
+  ]
+ },
+ "96514fed-b9a9-4df3-ab0b-20676369297d": {
+  "en": "cake press operator",
+  "es": "operador de prensa hidráulica/operadora de prensa hidráulica",
+  "ca": "operador o operadora de premsa hidràulica",
+  "cerca": [
+   "operador de premsa hidràulica",
+   "operadora de premsa hidràulica"
+  ]
+ },
+ "ec238461-93b6-4516-a251-52d1153b53ac": {
+  "en": "compression moulding machine operator",
+  "es": "operador de máquinas de moldear plástico por compresión/operadora de máquinas de moldear plástico por compresión",
+  "ca": "operador o operadora de màquina d'emmotllament per compressió",
+  "cerca": [
+   "operador de màquina d'emmotllament per compressió",
+   "operadora de màquina d'emmotllament per compressió"
+  ]
+ },
+ "25f45b01-550c-4d17-b69e-7c5ba57c4218": {
+  "en": "fiberglass laminator",
+  "es": "operador de laminado de fibra de vidrio/operadora de laminado de fibra de vidrio",
+  "ca": "laminador o laminadora de fibra de vidre",
+  "cerca": [
+   "laminador de fibra de vidre",
+   "laminadora de fibra de vidre"
+  ]
+ },
+ "772e57c5-fb25-4b0c-8cc8-f8944a9edfbc": {
+  "en": "fibreglass machine operator",
+  "es": "operador de moldeo de fibra de vidrio por espray/operadora de moldeo de fibra de vidrio por espray",
+  "ca": "operador o operadora de màquina de fibra de vidre",
+  "cerca": [
+   "operador de màquina de fibra de vidre",
+   "operadora de màquina de fibra de vidre"
+  ]
+ },
+ "88b21b2f-350c-4f41-9680-a53f8ea708ed": {
+  "en": "filament winding operator",
+  "es": "operador de máquinas para el devanado de filamentos/operadora de máquinas para el devanado de filamentos",
+  "ca": "operador o operadora de bobinatge de filaments",
+  "cerca": [
+   "operador de bobinatge de filaments",
+   "operadora de bobinatge de filaments"
+  ]
+ },
+ "502fe307-ae65-46cb-a485-e559b9a35266": {
+  "en": "injection moulding operator",
+  "es": "operador de máquinas de moldear plástico por inyección/operadora de máquinas de moldear plástico por inyección",
+  "ca": "operador o operadora d'injecció de plàstics",
+  "cerca": [
+   "operador d'injecció de plàstics",
+   "operadora d'injecció de plàstics",
+   "operador d'injectora",
+   "operadora d'injectora"
+  ]
+ },
+ "4a30b421-2fda-42d6-b7e1-1c31753f061d": {
+  "en": "insulating tube winder",
+  "es": "mandrilador de tubos aislantes/mandriladora de tubos aislantes",
+  "ca": "bobinador o bobinadora de tubs aïllants",
+  "cerca": [
+   "bobinador de tubs aïllants",
+   "bobinadora de tubs aïllants"
+  ]
+ },
+ "a4ab8347-782f-4ca1-940d-44ffea256ebf": {
+  "en": "optical disc moulding machine operator",
+  "es": "operador de máquinas para moldear discos ópticos/operadora de máquinas para moldear discos ópticos",
+  "ca": "operador o operadora de màquina d'emmotllar discs òptics",
+  "cerca": [
+   "operador de màquina d'emmotllar discs òptics",
+   "operadora de màquina d'emmotllar discs òptics"
+  ]
+ },
+ "84d45916-eef7-4c58-a73c-3639c9965014": {
+  "en": "plastic furniture machine operator",
+  "es": "operador de máquinas para la fabricación de muebles de plástico/operadora de máquinas para la fabricación de muebles de plástico",
+  "ca": "operador o operadora de màquines de fabricació de mobles de plàstic",
+  "cerca": [
+   "operador de màquines de fabricació de mobles de plàstic",
+   "operadora de màquines de fabricació de mobles de plàstic"
+  ]
+ },
+ "4a5ceaae-0f05-4091-bdbf-59f250ce6374": {
+  "en": "plastic heat treatment equipment operator",
+  "es": "operador de equipos de tratamiento térmico del plástico/operadora de equipos de tratamiento térmico del plástico",
+  "ca": "operador o operadora d'equips de tractament tèrmic de plàstics",
+  "cerca": [
+   "operador d'equips de tractament tèrmic de plàstics",
+   "operadora d'equips de tractament tèrmic de plàstics"
+  ]
+ },
+ "8ba8acb8-c0f2-4679-ae15-3a4f6e876c6f": {
+  "en": "plastic rolling machine operator",
+  "es": "operador de laminador de plásticos/operadora de laminador de plásticos",
+  "ca": "operador o operadora de laminadora de plàstics",
+  "cerca": [
+   "operador de laminadora de plàstics",
+   "operadora de laminadora de plàstics"
+  ]
+ },
+ "c22724a3-079c-4897-bd92-d99e068b6ffc": {
+  "en": "pultrusion machine operator",
+  "es": "operador de máquinas de pultrusión/operadora de máquinas de pultrusión",
+  "ca": "operador o operadora de màquina de pultrusió",
+  "cerca": [
+   "operador de màquina de pultrusió",
+   "operadora de màquina de pultrusió"
+  ]
+ },
+ "ae3f1edd-d191-4a8d-8dfc-099dcdc6f1e8": {
+  "en": "record press operator",
+  "es": "operador de prensa de discos de vinilo/operadora de prensa de discos de vinilo",
+  "ca": "operador o operadora de premsa de discos de vinil",
+  "cerca": [
+   "operador de premsa de discos de vinil",
+   "operadora de premsa de discos de vinil"
+  ]
+ },
+ "6e18b923-7c5f-42d7-8ff0-de8d8ba30dbf": {
+  "en": "vacuum forming machine operator",
+  "es": "operador de máquinas de conformación de plástico por vacío/operadora de máquinas de conformación de plástico por vacío",
+  "ca": "operador o operadora de màquina de termoconformació al buit",
+  "cerca": [
+   "operador de màquina de termoconformació al buit",
+   "operadora de màquina de termoconformació al buit"
+  ]
+ },
+ "c706886d-5bc7-4430-9a72-051fc483235f": {
+  "en": "absorbent pad machine operator",
+  "es": "operador de máquinas para fabricar tejido absorbente/operadora de máquinas para fabricar tejido absorbente",
+  "ca": "operador o operadora de màquina de fabricació de compreses absorbents",
+  "cerca": [
+   "operador de màquina de fabricació de compreses absorbents",
+   "operadora de màquina de fabricació de compreses absorbents"
+  ]
+ },
+ "eb5df714-15ce-4e31-853c-678d2aba568b": {
+  "en": "corrugator operator",
+  "es": "operador de corrugadora (de cartón)/operadora de corrugadora (de cartón)",
+  "ca": "operador o operadora d'onduladora de cartó",
+  "cerca": [
+   "operador d'onduladora de cartó",
+   "operadora d'onduladora de cartó"
+  ]
+ },
+ "65b88636-2ebb-4049-b509-2f6da5d6ea1c": {
+  "en": "envelope maker",
+  "es": "sobrero/sobrera",
+  "ca": "fabricant de sobres"
+ },
+ "73270b73-8c71-445f-a8d3-4647b1ae38d0": {
+  "en": "paper bag machine operator",
+  "es": "operador de máquinas para fabricar bolsas de papel/operadora de máquinas para fabricar bolsas de papel",
+  "ca": "operador o operadora de màquina de fer bosses de paper",
+  "cerca": [
+   "operador de màquina de fer bosses de paper",
+   "operadora de màquina de fer bosses de paper"
+  ]
+ },
+ "27f92adf-1384-4c01-8ad0-1680ead6abf9": {
+  "en": "paper cutter operator",
+  "es": "operador de guillotina de papel/operadora de guillotina de papel",
+  "ca": "operador o operadora de guillotina de paper",
+  "cerca": [
+   "operador de guillotina de paper",
+   "operadora de guillotina de paper",
+   "guillotinador",
+   "guillotinadora"
+  ]
+ },
+ "71a98a24-e02b-4ba6-b4df-6556d7ae98cc": {
+  "en": "paper stationery machine operator",
+  "es": "operador de máquinas para la fabricación de artículos de papelería/operadora de máquinas para la fabricación de artículos de papelería",
+  "ca": "operador o operadora de màquines d'articles de papereria",
+  "cerca": [
+   "operador de màquines d'articles de papereria",
+   "operadora de màquines d'articles de papereria"
+  ]
+ },
+ "fc9a86ec-7ad5-4ccb-a08f-1e369197e14a": {
+  "en": "paperboard products assembler",
+  "es": "montador de productos de cartón/montadora de productos de cartón",
+  "ca": "muntador o muntadora de productes de cartó",
+  "cerca": [
+   "muntador de productes de cartó",
+   "muntadora de productes de cartó"
+  ]
+ },
+ "0ab77768-9031-4ccc-9ab8-1f73cbb36bc7": {
+  "en": "tissue paper perforating and rewinding operator",
+  "es": "operador de máquinas para perforar y rebobinar papel tisú/operadora de máquinas para perforar y rebobinar papel tisú",
+  "ca": "operador o operadora de perforació i rebobinatge de paper tissú",
+  "cerca": [
+   "operador de perforació i rebobinatge de paper tissú",
+   "operadora de perforació i rebobinatge de paper tissú"
+  ]
+ },
+ "d87b1c64-eed1-404c-87de-f9f81c85fbde": {
+  "en": "cotton gin operator",
+  "es": "operador de desmotadora de algodón/operadora de desmotadora de algodón",
+  "ca": "operador o operadora de desmotadora de cotó",
+  "cerca": [
+   "operador de desmotadora de cotó",
+   "operadora de desmotadora de cotó"
+  ]
+ },
+ "35291723-dc32-4a7f-a9f0-39c0e5fd96dd": {
+  "en": "man-made fiber spinner",
+  "es": "hilador de fibra textil sintética/hiladora de fibra textil sintética",
+  "ca": "filador o filadora de fibres artificials",
+  "cerca": [
+   "filador de fibres artificials",
+   "filadora de fibres artificials"
+  ]
+ },
+ "59bbece0-d1dc-4f4a-845e-1523f68afb2d": {
+  "en": "spinning machine operator",
+  "es": "operador de máquinas hiladoras/operadora de máquinas hiladoras",
+  "ca": "operador o operadora de màquina de filar",
+  "cerca": [
+   "operador de màquina de filar",
+   "operadora de màquina de filar",
+   "filador",
+   "filadora"
+  ]
+ },
+ "06461fc3-1274-40a1-9322-dfc2753f5eea": {
+  "en": "spinning textile operator",
+  "es": "operario de hilatura de textiles/operaria de hilatura de textiles",
+  "ca": "operari o operària de filatura tèxtil",
+  "cerca": [
+   "operari de filatura tèxtil",
+   "operària de filatura tèxtil",
+   "filador",
+   "filadora"
+  ]
+ },
+ "107865e2-ba60-4e4f-b57d-4dd5064f517f": {
+  "en": "twisting machine operator",
+  "es": "operador de máquina retorcedora de fibras textiles/operadora de máquina retorcedora de fibras textiles",
+  "ca": "operador o operadora de màquina retorçadora",
+  "cerca": [
+   "operador de màquina retorçadora",
+   "operadora de màquina retorçadora"
+  ]
+ },
+ "4c86c7c1-0839-456e-856f-65396d1f39d7": {
+  "en": "winding machine operator",
+  "es": "operador de máquina bobinadora de fibras textiles/operadora de máquina bobinadora de fibras textiles",
+  "ca": "operador o operadora de bobinadora tèxtil",
+  "cerca": [
+   "operador de bobinadora tèxtil",
+   "operadora de bobinadora tèxtil",
+   "bobinador",
+   "bobinadora"
+  ]
+ },
+ "48cff102-9fe2-4e0f-8156-88fd8a686e6c": {
+  "en": "yarn spinner",
+  "es": "operador de máquina de hilar/operadora de máquina de hilar",
+  "ca": "filador o filadora de fil",
+  "cerca": [
+   "filador de fil",
+   "filadora de fil",
+   "filador",
+   "filadora"
+  ]
+ },
+ "6da80214-d360-49ec-b1e7-172ab0a0cb0c": {
+  "en": "knitting machine operator",
+  "es": "operador de máquina tejedora/operadora de máquina tejedora",
+  "ca": "operador o operadora de màquina de teixir de punt",
+  "cerca": [
+   "operador de màquina de teixir de punt",
+   "operadora de màquina de teixir de punt",
+   "teixidor",
+   "teixidora"
+  ]
+ },
+ "ab104661-db96-4752-8c84-97d98f6e8969": {
+  "en": "knitting machine supervisor",
+  "es": "supervisor de máquina tejedora/supervisora de máquina tejedora",
+  "ca": "supervisor o supervisora de màquines de teixir de punt",
+  "cerca": [
+   "supervisor de màquines de teixir de punt",
+   "supervisora de màquines de teixir de punt"
+  ]
+ },
+ "18b00c9e-3a07-4346-bb86-b1577554cf56": {
+  "en": "knitting textile technician",
+  "es": "técnico de tejido textil/técnica de tejido textil",
+  "ca": "tècnic o tècnica de gènere de punt",
+  "cerca": [
+   "tècnic de gènere de punt",
+   "tècnica de gènere de punt"
+  ]
+ },
+ "2b136e51-154b-4cb2-8130-f73228f14b11": {
+  "en": "textile machine operator",
+  "es": "operador de máquinas textiles/operadora de máquinas textiles",
+  "ca": "operador o operadora de màquines tèxtils",
+  "cerca": [
+   "operador de màquines tèxtils",
+   "operadora de màquines tèxtils"
+  ]
+ },
+ "3417aab3-8b87-4c3b-bee6-be03fe05be2b": {
+  "en": "tufting operator",
+  "es": "operador de máquinas de empenachar alfombras/operadora de máquinas de empenachar alfombras",
+  "ca": "operador o operadora de màquina de tufting",
+  "cerca": [
+   "operador de màquina de tufting",
+   "operadora de màquina de tufting"
+  ]
+ },
+ "939e05ea-2589-4e3c-a501-eea2bdd6864a": {
+  "en": "weaving machine operator",
+  "es": "operador de telar/operadora de telar",
+  "ca": "operador o operadora de teler",
+  "cerca": [
+   "operador de teler",
+   "operadora de teler",
+   "teixidor",
+   "teixidora"
+  ]
+ },
+ "5d0e1510-7248-4eca-abe4-13de830d1614": {
+  "en": "weaving machine supervisor",
+  "es": "supervisor de telar/supervisora de telar",
+  "ca": "supervisor o supervisora de telers",
+  "cerca": [
+   "supervisor de telers",
+   "supervisora de telers"
+  ]
+ },
+ "a273ec4c-96fd-48e5-9343-695a6bd08512": {
+  "en": "weaving textile technician",
+  "es": "técnico de telar/técnica de telar",
+  "ca": "tècnic o tècnica de teixidoria",
+  "cerca": [
+   "tècnic de teixidoria",
+   "tècnica de teixidoria"
+  ]
+ },
+ "db55bf08-3ad3-4bf6-bf59-7f9f426a6de5": {
+  "en": "clothing alteration machinist",
+  "es": "operador de máquinas de arreglo de prendas de vestir/operadora de máquinas de arreglo de prendas de vestir",
+  "ca": "operador o operadora de màquina d'arranjaments de roba",
+  "cerca": [
+   "operador de màquina d'arranjaments de roba",
+   "operadora de màquina d'arranjaments de roba",
+   "modista d'arranjaments"
+  ]
+ },
+ "bda98f02-4f92-4015-a0c8-b86b8abc711a": {
+  "en": "clothing sample machinist",
+  "es": "confeccionista de muestras para prendas de vestir",
+  "ca": "maquinista de mostres de roba",
+  "cerca": [
+   "confeccionista de mostres"
+  ]
+ },
+ "ed096599-56a9-443d-9683-8a92f58aa894": {
+  "en": "embroidery machine operator",
+  "es": "operador de máquinas de bordar/operadora de máquinas de bordar",
+  "ca": "operador o operadora de màquines de brodar",
+  "cerca": [
+   "operador de màquines de brodar",
+   "operadora de màquines de brodar",
+   "brodador",
+   "brodadora"
+  ]
+ },
+ "53d55c80-6a82-4187-b59f-b737aa4cdaab": {
+  "en": "leather goods stitching machine operator",
+  "es": "operador de máquinas de coser piel y cuero/operadora de máquinas de coser piel y cuero",
+  "ca": "operador o operadora de màquina de cosir pell i cuir",
+  "cerca": [
+   "operador de màquina de cosir pell i cuir",
+   "operadora de màquina de cosir pell i cuir"
+  ]
+ },
+ "029a5b78-4d1c-4cf9-a2d2-bb8d8729b8a3": {
+  "en": "protective clothing apparel manufacturer",
+  "es": "confeccionista de ropa de protección",
+  "ca": "confeccionista de roba de protecció"
+ },
+ "7d4266b3-2108-4330-b27b-430a96012c21": {
+  "en": "sewing machine operator",
+  "es": "operador de máquinas de coser/operadora de máquinas de coser",
+  "ca": "operador o operadora de màquina de cosir",
+  "cerca": [
+   "operador de màquina de cosir",
+   "operadora de màquina de cosir",
+   "cosidor",
+   "cosidora",
+   "maquinista de confecció"
+  ]
+ },
+ "1b8c2a8e-204e-4035-bf88-921564e6df2e": {
+  "en": "finishing textile technician",
+  "es": "técnico de acabado textil/técnica de acabado textil",
+  "ca": "tècnic o tècnica d'acabats tèxtils",
+  "cerca": [
+   "tècnic d'acabats tèxtils",
+   "tècnica d'acabats tèxtils"
+  ]
+ },
+ "2229a024-21e4-43ef-b3fd-2444ab41bfb8": {
+  "en": "textile dyeing technician",
+  "es": "técnico de tintura textil/técnica de tintura textil",
+  "ca": "tècnic o tècnica de tintura tèxtil",
+  "cerca": [
+   "tècnic de tintura tèxtil",
+   "tècnica de tintura tèxtil",
+   "tintorer",
+   "tintorera"
+  ]
+ },
+ "884beda8-d242-4fc3-a097-dc11098a7c3d": {
+  "en": "textile dyer",
+  "es": "operador de tintura textil/operadora de tintura textil",
+  "ca": "tintorer o tintorera tèxtil",
+  "cerca": [
+   "tintorer tèxtil",
+   "tintorera tèxtil",
+   "operador de tintura tèxtil",
+   "operadora de tintura tèxtil"
+  ]
+ },
+ "f73e11e7-0eb8-4a46-b2e1-9e544c2f3652": {
+  "en": "textile finishing machine operator",
+  "es": "operador de máquinas para el acabado de productos textiles/operadora de máquinas para el acabado de productos textiles",
+  "ca": "operador o operadora de màquines d'acabats tèxtils",
+  "cerca": [
+   "operador de màquines d'acabats tèxtils",
+   "operadora de màquines d'acabats tèxtils"
+  ]
+ },
+ "21a33619-1959-42e6-8478-64a930f7f225": {
+  "en": "colour sampling operator",
+  "es": "operador de tintura para pieles y cuero/operadora de tintura para pieles y cuero",
+  "ca": "operador o operadora de mostres de color de pells",
+  "cerca": [
+   "operador de mostres de color de pells",
+   "operadora de mostres de color de pells"
+  ]
+ },
+ "7d99ed04-fda7-4f35-9f02-0db18078159c": {
+  "en": "leather finishing operator",
+  "es": "operador de máquinas para el acabado de pieles y cuero/operadora de máquinas para el acabado de pieles y cuero",
+  "ca": "operador o operadora d'acabat de pells i cuir",
+  "cerca": [
+   "operador d'acabat de pells i cuir",
+   "operadora d'acabat de pells i cuir"
+  ]
+ },
+ "3da8ee8c-ab60-4feb-ab5b-3ba31ef9ec1f": {
+  "en": "leather production machine operator",
+  "es": "operador de máquinas para producir pieles y cuero/operadora de máquinas para producir pieles y cuero",
+  "ca": "operador o operadora de màquines de producció de pells i cuir",
+  "cerca": [
+   "operador de màquines de producció de pells i cuir",
+   "operadora de màquines de producció de pells i cuir"
+  ]
+ },
+ "2082e125-d06b-43e6-957f-b7aa3c48dc2f": {
+  "en": "automated cutting machine operator",
+  "es": "cortador de piezas de calzado por ordenador/cortadora de piezas de calzado por ordenador",
+  "ca": "operador o operadora de màquina de tall automatitzat",
+  "cerca": [
+   "operador de màquina de tall automatitzat",
+   "operadora de màquina de tall automatitzat"
+  ]
+ },
+ "16ad07cd-2fd2-4f93-b442-89918c10bbbf": {
+  "en": "cutting machine operator",
+  "es": "operador de máquinas para cortar piezas de calzado/operadora de máquinas para cortar piezas de calzado",
+  "ca": "operador o operadora de màquina de tall de calçat",
+  "cerca": [
+   "operador de màquina de tall de calçat",
+   "operadora de màquina de tall de calçat"
+  ]
+ },
+ "e614861b-4685-4699-a12d-965cdd65ec64": {
+  "en": "footwear maintenance technician",
+  "es": "técnico de mantenimiento de maquinaria para fabricar calzado/técnica de mantenimiento de maquinaria para fabricar calzado",
+  "ca": "tècnic o tècnica de manteniment de maquinària de calçat",
+  "cerca": [
+   "tècnic de manteniment de maquinària de calçat",
+   "tècnica de manteniment de maquinària de calçat"
+  ]
+ },
+ "1b4e795d-6e49-4b7b-bb34-585edfd6eb18": {
+  "en": "footwear production machine operator",
+  "es": "operador de máquinas para la fabricación de calzado/operadora de máquinas para la fabricación de calzado",
+  "ca": "operador o operadora de màquines de fabricació de calçat",
+  "cerca": [
+   "operador de màquines de fabricació de calçat",
+   "operadora de màquines de fabricació de calçat"
+  ]
+ },
+ "6e102a30-2c0a-4a31-aee3-ae7b1fac5466": {
+  "en": "footwear stitching machine operator",
+  "es": "operador de máquinas para coser calzado/operadora de máquinas para coser calzado",
+  "ca": "operador o operadora de màquina de cosir calçat",
+  "cerca": [
+   "operador de màquina de cosir calçat",
+   "operadora de màquina de cosir calçat"
+  ]
+ },
+ "16d7bae5-503e-4e19-bc8b-619c9bcf5c4f": {
+  "en": "lasting machine operator",
+  "es": "operador de máquinas para montar piezas de calzado/operadora de máquinas para montar piezas de calzado",
+  "ca": "operador o operadora de màquina de muntar calçat",
+  "cerca": [
+   "operador de màquina de muntar calçat",
+   "operadora de màquina de muntar calçat"
+  ]
+ },
+ "3e0b4b9b-b624-4ceb-9bc9-9627cdfb0b81": {
+  "en": "leather goods machine operator",
+  "es": "operador de máquinas para fabricar productos de piel y cuero/operadora de máquinas para fabricar productos de piel y cuero",
+  "ca": "operador o operadora de màquines d'articles de pell i cuir",
+  "cerca": [
+   "operador de màquines d'articles de pell i cuir",
+   "operadora de màquines d'articles de pell i cuir"
+  ]
+ },
+ "f31e25d0-8794-4f88-ac07-a229199c6f0f": {
+  "en": "leather goods maintenance technician",
+  "es": "técnico de mantenimiento de maquinaria para fabricar productos de piel y cuero/técnica de mantenimiento de maquinaria para fabricar productos de piel y cuero",
+  "ca": "tècnic o tècnica de manteniment de maquinària d'articles de pell i cuir",
+  "cerca": [
+   "tècnic de manteniment de maquinària d'articles de pell i cuir",
+   "tècnica de manteniment de maquinària d'articles de pell i cuir"
+  ]
+ },
+ "f9116001-8cf5-453c-af51-3adaef7841ef": {
+  "en": "pre-lasting operator",
+  "es": "operador de equipos de premontaje de piezas de calzado/operadora de equipos de premontaje de piezas de calzado",
+  "ca": "operador o operadora de premuntatge de calçat",
+  "cerca": [
+   "operador de premuntatge de calçat",
+   "operadora de premuntatge de calçat"
+  ]
+ },
+ "53c0086b-9b54-4c29-8bba-69ce8256cb91": {
+  "en": "pre-stitching machine operator",
+  "es": "operador de equipos para labores previas al cosido del calzado/operadora de equipos para labores previas al cosido del calzado",
+  "ca": "operador o operadora de preparació del cosit de calçat",
+  "cerca": [
+   "operador de preparació del cosit de calçat",
+   "operadora de preparació del cosit de calçat"
+  ]
+ },
+ "4a246568-007e-46a8-a151-b98082ed6b50": {
+  "en": "sole and heel operator",
+  "es": "operador de suelas y tacones/operadora de suelas y tacones",
+  "ca": "operador o operadora de soles i talons",
+  "cerca": [
+   "operador de soles i talons",
+   "operadora de soles i talons"
+  ]
+ },
+ "3d924c0d-ffee-4f11-adc7-c2bfb76fcf73": {
+  "en": "laundry ironer",
+  "es": "planchador de lavandería/planchadora de lavandería",
+  "ca": "planxador o planxadora de bugaderia",
+  "cerca": [
+   "planxador de bugaderia",
+   "planxadora de bugaderia",
+   "planxador",
+   "planxadora"
+  ]
+ },
+ "0da51178-e386-4534-ae71-15ba789ad756": {
+  "en": "laundry worker",
+  "es": "operario de lavandería/operaria de lavandería",
+  "ca": "operari o operària de bugaderia",
+  "cerca": [
+   "operari de bugaderia",
+   "operària de bugaderia",
+   "bugader",
+   "bugadera"
+  ]
+ },
+ "dfb93ddb-ce34-4d2e-a178-541d45a7d98b": {
+  "en": "laundry workers supervisor",
+  "es": "supervisor de operadores de lavandería/supervisora de operadores de lavandería",
+  "ca": "supervisor o supervisora de personal de bugaderia",
+  "cerca": [
+   "supervisor de personal de bugaderia",
+   "supervisora de personal de bugaderia"
+  ]
+ },
+ "15502187-a1da-407a-843b-ce991d5f65fe": {
+  "en": "braiding machine operator",
+  "es": "operador de trenzado textil/operadora de trenzado textil",
+  "ca": "operador o operadora de màquina de trenar",
+  "cerca": [
+   "operador de màquina de trenar",
+   "operadora de màquina de trenar"
+  ]
+ },
+ "28dbd459-d634-484a-92d7-e6f8dc1ec532": {
+  "en": "braiding textile technician",
+  "es": "técnico de trenzado textil/técnica de trenzado textil",
+  "ca": "tècnic o tècnica de trenat tèxtil",
+  "cerca": [
+   "tècnic de trenat tèxtil",
+   "tècnica de trenat tèxtil"
+  ]
+ },
+ "531e98aa-2a03-489d-b811-ebbb7389864a": {
+  "en": "canvas goods assembler",
+  "es": "montador de productos de lona/montadora de productos de lona",
+  "ca": "muntador o muntadora d'articles de lona",
+  "cerca": [
+   "muntador d'articles de lona",
+   "muntadora d'articles de lona",
+   "veler",
+   "velera"
+  ]
+ },
+ "2c94916d-bd7d-4855-ab89-574d2c439a63": {
+  "en": "leather measuring operator",
+  "es": "operador de medición de pieles y cuero/operadora de medición de pieles y cuero",
+  "ca": "operador o operadora de mesurament de pells i cuir",
+  "cerca": [
+   "operador de mesurament de pells i cuir",
+   "operadora de mesurament de pells i cuir"
+  ]
+ },
+ "cf74a14f-f1fe-4008-a935-5c173f246655": {
+  "en": "mattress making machine operator",
+  "es": "operador de máquinas para confeccionar colchones/operadora de máquinas para confeccionar colchones",
+  "ca": "operador o operadora de màquines de fabricació de matalassos",
+  "cerca": [
+   "operador de màquines de fabricació de matalassos",
+   "operadora de màquines de fabricació de matalassos"
+  ]
+ },
+ "6f9398cc-c4cc-415e-a757-fd855f55fda2": {
+  "en": "nonwoven staple machine operator",
+  "es": "operador de máquinas de grapado/operadora de máquinas de grapado",
+  "ca": "operador o operadora de màquines de fibra discontínua no teixida",
+  "cerca": [
+   "operador de màquines de fibra discontínua no teixida",
+   "operadora de màquines de fibra discontínua no teixida"
+  ]
+ },
+ "f4c997b5-f9e0-4419-b8e7-8e5e2cffc73e": {
+  "en": "nonwoven textile technician",
+  "es": "técnico de fabricación de telas no tejidas/técnica de fabricación de telas no tejidas",
+  "ca": "tècnic o tècnica de teixits no teixits",
+  "cerca": [
+   "tècnic de teixits no teixits",
+   "tècnica de teixits no teixits"
+  ]
+ },
+ "0a9eb24a-13e7-4847-8f6e-a776771ac96b": {
+  "en": "textile pattern making machine operator",
+  "es": "operador de máquinas de patronaje textil/operadora de máquinas de patronaje textil",
+  "ca": "operador o operadora de màquines de patronatge tèxtil",
+  "cerca": [
+   "operador de màquines de patronatge tèxtil",
+   "operadora de màquines de patronatge tèxtil"
+  ]
+ },
+ "b91034a0-1d3e-40e4-aced-07052ee0f9e9": {
+  "en": "animal feed operator",
+  "es": "operario de máquinas de fabricación de piensos/operaria de máquinas de fabricación de piensos",
+  "ca": "operari o operària de fabricació de pinsos",
+  "cerca": [
+   "operari de fabricació de pinsos",
+   "operària de fabricació de pinsos"
+  ]
+ },
+ "5d9e63a2-8013-434e-9f92-3b3d54a0c320": {
+  "en": "baking operator",
+  "es": "hornero de panadería/hornera de panadería",
+  "ca": "operari o operària de forn de fleca",
+  "cerca": [
+   "operari de forn de fleca",
+   "operària de forn de fleca",
+   "forner",
+   "fornera"
+  ]
+ },
+ "7dbb116c-a4e7-41e8-9f28-c8a738d93e28": {
+  "en": "beverage filtration technician",
+  "es": "técnico de filtración de bebidas/técnica de filtración de bebidas",
+  "ca": "tècnic o tècnica de filtració de begudes",
+  "cerca": [
+   "tècnic de filtració de begudes",
+   "tècnica de filtració de begudes"
+  ]
+ },
+ "706e8b26-befb-429b-b71d-f72fad1bae12": {
+  "en": "blanching operator",
+  "es": "operario/operaria de blanqueo",
+  "ca": "operari o operària d'escaldat d'aliments",
+  "cerca": [
+   "operari d'escaldat d'aliments",
+   "operària d'escaldat d'aliments"
+  ]
+ },
+ "64c180d0-029b-4dc7-b582-77899d171186": {
+  "en": "blender operator",
+  "es": "preparador de mezclas/preparadora de mezclas",
+  "ca": "operador o operadora de mescladora d'aliments",
+  "cerca": [
+   "operador de mescladora d'aliments",
+   "operadora de mescladora d'aliments"
+  ]
+ },
+ "1214a616-aaa5-4140-b82e-2cc5028b0fa4": {
+  "en": "blending plant operator",
+  "es": "operario/operaria de instalaciones de mezclado",
+  "ca": "operador o operadora de planta de mescla",
+  "cerca": [
+   "operador de planta de mescla",
+   "operadora de planta de mescla"
+  ]
+ },
+ "1e3c569b-e7ef-46b4-943a-2768a9969961": {
+  "en": "brew house operator",
+  "es": "operario de fábrica de cerveza/operaria de fábrica de cerveza",
+  "ca": "operari o operària de sala de cocció de cervesa",
+  "cerca": [
+   "operari de sala de cocció de cervesa",
+   "operària de sala de cocció de cervesa",
+   "cerveser",
+   "cervesera"
+  ]
+ },
+ "f6f1a9c5-a956-4a10-98ad-b83525e843fb": {
+  "en": "bulk filler",
+  "es": "cargador de productos de azúcar a granel/cargadora de productos de azúcar a granel",
+  "ca": "carregador o carregadora de sucre a granel",
+  "cerca": [
+   "carregador de sucre a granel",
+   "carregadora de sucre a granel"
+  ]
+ },
+ "6725a5bb-b79d-4128-9494-089389ae2a48": {
+  "en": "cacao bean roaster",
+  "es": "torrefactor de granos de cacao/torrefactora de granos de cacao",
+  "ca": "torrador o torradora de cacau",
+  "cerca": [
+   "torrador de cacau",
+   "torradora de cacau"
+  ]
+ },
+ "5520bfd0-49d3-47e5-abe0-d72354711bc0": {
+  "en": "cacao beans cleaner",
+  "es": "limpiador de granos de cacao/limpiadora de granos de cacao",
+  "ca": "netejador o netejadora de grans de cacau",
+  "cerca": [
+   "netejador de grans de cacau",
+   "netejadora de grans de cacau"
+  ]
+ },
+ "0fdc5efb-d38e-4019-bede-0ce55404549d": {
+  "en": "candy machine operator",
+  "es": "operario de máquina de fabriación de dulces/operaria de máquina de fabricación de dulces",
+  "ca": "operari o operària de màquina de fer caramels",
+  "cerca": [
+   "operari de màquina de fer caramels",
+   "operària de màquina de fer caramels",
+   "confiter",
+   "confitera"
+  ]
+ },
+ "6e11692c-fc72-4ef4-8bcf-6bd19a6b0ea3": {
+  "en": "carbonation operator",
+  "es": "operario de carbonatación/operaria de carbonatación",
+  "ca": "operari o operària de carbonatació",
+  "cerca": [
+   "operari de carbonatació",
+   "operària de carbonatació"
+  ]
+ },
+ "3caa57c9-d360-4ce4-8000-34a983666ba7": {
+  "en": "cellar operator",
+  "es": "operario de bodega/operaria de bodega",
+  "ca": "operari o operària de celler",
+  "cerca": [
+   "operari de celler",
+   "operària de celler",
+   "cellerer",
+   "cellerera"
+  ]
+ },
+ "28d82e8d-7379-4245-a5a0-c5a68864a528": {
+  "en": "centrifuge operator",
+  "es": "operador de centrifugadora/operadora de centrifugadora",
+  "ca": "operador o operadora de centrifugadora",
+  "cerca": [
+   "operador de centrifugadora",
+   "operadora de centrifugadora"
+  ]
+ },
+ "2a2da883-8af5-4b98-832e-00e6681b22c3": {
+  "en": "chilling operator",
+  "es": "operador de refrigeración de alimentos/operadora de refrigeración de alimentos",
+  "ca": "operador o operadora de refrigeració d'aliments",
+  "cerca": [
+   "operador de refrigeració d'aliments",
+   "operadora de refrigeració d'aliments"
+  ]
+ },
+ "d41ff08f-1ba9-4e39-b9b5-ad6bfe8f9611": {
+  "en": "chocolate moulding operator",
+  "es": "moldeador/moldeadora de chocolate",
+  "ca": "emmotllador o emmotlladora de xocolata",
+  "cerca": [
+   "emmotllador de xocolata",
+   "emmotlladora de xocolata"
+  ]
+ },
+ "e3713dd7-572d-4c6c-87ec-1944b3572175": {
+  "en": "cider fermentation operator",
+  "es": "operario de fermentación de sidra/operaria de fermentación de sidra",
+  "ca": "operari o operària de fermentació de sidra",
+  "cerca": [
+   "operari de fermentació de sidra",
+   "operària de fermentació de sidra"
+  ]
+ },
+ "ecfcf554-254f-4dd7-a20c-b60cc6b16054": {
+  "en": "cigarette making machine operator",
+  "es": "operario de la máquina de fabricación de cigarrillos/operaria de la máquina de fabricación de cigarrillos",
+  "ca": "operari o operària de màquina de fer cigarrets",
+  "cerca": [
+   "operari de màquina de fer cigarrets",
+   "operària de màquina de fer cigarrets"
+  ]
+ },
+ "62f53135-e091-4aa6-8895-5851d72271b9": {
+  "en": "clarifier",
+  "es": "clarificador/clarificadora",
+  "ca": "clarificador o clarificadora",
+  "cerca": [
+   "clarificador",
+   "clarificadora"
+  ]
+ },
+ "e0b347de-f88b-4f69-b7d0-0a965e41f0d5": {
+  "en": "cocoa mill operator",
+  "es": "operario de molino de cacao/operaria de molino de cacao",
+  "ca": "operari o operària de molí de cacau",
+  "cerca": [
+   "operari de molí de cacau",
+   "operària de molí de cacau"
+  ]
+ },
+ "34b63359-faad-4d6a-9d4d-98c2c15b9fac": {
+  "en": "cocoa press operator",
+  "es": "operario de prensado de cacao/operaria de prensado de cacao",
+  "ca": "operari o operària de premsa de cacau",
+  "cerca": [
+   "operari de premsa de cacau",
+   "operària de premsa de cacau"
+  ]
+ },
+ "0458929a-f6c9-40ed-8ce3-caa9f03a6b5b": {
+  "en": "coffee grinder",
+  "es": "molendero de café/molendera de café",
+  "ca": "molinador o molinadora de cafè",
+  "cerca": [
+   "molinador de cafè",
+   "molinadora de cafè"
+  ]
+ },
+ "36b11444-8634-4194-b679-ed302acdfb22": {
+  "en": "coffee roaster",
+  "es": "torrefactor de café/torrefactora de café",
+  "ca": "torrador o torradora de cafè",
+  "cerca": [
+   "torrador de cafè",
+   "torradora de cafè"
+  ]
+ },
+ "9aeefea6-11c3-4479-b703-902ee84787d7": {
+  "en": "dairy processing operator",
+  "es": "operario de procesamiento de productos lácteos/operaria de procesamiento de productos lácteos",
+  "ca": "operari o operària de transformació de productes lactis",
+  "cerca": [
+   "operari de transformació de productes lactis",
+   "operària de transformació de productes lactis"
+  ]
+ },
+ "87cb6ef5-fa94-4af4-9511-6fe64c463835": {
+  "en": "dairy products manufacturing worker",
+  "es": "peón de la industria manufacturera de productos lácteos/peona de la industria manufacturera de productos lácteos",
+  "ca": "treballador o treballadora de la indústria làctia",
+  "cerca": [
+   "treballador de la indústria làctia",
+   "treballadora de la indústria làctia"
+  ]
+ },
+ "7cd070f5-b5dd-4228-bdcf-0419dbacfcf4": {
+  "en": "distillery miller",
+  "es": "molinero de destilería/molinera de destilería",
+  "ca": "moliner o molinera de destil·leria",
+  "cerca": [
+   "moliner de destil·leria",
+   "molinera de destil·leria"
+  ]
+ },
+ "9757122b-1161-4f4a-8286-a603d4ad7012": {
+  "en": "distillery worker",
+  "es": "operario de destilería/operaria de destilería",
+  "ca": "operari o operària de destil·leria",
+  "cerca": [
+   "operari de destil·leria",
+   "operària de destil·leria"
+  ]
+ },
+ "804f1ae2-429c-48a9-9858-d5d42df144eb": {
+  "en": "dryer attendant",
+  "es": "ayudante de secado de productos",
+  "ca": "operari o operària d'assecadors",
+  "cerca": [
+   "operari d'assecadors",
+   "operària d'assecadors"
+  ]
+ },
+ "78ddc0cc-166e-437e-9c41-48aa0a6c6f93": {
+  "en": "extract mixer tester",
+  "es": "probador de mezclas de especias/probadora de mezclas de especias",
+  "ca": "provador o provadora de mescles d'extractes",
+  "cerca": [
+   "provador de mescles d'extractes",
+   "provadora de mescles d'extractes"
+  ]
+ },
+ "9ae8251e-cb8e-4324-9d77-d967d43e6b46": {
+  "en": "fat-purification worker",
+  "es": "operario de purificación de grasas/operaria de purificación de grasas",
+  "ca": "operari o operària de purificació de greixos",
+  "cerca": [
+   "operari de purificació de greixos",
+   "operària de purificació de greixos"
+  ]
+ },
+ "709170ae-2b9a-4e7a-8201-260da7211898": {
+  "en": "fish canning operator",
+  "es": "operario de conservas de pescado/operaria de conservas de pescado",
+  "ca": "operari o operària de conserves de peix",
+  "cerca": [
+   "operari de conserves de peix",
+   "operària de conserves de peix",
+   "conserver",
+   "conservera"
+  ]
+ },
+ "83de6811-975d-4f7c-b81e-604c0c17e800": {
+  "en": "fish production operator",
+  "es": "operario de producción pesquera/operaria de producción pesquera",
+  "ca": "operari o operària de producció de peix",
+  "cerca": [
+   "operari de producció de peix",
+   "operària de producció de peix"
+  ]
+ },
+ "f53dbdb1-2f64-42f8-a6a4-0552c40e4f57": {
+  "en": "flour purifier operator",
+  "es": "operario de purificador de harina/operaria de purificador de harina",
+  "ca": "operari o operària de purificador de farina",
+  "cerca": [
+   "operari de purificador de farina",
+   "operària de purificador de farina"
+  ]
+ },
+ "e3dc66de-99c7-4607-a82b-7244036d316d": {
+  "en": "food production operator",
+  "es": "operario de producción de alimentos/operaria de producción de alimentos",
+  "ca": "operari o operària de producció alimentària",
+  "cerca": [
+   "operari de producció alimentària",
+   "operària de producció alimentària"
+  ]
+ },
+ "defc8417-eeb6-4f13-8fcd-6518b99a40f4": {
+  "en": "fruit and vegetable canner",
+  "es": "envasador de frutas y verduras/envasadora de frutas y verduras",
+  "ca": "conserver o conservera de fruites i verdures",
+  "cerca": [
+   "conserver de fruites i verdures",
+   "conservera de fruites i verdures",
+   "envasador de fruita",
+   "envasadora de fruita"
+  ]
+ },
+ "7235d075-ecf6-42ba-8a60-d7e79bbce152": {
+  "en": "fruit-press operator",
+  "es": "operario de prensado de fruta/operaria de prensado de fruta",
+  "ca": "operari o operària de premsa de fruita",
+  "cerca": [
+   "operari de premsa de fruita",
+   "operària de premsa de fruita"
+  ]
+ },
+ "ab9e06c8-e0fc-4c1b-afa2-61421592f1a5": {
+  "en": "germination operator",
+  "es": "operario de germinación/operaria de germinación",
+  "ca": "operari o operària de germinació",
+  "cerca": [
+   "operari de germinació",
+   "operària de germinació"
+  ]
+ },
+ "67f12d6c-295f-4315-8c5c-8e477c7f7019": {
+  "en": "honey extractor",
+  "es": "extractor de miel/extractora de miel",
+  "ca": "extractor o extractora de mel",
+  "cerca": [
+   "extractor de mel",
+   "extractora de mel",
+   "meler",
+   "melera"
+  ]
+ },
+ "0085f271-5999-4d42-b879-75c3b4269883": {
+  "en": "hydrogenation machine operator",
+  "es": "operario de equipos de hidrogenación/operaria de equipos de hidrogenación",
+  "ca": "operari o operària d'hidrogenació",
+  "cerca": [
+   "operari d'hidrogenació",
+   "operària d'hidrogenació"
+  ]
+ },
+ "3b46ee4d-a220-4c83-ad90-937456596889": {
+  "en": "kettle tender",
+  "es": "operario de máquina de fabricación de chicle/operaria de máquina de fabricación de chicle",
+  "ca": "operari o operària de calderes de cocció",
+  "cerca": [
+   "operari de calderes de cocció",
+   "operària de calderes de cocció"
+  ]
+ },
+ "f4e0016b-29fa-48ac-b98d-364c658f8aed": {
+  "en": "liquor blender",
+  "es": "mezclador de licores/mezcladora de licores",
+  "ca": "mesclador o mescladora de licors",
+  "cerca": [
+   "mesclador de licors",
+   "mescladora de licors",
+   "licorer",
+   "licorera"
+  ]
+ },
+ "e0c5e005-6303-4d5a-9125-a7f86ed1c4df": {
+  "en": "liquor grinding mill operator",
+  "es": "operario de molino para la elaboración de licores/operaria de molino para la elaboración de licores",
+  "ca": "operari o operària de molí de licors",
+  "cerca": [
+   "operari de molí de licors",
+   "operària de molí de licors"
+  ]
+ },
+ "7309ab2d-e2ba-4ccb-b658-6b0a8bd8c4eb": {
+  "en": "malt kiln operator",
+  "es": "operario de horno de malta/operaria de horno de malta",
+  "ca": "operari o operària de forn de malta",
+  "cerca": [
+   "operari de forn de malta",
+   "operària de forn de malta"
+  ]
+ },
+ "b69d9b94-a40c-434d-af8f-e584257314f6": {
+  "en": "milk heat treatment process operator",
+  "es": "operario de procesos de tratamiento térmico de la leche/operaria de procesos de tratamiento térmico de la leche",
+  "ca": "operari o operària de tractament tèrmic de la llet",
+  "cerca": [
+   "operari de tractament tèrmic de la llet",
+   "operària de tractament tèrmic de la llet"
+  ]
+ },
+ "db25e659-d77c-4f4a-a8a2-ee199d060345": {
+  "en": "miller",
+  "es": "molinero/molinera",
+  "ca": "moliner o molinera",
+  "cerca": [
+   "moliner",
+   "molinera",
+   "fariner",
+   "farinera"
+  ]
+ },
+ "0090dd54-057a-4f65-bbe8-f74c4999e8e8": {
+  "en": "pasta operator",
+  "es": "operario de fabricación de pasta/operaria de fabricación de pasta",
+  "ca": "operari o operària de fabricació de pasta",
+  "cerca": [
+   "operari de fabricació de pasta",
+   "operària de fabricació de pasta"
+  ]
+ },
+ "84dfc210-db07-4a83-87fe-d6131907ea83": {
+  "en": "prepared meat operator",
+  "es": "operario de carne procesada/operaria de carne procesada",
+  "ca": "operari o operària de carn processada",
+  "cerca": [
+   "operari de carn processada",
+   "operària de carn processada"
+  ]
+ },
+ "ed41ca50-bb2a-41e2-a332-9b2df83040c1": {
+  "en": "refining machine operator",
+  "es": "operario de la máquina de fabricación de cigarrillos/operaria de la máquina de fabricación de cigarrillos",
+  "ca": "operari o operària de refinadora de xocolata",
+  "cerca": [
+   "operari de refinadora de xocolata",
+   "operària de refinadora de xocolata"
+  ]
+ },
+ "16ec2281-b0b3-4cde-9888-2cb6cc492c25": {
+  "en": "sauce production operator",
+  "es": "operador de producción de salsas/operadora de producción de salsas",
+  "ca": "operador o operadora de producció de salses",
+  "cerca": [
+   "operador de producció de salses",
+   "operadora de producció de salses"
+  ]
+ },
+ "375a4d32-0950-45db-9d85-3fc2a86f1d85": {
+  "en": "starch converting operator",
+  "es": "operario de conversión de fécula/operaria de conversión de fécula",
+  "ca": "operari o operària de transformació de midó",
+  "cerca": [
+   "operari de transformació de midó",
+   "operària de transformació de midó"
+  ]
+ },
+ "9161b2df-624c-4f5e-ad6c-0392439fa5c3": {
+  "en": "starch extraction operator",
+  "es": "operario de extracción de fécula/operaria de extracción de fécula",
+  "ca": "operari o operària d'extracció de midó",
+  "cerca": [
+   "operari d'extracció de midó",
+   "operària d'extracció de midó"
+  ]
+ },
+ "3256e283-0892-4330-b9f2-6dc4aa4bd86b": {
+  "en": "sugar refinery operator",
+  "es": "operario de refinería de azúcar/operaria de refinería de azúcar",
+  "ca": "operari o operària de refineria de sucre",
+  "cerca": [
+   "operari de refineria de sucre",
+   "operària de refineria de sucre"
+  ]
+ },
+ "ca2da084-3bfa-47d8-84ba-ef890191708d": {
+  "en": "vermouth manufacturer",
+  "es": "fabricante de vermú",
+  "ca": "fabricant de vermut"
+ },
+ "b997a091-23b3-4f87-a6bc-bdbea2f609ae": {
+  "en": "wine fermenter",
+  "es": "fermentador/fermentadora de vino",
+  "ca": "operari o operària de fermentació de vi",
+  "cerca": [
+   "operari de fermentació de vi",
+   "operària de fermentació de vi",
+   "cellerer",
+   "cellerera"
+  ]
+ },
+ "beacd3d6-e414-42ea-baf9-3ddc34fc143a": {
+  "en": "yeast distiller",
+  "es": "destilador/destiladora de levadura",
+  "ca": "destil·lador o destil·ladora de llevats",
+  "cerca": [
+   "destil·lador de llevats",
+   "destil·ladora de llevats"
+  ]
+ },
+ "41535a7d-f2ed-4937-9b7e-3b14c8c755b3": {
+  "en": "bleacher operator",
+  "es": "operador de máquina blanqueadora de pasta de papel/operadora de máquina blanqueadora de pasta de papel",
+  "ca": "operador o operadora de blanquejadora de pasta de paper",
+  "cerca": [
+   "operador de blanquejadora de pasta de paper",
+   "operadora de blanquejadora de pasta de paper"
+  ]
+ },
+ "c32155d3-9ac5-4e44-8e8b-25c47ad31c38": {
+  "en": "digester operator",
+  "es": "operador de digestor de pasta de papel/operadora de digestor de pasta de papel",
+  "ca": "operador o operadora de digestor de pasta de paper",
+  "cerca": [
+   "operador de digestor de pasta de paper",
+   "operadora de digestor de pasta de paper"
+  ]
+ },
+ "728b9e5b-3da4-4dbd-ac36-614ebdb6c8c0": {
+  "en": "froth flotation deinking operator",
+  "es": "operador de destintado por flotación/operadora de destintado por flotación",
+  "ca": "operador o operadora de destintatge per flotació",
+  "cerca": [
+   "operador de destintatge per flotació",
+   "operadora de destintatge per flotació"
+  ]
+ },
+ "8f654b67-89f8-4669-8c9c-a4875bf22699": {
+  "en": "laminating machine operator",
+  "es": "operador de laminadora de papel/operadora de laminadora de papel",
+  "ca": "operador o operadora de laminadora de paper",
+  "cerca": [
+   "operador de laminadora de paper",
+   "operadora de laminadora de paper"
+  ]
+ },
+ "4b6a55a8-8ec9-4ae2-9f62-ebcea1fa93d0": {
+  "en": "paper machine operator",
+  "es": "operador de máquina de papel/operadora de máquina de papel",
+  "ca": "operador o operadora de màquina de paper",
+  "cerca": [
+   "operador de màquina de paper",
+   "operadora de màquina de paper",
+   "paperer",
+   "papera"
+  ]
+ },
+ "3723d7a6-7e65-4735-8235-cb01fb661b2f": {
+  "en": "paper pulp moulding operator",
+  "es": "operador de máquinas para moldear pulpa de papel/operadora de máquinas para moldear pulpa de papel",
+  "ca": "operador o operadora d'emmotllament de pasta de paper",
+  "cerca": [
+   "operador d'emmotllament de pasta de paper",
+   "operadora d'emmotllament de pasta de paper"
+  ]
+ },
+ "bb131b09-5fdf-4f4f-a76c-402c69cd090a": {
+  "en": "pulp technician",
+  "es": "técnico de producción de pulpa de papel/técnica de producción de pulpa de papel",
+  "ca": "tècnic o tècnica de producció de pasta de paper",
+  "cerca": [
+   "tècnic de producció de pasta de paper",
+   "tècnica de producció de pasta de paper"
+  ]
+ },
+ "8870032b-9be3-4fd4-b9fb-1d8d9de33c5f": {
+  "en": "wash deinking operator",
+  "es": "operador de destintado por lavado/operadora de destintado por lavado",
+  "ca": "operador o operadora de destintatge per rentat",
+  "cerca": [
+   "operador de destintatge per rentat",
+   "operadora de destintatge per rentat"
+  ]
+ },
+ "a945757e-e171-46a9-847a-13cf04f7cd27": {
+  "en": "band saw operator",
+  "es": "operador de sierra de cinta/operadora de sierra de cinta",
+  "ca": "operador o operadora de serra de cinta",
+  "cerca": [
+   "operador de serra de cinta",
+   "operadora de serra de cinta"
+  ]
+ },
+ "976c739f-fec7-45c2-b12e-e1b496aa816b": {
+  "en": "chipper operator",
+  "es": "operador de máquina astilladora/operadora de máquina astilladora",
+  "ca": "operador o operadora d'estelladora",
+  "cerca": [
+   "operador d'estelladora",
+   "operadora d'estelladora"
+  ]
+ },
+ "bd378c4e-f656-46af-a728-fcfb40b113ef": {
+  "en": "crosscut saw operator",
+  "es": "operador de sierra tronzadora/operadora de sierra tronzadora",
+  "ca": "operador o operadora de serra tronçadora",
+  "cerca": [
+   "operador de serra tronçadora",
+   "operadora de serra tronçadora"
+  ]
+ },
+ "5e5522c5-4b09-4586-a8f0-3b6d66d99969": {
+  "en": "debarker operator",
+  "es": "operador de máquina descortezadora de madera/operadora de máquina descortezadora de madera",
+  "ca": "operador o operadora de descortiçadora",
+  "cerca": [
+   "operador de descortiçadora",
+   "operadora de descortiçadora"
+  ]
+ },
+ "c0eb9240-4f70-4393-bdf0-723ce7fdbd36": {
+  "en": "engineered wood board machine operator",
+  "es": "operador de máquinas para la fabricación de tableros de madera tecnológica/operadora de máquinas para la fabricación de tableros de madera tecnológica",
+  "ca": "operador o operadora de màquines de taulers de fusta tècnica",
+  "cerca": [
+   "operador de màquines de taulers de fusta tècnica",
+   "operadora de màquines de taulers de fusta tècnica"
+  ]
+ },
+ "431f0055-43ca-406c-99f0-fb10a73d684e": {
+  "en": "planer thicknesser operator",
+  "es": "operador de máquina de cepillar y regruesar madera/operadora de máquina de cepillar y regruesar madera",
+  "ca": "operador o operadora de regruixadora",
+  "cerca": [
+   "operador de regruixadora",
+   "operadora de regruixadora"
+  ]
+ },
+ "865adac9-9bb7-4680-a13d-62b2942974ac": {
+  "en": "sawmill operator",
+  "es": "operador de aserradero/operadora de aserradero",
+  "ca": "operador o operadora de serradora",
+  "cerca": [
+   "operador de serradora",
+   "operadora de serradora",
+   "serrador",
+   "serradora"
+  ]
+ },
+ "05ae3e87-36ad-428f-a086-8a2ed458db3b": {
+  "en": "table saw operator",
+  "es": "operador de sierra de mesa/operadora de sierra de mesa",
+  "ca": "operador o operadora de serra de taula",
+  "cerca": [
+   "operador de serra de taula",
+   "operadora de serra de taula"
+  ]
+ },
+ "218e30f0-bd6c-4120-99ba-9a90665a314f": {
+  "en": "veneer slicer operator",
+  "es": "operador de máquina cortadora de chapas de madera/operadora de máquina cortadora de chapas de madera",
+  "ca": "operador o operadora de màquina de tallar xapa de fusta",
+  "cerca": [
+   "operador de màquina de tallar xapa de fusta",
+   "operadora de màquina de tallar xapa de fusta"
+  ]
+ },
+ "7109cdfd-1618-43b6-8317-8dc90fa583e6": {
+  "en": "wood fuel pelletiser",
+  "es": "operador de máquinas para la fabricación de gránulos de madera/operadora de máquinas para la fabricación de gránulos de madera",
+  "ca": "operador o operadora de màquines de fabricació de pèl·lets",
+  "cerca": [
+   "operador de màquines de fabricació de pèl·lets",
+   "operadora de màquines de fabricació de pèl·lets"
+  ]
+ },
+ "d63b95e6-cf44-479e-bea2-e93498d171d0": {
+  "en": "wood router operator",
+  "es": "operador de máquina rebajadora de madera/operadora de máquina rebajadora de madera",
+  "ca": "operador o operadora de fresadora de fusta",
+  "cerca": [
+   "operador de fresadora de fusta",
+   "operadora de fresadora de fusta"
+  ]
+ },
+ "43c86ca8-7357-4e8e-9a1c-bae427f61c5e": {
+  "en": "auger press operator",
+  "es": "operador de prensa de tornillo sin fin/operadora de prensa de tornillo sin fin",
+  "ca": "operador o operadora de premsa de cargol sens fi",
+  "cerca": [
+   "operador de premsa de cargol sens fi",
+   "operadora de premsa de cargol sens fi"
+  ]
+ },
+ "b6a62e85-5ffe-41aa-8f2a-9959365dfe85": {
+  "en": "brick and tile caster",
+  "es": "operador de fabricación de ladrillos y tejas/operadora de fabricación de ladrillos y tejas",
+  "ca": "operador o operadora de fabricació de maons i teules",
+  "cerca": [
+   "operador de fabricació de maons i teules",
+   "operadora de fabricació de maons i teules",
+   "bòbilaire"
+  ]
+ },
+ "6837611a-7093-40fb-9e7f-74947bf6f54f": {
+  "en": "clay kiln burner",
+  "es": "operador de horno para fabricar tejas y ladrillos/operadora de horno para fabricar tejas y ladrillos",
+  "ca": "cremador o cremadora de forn de teules i maons",
+  "cerca": [
+   "cremador de forn de teules i maons",
+   "cremadora de forn de teules i maons",
+   "bòbilaire"
+  ]
+ },
+ "88c56310-14bc-4956-8450-ce0e178ae847": {
+  "en": "clay products dry kiln operator",
+  "es": "operador de secadero cerámico/operadora de secadero cerámico",
+  "ca": "operador o operadora d'assecador ceràmic",
+  "cerca": [
+   "operador d'assecador ceràmic",
+   "operadora d'assecador ceràmic"
+  ]
+ },
+ "49f1e9aa-189b-4417-afaa-373cc4ffeea1": {
+  "en": "drawing kiln operator",
+  "es": "operador de cámara de estirado del vidrio/operadora de cámara de estirado del vidrio",
+  "ca": "operador o operadora de forn d'estirat de vidre",
+  "cerca": [
+   "operador de forn d'estirat de vidre",
+   "operadora de forn d'estirat de vidre"
+  ]
+ },
+ "d4fdb8cb-8928-4047-8166-5feedc3c1a98": {
+  "en": "dry press operator",
+  "es": "operador de prensa de moldeo en seco/operadora de prensa de moldeo en seco",
+  "ca": "operador o operadora de premsa en sec",
+  "cerca": [
+   "operador de premsa en sec",
+   "operadora de premsa en sec"
+  ]
+ },
+ "ac401ec0-7ce0-423f-b8b5-167da9e046a7": {
+  "en": "fibre machine tender",
+  "es": "operador de máquinas para fabricar fibra de vidrio/operadora de máquinas para fabricar fibra de vidrio",
+  "ca": "operador o operadora de màquines de fibra de vidre",
+  "cerca": [
+   "operador de màquines de fibra de vidre",
+   "operadora de màquines de fibra de vidre"
+  ]
+ },
+ "9980a417-f990-495a-ae11-66a112737f3b": {
+  "en": "glass annealer",
+  "es": "operador de horno de templado y recocción/operadora de horno de templado y recocción",
+  "ca": "operador o operadora de forn de recuita de vidre",
+  "cerca": [
+   "operador de forn de recuita de vidre",
+   "operadora de forn de recuita de vidre"
+  ]
+ },
+ "e19a0f13-da49-42cb-8b3a-27da8ce44c8c": {
+  "en": "glass forming machine operator",
+  "es": "operador de máquina moldeadora de vidrio/operadora de máquina moldeadora de vidrio",
+  "ca": "operador o operadora de màquina d'emmotllar vidre",
+  "cerca": [
+   "operador de màquina d'emmotllar vidre",
+   "operadora de màquina d'emmotllar vidre"
+  ]
+ },
+ "447cfc9c-c0bf-4553-8f47-91f7ce5e51bc": {
+  "en": "glass polisher",
+  "es": "pulidor de vidrio/pulidora de vidrio",
+  "ca": "polidor o polidora de vidre",
+  "cerca": [
+   "polidor de vidre",
+   "polidora de vidre"
+  ]
+ },
+ "5c4ba833-da16-4bd0-a4b2-c08a2eaf5884": {
+  "en": "kiln firer",
+  "es": "operador de horno de esmaltes, barnices y vidriados/operadora de horno de esmaltes, barnices y vidriados",
+  "ca": "operador o operadora de forn d'esmalts i vidrats",
+  "cerca": [
+   "operador de forn d'esmalts i vidrats",
+   "operadora de forn d'esmalts i vidrats"
+  ]
+ },
+ "2ecbed9c-0143-4cc9-b047-d1746aeec206": {
+  "en": "tunnel kiln operator",
+  "es": "operador de horno de túnel/operadora de horno de túnel",
+  "ca": "operador o operadora de forn túnel",
+  "cerca": [
+   "operador de forn túnel",
+   "operadora de forn túnel"
+  ]
+ },
+ "2cad9c6f-0289-4b26-b247-e65c0089f8f4": {
+  "en": "boiler operator",
+  "es": "operador de calderas/operadora de calderas",
+  "ca": "operador o operadora de calderes",
+  "cerca": [
+   "operador de calderes",
+   "operadora de calderes",
+   "fogoner",
+   "fogonera"
+  ]
+ },
+ "737c1795-844b-43ad-95b2-1bf0e8c14ddf": {
+  "en": "steam plant operator",
+  "es": "operador de instalaciones de producción de vapor/operadora de instalaciones de producción de vapor",
+  "ca": "operador o operadora de planta de producció de vapor",
+  "cerca": [
+   "operador de planta de producció de vapor",
+   "operadora de planta de producció de vapor"
+  ]
+ },
+ "9388a977-6f79-4509-81aa-026bc49e1919": {
+  "en": "canning and bottling line operator",
+  "es": "operario de línea de envasado y embotellado/operaria de línea de envasado y embotellado",
+  "ca": "operari o operària de línia d'envasament i embotellament",
+  "cerca": [
+   "operari de línia d'envasament i embotellament",
+   "operària de línia d'envasament i embotellament",
+   "embotellador",
+   "embotelladora"
+  ]
+ },
+ "17abb59e-a1f9-4ce8-88b7-569e5413dca9": {
+  "en": "cigar brander",
+  "es": "promotor/promotora de marcas de cigarro",
+  "ca": "anellador o anelladora de cigars",
+  "cerca": [
+   "anellador de cigars",
+   "anelladora de cigars"
+  ]
+ },
+ "59ee6b71-a48d-4940-bdf1-e806ca60245c": {
+  "en": "cylinder filler",
+  "es": "operador de máquinas para rellenar bombonas y botellas con gases/operadora de máquinas para rellenar bombonas y botellas con gases",
+  "ca": "operador o operadora d'emplenament de bombones de gas",
+  "cerca": [
+   "operador d'emplenament de bombones de gas",
+   "operadora d'emplenament de bombones de gas"
+  ]
+ },
+ "d9e4581a-91b3-47f9-a2d5-70eb542caac5": {
+  "en": "footwear finishing and packing operator",
+  "es": "operador de acabado y envasado de calzado/operadora de acabado y envasado de calzado",
+  "ca": "operador o operadora d'acabat i embalatge de calçat",
+  "cerca": [
+   "operador d'acabat i embalatge de calçat",
+   "operadora d'acabat i embalatge de calçat"
+  ]
+ },
+ "2be85651-c94a-4531-9df8-3cc56932960e": {
+  "en": "heat sealing machine operator",
+  "es": "operador de máquina termoselladora/operadora de máquina termoselladora",
+  "ca": "operador o operadora de termosegelladora",
+  "cerca": [
+   "operador de termosegelladora",
+   "operadora de termosegelladora"
+  ]
+ },
+ "bf367464-950a-416c-98b1-52b9d571550e": {
+  "en": "leather goods packing operator",
+  "es": "operador de empaquetado de productos de piel y cuero/operadora de empaquetado de productos de piel y cuero",
+  "ca": "operador o operadora d'embalatge d'articles de pell i cuir",
+  "cerca": [
+   "operador d'embalatge d'articles de pell i cuir",
+   "operadora d'embalatge d'articles de pell i cuir"
+  ]
+ },
+ "b0fa69b4-998c-4e66-acd3-5f5d73cadb5c": {
+  "en": "packaging and filling machine operator",
+  "es": "operario de máquinas de embalaje y llenado/operaria de máquinas de embalaje y llenado",
+  "ca": "operari o operària de màquines d'embalatge i emplenament",
+  "cerca": [
+   "operari de màquines d'embalatge i emplenament",
+   "operària de màquines d'embalatge i emplenament",
+   "envasador",
+   "envasadora"
+  ]
+ },
+ "ad7c76e8-af96-42af-99a5-d579f707758c": {
+  "en": "aircraft assembler",
+  "es": "montador de aeronaves/montadora de aeronaves",
+  "ca": "muntador o muntadora d'aeronaus",
+  "cerca": [
+   "muntador d'aeronaus",
+   "muntadora d'aeronaus"
+  ]
+ },
+ "036dc42f-bd4d-4533-a3cc-fcd313227ce3": {
+  "en": "aircraft engine assembler",
+  "es": "montador de motores aeronáuticos/montadora de motores aeronáuticos",
+  "ca": "muntador o muntadora de motors d'aeronaus",
+  "cerca": [
+   "muntador de motors d'aeronaus",
+   "muntadora de motors d'aeronaus"
+  ]
+ },
+ "be0e6189-46a5-4b90-8622-2d1988efba1a": {
+  "en": "industrial machinery assembler",
+  "es": "montador de motores náuticos/montadora de motores náuticos",
+  "ca": "muntador o muntadora de maquinària industrial",
+  "cerca": [
+   "muntador de maquinària industrial",
+   "muntadora de maquinària industrial"
+  ]
+ },
+ "1a6d1acf-5956-4ba0-95bf-b15b05a02013": {
+  "en": "mechatronics assembler",
+  "es": "montador en mecatrónica/montadora en mecatrónica",
+  "ca": "muntador o muntadora de mecatrònica",
+  "cerca": [
+   "muntador de mecatrònica",
+   "muntadora de mecatrònica"
+  ]
+ },
+ "ffc292f1-89e2-4406-8eff-39096c94e731": {
+  "en": "motor vehicle assembler",
+  "es": "montador de vehículos de motor/montadora de vehículos de motor",
+  "ca": "muntador o muntadora de vehicles de motor",
+  "cerca": [
+   "muntador de vehicles de motor",
+   "muntadora de vehicles de motor"
+  ]
+ },
+ "fa3fde92-f773-4381-9ae6-8e23d7334cd4": {
+  "en": "motor vehicle body assembler",
+  "es": "montador de carrocería de vehículos de motor/montadora de carrocería de vehículos de motor",
+  "ca": "muntador o muntadora de carrosseries de vehicles de motor",
+  "cerca": [
+   "muntador de carrosseries de vehicles de motor",
+   "muntadora de carrosseries de vehicles de motor"
+  ]
+ },
+ "c3cae318-8b15-4339-a617-1a66b9ff6609": {
+  "en": "motor vehicle engine assembler",
+  "es": "montador de motores de automoción/montadora de motores de automoción",
+  "ca": "muntador o muntadora de motors de vehicles",
+  "cerca": [
+   "muntador de motors de vehicles",
+   "muntadora de motors de vehicles"
+  ]
+ },
+ "78625dd8-257b-483b-bca0-172dd9b02754": {
+  "en": "motor vehicle parts assembler",
+  "es": "montador de piezas de vehículos de motor/montadora de piezas de vehículos de motor",
+  "ca": "muntador o muntadora de peces de vehicles de motor",
+  "cerca": [
+   "muntador de peces de vehicles de motor",
+   "muntadora de peces de vehicles de motor"
+  ]
+ },
+ "769159bd-2929-4d40-8aeb-a99a387a0829": {
+  "en": "motorcycle assembler",
+  "es": "montador de motocicletas/montadora de motocicletas",
+  "ca": "muntador o muntadora de motocicletes",
+  "cerca": [
+   "muntador de motocicletes",
+   "muntadora de motocicletes"
+  ]
+ },
+ "839d738b-8b54-4408-868a-6d8af102d2de": {
+  "en": "rolling stock assembler",
+  "es": "montador de ferrocarriles/montadora de ferrocarriles",
+  "ca": "muntador o muntadora de material rodant",
+  "cerca": [
+   "muntador de material rodant",
+   "muntadora de material rodant"
+  ]
+ },
+ "88a34087-311e-497e-ad81-a6843b9b461e": {
+  "en": "vessel engine assembler",
+  "es": "montador de motores náuticos/montadora de motores náuticos",
+  "ca": "muntador o muntadora de motors navals",
+  "cerca": [
+   "muntador de motors navals",
+   "muntadora de motors navals"
+  ]
+ },
+ "718bba63-75b7-4b3a-9912-e201b729fe4c": {
+  "en": "battery assembler",
+  "es": "montador de baterías/montadora de baterías",
+  "ca": "muntador o muntadora de bateries",
+  "cerca": [
+   "muntador de bateries",
+   "muntadora de bateries"
+  ]
+ },
+ "c44a118d-18c1-46ac-985f-3e802a064b73": {
+  "en": "control panel assembler",
+  "es": "montador de cuadros eléctricos/montadora de cuadros eléctricos",
+  "ca": "muntador o muntadora de quadres elèctrics",
+  "cerca": [
+   "muntador de quadres elèctrics",
+   "muntadora de quadres elèctrics"
+  ]
+ },
+ "17c02096-05d6-4a5a-ba93-9f22d68df0d3": {
+  "en": "dental instrument assembler",
+  "es": "montador de instrumental dental/montadora de instrumental dental",
+  "ca": "muntador o muntadora d'instrumental dental",
+  "cerca": [
+   "muntador d'instrumental dental",
+   "muntadora d'instrumental dental"
+  ]
+ },
+ "f5ba8fb4-1387-459a-9b22-59feb891e229": {
+  "en": "electrical cable assembler",
+  "es": "montador de cableado eléctrico/montadora de cableado eléctrico",
+  "ca": "muntador o muntadora de cablejat elèctric",
+  "cerca": [
+   "muntador de cablejat elèctric",
+   "muntadora de cablejat elèctric"
+  ]
+ },
+ "3e524c3e-3ee8-47dd-8463-2c2a41b548bf": {
+  "en": "electrical equipment assembler",
+  "es": "montador de equipos eléctricos/montadora de equipos eléctricos",
+  "ca": "muntador o muntadora d'equips elèctrics",
+  "cerca": [
+   "muntador d'equips elèctrics",
+   "muntadora d'equips elèctrics"
+  ]
+ },
+ "d44c5eb0-fc6c-4f4a-9850-f2f29aaac505": {
+  "en": "electromechanical equipment assembler",
+  "es": "montador de equipos electromecánicos/montadora de equipos electromecánicos",
+  "ca": "muntador o muntadora d'equips electromecànics",
+  "cerca": [
+   "muntador d'equips electromecànics",
+   "muntadora d'equips electromecànics"
+  ]
+ },
+ "6565dc02-14e4-4819-b99c-44c352000f43": {
+  "en": "electronic equipment assembler",
+  "es": "montador de equipos electrónicos/montadora de equipos electrónicos",
+  "ca": "muntador o muntadora d'equips electrònics",
+  "cerca": [
+   "muntador d'equips electrònics",
+   "muntadora d'equips electrònics"
+  ]
+ },
+ "f889dcbd-d058-4177-927f-5fe59d044fa6": {
+  "en": "electronic musical instrument maker",
+  "es": "operador de fabricación de instrumentos musicales electrónicos/operadora de fabricación de instrumentos musicales electrónicos",
+  "ca": "fabricant d'instruments musicals electrònics"
+ },
+ "a7c1431b-a27c-4ab5-ace2-3f8753b481da": {
+  "en": "photographic equipment assembler",
+  "es": "montador de equipos fotográficos/montadora de equipos fotográficos",
+  "ca": "muntador o muntadora d'equips fotogràfics",
+  "cerca": [
+   "muntador d'equips fotogràfics",
+   "muntadora d'equips fotogràfics"
+  ]
+ },
+ "da00cd76-22fe-450d-aefc-f4e4a3864171": {
+  "en": "printed circuit board assembler",
+  "es": "montador de placas de circuito impreso/montadora de placas de circuito impreso",
+  "ca": "muntador o muntadora de plaques de circuit imprès",
+  "cerca": [
+   "muntador de plaques de circuit imprès",
+   "muntadora de plaques de circuit imprès"
+  ]
+ },
+ "140613c4-8c3c-43c5-8525-2f63231c95b0": {
+  "en": "semiconductor processor",
+  "es": "procesador de semiconductores/procesadora de semiconductores",
+  "ca": "operari o operària de processament de semiconductors",
+  "cerca": [
+   "operari de processament de semiconductors",
+   "operària de processament de semiconductors"
+  ]
+ },
+ "52c25b47-c36e-49ff-92ce-8a8c5413fde6": {
+  "en": "surface-mount technology machine operator",
+  "es": "operador de máquinas de tecnología de montaje superficial/operadora de máquinas de tecnología de montaje superficial",
+  "ca": "operador o operadora de màquines de muntatge superficial",
+  "cerca": [
+   "operador de màquines de muntatge superficial",
+   "operadora de màquines de muntatge superficial",
+   "operador SMT",
+   "operadora SMT"
+  ]
+ },
+ "31308b0c-a298-4802-a052-4020d22bad57": {
+  "en": "wave soldering machine operator",
+  "es": "operador de máquina de soldadura por onda/operadora de máquina de soldadura por onda",
+  "ca": "operador o operadora de màquina de soldadura per ona",
+  "cerca": [
+   "operador de màquina de soldadura per ona",
+   "operadora de màquina de soldadura per ona"
+  ]
+ },
+ "cb8be514-9388-4ef0-a58d-cff496747610": {
+  "en": "wire harness assembler",
+  "es": "montador de haces de cables/montadora de haces de cables",
+  "ca": "muntador o muntadora de feixos de cables",
+  "cerca": [
+   "muntador de feixos de cables",
+   "muntadora de feixos de cables"
+  ]
+ },
+ "183d60f2-277f-47c8-a8c6-f5c8eedba2b0": {
+  "en": "ammunition assembler",
+  "es": "montador de municiones/montadora de municiones",
+  "ca": "muntador o muntadora de munició",
+  "cerca": [
+   "muntador de munició",
+   "muntadora de munició"
+  ]
+ },
+ "e2e3ecfa-a77b-49df-857e-09dee26e4198": {
+  "en": "bicycle assembler",
+  "es": "montador de bicicletas/montadora de bicicletas",
+  "ca": "muntador o muntadora de bicicletes",
+  "cerca": [
+   "muntador de bicicletes",
+   "muntadora de bicicletes"
+  ]
+ },
+ "59207c91-eefa-4f26-baae-9ea215320ed0": {
+  "en": "firework assembler",
+  "es": "montador de pirotecnia/montadora de pirotecnia",
+  "ca": "muntador o muntadora de pirotècnia",
+  "cerca": [
+   "muntador de pirotècnia",
+   "muntadora de pirotècnia",
+   "pirotècnic",
+   "pirotècnica"
+  ]
+ },
+ "d7f3d76b-23e8-447e-93d5-da13ff9bc102": {
+  "en": "furniture assembler",
+  "es": "montador de muebles/montadora de muebles",
+  "ca": "muntador o muntadora de mobles",
+  "cerca": [
+   "muntador de mobles",
+   "muntadora de mobles"
+  ]
+ },
+ "67b31696-9722-4b41-84d4-b25657266d59": {
+  "en": "jewellery assembler",
+  "es": "montador de joyas/montadora de joyas",
+  "ca": "muntador o muntadora de joies",
+  "cerca": [
+   "muntador de joies",
+   "muntadora de joies"
+  ]
+ },
+ "24a170fc-be68-43a5-93f1-7a5c31c6062b": {
+  "en": "medical device assembler",
+  "es": "montador de productos sanitarios/montadora de productos sanitarios",
+  "ca": "muntador o muntadora de productes sanitaris",
+  "cerca": [
+   "muntador de productes sanitaris",
+   "muntadora de productes sanitaris"
+  ]
+ },
+ "2231ed97-69dc-4b6e-93ee-8c0e5bb5dbb8": {
+  "en": "metal furniture machine operator",
+  "es": "operador de máquina de carpintería metálica/operadora de máquina de carpintería metálica",
+  "ca": "operador o operadora de màquines de mobles metàl·lics",
+  "cerca": [
+   "operador de màquines de mobles metàl·lics",
+   "operadora de màquines de mobles metàl·lics"
+  ]
+ },
+ "af2f3615-63ab-44dc-957d-c9660410d336": {
+  "en": "metal products assembler",
+  "es": "montador de productos metálicos/montadora de productos metálicos",
+  "ca": "muntador o muntadora de productes metàl·lics",
+  "cerca": [
+   "muntador de productes metàl·lics",
+   "muntadora de productes metàl·lics"
+  ]
+ },
+ "599f34f0-bdf7-49e3-b5a9-f5d55f9e6873": {
+  "en": "plastic products assembler",
+  "es": "montador de productos de plástico/montadora de productos de plástico",
+  "ca": "muntador o muntadora de productes de plàstic",
+  "cerca": [
+   "muntador de productes de plàstic",
+   "muntadora de productes de plàstic"
+  ]
+ },
+ "73d3bee2-7c5e-4de2-8dd9-67241615dfd3": {
+  "en": "rubber goods assembler",
+  "es": "montador de productos de caucho/montadora de productos de caucho",
+  "ca": "muntador o muntadora de productes de cautxú",
+  "cerca": [
+   "muntador de productes de cautxú",
+   "muntadora de productes de cautxú"
+  ]
+ },
+ "7eadbe33-d62e-4a82-8e3a-e89df5aefb2c": {
+  "en": "wood products assembler",
+  "es": "montador de productos de madera/montadora de productos de madera",
+  "ca": "muntador o muntadora de productes de fusta",
+  "cerca": [
+   "muntador de productes de fusta",
+   "muntadora de productes de fusta"
+  ]
+ },
+ "81f6a814-1f4e-47d4-9c75-47977c7267ee": {
+  "en": "train driver",
+  "es": "maquinista de tren",
+  "ca": "maquinista de tren",
+  "cerca": [
+   "conductor de tren",
+   "conductora de tren",
+   "maquinista"
+  ]
+ },
+ "c92a4851-9418-4fb5-8201-c7e03cc2b6e2": {
+  "en": "level crossing signalperson",
+  "es": "semaforista de paso a nivel de ferrocarriles",
+  "ca": "guardabarrera",
+  "cerca": [
+   "guardabarreres"
+  ]
+ },
+ "12f9c0e8-26f4-4f1d-bf04-b16a34d12798": {
+  "en": "rail switchperson",
+  "es": "guardagujas de ferrocarriles",
+  "ca": "guardaagulles"
+ },
+ "5a16dff6-ca31-4a39-85dd-4b5aa0f45419": {
+  "en": "shunter",
+  "es": "capataz de maniobras ferroviarias",
+  "ca": "maniobrista ferroviari o ferroviària",
+  "cerca": [
+   "maniobrista ferroviari",
+   "maniobrista ferroviària",
+   "enganxador de trens",
+   "enganxadora de trens"
+  ]
+ },
+ "a2fa73d0-7e51-456f-95c6-90f126f52ab8": {
+  "en": "train dispatcher",
+  "es": "regulador de línea ferroviaria/reguladora de línea ferroviaria",
+  "ca": "regulador o reguladora de circulació ferroviària",
+  "cerca": [
+   "regulador de circulació ferroviària",
+   "reguladora de circulació ferroviària",
+   "controlador de trànsit ferroviari",
+   "controladora de trànsit ferroviari"
+  ]
+ },
+ "219e7fdd-5889-4517-9e86-620a12d535aa": {
+  "en": "train preparer",
+  "es": "responsable de composición de trenes",
+  "ca": "preparador o preparadora de trens",
+  "cerca": [
+   "preparador de trens",
+   "preparadora de trens",
+   "responsable de composició de trens"
+  ]
+ },
+ "b5f6bb2c-0602-484d-a87f-9cac33f83010": {
+  "en": "motorcycle delivery person",
+  "es": "conductor de motocicleta de reparto/conductora de motocicleta de reparto",
+  "ca": "repartidor o repartidora en moto",
+  "cerca": [
+   "repartidor en moto",
+   "repartidora en moto",
+   "missatger en moto",
+   "missatgera en moto"
+  ]
+ },
+ "8d4ce4a2-3453-4aa3-befb-7a24595cd68f": {
+  "en": "armoured car driver",
+  "es": "conductor de furgón blindado/conductora de furgón blindado",
+  "ca": "conductor o conductora de furgó blindat",
+  "cerca": [
+   "conductor de furgó blindat",
+   "conductora de furgó blindat",
+   "vigilant de transport de fons"
+  ]
+ },
+ "0c408028-c48f-4df8-ba5d-c3d3be15f5a2": {
+  "en": "car and van delivery driver",
+  "es": "conductor de vehículo de reparto/conductora de vehículo de reparto",
+  "ca": "conductor o conductora de vehicle de repartiment",
+  "cerca": [
+   "conductor de vehicle de repartiment",
+   "conductora de vehicle de repartiment",
+   "repartidor",
+   "repartidora"
+  ]
+ },
+ "af513bd8-4340-4452-aa30-05a073ecc49a": {
+  "en": "hearse driver",
+  "es": "conductor de coche fúnebre/conductora de coche fúnebre",
+  "ca": "conductor o conductora de cotxe fúnebre",
+  "cerca": [
+   "conductor de cotxe fúnebre",
+   "conductora de cotxe fúnebre"
+  ]
+ },
+ "880a6cd1-2356-4994-8983-ac364763beaf": {
+  "en": "parking valet",
+  "es": "aparcacoches",
+  "ca": "aparcacotxes",
+  "cerca": [
+   "aparcador de cotxes",
+   "aparcadora de cotxes"
+  ]
+ },
+ "976f752c-5f10-42ca-84fb-89aa529af04f": {
+  "en": "patient transport services driver",
+  "es": "conductor de servicios de transporte de enfermos/conductora de servicios de transporte de enfermos",
+  "ca": "conductor o conductora de transport sanitari",
+  "cerca": [
+   "conductor de transport sanitari",
+   "conductora de transport sanitari",
+   "conductor d'ambulància",
+   "conductora d'ambulància"
+  ]
+ },
+ "e75305db-9011-4ee0-ab62-8d41a98f807e": {
+  "en": "private chauffeur",
+  "es": "chófer privado/choferesa privada",
+  "ca": "xofer particular",
+  "cerca": [
+   "conductor privat",
+   "conductora privada",
+   "xofer"
+  ]
+ },
+ "6f7c1e84-8162-4c20-a575-b57ff624eef5": {
+  "en": "taxi driver",
+  "es": "taxista",
+  "ca": "taxista"
+ },
+ "00cee175-1376-43fb-9f02-ba3d7a910a58": {
+  "en": "bus driver",
+  "es": "conductor de autobús/conductora de autobús",
+  "ca": "conductor o conductora d'autobús",
+  "cerca": [
+   "conductor d'autobús",
+   "conductora d'autobús",
+   "xofer d'autobús"
+  ]
+ },
+ "03e02554-15d1-4697-960c-8909e7d36f7e": {
+  "en": "tram driver",
+  "es": "conductor de tranvía/conductora de tranvía",
+  "ca": "conductor o conductora de tramvia",
+  "cerca": [
+   "conductor de tramvia",
+   "conductora de tramvia"
+  ]
+ },
+ "3a15ec1b-9250-41a0-9344-feb2956481b7": {
+  "en": "trolley bus driver",
+  "es": "conductor de trolebús/conductora de trolebús",
+  "ca": "conductor o conductora de troleibús",
+  "cerca": [
+   "conductor de troleibús",
+   "conductora de troleibús"
+  ]
+ },
+ "1e9e18cb-80b6-4598-acdb-ae3b51047720": {
+  "en": "aircraft fuel system operator",
+  "es": "operador de repostaje de aeronaves/operadora de repostaje de aeronaves",
+  "ca": "operador o operadora de proveïment de combustible d'aeronaus",
+  "cerca": [
+   "operador de proveïment de combustible d'aeronaus",
+   "operadora de proveïment de combustible d'aeronaus"
+  ]
+ },
+ "45037d43-a8f5-4f46-b332-b2935bc305f4": {
+  "en": "cargo vehicle driver",
+  "es": "conductor de vehículo de carga/conductora de vehículo de carga",
+  "ca": "conductor o conductora de vehicle de càrrega",
+  "cerca": [
+   "conductor de vehicle de càrrega",
+   "conductora de vehicle de càrrega",
+   "camioner",
+   "camionera",
+   "transportista"
+  ]
+ },
+ "57a09d3f-e3d6-49ad-8c88-d879fc4d0870": {
+  "en": "concrete pump operator",
+  "es": "operador de bomba de hormigón/operadora de bomba de hormigón",
+  "ca": "operador o operadora de bomba de formigó",
+  "cerca": [
+   "operador de bomba de formigó",
+   "operadora de bomba de formigó"
+  ]
+ },
+ "c5d779f4-345b-4918-872b-a1cbaeb1d9be": {
+  "en": "dangerous goods driver",
+  "es": "conductor de camión de transporte de mercancías peligrosas/conductora de camión de transporte de mercancías peligrosas",
+  "ca": "conductor o conductora de mercaderies perilloses",
+  "cerca": [
+   "conductor de mercaderies perilloses",
+   "conductora de mercaderies perilloses",
+   "camioner",
+   "camionera"
+  ]
+ },
+ "1bb2aa65-1524-4961-8dba-ad25f34f195f": {
+  "en": "fire service vehicle operator",
+  "es": "bombero-conductor/bombera-conductora",
+  "ca": "bomber conductor o bombera conductora",
+  "cerca": [
+   "bomber conductor",
+   "bombera conductora",
+   "conductor de vehicles de bombers",
+   "conductora de vehicles de bombers"
+  ]
+ },
+ "952aa13c-731f-4add-98d1-66b59f70e607": {
+  "en": "live animal transporter",
+  "es": "transportador de animales vivos/transportadora de animales vivos",
+  "ca": "transportista d'animals vius",
+  "cerca": [
+   "conductor de transport de bestiar",
+   "conductora de transport de bestiar"
+  ]
+ },
+ "a504e79e-f146-4773-a1cf-2b15b9d614db": {
+  "en": "moving truck driver",
+  "es": "conductor de camión de mudanzas/conductora de camión de mudanzas",
+  "ca": "conductor o conductora de camió de mudances",
+  "cerca": [
+   "conductor de camió de mudances",
+   "conductora de camió de mudances",
+   "camioner",
+   "camionera"
+  ]
+ },
+ "2480f8b0-4c02-4c66-84ad-2677c1548e03": {
+  "en": "refuse vehicle driver",
+  "es": "conductor de vehículo de recogida de basura/conductora de vehículo de recogida de basura",
+  "ca": "conductor o conductora de vehicle de recollida d'escombraries",
+  "cerca": [
+   "conductor de vehicle de recollida d'escombraries",
+   "conductora de vehicle de recollida d'escombraries",
+   "conductor de camió de les escombraries",
+   "conductora de camió de les escombraries"
+  ]
+ },
+ "5d4e374f-adfa-48bc-ba34-e51915484251": {
+  "en": "tow truck driver",
+  "es": "conductor de grúa remolque/conductora de grúa remolque",
+  "ca": "conductor o conductora de grua de remolc",
+  "cerca": [
+   "conductor de grua de remolc",
+   "conductora de grua de remolc",
+   "gruista",
+   "conductor de grua"
+  ]
+ },
+ "699057b7-7aeb-4b5c-bb90-01d935ff32c1": {
+  "en": "forestry equipment operator",
+  "es": "operador de maquinaria forestal/operadora de maquinaria forestal",
+  "ca": "operador o operadora de maquinària forestal",
+  "cerca": [
+   "operador de maquinària forestal",
+   "operadora de maquinària forestal"
+  ]
+ },
+ "1b8c75a9-407b-4554-a7d6-df391672c6b1": {
+  "en": "land-based machinery operator",
+  "es": "operador de maquinaria agrícola/operadora de maquinaria agrícola",
+  "ca": "operador o operadora de maquinària agrícola",
+  "cerca": [
+   "operador de maquinària agrícola",
+   "operadora de maquinària agrícola",
+   "tractorista"
+  ]
+ },
+ "1765f9b2-8483-490d-8df6-6e39db30ad82": {
+  "en": "land-based machinery supervisor",
+  "es": "supervisor de maquinaria agrícola/supervisora de maquinaria agrícola",
+  "ca": "supervisor o supervisora de maquinària agrícola",
+  "cerca": [
+   "supervisor de maquinària agrícola",
+   "supervisora de maquinària agrícola"
+  ]
+ },
+ "cae71f3f-ad4d-480e-b501-bff22827e60c": {
+  "en": "bulldozer operator",
+  "es": "operador de buldócer/operadora de buldócer",
+  "ca": "operador o operadora de bulldozer",
+  "cerca": [
+   "operador de bulldozer",
+   "operadora de bulldozer",
+   "maquinista d'obra"
+  ]
+ },
+ "47c27a07-4657-42b7-adee-d805902c1ff8": {
+  "en": "dredge operator",
+  "es": "operador de draga/operadora de draga",
+  "ca": "operador o operadora de draga",
+  "cerca": [
+   "operador de draga",
+   "operadora de draga"
+  ]
+ },
+ "eedbf8b1-9432-4f42-ab7f-db5cd3eb2a05": {
+  "en": "excavator operator",
+  "es": "operador de excavadora/operadora de excavadora",
+  "ca": "operador o operadora d'excavadora",
+  "cerca": [
+   "operador d'excavadora",
+   "operadora d'excavadora",
+   "maquinista d'obra"
+  ]
+ },
+ "426c8cca-31f7-4a88-af60-6f5365ab3a62": {
+  "en": "grader operator",
+  "es": "operador de motoniveladora/operadora de motoniveladora",
+  "ca": "operador o operadora de motoanivelladora",
+  "cerca": [
+   "operador de motoanivelladora",
+   "operadora de motoanivelladora",
+   "maquinista d'obra"
+  ]
+ },
+ "b4f4b21e-7664-45ca-9697-9123cfd8c9ef": {
+  "en": "pile driving hammer operator",
+  "es": "operador de máquina hincadora de pilotes/operadora de máquina hincadora de pilotes",
+  "ca": "operador o operadora de màquina clavadora de pilots",
+  "cerca": [
+   "operador de màquina clavadora de pilots",
+   "operadora de màquina clavadora de pilots",
+   "maquinista d'obra"
+  ]
+ },
+ "5f68c4c3-9d25-48e2-8efc-5471a80fb155": {
+  "en": "road construction worker",
+  "es": "operario de la construcción de carreteras/operaria de la construcción de carreteras",
+  "ca": "operari o operària de construcció de carreteres",
+  "cerca": [
+   "operari de construcció de carreteres",
+   "operària de construcció de carreteres",
+   "peó de carreteres",
+   "peona de carreteres"
+  ]
+ },
+ "4370b117-d9ec-424c-80de-fd92ba740f65": {
+  "en": "road roller operator",
+  "es": "operador de máquina compactadora/operadora de máquina compactadora",
+  "ca": "operador o operadora de corró compactador",
+  "cerca": [
+   "operador de corró compactador",
+   "operadora de corró compactador",
+   "maquinista d'obra"
+  ]
+ },
+ "cb3c0f82-a79b-4518-ad1f-5463b3e74831": {
+  "en": "scraper operator",
+  "es": "operador de traílla/operadora de traílla",
+  "ca": "operador o operadora de trailla",
+  "cerca": [
+   "operador de trailla",
+   "operadora de trailla",
+   "maquinista d'obra"
+  ]
+ },
+ "1bcc6461-4cc2-4732-a6d0-901687046443": {
+  "en": "snow-clearing worker",
+  "es": "operador de máquina quitanieves/operadora de máquina quitanieves",
+  "ca": "operari o operària de neteja de neu",
+  "cerca": [
+   "operari de neteja de neu",
+   "operària de neteja de neu",
+   "operador de llevaneu",
+   "operadora de llevaneu"
+  ]
+ },
+ "b5b8c259-7557-4f5f-9f56-155b038946c1": {
+  "en": "surface mine plant operator",
+  "es": "operador de instalaciones mineras a cielo abierto/operadora de instalaciones mineras a cielo abierto",
+  "ca": "operador o operadora d'instal·lacions mineres a cel obert",
+  "cerca": [
+   "operador d'instal·lacions mineres a cel obert",
+   "operadora d'instal·lacions mineres a cel obert"
+  ]
+ },
+ "8f9b20ff-86b3-478c-8054-73a220973d6f": {
+  "en": "automated cable vehicle controller",
+  "es": "controlador de teleféricos automatizados/controladora de teleféricos automatizados",
+  "ca": "controlador o controladora de telefèrics automatitzats",
+  "cerca": [
+   "controlador de telefèrics automatitzats",
+   "controladora de telefèrics automatitzats"
+  ]
+ },
+ "dc90cee4-bf4a-4d62-b729-faf49e62643e": {
+  "en": "container crane operator",
+  "es": "operador de grúa pórtico para contenedores/operadora de grúa pórtico para contenedores",
+  "ca": "operador o operadora de grua pòrtic de contenidors",
+  "cerca": [
+   "operador de grua pòrtic de contenidors",
+   "operadora de grua pòrtic de contenidors",
+   "gruista portuari",
+   "gruista"
+  ]
+ },
+ "1f2b8092-1787-4ef4-9282-cf81ce4b4d76": {
+  "en": "mobile crane operator",
+  "es": "operador de grúa móvil/operadora de grúa móvil",
+  "ca": "operador o operadora de grua mòbil",
+  "cerca": [
+   "operador de grua mòbil",
+   "operadora de grua mòbil",
+   "gruista"
+  ]
+ },
+ "1de948c1-192a-4810-afb7-48548217a912": {
+  "en": "production plant crane operator",
+  "es": "operador de grúa de instalaciones de producción/operadora de grúa de instalaciones de producción",
+  "ca": "operador o operadora de grua de planta de producció",
+  "cerca": [
+   "operador de grua de planta de producció",
+   "operadora de grua de planta de producció",
+   "gruista",
+   "operador de pont grua",
+   "operadora de pont grua"
+  ]
+ },
+ "0ea5fdff-074c-4094-98b9-04432361e4d9": {
+  "en": "tower crane operator",
+  "es": "operador de grúa torre/operadora de grúa torre",
+  "ca": "operador o operadora de grua torre",
+  "cerca": [
+   "operador de grua torre",
+   "operadora de grua torre",
+   "gruista"
+  ]
+ },
+ "eeac6251-1974-42f5-91ed-513c6c883755": {
+  "en": "forklift operator",
+  "es": "operador de carretilla elevadora/operadora de carretilla elevadora",
+  "ca": "operador o operadora de carretó elevador",
+  "cerca": [
+   "operador de carretó elevador",
+   "operadora de carretó elevador",
+   "carretoner",
+   "carretonera"
+  ]
+ },
+ "2e46a2a3-4d33-469e-8d50-588cc17e6bed": {
+  "en": "boatswain",
+  "es": "contramaestre de cubierta",
+  "ca": "contramestre o contramestra",
+  "cerca": [
+   "contramestre",
+   "contramestra",
+   "contramestre de coberta",
+   "contramestra de coberta"
+  ]
+ },
+ "ddb3e6a4-5bae-480a-a49a-748f93022892": {
+  "en": "decksman",
+  "es": "marinero de cubierta para navegación interior/marinera de cubierta para navegación interior",
+  "ca": "mariner o marinera de coberta de navegació interior",
+  "cerca": [
+   "mariner de coberta de navegació interior",
+   "marinera de coberta de navegació interior"
+  ]
+ },
+ "837502a6-57d9-4df4-903a-8a67dd53927f": {
+  "en": "engine minder",
+  "es": "marinero de máquinas para navegación interior/marinera de máquinas para navegación interior",
+  "ca": "mariner o marinera de màquines de navegació interior",
+  "cerca": [
+   "mariner de màquines de navegació interior",
+   "marinera de màquines de navegació interior"
+  ]
+ },
+ "18dafd4f-8c37-4276-b4b3-cfa31059b2b6": {
+  "en": "fisheries deckhand",
+  "es": "marinero de cubierta de buque pesquero/marinera de cubierta de buque pesquero",
+  "ca": "mariner o marinera de coberta de vaixell pesquer",
+  "cerca": [
+   "mariner de coberta de vaixell pesquer",
+   "marinera de coberta de vaixell pesquer",
+   "pescador",
+   "pescadora"
+  ]
+ },
+ "bd22a34c-1dc2-48df-a254-66e5d03dec12": {
+  "en": "matrose",
+  "es": "marinero para navegación interior/marinera para navegación interior",
+  "ca": "mariner o marinera de navegació interior",
+  "cerca": [
+   "mariner de navegació interior",
+   "marinera de navegació interior"
+  ]
+ },
+ "3a3fac9d-323e-4ba6-989b-0e1d44e113cc": {
+  "en": "ordinary seaman",
+  "es": "marinero de primera/marinera de primera",
+  "ca": "mariner o marinera de segona",
+  "cerca": [
+   "mariner de segona",
+   "marinera de segona",
+   "mariner",
+   "marinera"
+  ]
+ },
+ "5684182e-7b4c-4eea-97d9-4c2b88b9f906": {
+  "en": "sailor",
+  "es": "marinero/marinera",
+  "ca": "mariner o marinera",
+  "cerca": [
+   "mariner",
+   "marinera",
+   "navegant"
+  ]
+ }
+}

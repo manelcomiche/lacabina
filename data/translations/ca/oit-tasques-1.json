@@ -1,0 +1,1180 @@
+{
+ "_meta": {
+  "estat": "Traducció pròpia, no oficial, pendent de revisió lingüística.",
+  "metode": "Esborrany fet per lots amb assistència d'un model de llenguatge i el glossari comú (glossari.json); revisió d'una mostra de 20 tasques per lot. Les traduccions ja publicades a src/lib/instruments.ts es mantenen.",
+  "font": "OIT WP140, Final_Scores_ISCO08_Gmyrek_et_al_2025.xlsx, commit ce5fc25",
+  "data": "2026-11-24"
+ },
+ "1111-1": {
+  "en": "Presiding over or participating in the proceedings of legislative bodies and administrative councils of national, state, regional or local governments or legislative assemblies",
+  "ca": "Presidir les sessions dels òrgans legislatius i dels consells administratius dels governs nacionals, estatals, regionals o locals o de les assemblees legislatives, o participar-hi"
+ },
+ "1111-2": {
+  "en": "Determining, formulating and directing policies of national, state, regional or local governments",
+  "ca": "Determinar, formular i dirigir les polítiques dels governs nacionals, estatals, regionals o locals"
+ },
+ "1111-3": {
+  "en": "Making, ratifying, amending or repealing laws, public rules and regulations within a statutory or constitutional framework",
+  "ca": "Elaborar, ratificar, modificar o derogar lleis, normes públiques i reglaments dins d'un marc legal o constitucional"
+ },
+ "1111-4": {
+  "en": "Serving on government administrative boards or official committees",
+  "ca": "Formar part de consells administratius governamentals o de comissions oficials"
+ },
+ "1111-5": {
+  "en": "Investigating matters of concern to the public and promoting the interests of the constituencies which they represent",
+  "ca": "Investigar qüestions d'interès públic i defensar els interessos de les circumscripcions que representen"
+ },
+ "1111-6": {
+  "en": "Attending community functions and meetings to provide service to the community, understand public opinion and provide information on government plans",
+  "ca": "Assistir a actes i reunions de la comunitat per servir-la, conèixer l'opinió pública i informar sobre els plans del govern"
+ },
+ "1111-7": {
+  "en": "Negotiating with other legislators and representatives of interest groups in order to reconcile differing interests, and to create policies and agreements",
+  "ca": "Negociar amb altres membres del poder legislatiu i amb representants de grups d'interès per conciliar interessos divergents i establir polítiques i acords"
+ },
+ "1111-8": {
+  "en": "As members of the government, directing senior administrators and officials of government departments and agencies in the interpretation and implementation of government policies",
+  "ca": "Com a membres del govern, dirigir el personal directiu i els alts càrrecs dels departaments i organismes governamentals en la interpretació i l'aplicació de les polítiques del govern"
+ },
+ "1112-1": {
+  "en": "Advising national, state, regional or local governments and legislators on policy matters",
+  "ca": "Assessorar els governs nacionals, estatals, regionals o locals i els membres del poder legislatiu en qüestions de política"
+ },
+ "1112-2": {
+  "en": "Advising on the preparation of government budgets, laws and regulations, including amendments",
+  "ca": "Assessorar en l'elaboració dels pressupostos, les lleis i els reglaments del govern, incloses les modificacions"
+ },
+ "1112-3": {
+  "en": "Establishing objectives for government departments or agencies in accordance with government legislation and policy",
+  "ca": "Establir els objectius dels departaments o organismes governamentals d'acord amb la legislació i la política del govern"
+ },
+ "1112-4": {
+  "en": "Formulating or approving and evaluating programmes and procedures for the implementation of government policies in conjunction or consultation with government",
+  "ca": "Formular o aprovar i avaluar programes i procediments per aplicar les polítiques del govern, conjuntament amb el govern o en consulta amb aquest"
+ },
+ "1112-5": {
+  "en": "Recommending, reviewing, evaluating and approving documents, briefs and reports submitted by middle managers and senior staff members",
+  "ca": "Recomanar, revisar, avaluar i aprovar documents, notes informatives i informes presentats pels comandaments intermedis i el personal de categoria superior"
+ },
+ "1112-6": {
+  "en": "Ensuring appropriate systems and procedures are developed and implemented to provide budgetary control",
+  "ca": "Vetllar perquè es desenvolupin i s'apliquin sistemes i procediments adequats de control pressupostari"
+ },
+ "1112-7": {
+  "en": "Coordinating activities with other senior government managers and officials",
+  "ca": "Coordinar activitats amb altres alts càrrecs i responsables del govern"
+ },
+ "1112-8": {
+  "en": "Making presentations to legislative and other government committees regarding policies programmes or budgets",
+  "ca": "Fer presentacions davant de comissions legislatives i altres comissions governamentals sobre polítiques, programes o pressupostos"
+ },
+ "1112-9": {
+  "en": "Overseeing the interpretation and implementation of government policies and legislation by government departments and agencies",
+  "ca": "Supervisar la interpretació i l'aplicació de les polítiques i la legislació del govern per part dels departaments i organismes governamentals"
+ },
+ "1113-1": {
+  "en": "Allocating the use of communal land and other resources among households in the community or village",
+  "ca": "Assignar l'ús de la terra comunal i d'altres recursos entre les llars de la comunitat o del poble"
+ },
+ "1113-2": {
+  "en": "Collecting and distributing surplus production of the community or village",
+  "ca": "Recollir i distribuir l'excedent de producció de la comunitat o del poble"
+ },
+ "1113-3": {
+  "en": "Settling disputes between members of the community or village",
+  "ca": "Resoldre conflictes entre membres de la comunitat o del poble"
+ },
+ "1113-4": {
+  "en": "Disciplining members of the community or village for violation of rules and customs",
+  "ca": "Sancionar els membres de la comunitat o del poble que incompleixen les normes i els costums"
+ },
+ "1113-5": {
+  "en": "Performing ceremonial duties in connection with births, marriages, deaths, harvests and other important occasions",
+  "ca": "Exercir funcions cerimonials relacionades amb naixements, casaments, defuncions, collites i altres ocasions importants"
+ },
+ "1113-6": {
+  "en": "Representing the community or village on local or regional councils",
+  "ca": "Representar la comunitat o el poble en consells locals o regionals"
+ },
+ "1113-7": {
+  "en": "Informing the community or village about government rules and regulations",
+  "ca": "Informar la comunitat o el poble sobre les normes i els reglaments del govern"
+ },
+ "1114-1": {
+  "en": "Determining and formulating the policies, rules and regulations of the organization",
+  "ca": "Determinar i formular les polítiques, les normes i els reglaments de l'organització"
+ },
+ "1114-2": {
+  "en": "Planning, directing and coordinating the general functioning of the organization",
+  "ca": "Planificar, dirigir i coordinar el funcionament general de l'organització"
+ },
+ "1114-3": {
+  "en": "Reviewing the operations and results of the organization and reporting to boards of directors and governing bodies, the organization’s membership and funding agencies",
+  "ca": "Revisar les operacions i els resultats de l'organització i informar-ne els consells d'administració i els òrgans de govern, la base associativa de l'organització i les entitats que la financen"
+ },
+ "1114-4": {
+  "en": "Negotiating on behalf of the organization, its members and relevant special-interest groups",
+  "ca": "Negociar en nom de l'organització, dels seus membres i dels grups d'interès especial pertinents"
+ },
+ "1114-5": {
+  "en": "Promoting the interests of the organization, its members and relevant special-interest groups before the legislature, government or general public",
+  "ca": "Defensar els interessos de l'organització, dels seus membres i dels grups d'interès especial pertinents davant del poder legislatiu, el govern o el públic en general"
+ },
+ "1114-6": {
+  "en": "Planning, organizing and directing sections charged with implementing the organization's policies, programmes, rules and regulations",
+  "ca": "Planificar, organitzar i dirigir les seccions encarregades d'aplicar les polítiques, els programes, les normes i els reglaments de l'organització"
+ },
+ "1114-7": {
+  "en": "Ensuring appropriate systems and procedures are developed and implemented to provide budgetary control",
+  "ca": "Vetllar perquè es desenvolupin i s'apliquin sistemes i procediments adequats de control pressupostari"
+ },
+ "1114-8": {
+  "en": "Monitoring and evaluating performance of the organization or enterprise against established objectives and policies",
+  "ca": "Fer el seguiment i l'avaluació del rendiment de l'organització o l'empresa en relació amb els objectius i les polítiques establerts"
+ },
+ "1114-9": {
+  "en": "Representing the organization at official occasions and board meetings, in negotiations, at conventions, public hearings and forums",
+  "ca": "Representar l'organització en actes oficials i reunions del consell d'administració, en negociacions, en congressos, en audiències públiques i en fòrums"
+ },
+ "1120-1": {
+  "en": "Planning, directing and coordinating the general functioning of an enterprise or organization",
+  "ca": "Planificar, dirigir i coordinar el funcionament general d'una empresa o organització"
+ },
+ "1120-2": {
+  "en": "Reviewing the operations and results of the enterprise, or organization and reporting to boards of directors and governing bodies",
+  "ca": "Revisar les operacions i els resultats de l'empresa o l'organització i informar-ne els consells d'administració i els òrgans de govern"
+ },
+ "1120-3": {
+  "en": "Determining objectives, strategies, policies and programmes for the enterprise or organization",
+  "ca": "Determinar els objectius, les estratègies, les polítiques i els programes de l'empresa o l'organització"
+ },
+ "1120-4": {
+  "en": "Providing overall leadership and management to the enterprise or organization",
+  "ca": "Exercir el lideratge i la direcció generals de l'empresa o l'organització"
+ },
+ "1120-5": {
+  "en": "Establishing and managing budgets, controlling expenditure and ensuring the efficient use of resources",
+  "ca": "Establir i gestionar pressupostos, controlar la despesa i vetllar per l'ús eficient dels recursos"
+ },
+ "1120-6": {
+  "en": "Authorising material, human and financial resources to implement organizational policies and programmes",
+  "ca": "Autoritzar recursos materials, humans i financers per aplicar les polítiques i els programes de l'organització"
+ },
+ "1120-7": {
+  "en": "Monitoring and evaluating performance of the organization or enterprise against established objectives and policies",
+  "ca": "Fer el seguiment i l'avaluació del rendiment de l'organització o l'empresa en relació amb els objectius i les polítiques establerts"
+ },
+ "1120-8": {
+  "en": "Consulting with senior subordinate staff and reviewing recommendations and reports",
+  "ca": "Consultar el personal directiu subordinat i revisar-ne les recomanacions i els informes"
+ },
+ "1120-9": {
+  "en": "Representing the organization at official occasions and board meetings, in negotiations, at conventions, seminars, public hearings and forums",
+  "ca": "Representar l'organització en actes oficials i reunions del consell d'administració, en negociacions, en congressos, en seminaris, en audiències públiques i en fòrums"
+ },
+ "1120-10": {
+  "en": "Selecting or approving the selection of senior staff",
+  "ca": "Seleccionar el personal directiu o aprovar-ne la selecció"
+ },
+ "1120-11": {
+  "en": "Ensuring the organization complies with relevant legislation and regulations",
+  "ca": "Vetllar perquè l'organització compleixi la legislació i la normativa aplicables"
+ },
+ "1211-1": {
+  "en": "Planning, directing and coordinating the financial operations of an enterprise or organization",
+  "ca": "Planificar, dirigir i coordinar les operacions financeres d'una empresa o organització"
+ },
+ "1211-2": {
+  "en": "Assessing the financial situation of the enterprise or organization, preparing budgets and overseeing financial operations",
+  "ca": "Avaluar la situació financera de l'empresa o l'organització, elaborar pressupostos i supervisar les operacions financeres"
+ },
+ "1211-3": {
+  "en": "Consulting with the chief executive and with managers of other departments or sections",
+  "ca": "Consultar la direcció general i la direcció d'altres departaments o seccions"
+ },
+ "1211-4": {
+  "en": "Establishing and managing budgets, controlling expenditure and ensuring the efficient use of resources",
+  "ca": "Establir i gestionar pressupostos, controlar la despesa i vetllar per l'ús eficient dels recursos"
+ },
+ "1211-5": {
+  "en": "Establishing and directing operational and administrative procedures",
+  "ca": "Establir i dirigir procediments operatius i administratius"
+ },
+ "1211-6": {
+  "en": "Planning and directing daily operations",
+  "ca": "Planificar i dirigir les operacions diàries"
+ },
+ "1211-7": {
+  "en": "Overseeing the selection, training and performance of staff",
+  "ca": "Supervisar la selecció, la formació i el rendiment del personal"
+ },
+ "1211-8": {
+  "en": "Representing the enterprise or organization in dealings with outside bodies",
+  "ca": "Representar l'empresa o l'organització en les relacions amb organismes externs"
+ },
+ "1212-1": {
+  "en": "Planning, directing and coordinating the personnel and industrial relations activities, policies and practices of an enterprise or organization",
+  "ca": "Planificar, dirigir i coordinar les activitats, les polítiques i les pràctiques de personal i de relacions laborals d'una empresa o organització"
+ },
+ "1212-2": {
+  "en": "Planning and organizing procedures for recruitment, training, promotion, transfer and dismissal of staff",
+  "ca": "Planificar i organitzar els procediments de selecció, formació, promoció, trasllat i acomiadament del personal"
+ },
+ "1212-3": {
+  "en": "Planning and organizing negotiations and procedures for determination of wage structures and level and for consultation with workers on conditions of employment",
+  "ca": "Planificar i organitzar les negociacions i els procediments per determinar l'estructura i el nivell salarials i per consultar el personal sobre les condicions de treball"
+ },
+ "1212-4": {
+  "en": "Overseeing safety, health and related programmes and activities",
+  "ca": "Supervisar els programes i les activitats de seguretat, salut i àmbits relacionats"
+ },
+ "1212-5": {
+  "en": "Establishing and managing budgets, controlling expenditure and ensuring the efficient use of resources",
+  "ca": "Establir i gestionar pressupostos, controlar la despesa i vetllar per l'ús eficient dels recursos"
+ },
+ "1212-6": {
+  "en": "Establishing and directing operational and administrative procedures",
+  "ca": "Establir i dirigir procediments operatius i administratius"
+ },
+ "1212-7": {
+  "en": "Overseeing the development and implementation of management information systems",
+  "ca": "Supervisar el desenvolupament i la implantació de sistemes d'informació de gestió"
+ },
+ "1212-8": {
+  "en": "Ensuring compliance with standards and legislation relating to employees rights, health and safety, equal opportunity and related concerns",
+  "ca": "Vetllar pel compliment de les normes i la legislació relatives als drets del personal, la seguretat i la salut, la igualtat d'oportunitats i altres qüestions relacionades"
+ },
+ "1212-9": {
+  "en": "Overseeing the selection, training and performance of staff for the entire enterprise or organization",
+  "ca": "Supervisar la selecció, la formació i el rendiment del personal de tota l'empresa o organització"
+ },
+ "1212-10": {
+  "en": "Consulting with senior management and with managers of other departments",
+  "ca": "Consultar l'alta direcció i la direcció d'altres departaments"
+ },
+ "1212-11": {
+  "en": "Representing the enterprise or organization in dealings with outside bodies",
+  "ca": "Representar l'empresa o l'organització en les relacions amb organismes externs"
+ },
+ "1213-1": {
+  "en": "Developing, implementing and monitoring strategic plans, programmes, policies, processes, systems and procedures to achieve goals, objectives and work standards",
+  "ca": "Elaborar, aplicar i fer el seguiment de plans estratègics, programes, polítiques, processos, sistemes i procediments per assolir metes, objectius i estàndards de treball"
+ },
+ "1213-2": {
+  "en": "Developing, directing, administering and participating in policy research and analysis",
+  "ca": "Desenvolupar, dirigir i administrar la recerca i l'anàlisi de polítiques, i participar-hi"
+ },
+ "1213-3": {
+  "en": "Coordinating the implementation of policies and practices",
+  "ca": "Coordinar l'aplicació de polítiques i pràctiques"
+ },
+ "1213-4": {
+  "en": "Establishing activity measures and measurements of accountability",
+  "ca": "Establir indicadors d'activitat i mesures de rendició de comptes"
+ },
+ "1213-5": {
+  "en": "Planning and directing daily operations",
+  "ca": "Planificar i dirigir les operacions diàries"
+ },
+ "1213-6": {
+  "en": "Leading and managing the activities of policy development and strategic planning staff",
+  "ca": "Dirigir i gestionar les activitats del personal d'elaboració de polítiques i de planificació estratègica"
+ },
+ "1213-7": {
+  "en": "Overseeing the selection, training and performance of staff",
+  "ca": "Supervisar la selecció, la formació i el rendiment del personal"
+ },
+ "1213-8": {
+  "en": "Consulting with senior management and with managers of other departments",
+  "ca": "Consultar l'alta direcció i la direcció d'altres departaments"
+ },
+ "1213-9": {
+  "en": "Representing the enterprise or organization in negotiations, and at conventions, seminars, public hearings and forums",
+  "ca": "Representar l'empresa o l'organització en negociacions i en congressos, seminaris, audiències públiques i fòrums"
+ },
+ "1219-1": {
+  "en": "Providing administrative, strategic planning and operational support, research and advice to senior management on matters such as the management of building facilities and administrative services",
+  "ca": "Proporcionar a l'alta direcció suport administratiu, de planificació estratègica i operatiu, així com recerca i assessorament, en qüestions com ara la gestió d'edificis i instal·lacions i els serveis administratius"
+ },
+ "1219-2": {
+  "en": "Developing and managing the organization's administrative and physical resources",
+  "ca": "Desenvolupar i gestionar els recursos administratius i materials de l'organització"
+ },
+ "1219-3": {
+  "en": "Developing and implementing administrative and procedural statements and guidelines for use by staff in the organization",
+  "ca": "Elaborar i aplicar instruccions i directrius administratives i de procediment perquè les faci servir el personal de l'organització"
+ },
+ "1219-4": {
+  "en": "Analysing complex resource management issues and initiatives that affect the organization, and preparing associated reports, correspondence and submissions",
+  "ca": "Analitzar qüestions i iniciatives complexes de gestió de recursos que afecten l'organització, i preparar els informes, la correspondència i les propostes corresponents"
+ },
+ "1219-5": {
+  "en": "Providing information and support for the preparation of financial reports and budgets",
+  "ca": "Proporcionar informació i suport per a l'elaboració d'informes financers i pressupostos"
+ },
+ "1219-6": {
+  "en": "Leading, managing and developing administrative staff to ensure smooth business operations and the provision of accurate and timely information",
+  "ca": "Dirigir, gestionar i formar el personal administratiu per garantir el bon funcionament de l'activitat i la disponibilitat d'informació precisa i puntual"
+ },
+ "1219-7": {
+  "en": "Representing the enterprise or organization in negotiations, and at conventions, seminars, public hearings and forums",
+  "ca": "Representar l'empresa o l'organització en negociacions i en congressos, seminaris, audiències públiques i fòrums"
+ },
+ "1219-8": {
+  "en": "Establishing and managing budgets, controlling expenditure and ensuring the efficient use of resources",
+  "ca": "Establir i gestionar pressupostos, controlar la despesa i vetllar per l'ús eficient dels recursos"
+ },
+ "1219-9": {
+  "en": "Planning and directing daily operations",
+  "ca": "Planificar i dirigir les operacions diàries"
+ },
+ "1219-10": {
+  "en": "Overseeing the selection, training and performance of staff",
+  "ca": "Supervisar la selecció, la formació i el rendiment del personal"
+ },
+ "1221-1": {
+  "en": "Planning and organizing special sales and marketing programmes based on sales records and market assessments",
+  "ca": "Planificar i organitzar programes especials de vendes i màrqueting a partir dels registres de vendes i de les avaluacions de mercat"
+ },
+ "1221-2": {
+  "en": "Determining price lists, discount and delivery terms, sales promotion budgets, sales methods, special incentives and campaigns",
+  "ca": "Determinar les llistes de preus, els descomptes i les condicions de lliurament, els pressupostos de promoció de vendes, els mètodes de venda, els incentius especials i les campanyes"
+ },
+ "1221-3": {
+  "en": "Establishing and directing operational and administrative procedures related to sales and marketing activities",
+  "ca": "Establir i dirigir procediments operatius i administratius relacionats amb les activitats de vendes i màrqueting"
+ },
+ "1221-4": {
+  "en": "Leading and managing the activities of sales and marketing staff",
+  "ca": "Dirigir i gestionar les activitats del personal de vendes i màrqueting"
+ },
+ "1221-5": {
+  "en": "Planning and directing daily operations",
+  "ca": "Planificar i dirigir les operacions diàries"
+ },
+ "1221-6": {
+  "en": "Establishing and managing budgets and controlling expenditure to ensure the efficient use of resources",
+  "ca": "Establir i gestionar pressupostos i controlar la despesa per garantir l'ús eficient dels recursos"
+ },
+ "1221-7": {
+  "en": "Overseeing the selection, training and performance of staff",
+  "ca": "Supervisar la selecció, la formació i el rendiment del personal"
+ },
+ "1221-8": {
+  "en": "Representing the enterprise or organization at sales and marketing conventions, trade exhibitions and other forums",
+  "ca": "Representar l'empresa o l'organització en congressos de vendes i màrqueting, fires comercials i altres fòrums"
+ },
+ "1222-1": {
+  "en": "Planning, directing and coordinating the advertising and public relations activities of an enterprise or organization",
+  "ca": "Planificar, dirigir i coordinar les activitats de publicitat i relacions públiques d'una empresa o organització"
+ },
+ "1222-2": {
+  "en": "Negotiating advertising contracts with clients or with newspapers, radio and television stations, sports and cultural organizations and advertising agencies",
+  "ca": "Negociar contractes publicitaris amb clients o amb diaris, emissores de ràdio i televisió, organitzacions esportives i culturals i agències de publicitat"
+ },
+ "1222-3": {
+  "en": "Planning and managing information programmes to inform legislators, the mass media and the general public about the plans, accomplishments and points of view of the enterprise or organization",
+  "ca": "Planificar i gestionar programes d'informació per donar a conèixer als membres del poder legislatiu, als mitjans de comunicació i al públic en general els plans, els èxits i els punts de vista de l'empresa o l'organització"
+ },
+ "1222-4": {
+  "en": "Leading and managing the activities of advertising and public relations staff",
+  "ca": "Dirigir i gestionar les activitats del personal de publicitat i relacions públiques"
+ },
+ "1222-5": {
+  "en": "Establishing and managing budgets and controlling expenditure and ensuring the efficient use of resources",
+  "ca": "Establir i gestionar pressupostos, controlar la despesa i vetllar per l'ús eficient dels recursos"
+ },
+ "1222-6": {
+  "en": "Establishing and directing operational and administrative procedures",
+  "ca": "Establir i dirigir procediments operatius i administratius"
+ },
+ "1222-7": {
+  "en": "Planning and directing daily operations",
+  "ca": "Planificar i dirigir les operacions diàries"
+ },
+ "1222-8": {
+  "en": "Overseeing the selection, training and performance of staff",
+  "ca": "Supervisar la selecció, la formació i el rendiment del personal"
+ },
+ "1223-1": {
+  "en": "Planning, directing and coordinating research and development activities, in-house or commissioned from external research organizations, to develop new or improved technical processes, products, knowledge, or utilization of materials",
+  "ca": "Planificar, dirigir i coordinar les activitats de recerca i desenvolupament, internes o encarregades a organitzacions de recerca externes, per desenvolupar processos tècnics, productes, coneixements o usos de materials nous o millorats"
+ },
+ "1223-2": {
+  "en": "Planning the overall research and development programme of an enterprise or organization, specifying goals and budgetary requirements",
+  "ca": "Planificar el programa general de recerca i desenvolupament d'una empresa o organització, i especificar-ne els objectius i les necessitats pressupostàries"
+ },
+ "1223-3": {
+  "en": "Leading and managing the activities of research and development staff",
+  "ca": "Dirigir i gestionar les activitats del personal de recerca i desenvolupament"
+ },
+ "1223-4": {
+  "en": "Establishing and managing budgets, controlling expenditure and ensuring the efficient use of resources",
+  "ca": "Establir i gestionar pressupostos, controlar la despesa i vetllar per l'ús eficient dels recursos"
+ },
+ "1223-5": {
+  "en": "Establishing and directing operational and administrative procedures",
+  "ca": "Establir i dirigir procediments operatius i administratius"
+ },
+ "1223-6": {
+  "en": "Planning and directing daily operations",
+  "ca": "Planificar i dirigir les operacions diàries"
+ },
+ "1223-7": {
+  "en": "Overseeing the selection, training and performance of staff",
+  "ca": "Supervisar la selecció, la formació i el rendiment del personal"
+ },
+ "1223-8": {
+  "en": "Representing the enterprise or organization at conventions, seminars and conferences",
+  "ca": "Representar l'empresa o l'organització en congressos, seminaris i conferències"
+ },
+ "1311-1": {
+  "en": "Monitoring agricultural and forestry market activity and planning production to meet contract requirements and market demand",
+  "ca": "Fer el seguiment del mercat agrari i forestal i planificar la producció per complir els requisits contractuals i la demanda del mercat"
+ },
+ "1311-2": {
+  "en": "Establishing and managing budgets, monitoring production output and costs, recording information such as farm management practices, and preparing financial and operational reports",
+  "ca": "Establir i gestionar pressupostos, fer el seguiment de la producció i dels costos, registrar informació com ara les pràctiques de gestió de l'explotació i preparar informes financers i operatius"
+ },
+ "1311-3": {
+  "en": "Conferring with buyers to arrange for the sale of crops and livestock",
+  "ca": "Reunir-se amb compradors per acordar la venda dels conreus i del bestiar"
+ },
+ "1311-4": {
+  "en": "Contracting with farmers or independent owners for production of crops and livestock, or for management of production",
+  "ca": "Establir contractes amb pagesos o propietaris independents per a la producció de conreus i bestiar, o per a la gestió de la producció"
+ },
+ "1311-5": {
+  "en": "Planning the type, intensity and sequence of farm operations (e.g. determining the best times for planting, spraying and harvesting)",
+  "ca": "Planificar el tipus, la intensitat i la seqüència de les tasques de l'explotació (p. ex., determinar els millors moments per sembrar, fumigar i collir)"
+ },
+ "1311-6": {
+  "en": "Analysing soil to determine types and quantities of fertilizer required for maximum production",
+  "ca": "Analitzar el sòl per determinar els tipus i les quantitats de fertilitzant necessaris per obtenir la màxima producció"
+ },
+ "1311-7": {
+  "en": "Purchasing machinery, equipment, and supplies such as tractors, seed, fertilizer, and chemicals",
+  "ca": "Comprar maquinària, equips i subministraments com ara tractors, llavors, fertilitzants i productes químics"
+ },
+ "1311-8": {
+  "en": "Identifying and controlling agricultural and forest environmental toxins, weeds, pests and diseases",
+  "ca": "Detectar i controlar toxines ambientals, males herbes, plagues i malalties agrícoles i forestals"
+ },
+ "1311-9": {
+  "en": "Organizing farming operations such as maintaining buildings, water supply systems and equipment",
+  "ca": "Organitzar les tasques de l'explotació, com ara el manteniment d'edificis, sistemes de subministrament d'aigua i equips"
+ },
+ "1311-10": {
+  "en": "Directing and coordinating activities such as planting, irrigation, chemical application, harvesting, and grading",
+  "ca": "Dirigir i coordinar activitats com ara la sembra, el reg, l'aplicació de productes químics, la collita i la classificació"
+ },
+ "1311-11": {
+  "en": "Inspecting plantations and fields to determine maturity dates of crops, or to estimate potential crop damage from weather",
+  "ca": "Inspeccionar plantacions i camps per determinar les dates de maduresa dels conreus o per estimar els danys que el temps pot causar als conreus"
+ },
+ "1311-12": {
+  "en": "Overseeing the selection, training and performance of agricultural and forestry workers and contractors",
+  "ca": "Supervisar la selecció, la formació i el rendiment del personal treballador agrari i forestal i dels contractistes"
+ },
+ "1312-1": {
+  "en": "Monitoring aquaculture and fishery market activity and planning production and fishing activities to meet contract requirements and market demand",
+  "ca": "Fer el seguiment del mercat aqüícola i pesquer i planificar la producció i les activitats de pesca per complir els requisits contractuals i la demanda del mercat"
+ },
+ "1312-2": {
+  "en": "Establishing and managing budgets, monitoring production output and costs, recording information such as fisheries management practices, and preparing financial and operational reports",
+  "ca": "Establir i gestionar pressupostos, fer el seguiment de la producció i dels costos, registrar informació com ara les pràctiques de gestió pesquera i preparar informes financers i operatius"
+ },
+ "1312-3": {
+  "en": "Conferring with buyers to arrange for the sale of produce and catches",
+  "ca": "Reunir-se amb compradors per acordar la venda de la producció i de les captures"
+ },
+ "1312-4": {
+  "en": "Contracting with fishing skippers or owners of vessels and aquaculture farms for fishing and aquaculture operations, or for management of production",
+  "ca": "Establir contractes amb patrons de pesca o propietaris d'embarcacions i d'explotacions aqüícoles per a operacions de pesca i aqüicultura, o per a la gestió de la producció"
+ },
+ "1312-5": {
+  "en": "Conducting and organizing aquaculture or fishery stock examinations in order to identify diseases or parasites",
+  "ca": "Dur a terme i organitzar exàmens de les poblacions aqüícoles o pesqueres per detectar malalties o paràsits"
+ },
+ "1312-6": {
+  "en": "Devising and coordinating activities to improve fish hatching and growth rates, and to prevent disease in hatcheries",
+  "ca": "Idear i coordinar activitats per millorar les taxes d'eclosió i de creixement dels peixos i prevenir malalties a les instal·lacions d'incubació"
+ },
+ "1312-7": {
+  "en": "Monitoring environments to maintain or improve conditions for aquatic life",
+  "ca": "Controlar el medi per mantenir o millorar les condicions per a la vida aquàtica"
+ },
+ "1312-8": {
+  "en": "Directing and monitoring trapping and spawning of fish, egg incubation, and fry rearing, applying knowledge of management and fish culturing techniques",
+  "ca": "Dirigir i controlar la captura i la fresa dels peixos, la incubació dels ous i la cria d'alevins, aplicant coneixements de gestió i de tècniques de piscicultura"
+ },
+ "1312-9": {
+  "en": "Coordinating the selection and maintenance of brood stock",
+  "ca": "Coordinar la selecció i el manteniment dels reproductors"
+ },
+ "1312-10": {
+  "en": "Directing and monitoring the transfer of mature fish to lakes, ponds, streams, or commercial tanks",
+  "ca": "Dirigir i controlar el trasllat dels peixos adults a llacs, estanys, rierols o tancs comercials"
+ },
+ "1312-11": {
+  "en": "Purchasing machinery, equipment, and supplies such as vessels and nets",
+  "ca": "Comprar maquinària, equips i subministraments com ara embarcacions i xarxes"
+ },
+ "1312-12": {
+  "en": "Organizing operations such as maintenance of ships, boats and equipment",
+  "ca": "Organitzar operacions com ara el manteniment de vaixells, barques i equips"
+ },
+ "1312-13": {
+  "en": "Overseeing the selection, training and performance of aquaculture or fishery workers and contractors",
+  "ca": "Supervisar la selecció, la formació i el rendiment del personal treballador aqüícola o pesquer i dels contractistes"
+ },
+ "1321-1": {
+  "en": "Determining, implementing and monitoring production strategies, policies and plans",
+  "ca": "Determinar, aplicar i fer el seguiment d'estratègies, polítiques i plans de producció"
+ },
+ "1321-2": {
+  "en": "Planning details of production activities in terms of output quality and quantity, cost, time available and labour requirements",
+  "ca": "Planificar els detalls de les activitats de producció pel que fa a la qualitat i la quantitat de la producció, el cost, el temps disponible i les necessitats de mà d'obra"
+ },
+ "1321-3": {
+  "en": "Controlling the operation of production plant and quality procedures through planning of maintenance, designation of operating hours and supply of parts and tools",
+  "ca": "Controlar el funcionament de la planta de producció i els procediments de qualitat mitjançant la planificació del manteniment, la fixació dels horaris de funcionament i el subministrament de peces i eines"
+ },
+ "1321-4": {
+  "en": "Establishing and managing budgets, monitoring production output and costs, and adjusting processes and resources to minimize costs",
+  "ca": "Establir i gestionar pressupostos, fer el seguiment de la producció i dels costos, i ajustar els processos i els recursos per reduir al mínim els costos"
+ },
+ "1321-5": {
+  "en": "Consulting with and informing other managers about production matters",
+  "ca": "Consultar altres responsables de direcció i informar-los sobre qüestions de producció"
+ },
+ "1321-6": {
+  "en": "Overseeing the acquisition and installation of new plant and equipment",
+  "ca": "Supervisar l'adquisició i la instal·lació de noves instal·lacions i equips"
+ },
+ "1321-7": {
+  "en": "Controlling the preparation of production records and reports",
+  "ca": "Controlar l'elaboració de registres i informes de producció"
+ },
+ "1321-8": {
+  "en": "Coordinating the implementation of occupational health and safety requirements",
+  "ca": "Coordinar l'aplicació dels requisits de seguretat i salut laborals"
+ },
+ "1321-9": {
+  "en": "Identifying business opportunities and determining products to be manufactured",
+  "ca": "Detectar oportunitats de negoci i determinar els productes que s'han de fabricar"
+ },
+ "1321-10": {
+  "en": "Researching and implementing regulatory and statutory requirements affecting manufacturing operations and the environment",
+  "ca": "Estudiar i aplicar els requisits legals i reglamentaris que afecten les operacions de fabricació i el medi ambient"
+ },
+ "1321-11": {
+  "en": "Overseeing the provision of quotes for the manufacture of specialized goods and establishing contracts with customers and suppliers",
+  "ca": "Supervisar l'elaboració de pressupostos per a la fabricació de productes especialitzats i establir contractes amb la clientela i els proveïdors"
+ },
+ "1321-12": {
+  "en": "Overseeing the selection, training and performance of staff",
+  "ca": "Supervisar la selecció, la formació i el rendiment del personal"
+ },
+ "1322-1": {
+  "en": "Conferring with other managers to set production quotas, plan extraction sites and develop policies for the removal of raw materials",
+  "ca": "Reunir-se amb altres responsables de direcció per fixar quotes de producció, planificar els llocs d'extracció i elaborar polítiques per a l'extracció de matèries primeres"
+ },
+ "1322-2": {
+  "en": "Evaluating efficiency of production sites to determine adequacy of personnel, equipment and technologies used, and make changes to work schedule or equipment when necessary",
+  "ca": "Avaluar l'eficiència dels llocs de producció per determinar si el personal, els equips i les tecnologies utilitzats són adequats, i modificar els horaris de treball o els equips quan calgui"
+ },
+ "1322-3": {
+  "en": "Planning details of production activities in terms of output quality and quantity, cost, time available and labour requirements",
+  "ca": "Planificar els detalls de les activitats de producció pel que fa a la qualitat i la quantitat de la producció, el cost, el temps disponible i les necessitats de mà d'obra"
+ },
+ "1322-4": {
+  "en": "Controlling the operation of plant and quality procedures through planning of maintenance, designation of operating hours and supply of equipment",
+  "ca": "Controlar el funcionament de la planta i els procediments de qualitat mitjançant la planificació del manteniment, la fixació dels horaris de funcionament i el subministrament d'equips"
+ },
+ "1322-5": {
+  "en": "Establishing and managing budgets, monitoring production output and costs, and adjusting processes and resources to minimize costs",
+  "ca": "Establir i gestionar pressupostos, fer el seguiment de la producció i dels costos, i ajustar els processos i els recursos per reduir al mínim els costos"
+ },
+ "1322-6": {
+  "en": "Overseeing the acquisition and installation of new plant and equipment",
+  "ca": "Supervisar l'adquisició i la instal·lació de noves instal·lacions i equips"
+ },
+ "1322-7": {
+  "en": "Controlling the preparation of production records and reports",
+  "ca": "Controlar l'elaboració de registres i informes de producció"
+ },
+ "1322-8": {
+  "en": "Coordinating the implementation of health and safety requirements",
+  "ca": "Coordinar l'aplicació dels requisits de seguretat i salut"
+ },
+ "1322-9": {
+  "en": "Researching and implementing regulatory and statutory requirements affecting mineral extraction operations and the environment",
+  "ca": "Estudiar i aplicar els requisits legals i reglamentaris que afecten les operacions d'extracció de minerals i el medi ambient"
+ },
+ "1322-10": {
+  "en": "Overseeing the selection, training and performance of staff",
+  "ca": "Supervisar la selecció, la formació i el rendiment del personal"
+ },
+ "1323-1": {
+  "en": "Interpreting architectural drawings and specifications",
+  "ca": "Interpretar plànols i especificacions d'arquitectura"
+ },
+ "1323-2": {
+  "en": "Coordinating labour resources and procurement and delivery of materials, plant and equipment",
+  "ca": "Coordinar la mà d'obra i l'adquisició i el lliurament de materials, maquinària i equips"
+ },
+ "1323-3": {
+  "en": "Negotiating with building owners, property developers and subcontractors involved in the construction process to ensure projects are completed on time and within budget",
+  "ca": "Negociar amb propietaris d'edificis, promotors immobiliaris i subcontractistes que intervenen en el procés de construcció per garantir que els projectes s'acabin dins del termini i del pressupost"
+ },
+ "1323-4": {
+  "en": "Preparing tenders and contract bids",
+  "ca": "Preparar ofertes per a licitacions i concursos de contractació"
+ },
+ "1323-5": {
+  "en": "Operating and implementing coordinated work programmes for sites",
+  "ca": "Executar i aplicar programes de treball coordinats per a les obres"
+ },
+ "1323-6": {
+  "en": "Ensuring adherence to building legislation and standards of performance, quality, cost and safety",
+  "ca": "Vetllar pel compliment de la legislació sobre edificació i de les normes de rendiment, qualitat, cost i seguretat"
+ },
+ "1323-7": {
+  "en": "Arranging submission of plans to local authorities",
+  "ca": "Gestionar la presentació de plànols a les autoritats locals"
+ },
+ "1323-8": {
+  "en": "Building under contract, or subcontracting specialized building services",
+  "ca": "Construir per contracte o subcontractar serveis de construcció especialitzats"
+ },
+ "1323-9": {
+  "en": "Arranging building inspections by relevant authorities",
+  "ca": "Gestionar les inspeccions de les obres per part de les autoritats competents"
+ },
+ "1323-10": {
+  "en": "Establishing and managing budgets, controlling expenditure and ensuring the efficient use of resources",
+  "ca": "Establir i gestionar pressupostos, controlar la despesa i vetllar per l'ús eficient dels recursos"
+ },
+ "1323-11": {
+  "en": "Overseeing the selection, training and performance of staff and subcontractors",
+  "ca": "Supervisar la selecció, la formació i el rendiment del personal i dels subcontractistes"
+ },
+ "1324-1": {
+  "en": "Determining, implementing and monitoring purchasing, storage and distribution strategies, policies and plans",
+  "ca": "Determinar, aplicar i fer el seguiment d'estratègies, polítiques i plans de compres, emmagatzematge i distribució"
+ },
+ "1324-2": {
+  "en": "Preparing and implementing plans to maintain required stock levels at minimum cost",
+  "ca": "Preparar i aplicar plans per mantenir els nivells d'estoc necessaris al mínim cost"
+ },
+ "1324-3": {
+  "en": "Negotiating contracts with suppliers to meet quality, cost and delivery requirements",
+  "ca": "Negociar contractes amb proveïdors per complir els requisits de qualitat, cost i lliurament"
+ },
+ "1324-4": {
+  "en": "Monitoring and reviewing storage and inventory systems to meet supply requirements and control stock levels",
+  "ca": "Fer el seguiment i la revisió dels sistemes d'emmagatzematge i d'inventari per cobrir les necessitats de subministrament i controlar els nivells d'estoc"
+ },
+ "1324-5": {
+  "en": "Overseeing the dispatch of road vehicles, trains, vessels or aircraft",
+  "ca": "Supervisar l'expedició de vehicles de carretera, trens, vaixells o aeronaus"
+ },
+ "1324-6": {
+  "en": "Operating recording systems to track all movements of goods, and ensuring reordering and restocking at optimal times",
+  "ca": "Fer funcionar sistemes de registre per seguir tots els moviments de mercaderies, i vetllar perquè les comandes de reposició i el reabastiment es facin en el moment òptim"
+ },
+ "1324-7": {
+  "en": "Liaising with other departments and customers concerning requirements for outward goods and associated forwarding transportation",
+  "ca": "Coordinar-se amb altres departaments i amb la clientela pel que fa a les necessitats de les mercaderies de sortida i del transport d'expedició corresponent"
+ },
+ "1324-8": {
+  "en": "Overseeing the recording of purchase, storage and distribution transactions",
+  "ca": "Supervisar el registre de les transaccions de compra, emmagatzematge i distribució"
+ },
+ "1324-9": {
+  "en": "Establishing and managing budgets, controlling expenditure and ensuring the efficient use of resources",
+  "ca": "Establir i gestionar pressupostos, controlar la despesa i vetllar per l'ús eficient dels recursos"
+ },
+ "1324-10": {
+  "en": "Establishing and directing operational and administrative procedures",
+  "ca": "Establir i dirigir procediments operatius i administratius"
+ },
+ "1324-11": {
+  "en": "Planning and directing daily operations",
+  "ca": "Planificar i dirigir les operacions diàries"
+ },
+ "1324-12": {
+  "en": "Overseeing the selection, training and performance of staff",
+  "ca": "Supervisar la selecció, la formació i el rendiment del personal"
+ },
+ "1330-1": {
+  "en": "Consulting with users, management, vendors, and technicians to assess computing needs and system requirements and specifying technology to meet those needs",
+  "ca": "Consultar les persones usuàries, la direcció, els proveïdors i el personal tècnic per avaluar les necessitats informàtiques i els requisits dels sistemes, i especificar la tecnologia que cal per satisfer aquestes necessitats"
+ },
+ "1330-2": {
+  "en": "Formulating and directing information and communication technology (ICT) strategies, policies and plans",
+  "ca": "Formular i dirigir estratègies, polítiques i plans de tecnologies de la informació i la comunicació (TIC)"
+ },
+ "1330-3": {
+  "en": "Directing the selection and installation of ICT resources and the provision of user training",
+  "ca": "Dirigir la selecció i la instal·lació de recursos TIC i la formació de les persones usuàries"
+ },
+ "1330-4": {
+  "en": "Directing ICT operations, analysing workflow, establishing priorities, developing standards and setting deadlines",
+  "ca": "Dirigir les operacions TIC, analitzar els fluxos de treball, establir prioritats, elaborar normes i fixar terminis"
+ },
+ "1330-5": {
+  "en": "Overseeing the security of ICT systems",
+  "ca": "Supervisar la seguretat dels sistemes TIC"
+ },
+ "1330-6": {
+  "en": "Assigning, reviewing, managing and leading the work of systems analysts, programmers, and other computer-related workers",
+  "ca": "Assignar, revisar, gestionar i dirigir la feina d'analistes de sistemes, del personal de programació i d'altre personal informàtic"
+ },
+ "1330-7": {
+  "en": "Evaluating the organization's technology use and needs and recommending improvements such as hardware and software upgrades",
+  "ca": "Avaluar l'ús i les necessitats tecnològiques de l'organització i recomanar millores com ara actualitzacions de maquinari i programari"
+ },
+ "1330-8": {
+  "en": "Establishing and managing budgets, controlling expenditure and ensuring the efficient use of resources",
+  "ca": "Establir i gestionar pressupostos, controlar la despesa i vetllar per l'ús eficient dels recursos"
+ },
+ "1330-9": {
+  "en": "Establishing and directing operational and administrative procedures",
+  "ca": "Establir i dirigir procediments operatius i administratius"
+ },
+ "1330-10": {
+  "en": "Overseeing the selection, training and performance of staff",
+  "ca": "Supervisar la selecció, la formació i el rendiment del personal"
+ },
+ "1330-11": {
+  "en": "Representing the enterprise or organization at ICT related conventions, seminars and conferences",
+  "ca": "Representar l'empresa o l'organització en congressos, seminaris i conferències relacionats amb les TIC"
+ },
+ "1341-1": {
+  "en": "Developing and implementing programmes to enhance the physical, social, emotional and intellectual development of young children",
+  "ca": "Elaborar i aplicar programes per afavorir el desenvolupament físic, social, emocional i intel·lectual dels infants"
+ },
+ "1341-2": {
+  "en": "Establishing and monitoring budgets and determining allocation of funds for staff, supplies, materials, equipment and maintenance",
+  "ca": "Establir pressupostos i fer-ne el seguiment, i determinar l'assignació de fons per a personal, subministraments, materials, equips i manteniment"
+ },
+ "1341-3": {
+  "en": "Overseeing and coordinating the provision care for children in before-school, after-school, day, and vacation care centres",
+  "ca": "Supervisar i coordinar l'atenció als infants en serveis d'acollida abans i després de l'escola, centres de dia i casals de vacances"
+ },
+ "1341-4": {
+  "en": "Directing and supervising child carers in providing care and supervision for young children",
+  "ca": "Dirigir i supervisar el personal cuidador en l'atenció i la vigilància dels infants"
+ },
+ "1341-5": {
+  "en": "Managing physical facilities and making sure all buildings and equipment are maintained to ensure the centre is a safe area for children, staff and visitors",
+  "ca": "Gestionar les instal·lacions i vetllar perquè tots els edificis i equips estiguin ben mantinguts perquè el centre sigui un espai segur per als infants, el personal i les visites"
+ },
+ "1341-6": {
+  "en": "Reviewing and interpreting government codes, and developing procedures to meet codes (e.g., concerning safety and security)",
+  "ca": "Revisar i interpretar la normativa governamental i establir procediments per complir-la (p. ex., en matèria de seguretat i protecció)"
+ },
+ "1341-7": {
+  "en": "Monitoring children’s progress and conferring with parents or guardians",
+  "ca": "Fer el seguiment del progrés dels infants i parlar-ne amb les famílies o les persones tutores"
+ },
+ "1341-8": {
+  "en": "Preparing and maintaining records and accounts for a child care centre",
+  "ca": "Preparar i portar els registres i els comptes d'un centre d'atenció a la infància"
+ },
+ "1341-9": {
+  "en": "Recruiting and evaluating staff and coordinating their professional development",
+  "ca": "Seleccionar i avaluar el personal i coordinar-ne el desenvolupament professional"
+ },
+ "1342-1": {
+  "en": "Providing overall direction and management for the service, facility, organization or centre",
+  "ca": "Exercir la direcció i la gestió generals del servei, la instal·lació, l'organització o el centre"
+ },
+ "1342-2": {
+  "en": "Directing, supervising and evaluating the work activities of medical, nursing, technical, clerical, service, maintenance, and other personnel",
+  "ca": "Dirigir, supervisar i avaluar les activitats laborals del personal mèdic, d'infermeria, tècnic, administratiu, de serveis, de manteniment i d'altres àmbits"
+ },
+ "1342-3": {
+  "en": "Establishing objectives and evaluative or operational criteria for units they manage",
+  "ca": "Establir objectius i criteris d'avaluació o de funcionament per a les unitats que dirigeixen"
+ },
+ "1342-4": {
+  "en": "Directing or conducting recruitment, hiring and training of personnel",
+  "ca": "Dirigir o dur a terme la selecció, la contractació i la formació del personal"
+ },
+ "1342-5": {
+  "en": "Developing, implementing and monitoring procedures, policies and performance standards for medical, nursing, technical and administrative staff",
+  "ca": "Elaborar, aplicar i fer el seguiment de procediments, polítiques i estàndards de rendiment per al personal mèdic, d'infermeria, tècnic i administratiu"
+ },
+ "1342-6": {
+  "en": "Monitoring the use of diagnostic services, inpatient beds, facilities and staff to ensure effective use of resources, and assess the need for additional staff, equipment, and services",
+  "ca": "Fer el seguiment de l'ús dels serveis de diagnòstic, els llits d'hospitalització, les instal·lacions i el personal per garantir un ús eficaç dels recursos, i avaluar la necessitat de més personal, equips i serveis"
+ },
+ "1342-7": {
+  "en": "Controlling administrative operations such as budget planning, report preparation and expenditure on supplies, equipment and services",
+  "ca": "Controlar les operacions administratives, com ara la planificació pressupostària, la preparació d'informes i la despesa en subministraments, equips i serveis"
+ },
+ "1342-8": {
+  "en": "Liaising with other health and welfare service providers, boards and funding bodies to coordinate the provision of services",
+  "ca": "Mantenir el contacte amb altres proveïdors de serveis de salut i de benestar, juntes i entitats finançadores per coordinar la prestació de serveis"
+ },
+ "1342-9": {
+  "en": "Advising government bodies about measures to improve health and welfare services and facilities",
+  "ca": "Assessorar els organismes governamentals sobre mesures per millorar els serveis i les instal·lacions de salut i de benestar"
+ },
+ "1342-10": {
+  "en": "Representing the organization in negotiations, and at conventions, seminars, public hearings and forums",
+  "ca": "Representar l'organització en negociacions i en congressos, seminaris, audiències públiques i fòrums"
+ },
+ "1343-1": {
+  "en": "Providing overall direction and management for a service, facility, organization or centre",
+  "ca": "Exercir la direcció i la gestió generals d'un servei, una instal·lació, una organització o un centre"
+ },
+ "1343-2": {
+  "en": "Directing, supervising and evaluating the work activities of medical, nursing, technical, clerical, service, maintenance, and other personnel",
+  "ca": "Dirigir, supervisar i avaluar les activitats laborals del personal mèdic, d'infermeria, tècnic, administratiu, de serveis, de manteniment i d'altres àmbits"
+ },
+ "1343-3": {
+  "en": "Establishing objectives and evaluative or operational criteria for units they manage",
+  "ca": "Establir objectius i criteris d'avaluació o de funcionament per a les unitats que dirigeixen"
+ },
+ "1343-4": {
+  "en": "Directing or conducting recruitment, hiring and training of personnel",
+  "ca": "Dirigir o dur a terme la selecció, la contractació i la formació del personal"
+ },
+ "1343-5": {
+  "en": "Developing, implementing and monitoring procedures, policies and performance standards for nursing, personal care, technical and administrative staff",
+  "ca": "Elaborar, aplicar i fer el seguiment de procediments, polítiques i estàndards de rendiment per al personal d'infermeria, d'atenció personal, tècnic i administratiu"
+ },
+ "1343-6": {
+  "en": "Coordinating and administering welfare programmes and care services for the elderly",
+  "ca": "Coordinar i administrar programes de benestar i serveis d'atenció a la gent gran"
+ },
+ "1343-7": {
+  "en": "Controlling administrative operations such as budget planning, report preparation, and expenditure on supplies, equipment and services",
+  "ca": "Controlar les operacions administratives, com ara la planificació pressupostària, la preparació d'informes i la despesa en subministraments, equips i serveis"
+ },
+ "1343-8": {
+  "en": "Liaising with other health and welfare providers, boards and funding bodies to coordinate the provision of services",
+  "ca": "Mantenir el contacte amb altres proveïdors de serveis de salut i de benestar, juntes i entitats finançadores per coordinar la prestació de serveis"
+ },
+ "1343-9": {
+  "en": "Advising government bodies about measures to improve health and welfare services and facilities",
+  "ca": "Assessorar els organismes governamentals sobre mesures per millorar els serveis i les instal·lacions de salut i de benestar"
+ },
+ "1343-10": {
+  "en": "Representing the organization in negotiations, and at conventions, seminars, public hearings and forums",
+  "ca": "Representar l'organització en negociacions i en congressos, seminaris, audiències públiques i fòrums"
+ },
+ "1344-1": {
+  "en": "Providing overall direction and management for a service, facility, organization or centre",
+  "ca": "Exercir la direcció i la gestió generals d'un servei, una instal·lació, una organització o un centre"
+ },
+ "1344-2": {
+  "en": "Developing, implementing and monitoring procedures, policies and standards for staff",
+  "ca": "Elaborar, aplicar i fer el seguiment de procediments, polítiques i normes per al personal"
+ },
+ "1344-3": {
+  "en": "Monitoring and evaluating resources devoted to the provision of welfare, housing, and other social services",
+  "ca": "Fer el seguiment i l'avaluació dels recursos destinats a la prestació de serveis de benestar, d'habitatge i altres serveis socials"
+ },
+ "1344-4": {
+  "en": "Controlling administrative operations such as budget planning, report preparation, and expenditure on supplies, equipment and services",
+  "ca": "Controlar les operacions administratives, com ara la planificació pressupostària, la preparació d'informes i la despesa en subministraments, equips i serveis"
+ },
+ "1344-5": {
+  "en": "Liaising with other welfare and health services providers, boards and funding bodies to discuss areas of health and welfare service cooperation and coordination",
+  "ca": "Mantenir el contacte amb altres proveïdors de serveis de benestar i de salut, juntes i entitats finançadores per tractar àmbits de cooperació i coordinació dels serveis de salut i de benestar"
+ },
+ "1344-6": {
+  "en": "Advising government bodies about measures to improve welfare services and facilities",
+  "ca": "Assessorar els organismes governamentals sobre mesures per millorar els serveis i les instal·lacions de benestar"
+ },
+ "1344-7": {
+  "en": "Representing the organization in negotiations, and at conventions, seminars, public hearings and forums",
+  "ca": "Representar l'organització en negociacions i en congressos, seminaris, audiències públiques i fòrums"
+ },
+ "1344-8": {
+  "en": "Establishing and managing budgets, controlling expenditure and ensuring the efficient use of resources",
+  "ca": "Establir i gestionar pressupostos, controlar la despesa i vetllar per l'ús eficient dels recursos"
+ },
+ "1344-9": {
+  "en": "Establishing and directing operational and administrative procedures",
+  "ca": "Establir i dirigir procediments operatius i administratius"
+ },
+ "1344-10": {
+  "en": "Overseeing the selection, training and performance of staff",
+  "ca": "Supervisar la selecció, la formació i el rendiment del personal"
+ },
+ "1345-1": {
+  "en": "Determining educational programmes based on frameworks established by education authorities and governing bodies",
+  "ca": "Determinar els programes educatius a partir dels marcs establerts per les autoritats educatives i els òrgans de govern"
+ },
+ "1345-2": {
+  "en": "Implementing systems and procedures to monitor school performance and student enrolments",
+  "ca": "Implantar sistemes i procediments per fer el seguiment del rendiment del centre i de la matrícula de l'alumnat"
+ },
+ "1345-3": {
+  "en": "Directing administrative and clerical activities concerning student admissions and educational services",
+  "ca": "Dirigir les activitats administratives i de secretaria relacionades amb l'admissió de l'alumnat i els serveis educatius"
+ },
+ "1345-4": {
+  "en": "Controlling administrative operations such as budget planning, report preparation, and expenditure on supplies, equipment and services",
+  "ca": "Controlar les operacions administratives, com ara la planificació pressupostària, la preparació d'informes i la despesa en subministraments, equips i serveis"
+ },
+ "1345-5": {
+  "en": "Providing leadership and guidance to teaching, academic and administrative staff as well as to students",
+  "ca": "Exercir el lideratge i orientar el personal docent, acadèmic i administratiu, així com l'alumnat"
+ },
+ "1345-6": {
+  "en": "Evaluating the work of teachers and lecturers by visiting classrooms, observing teaching methods, reviewing instructional objectives and examining learning materials",
+  "ca": "Avaluar la feina del professorat i del personal docent d'ensenyament superior visitant les aules, observant els mètodes d'ensenyament, revisant els objectius didàctics i examinant els materials d'aprenentatge"
+ },
+ "1345-7": {
+  "en": "Promoting the educational programme, and representing the service or institution in the wider community",
+  "ca": "Promocionar el programa educatiu i representar el servei o la institució davant de la comunitat en general"
+ },
+ "1345-8": {
+  "en": "Supervising the maintenance of educational facilities",
+  "ca": "Supervisar el manteniment de les instal·lacions educatives"
+ },
+ "1345-9": {
+  "en": "Developing and enforcing a disciplinary code to create a safe and conducive environment for students and teachers",
+  "ca": "Elaborar i fer complir un codi disciplinari per crear un entorn segur i favorable per a l'alumnat i el professorat"
+ },
+ "1345-10": {
+  "en": "Organizing and implementing methods of raising additional funds in conjunction with parent and community groups and sponsors",
+  "ca": "Organitzar i aplicar mètodes per recaptar fons addicionals conjuntament amb les associacions de famílies, els grups comunitaris i els patrocinadors"
+ },
+ "1345-11": {
+  "en": "Controlling selection, training and supervision of staff",
+  "ca": "Controlar la selecció, la formació i la supervisió del personal"
+ },
+ "1346-1": {
+  "en": "Planning, directing and coordinating the activities of staff in the branch",
+  "ca": "Planificar, dirigir i coordinar les activitats del personal de la sucursal"
+ },
+ "1346-2": {
+  "en": "Establishing and maintaining relationships with individual and business customers",
+  "ca": "Establir i mantenir relacions amb la clientela particular i d'empresa"
+ },
+ "1346-3": {
+  "en": "Providing advice and assistance to customers on their financial and insurance needs and with matters such as changes in law that may affect customers",
+  "ca": "Assessorar i ajudar la clientela sobre les seves necessitats financeres i d'assegurances i en qüestions com ara els canvis legislatius que la puguin afectar"
+ },
+ "1346-4": {
+  "en": "Examining, evaluating and processing loan and insurance applications",
+  "ca": "Examinar, avaluar i tramitar sol·licituds de préstecs i d'assegurances"
+ },
+ "1346-5": {
+  "en": "Monitoring credit extension decisions",
+  "ca": "Supervisar les decisions de concessió de crèdit"
+ },
+ "1346-6": {
+  "en": "Conducting financial investigations",
+  "ca": "Fer investigacions financeres"
+ },
+ "1346-7": {
+  "en": "Overseeing the flow of cash and financial instruments, and the preparation of financial and regulatory reports",
+  "ca": "Supervisar el flux d'efectiu i d'instruments financers, i l'elaboració d'informes financers i reglamentaris"
+ },
+ "1346-8": {
+  "en": "Approving or rejecting, or coordinating the approval or rejection of, lines of credit commercial, real estate and personal loans",
+  "ca": "Aprovar o denegar línies de crèdit i préstecs comercials, immobiliaris i personals, o coordinar-ne l'aprovació o la denegació"
+ },
+ "1346-9": {
+  "en": "Coordinating cooperation with other branches of the company",
+  "ca": "Coordinar la cooperació amb altres sucursals de l'empresa"
+ },
+ "1346-10": {
+  "en": "Managing budgets, controlling expenditure and ensuring the efficient use of resources",
+  "ca": "Gestionar pressupostos, controlar la despesa i vetllar per l'ús eficient dels recursos"
+ },
+ "1346-11": {
+  "en": "Overseeing the selection, training and performance of staff",
+  "ca": "Supervisar la selecció, la formació i el rendiment del personal"
+ },
+ "1349-1": {
+  "en": "Providing overall direction and management for a service, facility, organization or centre",
+  "ca": "Exercir la direcció i la gestió generals d'un servei, una instal·lació, una organització o un centre"
+ },
+ "1349-2": {
+  "en": "Developing, implementing and monitoring procedures, policies and standards for staff",
+  "ca": "Elaborar, aplicar i fer el seguiment de procediments, polítiques i normes per al personal"
+ },
+ "1349-3": {
+  "en": "Directing, supervising and evaluating the work activities of professional technical, clerical, service, maintenance, and other personnel",
+  "ca": "Dirigir, supervisar i avaluar les activitats laborals del personal tècnic professional, administratiu, de serveis, de manteniment i d'altres àmbits"
+ },
+ "1349-4": {
+  "en": "Monitoring and evaluating resources devoted to the provision of services",
+  "ca": "Fer el seguiment i l'avaluació dels recursos destinats a la prestació de serveis"
+ },
+ "1349-5": {
+  "en": "Controlling administrative operations such as budget planning, report preparation, and expenditure on supplies, equipment and services",
+  "ca": "Controlar les operacions administratives, com ara la planificació pressupostària, la preparació d'informes i la despesa en subministraments, equips i serveis"
+ },
+ "1349-6": {
+  "en": "Planning, directing and coordinating the provision of services",
+  "ca": "Planificar, dirigir i coordinar la prestació de serveis"
+ },
+ "1349-7": {
+  "en": "Coordinating cooperation with other service provision agencies in the same or related fields",
+  "ca": "Coordinar la cooperació amb altres entitats prestadores de serveis del mateix àmbit o d'àmbits afins"
+ },
+ "1349-8": {
+  "en": "Managing budgets, controlling expenditure and ensuring the efficient use of resources",
+  "ca": "Gestionar pressupostos, controlar la despesa i vetllar per l'ús eficient dels recursos"
+ },
+ "1349-9": {
+  "en": "Overseeing the selection, training and performance of staff",
+  "ca": "Supervisar la selecció, la formació i el rendiment del personal"
+ },
+ "1411-1": {
+  "en": "Directing and overseeing reservation, reception, room service and housekeeping activities",
+  "ca": "Dirigir i supervisar les activitats de reserves, recepció, servei d'habitacions i servei de pisos"
+ },
+ "1411-2": {
+  "en": "Supervising security arrangements and garden and property maintenance",
+  "ca": "Supervisar les mesures de seguretat i el manteniment dels jardins i de l'immoble"
+ },
+ "1411-3": {
+  "en": "Planning and supervising bar, restaurant, function and conference activities",
+  "ca": "Planificar i supervisar les activitats de bar, restaurant, esdeveniments i congressos"
+ },
+ "1411-4": {
+  "en": "Observing liquor, gaming, and other laws and regulations",
+  "ca": "Complir la legislació i la normativa sobre begudes alcohòliques, jocs d'atzar i altres matèries"
+ },
+ "1411-5": {
+  "en": "Assessing and reviewing customer satisfaction",
+  "ca": "Avaluar i revisar la satisfacció de la clientela"
+ },
+ "1411-6": {
+  "en": "Overseeing accounting and purchasing activities",
+  "ca": "Supervisar les activitats de comptabilitat i de compres"
+ },
+ "1411-7": {
+  "en": "Undertaking budgeting for the establishment",
+  "ca": "Elaborar el pressupost de l'establiment"
+ },
+ "1411-8": {
+  "en": "Controlling selection, training and supervision of staff",
+  "ca": "Controlar la selecció, la formació i la supervisió del personal"
+ },
+ "1411-9": {
+  "en": "Ensuring compliance with occupational health and safety regulations",
+  "ca": "Vetllar pel compliment de la normativa de seguretat i salut laborals"
+ },
+ "1411-10": {
+  "en": "Providing guests with local tourism information, and arranging tours and transportation",
+  "ca": "Proporcionar informació turística local als hostes i organitzar excursions i transport"
+ },
+ "1412-1": {
+  "en": "Planning menus in consultation with chefs and cooks",
+  "ca": "Planificar els menús consultant els xefs i el personal de cuina"
+ },
+ "1412-2": {
+  "en": "Planning and organizing special functions",
+  "ca": "Planificar i organitzar esdeveniments especials"
+ },
+ "1412-3": {
+  "en": "Arranging the purchasing and pricing of goods according to budget",
+  "ca": "Organitzar la compra de mercaderies i fixar-ne els preus d'acord amb el pressupost"
+ },
+ "1412-4": {
+  "en": "Maintaining records of stock levels and financial transactions",
+  "ca": "Portar registres dels nivells d'estoc i de les transaccions financeres"
+ },
+ "1412-5": {
+  "en": "Ensuring dining, kitchen and food storage facilities comply with health regulations and are clean, functional and of suitable appearance",
+  "ca": "Vetllar perquè el menjador, la cuina i les instal·lacions d'emmagatzematge d'aliments compleixin la normativa sanitària i estiguin nets, siguin funcionals i tinguin un aspecte adequat"
+ },
+ "1412-6": {
+  "en": "Conferring with customers to assess their satisfaction with meals and service",
+  "ca": "Parlar amb la clientela per conèixer el seu grau de satisfacció amb els àpats i el servei"
+ },
+ "1412-7": {
+  "en": "Selecting, set staff work schedules, training and supervising waiting and kitchen staff",
+  "ca": "Seleccionar, formar i supervisar el personal de sala i de cuina, i establir-ne els horaris de treball"
+ },
+ "1412-8": {
+  "en": "Taking reservations, greeting guests and assisting in taking orders",
+  "ca": "Prendre reserves, rebre la clientela i ajudar a prendre les comandes"
+ },
+ "1412-9": {
+  "en": "Negotiating arrangements with clients and suppliers",
+  "ca": "Negociar acords amb clients i proveïdors"
+ },
+ "1412-10": {
+  "en": "Ensuring compliance with occupational health and safety regulations",
+  "ca": "Vetllar pel compliment de la normativa de seguretat i salut laborals"
+ },
+ "1420-1": {
+  "en": "Determining product mix, stock levels and service standards",
+  "ca": "Determinar l'assortiment de productes, els nivells d'estoc i els estàndards de servei"
+ },
+ "1420-2": {
+  "en": "Formulating and implementing purchasing and marketing policies, and setting prices",
+  "ca": "Formular i aplicar polítiques de compres i de màrqueting, i fixar preus"
+ },
+ "1420-3": {
+  "en": "Promoting and advertising the establishment’s goods and services",
+  "ca": "Promocionar i fer publicitat dels productes i serveis de l'establiment"
+ },
+ "1420-4": {
+  "en": "Maintaining records of stock levels and financial transactions",
+  "ca": "Portar registres dels nivells d'estoc i de les transaccions financeres"
+ },
+ "1420-5": {
+  "en": "Undertaking budgeting for the establishment",
+  "ca": "Elaborar el pressupost de l'establiment"
+ },
+ "1420-6": {
+  "en": "Controlling selection, training and supervision of staff",
+  "ca": "Controlar la selecció, la formació i la supervisió del personal"
+ },
+ "1420-7": {
+  "en": "Ensuring compliance with occupational health and safety regulations",
+  "ca": "Vetllar pel compliment de la normativa de seguretat i salut laborals"
+ },
+ "1431-1": {
+  "en": "Planning and organizing the range and mix of entertainment, attractions, cultural activities, and sports and fitness programmes to be offered by the centre",
+  "ca": "Planificar i organitzar la varietat i la combinació d'espectacles, atraccions, activitats culturals i programes esportius i de condicionament físic que oferirà el centre"
+ },
+ "1431-2": {
+  "en": "Ensuring that facilities are kept clean and in good condition",
+  "ca": "Vetllar perquè les instal·lacions es mantinguin netes i en bon estat"
+ },
+ "1431-3": {
+  "en": "Keeping abreast of new trends and developments in the creative arts and arranging theatrical productions and performances by bands and orchestras",
+  "ca": "Estar al dia de les noves tendències i novetats en les arts creatives i organitzar produccions teatrals i actuacions de grups musicals i orquestres"
+ },
+ "1431-4": {
+  "en": "Advising on the facilities available and promoting publicity in relation to events, shows and activities",
+  "ca": "Informar sobre les instal·lacions disponibles i promoure la difusió dels esdeveniments, espectacles i activitats"
+ },
+ "1431-5": {
+  "en": "Checking and keeping custody of all cash receipts and making regular stock checks",
+  "ca": "Comprovar i custodiar tots els ingressos en efectiu i fer comprovacions periòdiques de l'estoc"
+ },
+ "1431-6": {
+  "en": "Establishing and managing budgets, controlling expenditure and ensuring the efficient use of resources",
+  "ca": "Establir i gestionar pressupostos, controlar la despesa i vetllar per l'ús eficient dels recursos"
+ },
+ "1431-7": {
+  "en": "Planning and directing daily operations",
+  "ca": "Planificar i dirigir les operacions diàries"
+ },
+ "1431-8": {
+  "en": "Controlling the selection, supervision and performance of staff",
+  "ca": "Controlar la selecció, la supervisió i el rendiment del personal"
+ },
+ "1431-9": {
+  "en": "Ensuring compliance with health and safety regulations",
+  "ca": "Vetllar pel compliment de la normativa de seguretat i salut"
+ }
+}

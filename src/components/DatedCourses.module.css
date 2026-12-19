@@ -1,0 +1,98 @@
+/* Dated courses (components/DatedCourses.tsx): the same card language as ResourceList,
+   with the start date in a small tinted label (never a coloured side stripe). */
+.wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.h {
+  font-size: 0.95rem;
+  margin: 6px 0 0;
+}
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr));
+  gap: 8px;
+}
+.item {
+  height: 100%;
+  border: 1.5px solid var(--line);
+  border-radius: 12px;
+  background: var(--card-solid);
+  padding: 9px 12px 10px;
+  font-size: 0.84rem;
+  min-width: 0;
+}
+.when {
+  margin: 0 0 4px;
+  font-family: var(--font-mono), monospace;
+  font-size: 0.68rem;
+  letter-spacing: 0.04em;
+  color: var(--ink-soft);
+}
+.date {
+  display: inline-block;
+  padding: 1px 7px;
+  border-radius: 999px;
+  background: var(--mustard-soft);
+  color: var(--ink);
+  font-weight: 600;
+}
+.title {
+  font-size: 0.92rem;
+  line-height: 1.3;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.title a {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+.title :global(svg) {
+  margin-left: 5px;
+  vertical-align: -2px;
+}
+.meta {
+  margin: 3px 0 0;
+  color: var(--ink-soft);
+  font-size: 0.78rem;
+  overflow-wrap: anywhere;
+}
+.tags {
+  list-style: none;
+  margin: 7px 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+.offers {
+  margin-top: 6px;
+  font-size: 0.78rem;
+}
+.offers summary {
+  cursor: pointer;
+  min-height: 32px;
+  display: flex;
+  align-items: center;
+}
+.offers ul {
+  margin: 4px 0 0;
+  padding-left: 18px;
+  display: grid;
+  gap: 3px;
+}
+.offers a {
+  overflow-wrap: anywhere;
+}
+.source {
+  margin: 0;
+  font-family: var(--font-mono), monospace;
+  font-size: 0.64rem;
+  letter-spacing: 0.04em;
+  color: var(--ink-soft);
+}

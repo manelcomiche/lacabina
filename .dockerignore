@@ -1,0 +1,32 @@
+# Build context for the Docker image: only what `next build` needs.
+node_modules
+.next
+out
+build
+coverage
+.vercel
+*.tsbuildinfo
+next-env.d.ts
+
+# Secrets never enter the image (variables are injected at run time).
+.env*
+!.env.example
+*.pem
+
+# Not needed to build the app
+data/.cache
+data/.venv
+data/translations
+scripts
+docs
+.github
+README.md
+knip.json
+Dockerfile
+.dockerignore
+docker-compose.yml
+.git
+.gitignore
+*.log
+.DS_Store
+Thumbs.db

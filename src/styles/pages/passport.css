@@ -1,0 +1,532 @@
+/* Step «Passaport» (/passaport): the professional profile card, licence and stamps, logbook, Europass and sharing. */
+
+/* Passport tabs: one line of tabs when they fit; on a narrow panel, wrapped pills
+   (never a sideways scroll that cuts the first or last one). */
+.pp-tabs.tabs {
+  flex-wrap: wrap;
+  overflow: visible;
+  gap: 4px 6px;
+  margin: 20px 0;
+}
+.pp-tabs.tabs button {
+  min-height: 44px;
+  padding: 8px 12px;
+  font-size: 0.92rem;
+}
+
+/* Reserve the width of the bold label so the tabs do not shift when one is chosen. */
+.pp-tabs.tabs button::after {
+  content: attr(data-label);
+  display: block;
+  height: 0;
+  overflow: hidden;
+  visibility: hidden;
+  font-weight: 600;
+}
+@container (max-width: 600px) {
+  .pp-tabs.tabs {
+    gap: 8px;
+    border-bottom: 0;
+  }
+  .pp-tabs.tabs button {
+    margin: 0;
+    padding: 8px 14px;
+    border: 1.5px solid var(--line);
+    border-radius: 999px;
+    background: var(--card-solid);
+    color: var(--ink);
+  }
+  .pp-tabs.tabs button:hover {
+    border-color: var(--line-strong);
+  }
+  .pp-tabs.tabs button[aria-selected="true"] {
+    border-color: var(--ink);
+    background: var(--ink);
+    color: var(--paper);
+  }
+}
+
+/* One spacing scale for the whole passport (4 · 8 · 12 · 16 · 20 · 24) and one side inset
+   (--pp-x) for everything inside the card, so the parts line up and breathe. */
+.pp {
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  overflow: hidden;
+  background: var(--card-solid);
+  --pp-x: 20px;
+  box-shadow:
+    0 1px 0 rgba(31, 42, 68, 0.04),
+    0 14px 30px -22px rgba(31, 42, 68, 0.55);
+}
+/* The cover band carries its own title; the avatar overlaps its lower edge. */
+.pp-cover {
+  background:
+    radial-gradient(circle at 80% 120%, rgba(224, 102, 43, 0.5), transparent 50%),
+    linear-gradient(120deg, var(--ink) 0%, #34507a 55%, var(--sky-deep) 100%);
+  position: relative;
+  overflow: hidden;
+  min-height: 116px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  /* The bottom padding keeps the title clear of the avatar (its overlap plus 12 px), also when the title wraps. */
+  padding: 16px var(--pp-x) 52px;
+}
+.pp-cover svg {
+  opacity: 0.9;
+  flex: none;
+  margin-top: 2px;
+}
+.pp-cover-title {
+  margin: 0;
+  font-family: var(--font-display), serif;
+  font-size: 1.35rem;
+  font-weight: 650;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+  color: var(--paper);
+}
+.pp-cover-title span {
+  display: block;
+  margin-bottom: 4px;
+  font-family: var(--font-body), system-ui, sans-serif;
+  font-size: 0.84rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: rgba(246, 239, 225, 0.88);
+}
+.pp-head {
+  display: grid;
+  gap: 4px 14px;
+  grid-template-columns: 80px minmax(0, 1fr);
+  column-gap: 16px;
+  align-items: start;
+  padding: 0 var(--pp-x);
+}
+.pp-avatar {
+  border-radius: 50%;
+  background: var(--paper);
+  border: 3px solid var(--card-solid);
+  display: grid;
+  place-items: center;
+  color: var(--ink);
+  /* Above the band it overlaps (the band is positioned). */
+  position: relative;
+  z-index: 1;
+  width: 80px;
+  height: 80px;
+  margin-top: -40px;
+  box-shadow:
+    0 0 0 1px var(--line),
+    0 8px 16px -10px rgba(31, 42, 68, 0.6);
+}
+
+/* Clear of the band (12 px) and of the avatar (16 px). */
+.pp-name {
+  min-width: 0;
+  padding: 12px 0 0;
+}
+.pp-name input {
+  font-family: var(--font-display), serif;
+  font-weight: 650;
+  border: 1.5px dashed transparent;
+  background: transparent;
+  width: 100%;
+  min-width: 0;
+  font-size: 1.2rem;
+  padding: 3px 8px;
+  margin-left: -8px;
+  text-overflow: ellipsis;
+}
+.pp-name input:hover,
+.pp-name input:focus {
+  border-color: var(--line);
+}
+.pp-name small {
+  display: block;
+  font-size: 0.8rem;
+  margin-top: 2px;
+}
+.pp-headline {
+  grid-column: 1 / -1;
+  margin: 16px var(--pp-x) 0;
+  font-size: 0.95rem;
+  line-height: 1.45;
+}
+.pp-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(96px, 1fr));
+  gap: 10px;
+  margin: 16px var(--pp-x) 0;
+}
+.pp-stats > div {
+  position: relative;
+  display: grid;
+  gap: 2px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--paper);
+  padding: 10px 12px;
+  min-width: 0;
+}
+.pp-stats small {
+  display: block;
+  color: var(--orange-ink);
+}
+.pp-stats b {
+  display: block;
+  font-family: var(--font-display), serif;
+  font-size: 1rem;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+.pp-stats .wings {
+  position: absolute;
+  right: 8px;
+  top: 8px;
+  opacity: 0.8;
+}
+.pp-route {
+  margin: 14px var(--pp-x) 0;
+  font-size: 0.86rem;
+  color: var(--ink-soft);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 6px;
+}
+.pp-route .mono {
+  white-space: nowrap;
+}
+.pp-route + .pp-route {
+  margin-top: 6px;
+}
+.pp-section {
+  border-top: 1px solid var(--line);
+  padding: 16px var(--pp-x) 18px;
+}
+.pp-section h2 {
+  font-size: 0.95rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 0 0 10px;
+}
+.skill-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.skill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: 1.5px solid var(--line);
+  border-radius: 999px;
+  padding: 3px 10px 3px 4px;
+  font-size: 0.8rem;
+  background: #fff;
+}
+.skill i {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--teal);
+  color: #fff;
+  display: grid;
+  place-items: center;
+  font-style: normal;
+  font-size: 0.65rem;
+}
+.cv-line {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 8px;
+  align-items: center;
+  padding: 6px 0;
+  border-top: 1px dotted var(--line);
+  font-size: 0.86rem;
+}
+.cv-line:first-of-type {
+  border-top: none;
+}
+.pp > .pp-section:first-of-type {
+  margin-top: 20px;
+}
+.mrz {
+  font-family: var(--font-mono), monospace;
+  font-size: 0.66rem;
+  letter-spacing: 0.18em;
+  background: #f1ead8;
+  color: #6c6553;
+  overflow: hidden;
+  white-space: nowrap;
+  border-top: 1px solid var(--line);
+  text-overflow: clip;
+  padding: 10px var(--pp-x);
+}
+
+.pp-private {
+  margin: 12px 0 0;
+}
+
+/* Below the card on «Perfil» (after the content on the other tabs): a compact, separate block. */
+.pp-private + .landing-invite,
+.pp-tabs ~ .landing-invite {
+  margin: 20px 0;
+}
+
+/* Licence and stamps. */
+.stamp-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(92px, 1fr));
+  gap: 10px;
+  justify-items: center;
+  background:
+    repeating-linear-gradient(45deg, rgba(79, 143, 176, 0.05) 0 2px, transparent 2px 10px),
+    #fbf6e9;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 14px 10px;
+}
+.licence {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 12px;
+  align-items: center;
+  border: 1.5px solid var(--line);
+  border-radius: 14px;
+  padding: 10px 14px;
+  background: var(--card-solid);
+  margin-bottom: 10px;
+}
+.licence b {
+  font-family: var(--font-display), serif;
+  font-size: 1.1rem;
+}
+
+/* Logbook. */
+.logbook {
+  border: 1.5px solid var(--ink);
+  border-radius: 10px;
+  overflow: hidden;
+  background: #fffdf6;
+}
+.logbook header {
+  background: var(--ink);
+  color: var(--paper);
+  padding: 8px 12px;
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.logbook table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.82rem;
+}
+.logbook th,
+.logbook td {
+  padding: 7px 10px;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+}
+.logbook th {
+  color: var(--ink-soft);
+}
+
+.plan-next {
+  display: flex;
+  justify-content: flex-end;
+  margin: 4px 0 8px;
+}
+
+/* Export to Europass. */
+.europass {
+  margin-top: 20px;
+  padding: 14px 16px;
+  border: 1.5px dashed var(--line);
+  border-radius: 14px;
+  background: var(--card-solid);
+}
+.europass h2 {
+  font-size: 0.98rem;
+  margin: 0 0 6px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.europass p {
+  margin: 0 0 6px;
+}
+.europass-steps {
+  margin: 0 0 6px;
+  padding-left: 20px;
+}
+.europass details ul {
+  margin: 6px 0 0;
+  padding-left: 18px;
+}
+.europass summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.further {
+  margin-top: 24px;
+}
+.further ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 6px;
+}
+.further a {
+  display: block;
+  padding: 10px 12px;
+  border: 1.5px solid var(--line);
+  border-radius: var(--radius-m);
+  background: var(--card-solid);
+  text-decoration: none;
+  color: var(--ink);
+}
+.further a:hover {
+  border-color: var(--ink);
+}
+.further small {
+  display: block;
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+}
+
+/* "Comparteix LaCabina" at the end of the journey. */
+.share-card {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  margin: 14px 0 8px;
+  padding: 12px 14px;
+  border-radius: var(--radius-m);
+  background: var(--paper-2);
+}
+.share-card p {
+  margin: 0;
+  flex: 1 1 240px;
+  font-size: 0.88rem;
+}
+.share-card .share-msg.on {
+  flex-basis: 100%;
+}
+
+@media (max-width: 520px) {
+  .pp {
+    --pp-x: 14px;
+  }
+  .pp-cover {
+    min-height: 100px;
+    padding-top: 14px;
+    padding-bottom: 44px;
+  }
+  .pp-cover-title {
+    font-size: 1.2rem;
+  }
+  .pp-cover svg {
+    width: 32px;
+    height: 32px;
+  }
+  .pp-name input {
+    font-size: 1.1rem;
+  }
+  .pp-head {
+    grid-template-columns: 64px minmax(0, 1fr);
+    column-gap: 12px;
+  }
+  .pp-avatar {
+    width: 64px;
+    height: 64px;
+    margin-top: -32px;
+  }
+
+  /* One data strip of three cells (the 1 px gaps show the line colour between them). */
+  .pp-stats {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    overflow: hidden;
+    background: var(--line);
+  }
+  .pp-stats > div {
+    border: 0;
+    border-radius: 0;
+    padding: 8px 10px;
+  }
+  .pp-stats b {
+    font-size: 0.92rem;
+  }
+  .pp-stats .wings {
+    display: none;
+  }
+  .cv-line {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+  .cv-line .btn {
+    justify-self: start;
+  }
+  .stamp-grid {
+    grid-template-columns: repeat(3, 1fr);
+    padding: 10px 6px;
+  }
+  .stamp-grid svg,
+  .stamp-grid .stamp-slot {
+    width: 78px !important;
+    height: 78px !important;
+  }
+  .licence {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* The PDF and delete buttons stay on one line in the panel's foot. */
+.pp-actions {
+  flex-wrap: nowrap;
+}
+/* «Perfil»: the ESCO references under the skills, the task list and the "copy everything" button. */
+.pp-esco-refs {
+  margin-top: 6px;
+}
+.pp-esco-refs ul {
+  margin: 4px 0 0;
+  padding-left: 18px;
+}
+.pp-esco-refs li {
+  overflow-wrap: anywhere;
+}
+.pp-tasks {
+  margin: 0;
+  padding-left: 18px;
+}
+.pp-copy-all {
+  margin-top: 6px;
+}
+/* «Segells» and «Pla de vol». */
+.pp-stamps-note {
+  margin-top: 8px;
+}
+.pp-missions-title {
+  margin: 6px 0 4px;
+  font-size: 0.98rem;
+}
+.pp-route-line {
+  margin: 0;
+}
+.pp-missions {
+  margin-top: 6px;
+}

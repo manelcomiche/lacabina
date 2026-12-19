@@ -1,0 +1,62 @@
+/* Step «Simulador» (/vol): the family of occupations picker, the debrief depth and the stamp after saving. Uses the design tokens (styles/tokens.css). */
+
+.familyBox {
+  margin: 12px 0;
+}
+
+.picker {
+  display: grid;
+  gap: 6px;
+  margin: 10px 0 4px;
+}
+
+.picker label {
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--ink);
+}
+
+.picker select {
+  font: inherit;
+  font-size: 1rem;
+  color: var(--ink);
+  background: var(--card);
+  border: 1.5px solid var(--line-strong);
+  border-radius: 10px;
+  padding: 9px 12px;
+  min-height: 44px;
+  width: 100%;
+  max-width: 100%;
+}
+
+.picker select:focus-visible {
+  outline: 3px solid var(--sky-deep);
+  outline-offset: 2px;
+}
+
+.picker small {
+  font-size: 0.9rem;
+  color: var(--ink-soft);
+}
+
+.depth {
+  display: grid;
+  gap: 3px;
+  margin-top: 5px;
+  padding: 6px 9px;
+  border: 1px solid #9cc8bd;
+  background: var(--teal-soft);
+  border-radius: 8px;
+  color: var(--ink);
+}
+
+.depth b {
+  color: var(--teal-ink);
+}
+
+/* The choice after saving a practice flight or an exercise: the stamp, then "another task" or "the passport". */
+.savedStamp {
+  display: flex;
+  justify-content: center;
+  margin: 2px 0 12px;
+}

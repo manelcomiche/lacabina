@@ -1,0 +1,116 @@
+/* "Això no em quadra" (FlagButton.tsx): discreet, but a real button with a 24 px target (WCAG 2.5.8). Uses the design tokens (styles/tokens.css). */
+
+.root {
+  min-width: 0;
+  font-size: 0.78rem;
+  line-height: 1.3;
+}
+
+/* Open, the reasons need the whole width (inside the luggage tags it is a flex item). */
+.root[data-state="open"],
+.root[data-state="sent"] {
+  flex: 1 1 100%;
+}
+
+.trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 24px;
+  padding: 2px 0;
+  font: inherit;
+  color: var(--ink-soft);
+  background: none;
+  border: none;
+  text-decoration: underline dotted;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+
+.trigger:hover {
+  color: var(--ink);
+}
+
+.trigger:focus-visible,
+.reason:focus-visible,
+.cancel:focus-visible,
+.status:focus-visible {
+  outline: 3px solid var(--sky-deep);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+.panel {
+  margin-top: 4px;
+  padding: 8px 10px;
+  border: 1px dashed var(--line-strong);
+  border-radius: 8px;
+  background: var(--card);
+}
+
+.question {
+  margin: 0 0 6px;
+  font-weight: 700;
+}
+
+.reasons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.reason {
+  min-height: 32px;
+  padding: 4px 10px;
+  font: inherit;
+  text-align: left;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  color: var(--ink);
+  background: var(--card-solid);
+  border: 1.5px solid var(--line-strong);
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.reason:hover {
+  border-color: var(--ink);
+}
+
+.cancel {
+  min-height: 32px;
+  padding: 4px 6px;
+  font: inherit;
+  color: var(--sky-ink);
+  background: none;
+  border: none;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.status {
+  margin: 0;
+  color: var(--teal-ink);
+}
+
+.status:empty {
+  display: none;
+}
+
+/* A card (button) with its flag underneath, as one cell of a grid: the card still fills the row. */
+.card {
+  display: grid;
+  grid-template-rows: 1fr auto;
+  gap: 2px;
+  min-width: 0;
+}
+
+/* Centred, so a card stays tidy when the next one's reasons are open and the row grows. */
+.card > :global(.visa) {
+  width: 100%;
+  align-content: center;
+}
+
+.card > .root {
+  padding: 0 4px;
+}

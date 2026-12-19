@@ -1,0 +1,2988 @@
+{
+ "_meta": {
+  "estat": "Traducció pròpia, no oficial, pendent de revisió lingüística.",
+  "metode": "Títols de les ocupacions ESCO de cada grup ISCO-08 (ca) i formes per a la cerca (cerca). Esborrany fet per lots amb assistència d'un model de llenguatge, amb el glossari comú (glossari.json) i l'etiqueta castellana oficial d'ESCO com a context; revisió d'una mostra de 20-25 entrades per lot i validació automàtica.",
+  "font": "ESCO v1.2.1 (API pública, selectedVersion=v1.2.1)",
+  "data": "2026-11-24"
+ },
+ "7226c10f-701b-4711-8843-140aace12c6f": {
+  "en": "city councillor",
+  "es": "concejal/concejala",
+  "ca": "regidor o regidora",
+  "cerca": [
+   "regidor",
+   "regidora",
+   "conseller municipal",
+   "consellera municipal"
+  ]
+ },
+ "404a50e9-61ce-448d-a695-bbfc697a0727": {
+  "en": "government minister",
+  "es": "ministro/ministra",
+  "ca": "ministre o ministra",
+  "cerca": [
+   "ministre",
+   "ministra",
+   "membre del govern"
+  ]
+ },
+ "d63789ac-74b5-40e3-b890-685513c38e12": {
+  "en": "governor",
+  "es": "delegado del gobierno en las comunidades autónomas/delegada del gobierno en las comunidades autónomas",
+  "ca": "delegat o delegada del govern",
+  "cerca": [
+   "delegat del govern",
+   "delegada del govern",
+   "governador",
+   "governadora"
+  ]
+ },
+ "6cee3765-2b3b-48b0-af2b-1eb512d071fd": {
+  "en": "mayor",
+  "es": "alcalde/alcaldesa",
+  "ca": "alcalde o alcaldessa",
+  "cerca": [
+   "alcalde",
+   "alcaldessa"
+  ]
+ },
+ "5bca96fd-4203-400b-be58-9e9b50bc98da": {
+  "en": "member of parliament",
+  "es": "diputado/diputada",
+  "ca": "diputat o diputada",
+  "cerca": [
+   "diputat",
+   "diputada",
+   "parlamentari",
+   "parlamentària"
+  ]
+ },
+ "0ee67d5e-8de9-48f0-97c5-ba23d486b1e9": {
+  "en": "secretary of state",
+  "es": "secretario de Estado/secretaria de Estado",
+  "ca": "secretari o secretària d'Estat",
+  "cerca": [
+   "secretari d'Estat",
+   "secretària d'Estat"
+  ]
+ },
+ "73c3f018-71ce-4dc1-abdd-14cea7873717": {
+  "en": "senator",
+  "es": "senador/senadora",
+  "ca": "senador o senadora",
+  "cerca": [
+   "senador",
+   "senadora"
+  ]
+ },
+ "190ec9a5-938c-45a5-bd9c-c12b1af33353": {
+  "en": "ambassador",
+  "es": "embajador/embajadora",
+  "ca": "ambaixador o ambaixadora",
+  "cerca": [
+   "ambaixador",
+   "ambaixadora"
+  ]
+ },
+ "9e4269d5-e10e-4f49-ac99-65c833f933a2": {
+  "en": "central bank governor",
+  "es": "gobernador del Banco Central/gobernadora del Banco Central",
+  "ca": "governador o governadora del banc central",
+  "cerca": [
+   "governador del banc central",
+   "governadora del banc central"
+  ]
+ },
+ "a8d05b64-f60b-4dd9-91c2-e2e63d82f2f5": {
+  "en": "consul",
+  "es": "cónsul",
+  "ca": "cònsol"
+ },
+ "1fb92021-9576-4c85-8759-f6918e9f0ad4": {
+  "en": "diplomat",
+  "es": "diplomático/diplomática",
+  "ca": "diplomàtic o diplomàtica",
+  "cerca": [
+   "diplomàtic",
+   "diplomàtica"
+  ]
+ },
+ "a2494c65-11a8-4853-9371-c89333c33be1": {
+  "en": "embassy counsellor",
+  "es": "agregado de embajada/agregada de embajada",
+  "ca": "agregat o agregada d'ambaixada",
+  "cerca": [
+   "agregat d'ambaixada",
+   "agregada d'ambaixada",
+   "conseller d'ambaixada",
+   "consellera d'ambaixada"
+  ]
+ },
+ "f2413988-f76a-4636-a4b1-9952517aa21f": {
+  "en": "fire commissioner",
+  "es": "jefe de bomberos/jefa de bomberos",
+  "ca": "cap de bombers"
+ },
+ "2ae275fe-4f11-4a38-9e95-d466d74b42a3": {
+  "en": "police commissioner",
+  "es": "comisario jefe de policía/comisaria jefa de policía",
+  "ca": "comissari o comissària en cap de policia",
+  "cerca": [
+   "comissari en cap de policia",
+   "comissària en cap de policia",
+   "cap de policia"
+  ]
+ },
+ "0752ed49-03e7-4d75-8314-a051b3771a1d": {
+  "en": "public administration manager",
+  "es": "personal directivo de la administración pública",
+  "ca": "directiu o directiva de l'Administració pública",
+  "cerca": [
+   "directiu de l'Administració pública",
+   "directiva de l'Administració pública",
+   "alt càrrec de l'Administració"
+  ]
+ },
+ "5c5b153e-4bf8-4f3d-973d-12fabf306d12": {
+  "en": "secretary general",
+  "es": "secretario general/secretaria general",
+  "ca": "secretari o secretària general",
+  "cerca": [
+   "secretari general",
+   "secretària general"
+  ]
+ },
+ "e9cf8b24-6b8b-47cc-9dd3-b601aa135960": {
+  "en": "special-interest groups' official",
+  "es": "responsable de grupos de interés especial",
+  "ca": "responsable de grups d'interès especial",
+  "cerca": [
+   "dirigent d'organització d'interès especial"
+  ]
+ },
+ "4be4ea31-1211-4f0c-82bb-f6fe10791f4d": {
+  "en": "airport chief executive",
+  "es": "director general de aeropuerto/directora general de aeropuerto",
+  "ca": "director o directora general d'aeroport",
+  "cerca": [
+   "director general d'aeroport",
+   "directora general d'aeroport"
+  ]
+ },
+ "93dfef83-579c-4bef-b0ba-d41ee9cbda85": {
+  "en": "animal facility manager",
+  "es": "director de instalaciones para animales/directora de instalaciones para animales",
+  "ca": "director o directora d'instal·lacions per a animals",
+  "cerca": [
+   "director d'instal·lacions per a animals",
+   "directora d'instal·lacions per a animals"
+  ]
+ },
+ "6c3fd65e-2d24-47d8-bc22-9e93512bdcc2": {
+  "en": "chief executive officer",
+  "es": "primer ejecutivo/primera ejecutiva",
+  "ca": "conseller delegat o consellera delegada",
+  "cerca": [
+   "conseller delegat",
+   "consellera delegada",
+   "director general",
+   "directora general"
+  ]
+ },
+ "c64a6e4e-5b38-4f93-b26d-aded817aeaf3": {
+  "en": "chief operating officer",
+  "es": "director de operaciones/directora de operaciones",
+  "ca": "director o directora d'operacions",
+  "cerca": [
+   "director d'operacions",
+   "directora d'operacions"
+  ]
+ },
+ "070e94a8-a933-4557-9b95-fefe7f4f1763": {
+  "en": "public employment service manager",
+  "es": "director de servicio público de empleo/directora de servicio público de empleo",
+  "ca": "director o directora de servei públic d'ocupació",
+  "cerca": [
+   "director de servei públic d'ocupació",
+   "directora de servei públic d'ocupació"
+  ]
+ },
+ "73b10c97-b003-45dc-a36d-c1d585c04be1": {
+  "en": "social entrepreneur",
+  "es": "emprendedor social/emprendedora social",
+  "ca": "emprenedor o emprenedora social",
+  "cerca": [
+   "emprenedor social",
+   "emprenedora social"
+  ]
+ },
+ "04f39bfa-bc03-4480-98bc-b18ce4fe4b4b": {
+  "en": "accounting manager",
+  "es": "director de contabilidad/directora de contabilidad",
+  "ca": "director o directora de comptabilitat",
+  "cerca": [
+   "director de comptabilitat",
+   "directora de comptabilitat",
+   "cap de comptabilitat"
+  ]
+ },
+ "b680251e-b3c7-4029-9849-66a95081801c": {
+  "en": "bank treasurer",
+  "es": "tesorero de banco/tesorera de banco",
+  "ca": "tresorer o tresorera de banc",
+  "cerca": [
+   "tresorer de banc",
+   "tresorera de banc"
+  ]
+ },
+ "44e0c015-309d-4f67-98a3-1e036966ed7f": {
+  "en": "budget manager",
+  "es": "director de presupuesto/directora de presupuesto",
+  "ca": "director o directora de pressupostos",
+  "cerca": [
+   "director de pressupostos",
+   "directora de pressupostos"
+  ]
+ },
+ "3e1a2f3c-20d6-4d33-aa6f-63cd2a32698d": {
+  "en": "corporate treasurer",
+  "es": "tesorero de empresa/tesorera de empresa",
+  "ca": "tresorer o tresorera d'empresa",
+  "cerca": [
+   "tresorer d'empresa",
+   "tresorera d'empresa"
+  ]
+ },
+ "30f3ea93-882a-4525-841c-1d5b4b64076f": {
+  "en": "financial manager",
+  "es": "director financiero/directora financiera",
+  "ca": "director financer o directora financera",
+  "cerca": [
+   "director financer",
+   "directora financera",
+   "cap de finances"
+  ]
+ },
+ "a14e96a7-6c4d-4d69-8c6f-7ccadf77bac5": {
+  "en": "corporate training manager",
+  "es": "director de formación en empresas/directora de formación en empresas",
+  "ca": "director o directora de formació d'empresa",
+  "cerca": [
+   "director de formació d'empresa",
+   "directora de formació d'empresa",
+   "responsable de formació"
+  ]
+ },
+ "96e88e86-f2c7-42e6-a2b2-17e4f08d4ee0": {
+  "en": "employee volunteering programme coordinator",
+  "es": "coordinador de programas de voluntariado para empleados/coordinadora de programas de voluntariado para empleados",
+  "ca": "coordinador o coordinadora de programes de voluntariat corporatiu",
+  "cerca": [
+   "coordinador de programes de voluntariat corporatiu",
+   "coordinadora de programes de voluntariat corporatiu"
+  ]
+ },
+ "949ab84f-5d76-4139-a568-45691b7ebc53": {
+  "en": "equality and inclusion manager",
+  "es": "responsable de igualdad e inclusión",
+  "ca": "responsable d'igualtat i inclusió"
+ },
+ "f605bcd2-90b6-45a0-a558-d05016d68a77": {
+  "en": "human resources manager",
+  "es": "director de recursos humanos/directora de recursos humanos",
+  "ca": "director o directora de recursos humans",
+  "cerca": [
+   "director de recursos humans",
+   "directora de recursos humans",
+   "cap de recursos humans",
+   "cap de personal"
+  ]
+ },
+ "a6e8a6bf-9209-4d19-a131-a8b6431e0f75": {
+  "en": "talent acquisition manager",
+  "es": "gestor de adquisición de talento/gestora de adquisición de talento",
+  "ca": "gestor o gestora d'adquisició de talent",
+  "cerca": [
+   "gestor d'adquisició de talent",
+   "gestora d'adquisició de talent",
+   "responsable de selecció de personal"
+  ]
+ },
+ "3d999108-f37a-4087-a936-b2911240b8c2": {
+  "en": "volunteer manager",
+  "es": "coordinador de voluntarios/coordinadora de voluntarios",
+  "ca": "coordinador o coordinadora de voluntariat",
+  "cerca": [
+   "coordinador de voluntariat",
+   "coordinadora de voluntariat"
+  ]
+ },
+ "1c85eee2-a8ca-4750-a889-10a3e6c17b80": {
+  "en": "EU funds manager",
+  "es": "gestor de fondos de la UE/gestora de fondos de la UE",
+  "ca": "gestor o gestora de fons de la UE",
+  "cerca": [
+   "gestor de fons de la UE",
+   "gestora de fons de la UE",
+   "gestor de fons europeus",
+   "gestora de fons europeus"
+  ]
+ },
+ "0917ab6b-18a8-4cfd-8e7a-843b88cf9457": {
+  "en": "branch manager",
+  "es": "director de sucursal/directora de sucursal",
+  "ca": "director o directora de sucursal",
+  "cerca": [
+   "director de sucursal",
+   "directora de sucursal"
+  ]
+ },
+ "544cd9cf-e2ee-4ac0-8a02-7147af6b97d7": {
+  "en": "business manager",
+  "es": "director de empresa/directora de empresa",
+  "ca": "director o directora d'empresa",
+  "cerca": [
+   "director d'empresa",
+   "directora d'empresa",
+   "gerent d'empresa"
+  ]
+ },
+ "b1ed68f8-8d51-4bcc-8825-bd554859480f": {
+  "en": "director of compliance and information security",
+  "es": "director de cumplimiento y seguridad de la información/directora de cumplimiento y seguridad de la información",
+  "ca": "director o directora de compliment normatiu i seguretat de la informació",
+  "cerca": [
+   "director de compliment normatiu i seguretat de la informació",
+   "directora de compliment normatiu i seguretat de la informació"
+  ]
+ },
+ "7a3996d8-b90d-4b81-bd5e-e37f005b2683": {
+  "en": "director of compliance and information security in gambling",
+  "es": "director de cumplimiento y seguridad de la información en los juegos de azar/directora de cumplimiento y seguridad de la información en los juegos de azar",
+  "ca": "director o directora de compliment normatiu i seguretat de la informació en jocs d'atzar",
+  "cerca": [
+   "director de compliment normatiu i seguretat de la informació en jocs d'atzar",
+   "directora de compliment normatiu i seguretat de la informació en jocs d'atzar"
+  ]
+ },
+ "57e87533-e523-4ee5-bf21-94a39fcc279b": {
+  "en": "health safety and environmental manager",
+  "es": "responsable de salud, seguridad y medio ambiente",
+  "ca": "responsable de salut, seguretat i medi ambient"
+ },
+ "64e38ce7-3901-4261-bfee-77c7a77397f2": {
+  "en": "policy manager",
+  "es": "responsable de políticas",
+  "ca": "responsable de polítiques"
+ },
+ "91f93dc4-1b71-4053-b6fb-c579ec19303a": {
+  "en": "procurement department manager",
+  "es": "jefe del departamento de contratación/jefa del departamento de contratación",
+  "ca": "cap del departament de contractació",
+  "cerca": [
+   "cap de compres"
+  ]
+ },
+ "c94f3565-d987-431f-a46b-6f4e018e0bd7": {
+  "en": "programme manager",
+  "es": "gestor de programas/gestora de programas",
+  "ca": "gestor o gestora de programes",
+  "cerca": [
+   "gestor de programes",
+   "gestora de programes"
+  ]
+ },
+ "d00b4607-c4fe-4f3e-8974-29401e23223c": {
+  "en": "social security administrator",
+  "es": "directivo de la Seguridad Social/directiva de la Seguridad Social",
+  "ca": "directiu o directiva de la Seguretat Social",
+  "cerca": [
+   "directiu de la Seguretat Social",
+   "directiva de la Seguretat Social"
+  ]
+ },
+ "4f49df98-98b8-4a9e-98ad-9c5557817eba": {
+  "en": "strategic planning manager",
+  "es": "director de planificación estratégica/directora de planificación estratégica",
+  "ca": "director o directora de planificació estratègica",
+  "cerca": [
+   "director de planificació estratègica",
+   "directora de planificació estratègica"
+  ]
+ },
+ "2cf2b905-3308-4b5d-8e8d-633fc7a3f3ce": {
+  "en": "sustainability manager",
+  "es": "responsable de sostenibilidad",
+  "ca": "responsable de sostenibilitat"
+ },
+ "e246eca2-2cec-45b4-ae76-aa1f37d07bc5": {
+  "en": "tourism policy director",
+  "es": "director de política turística/directora de política turística",
+  "ca": "director o directora de política turística",
+  "cerca": [
+   "director de política turística",
+   "directora de política turística"
+  ]
+ },
+ "3c136897-4e0e-41ef-bb57-d8152323b93a": {
+  "en": "business service manager",
+  "es": "director de servicios a las empresas/directora de servicios a las empresas",
+  "ca": "director o directora de serveis a les empreses",
+  "cerca": [
+   "director de serveis a les empreses",
+   "directora de serveis a les empreses"
+  ]
+ },
+ "81cc1583-3614-4207-8e54-00b8cd4ddf09": {
+  "en": "chemical plant manager",
+  "es": "director de planta química/directora de planta química",
+  "ca": "director o directora de planta química",
+  "cerca": [
+   "director de planta química",
+   "directora de planta química"
+  ]
+ },
+ "1313aeea-63a9-4b4d-82d1-dbe00ff9ed10": {
+  "en": "corporate social responsibility manager",
+  "es": "gerente de responsabilidad social empresarial",
+  "ca": "gerent de responsabilitat social corporativa",
+  "cerca": [
+   "responsable de responsabilitat social corporativa"
+  ]
+ },
+ "8b26eec6-7497-4218-8364-9b5983b04ae7": {
+  "en": "defence administration officer",
+  "es": "funcionario del sector de la Defensa/funcionaria del sector de la Defensa",
+  "ca": "funcionari o funcionària del sector de la defensa",
+  "cerca": [
+   "funcionari del sector de la defensa",
+   "funcionària del sector de la defensa"
+  ]
+ },
+ "94e0bedd-e56e-42be-a5a4-b74a260f437c": {
+  "en": "department manager",
+  "es": "jefe de departamento/jefa de departamento",
+  "ca": "cap de departament"
+ },
+ "b42c5ed4-c6e4-4694-934f-96127719cc43": {
+  "en": "facilities manager",
+  "es": "responsable de instalaciones",
+  "ca": "responsable d'instal·lacions"
+ },
+ "0552ff45-b282-455c-b431-fb05a0e00801": {
+  "en": "foundry manager",
+  "es": "director de fábrica de fundición/directora de fábrica de fundición",
+  "ca": "director o directora de foneria",
+  "cerca": [
+   "director de foneria",
+   "directora de foneria"
+  ]
+ },
+ "680831bb-64fc-4fc8-ae58-c450327d9700": {
+  "en": "manufacturing facility manager",
+  "es": "director de mantenimiento de una fábrica/directora de mantenimiento de una fábrica",
+  "ca": "director o directora de manteniment de fàbrica",
+  "cerca": [
+   "director de manteniment de fàbrica",
+   "directora de manteniment de fàbrica"
+  ]
+ },
+ "cb446db8-e8b3-418c-a21c-2d10faea42a5": {
+  "en": "power plant manager",
+  "es": "director de central de producción de energía/directora de central de producción de energía",
+  "ca": "director o directora de central elèctrica",
+  "cerca": [
+   "director de central elèctrica",
+   "directora de central elèctrica"
+  ]
+ },
+ "bea99fea-0383-4c63-b944-70d4799de2c5": {
+  "en": "project manager",
+  "es": "gestor de proyectos/gestora de proyectos",
+  "ca": "gestor o gestora de projectes",
+  "cerca": [
+   "gestor de projectes",
+   "gestora de projectes",
+   "cap de projecte",
+   "director de projectes",
+   "directora de projectes"
+  ]
+ },
+ "109e0a5d-203d-4af6-8f70-692111335ec3": {
+  "en": "quality services manager",
+  "es": "director del departamento de control de la calidad/directora del departamento de control de la calidad",
+  "ca": "director o directora del departament de control de qualitat",
+  "cerca": [
+   "director del departament de control de qualitat",
+   "directora del departament de control de qualitat",
+   "responsable de qualitat"
+  ]
+ },
+ "e9507d34-c70f-474f-a4a3-d2cbfe50f6e9": {
+  "en": "security manager",
+  "es": "director de seguridad/directora de seguridad",
+  "ca": "director o directora de seguretat",
+  "cerca": [
+   "director de seguretat",
+   "directora de seguretat",
+   "cap de seguretat"
+  ]
+ },
+ "546ec458-e2a4-4cb1-ac17-553d314ac2e2": {
+  "en": "water treatment plant manager",
+  "es": "jefe de planta de estación depuradora de aguas residuales/jefa de planta de estación depuradora de aguas residuales",
+  "ca": "cap de planta depuradora d'aigües residuals",
+  "cerca": [
+   "cap de depuradora"
+  ]
+ },
+ "b633af32-c8c0-4481-9971-7932ea4b16b5": {
+  "en": "wood factory manager",
+  "es": "gerente de maderera",
+  "ca": "gerent de fàbrica de fusta"
+ },
+ "a2ade835-81c2-452e-a4d8-a90348bbe378": {
+  "en": "aftersales service manager",
+  "es": "director de servicio posventa/directora de servicio posventa",
+  "ca": "director o directora de servei postvenda",
+  "cerca": [
+   "director de servei postvenda",
+   "directora de servei postvenda",
+   "cap de postvenda"
+  ]
+ },
+ "04b52c04-0620-4558-8f89-e252de2963ff": {
+  "en": "auction house manager",
+  "es": "director de casa de subastas/directora de casa de subastas",
+  "ca": "director o directora de casa de subhastes",
+  "cerca": [
+   "director de casa de subhastes",
+   "directora de casa de subhastes"
+  ]
+ },
+ "c530b0ee-46f8-40fb-818c-d9b44b891cb9": {
+  "en": "banking products manager",
+  "es": "responsable de desarrollo de productos bancarios",
+  "ca": "responsable de desenvolupament de productes bancaris"
+ },
+ "53a362a4-4c83-4ce2-837f-d1faba4cd247": {
+  "en": "bid manager",
+  "es": "gestor de ofertas/gestora de ofertas",
+  "ca": "gestor o gestora d'ofertes",
+  "cerca": [
+   "gestor d'ofertes",
+   "gestora d'ofertes",
+   "responsable de licitacions"
+  ]
+ },
+ "dab60fc6-c16e-4de7-b969-b323784f5a49": {
+  "en": "category manager",
+  "es": "director de líneas de productos/directora de líneas de productos",
+  "ca": "director o directora de línies de producte",
+  "cerca": [
+   "director de línies de producte",
+   "directora de línies de producte",
+   "gestor de categories",
+   "gestora de categories"
+  ]
+ },
+ "0ddbf393-38f1-4c22-b14c-fe775008f321": {
+  "en": "chief marketing officer",
+  "es": "director de marketing/directora de marketing",
+  "ca": "director o directora de màrqueting",
+  "cerca": [
+   "director de màrqueting",
+   "directora de màrqueting"
+  ]
+ },
+ "2d3d7188-47ab-49b9-9045-e452d9db06f1": {
+  "en": "commercial director",
+  "es": "director comercial/directora comercial",
+  "ca": "director o directora comercial",
+  "cerca": [
+   "director comercial",
+   "directora comercial"
+  ]
+ },
+ "425ed170-bf90-42c9-b5bd-148282ed96ff": {
+  "en": "destination manager",
+  "es": "gestor y planificador de destinos turísticos/gestora y planificadora de destinos turísticos",
+  "ca": "gestor o gestora de destinacions turístiques",
+  "cerca": [
+   "gestor de destinacions turístiques",
+   "gestora de destinacions turístiques"
+  ]
+ },
+ "dc97adbe-f807-4ad8-8f3c-c24b3416cdef": {
+  "en": "digital marketing manager",
+  "es": "responsable de marketing digital",
+  "ca": "responsable de màrqueting digital"
+ },
+ "7a031723-2b2c-4fdd-8ed5-30d67088b8b8": {
+  "en": "licensing manager",
+  "es": "agente de patentes y marcas",
+  "ca": "agent de patents i marques",
+  "cerca": [
+   "responsable de llicències",
+   "agent de la propietat industrial"
+  ]
+ },
+ "6fcf4638-e7c7-4978-9302-9a7b63a3d57c": {
+  "en": "marketing manager",
+  "es": "responsable de marketing",
+  "ca": "responsable de màrqueting",
+  "cerca": [
+   "cap de màrqueting"
+  ]
+ },
+ "1663e9d9-857b-4efa-9ab6-886c7fc763f6": {
+  "en": "motor vehicle aftersales manager",
+  "es": "director de servicio posventa de vehículos de motor/directora de servicio posventa de vehículos de motor",
+  "ca": "director o directora de servei postvenda de vehicles de motor",
+  "cerca": [
+   "director de servei postvenda de vehicles de motor",
+   "directora de servei postvenda de vehicles de motor"
+  ]
+ },
+ "1dd7c3cb-2d58-4dad-ae15-c9081174ab7e": {
+  "en": "online sales channel manager",
+  "es": "director de comercialización y ventas por canales electrónicos/directora de comercialización y ventas por canales electrónicos",
+  "ca": "director o directora de comercialització i vendes per canals electrònics",
+  "cerca": [
+   "director de comercialització i vendes per canals electrònics",
+   "directora de comercialització i vendes per canals electrònics",
+   "responsable de comerç electrònic"
+  ]
+ },
+ "d954fd71-0e2f-4cf9-85f0-c040fa6cbda9": {
+  "en": "promotion manager",
+  "es": "director de promoción/directora de promoción",
+  "ca": "director o directora de promoció",
+  "cerca": [
+   "director de promoció",
+   "directora de promoció"
+  ]
+ },
+ "a7594892-ff23-4e2a-aedf-2f967ebca15c": {
+  "en": "sales manager",
+  "es": "director de ventas/directora de ventas",
+  "ca": "director o directora de vendes",
+  "cerca": [
+   "director de vendes",
+   "directora de vendes",
+   "cap de vendes"
+  ]
+ },
+ "6ce3c372-408b-4c46-86d8-ad6b9255d686": {
+  "en": "tourism product manager",
+  "es": "director de producto turístico /directora de producto turístico",
+  "ca": "director o directora de producte turístic",
+  "cerca": [
+   "director de producte turístic",
+   "directora de producte turístic"
+  ]
+ },
+ "4ebf2dae-c326-4627-befe-fbc91410f432": {
+  "en": "advertising manager",
+  "es": "director de publicidad/directora de publicidad",
+  "ca": "director o directora de publicitat",
+  "cerca": [
+   "director de publicitat",
+   "directora de publicitat"
+  ]
+ },
+ "cd7b838c-51f6-41ec-9067-bb974c0f991b": {
+  "en": "communication manager",
+  "es": "director de comunicación/directora de comunicación",
+  "ca": "director o directora de comunicació",
+  "cerca": [
+   "director de comunicació",
+   "directora de comunicació",
+   "cap de comunicació"
+  ]
+ },
+ "6cc19251-763b-4de1-b4f7-526c9ff732d2": {
+  "en": "public relations manager",
+  "es": "director de relaciones públicas/directora de relaciones públicas",
+  "ca": "director o directora de relacions públiques",
+  "cerca": [
+   "director de relacions públiques",
+   "directora de relacions públiques"
+  ]
+ },
+ "9db7d74c-b46d-45c0-b611-6bcb7456ecc6": {
+  "en": "ICT research manager",
+  "es": "gestor de investigación de TIC/gestora de investigación de TIC",
+  "ca": "gestor o gestora de recerca en TIC",
+  "cerca": [
+   "gestor de recerca en TIC",
+   "gestora de recerca en TIC"
+  ]
+ },
+ "8a0afc76-4a09-449a-9e7b-a33495889f95": {
+  "en": "chief product officer",
+  "es": "director de producto/directora de producto",
+  "ca": "director o directora de producte",
+  "cerca": [
+   "director de producte",
+   "directora de producte"
+  ]
+ },
+ "01bcac9f-7881-4664-bd63-dea700e3b117": {
+  "en": "clothing development manager",
+  "es": "director de desarrollo de prendas de vestir/directora de desarrollo de prendas de vestir/",
+  "ca": "director o directora de desenvolupament de peces de vestir",
+  "cerca": [
+   "director de desenvolupament de peces de vestir",
+   "directora de desenvolupament de peces de vestir"
+  ]
+ },
+ "ef6020f9-11b4-4d1a-96e0-903331594121": {
+  "en": "footwear product development manager",
+  "es": "director del departamento de desarrollo de productos de calzado/directora del departamento de desarrollo de productos de calzado",
+  "ca": "director o directora del departament de desenvolupament de productes de calçat",
+  "cerca": [
+   "director del departament de desenvolupament de productes de calçat",
+   "directora del departament de desenvolupament de productes de calçat"
+  ]
+ },
+ "62001bb7-4611-4b61-903e-d98589c0821a": {
+  "en": "games development manager",
+  "es": "director del departamento de desarrollo de juegos/directora del departamento de desarrollo de juegos",
+  "ca": "director o directora del departament de desenvolupament de jocs",
+  "cerca": [
+   "director del departament de desenvolupament de jocs",
+   "directora del departament de desenvolupament de jocs",
+   "director de desenvolupament de videojocs",
+   "directora de desenvolupament de videojocs"
+  ]
+ },
+ "9f1d546b-1b4e-4b64-97e8-600fc502304b": {
+  "en": "innovation officer",
+  "es": "responsable de innovación",
+  "ca": "responsable d'innovació"
+ },
+ "73856e9e-eca2-44c2-bb3c-aaedf4b25979": {
+  "en": "insurance product manager",
+  "es": "director de productos de seguros/directora de productos de seguros",
+  "ca": "director o directora de productes d'assegurances",
+  "cerca": [
+   "director de productes d'assegurances",
+   "directora de productes d'assegurances"
+  ]
+ },
+ "ada3fc30-c205-4279-90b8-ed5c7c467626": {
+  "en": "leather goods product development manager",
+  "es": "director del departamento de desarrollo de productos de cuero/directora del departamento de desarrollo de productos de cuero",
+  "ca": "director o directora del departament de desenvolupament d'articles de pell",
+  "cerca": [
+   "director del departament de desenvolupament d'articles de pell",
+   "directora del departament de desenvolupament d'articles de pell"
+  ]
+ },
+ "1488589a-7b83-471d-b094-492f5616f4e0": {
+  "en": "product development manager",
+  "es": "director del departamento de desarrollo de productos/directora del departamento de desarrollo de productos",
+  "ca": "director o directora del departament de desenvolupament de productes",
+  "cerca": [
+   "director del departament de desenvolupament de productes",
+   "directora del departament de desenvolupament de productes"
+  ]
+ },
+ "9f508305-80ce-4111-8722-f2c9b4a44890": {
+  "en": "product manager",
+  "es": "director de productos/directora de productos",
+  "ca": "director o directora de productes",
+  "cerca": [
+   "director de productes",
+   "directora de productes",
+   "cap de producte",
+   "gestor de producte",
+   "gestora de producte"
+  ]
+ },
+ "73ceb2f9-18e3-4cfe-9c06-e9fb31ece440": {
+  "en": "research and development manager",
+  "es": "director del departamento de investigación y desarrollo/directora del departamento de investigación y desarrollo",
+  "ca": "director o directora del departament de recerca i desenvolupament",
+  "cerca": [
+   "director del departament de recerca i desenvolupament",
+   "directora del departament de recerca i desenvolupament",
+   "director d'R+D",
+   "directora d'R+D"
+  ]
+ },
+ "c02ee787-c30b-4f0d-9d7f-6eb36fc44a5d": {
+  "en": "research manager",
+  "es": "director del departamento de investigación/directora del departamento de investigación",
+  "ca": "director o directora del departament de recerca",
+  "cerca": [
+   "director del departament de recerca",
+   "directora del departament de recerca"
+  ]
+ },
+ "f04eaeff-52f5-4d52-93ad-6f846884827f": {
+  "en": "forester",
+  "es": "director de producción y conservación de explotaciones forestales/directora de producción y conservación de explotaciones forestales",
+  "ca": "director o directora de producció i conservació d'explotacions forestals",
+  "cerca": [
+   "director de producció i conservació d'explotacions forestals",
+   "directora de producció i conservació d'explotacions forestals",
+   "silvicultor",
+   "silvicultora"
+  ]
+ },
+ "4fe4b1f1-e84d-4056-b062-83d5a64fc571": {
+  "en": "aquaculture harvesting manager",
+  "es": "director de recolección de explotaciones acuícolas/directora de recolección de explotaciones acuícolas",
+  "ca": "director o directora de recol·lecció d'explotacions aqüícoles",
+  "cerca": [
+   "director de recol·lecció d'explotacions aqüícoles",
+   "directora de recol·lecció d'explotacions aqüícoles"
+  ]
+ },
+ "a5826284-14fb-4866-b9be-69ce69db1b71": {
+  "en": "aquaculture husbandry manager",
+  "es": "director de prácticas zootécnicas en explotación acuícola/directora de prácticas zootécnicas en explotación acuícola",
+  "ca": "director o directora de pràctiques zootècniques en explotacions aqüícoles",
+  "cerca": [
+   "director de pràctiques zootècniques en explotacions aqüícoles",
+   "directora de pràctiques zootècniques en explotacions aqüícoles"
+  ]
+ },
+ "5945cba8-19a4-4632-8a8f-4186e2bad1a3": {
+  "en": "aquaculture production manager",
+  "es": "director de producción en explotación acuícola/directora de producción en explotación acuícola",
+  "ca": "director o directora de producció en explotacions aqüícoles",
+  "cerca": [
+   "director de producció en explotacions aqüícoles",
+   "directora de producció en explotacions aqüícoles"
+  ]
+ },
+ "0d21a30d-25d9-427b-b8e4-339408425ff5": {
+  "en": "chemical production manager",
+  "es": "director de producción en el sector químico/directora de producción en el sector químico",
+  "ca": "director o directora de producció del sector químic",
+  "cerca": [
+   "director de producció del sector químic",
+   "directora de producció del sector químic"
+  ]
+ },
+ "3afd6af4-0c34-4311-ad73-65adc2571f0c": {
+  "en": "clothing operations manager",
+  "es": "director de operaciones de producción de prendas de vestir/directora de operaciones de producción de prendas de vestir",
+  "ca": "director o directora d'operacions de producció de peces de vestir",
+  "cerca": [
+   "director d'operacions de producció de peces de vestir",
+   "directora d'operacions de producció de peces de vestir"
+  ]
+ },
+ "a7d6a377-3d3b-41cf-9301-f4a0a7ad3d96": {
+  "en": "food production manager",
+  "es": "director de producción alimentaria/directora de producción alimentaria",
+  "ca": "director o directora de producció alimentària",
+  "cerca": [
+   "director de producció alimentària",
+   "directora de producció alimentària"
+  ]
+ },
+ "6482664d-48f4-4ff4-9346-584ac0e2f729": {
+  "en": "footwear production manager",
+  "es": "director de producción de calzado/directora de producción de calzado",
+  "ca": "director o directora de producció de calçat",
+  "cerca": [
+   "director de producció de calçat",
+   "directora de producció de calçat"
+  ]
+ },
+ "02f26b2f-879c-4811-8381-65e8dd3f4a16": {
+  "en": "footwear quality manager",
+  "es": "director de calidad del calzado/directora de calidad del calzado",
+  "ca": "director o directora de qualitat de calçat",
+  "cerca": [
+   "director de qualitat de calçat",
+   "directora de qualitat de calçat"
+  ]
+ },
+ "caa75a5b-b32f-4d57-bffa-03dbb91058cf": {
+  "en": "green coffee coordinator",
+  "es": "coordinador/coordinadora de café verde",
+  "ca": "coordinador o coordinadora de cafè verd",
+  "cerca": [
+   "coordinador de cafè verd",
+   "coordinadora de cafè verd"
+  ]
+ },
+ "eb9479c6-5fdf-4f45-ace4-28b547b8c7e5": {
+  "en": "industrial production manager",
+  "es": "director de producción industrial/directora de producción industrial",
+  "ca": "director o directora de producció industrial",
+  "cerca": [
+   "director de producció industrial",
+   "directora de producció industrial",
+   "cap de producció"
+  ]
+ },
+ "fdb16700-109e-4d02-949e-3213f278df93": {
+  "en": "industrial quality manager",
+  "es": "director de control de calidad en industrias/directora de control de calidad en industrias",
+  "ca": "director o directora de control de qualitat industrial",
+  "cerca": [
+   "director de control de qualitat industrial",
+   "directora de control de qualitat industrial"
+  ]
+ },
+ "a2bc52c2-9802-4929-a95c-6379d9f19204": {
+  "en": "leather finishing operations manager",
+  "es": "director de operaciones de acabado del cuero/directora de operaciones de acabado del cuero",
+  "ca": "director o directora d'operacions d'acabat del cuir",
+  "cerca": [
+   "director d'operacions d'acabat del cuir",
+   "directora d'operacions d'acabat del cuir"
+  ]
+ },
+ "e5257110-e7f1-453a-a2dc-bd374945bc4a": {
+  "en": "leather goods production manager",
+  "es": "director de producción de artículos de cuero/directora de producción de artículos de cuero",
+  "ca": "director o directora de producció d'articles de pell",
+  "cerca": [
+   "director de producció d'articles de pell",
+   "directora de producció d'articles de pell",
+   "director de producció de marroquineria",
+   "directora de producció de marroquineria"
+  ]
+ },
+ "1f8967ce-9faa-4d56-a656-50e041f7d07e": {
+  "en": "leather goods quality manager",
+  "es": "director de calidad de productos de cuero/directora de calidad de productos de cuero",
+  "ca": "director o directora de qualitat d'articles de pell",
+  "cerca": [
+   "director de qualitat d'articles de pell",
+   "directora de qualitat d'articles de pell"
+  ]
+ },
+ "316309e4-5fce-4dca-85d1-07702217ea19": {
+  "en": "leather production manager",
+  "es": "director de producción de cuero/directora de producción de cuero",
+  "ca": "director o directora de producció de cuir",
+  "cerca": [
+   "director de producció de cuir",
+   "directora de producció de cuir"
+  ]
+ },
+ "262d4e45-0cf7-4399-be6f-3d5e96826ef2": {
+  "en": "leather wet processing department manager",
+  "es": "director de departamento de procesamiento en húmedo del cuero/directora de departamento de procesamiento en húmedo del cuero",
+  "ca": "director o directora del departament de processament en humit del cuir",
+  "cerca": [
+   "director del departament de processament en humit del cuir",
+   "directora del departament de processament en humit del cuir"
+  ]
+ },
+ "6426ada1-4d8c-4612-99e3-91bc569805ee": {
+  "en": "manufacturing manager",
+  "es": "director de fabricación/directora de fabricación",
+  "ca": "director o directora de fabricació",
+  "cerca": [
+   "director de fabricació",
+   "directora de fabricació"
+  ]
+ },
+ "0368c4d4-94cf-4168-a84d-283a25880e0d": {
+  "en": "metal production manager",
+  "es": "director de producción de metales/directora de producción de metales",
+  "ca": "director o directora de producció de metalls",
+  "cerca": [
+   "director de producció de metalls",
+   "directora de producció de metalls"
+  ]
+ },
+ "45517bc3-0887-416d-95fe-6ace1b90bddd": {
+  "en": "metallurgical manager",
+  "es": "director de producción metalúrgica/directora de producción metalúrgica",
+  "ca": "director o directora de producció metal·lúrgica",
+  "cerca": [
+   "director de producció metal·lúrgica",
+   "directora de producció metal·lúrgica"
+  ]
+ },
+ "c6bd511a-d966-4df9-a48e-4f800354f268": {
+  "en": "operations manager",
+  "es": "director de operaciones/directora de operaciones",
+  "ca": "director o directora d'operacions",
+  "cerca": [
+   "director d'operacions",
+   "directora d'operacions"
+  ]
+ },
+ "9deee896-be9b-4aac-b55e-ceff1a7a843a": {
+  "en": "sewerage systems manager",
+  "es": "director de sistemas de saneamiento /directora de sistemas de saneamiento",
+  "ca": "director o directora de sistemes de sanejament",
+  "cerca": [
+   "director de sistemes de sanejament",
+   "directora de sistemes de sanejament",
+   "director de clavegueram",
+   "directora de clavegueram"
+  ]
+ },
+ "518348e6-0095-4f37-ad46-5ef1b8b5ee2f": {
+  "en": "textile operations manager",
+  "es": "director de operaciones de la industria textil/directora de operaciones de la industria textil",
+  "ca": "director o directora d'operacions de la indústria tèxtil",
+  "cerca": [
+   "director d'operacions de la indústria tèxtil",
+   "directora d'operacions de la indústria tèxtil"
+  ]
+ },
+ "652b847f-837a-4a08-bd5e-36397fe56455": {
+  "en": "textile quality manager",
+  "es": "director de calidad textil/directora de calidad textil",
+  "ca": "director o directora de qualitat tèxtil",
+  "cerca": [
+   "director de qualitat tèxtil",
+   "directora de qualitat tèxtil"
+  ]
+ },
+ "9a20c93e-a345-4a46-a406-9ffbf11daeef": {
+  "en": "waste management officer",
+  "es": "responsable de servicio de gestión de residuos",
+  "ca": "responsable del servei de gestió de residus"
+ },
+ "107d21c6-973b-411c-89fd-69da48d29ada": {
+  "en": "mine manager",
+  "es": "director de mina/directora de mina",
+  "ca": "director o directora de mina",
+  "cerca": [
+   "director de mina",
+   "directora de mina"
+  ]
+ },
+ "df66a6e6-2130-4932-8aaf-263dafa569fa": {
+  "en": "mine production manager",
+  "es": "director de producción minera/directora de producción minera",
+  "ca": "director o directora de producció minera",
+  "cerca": [
+   "director de producció minera",
+   "directora de producció minera"
+  ]
+ },
+ "0633ec3f-91f1-4038-bc29-e0ec4cd7f1e9": {
+  "en": "oil and gas production manager",
+  "es": "director de producción de gas y petróleo/directora de producción de gas y petróleo",
+  "ca": "director o directora de producció de gas i petroli",
+  "cerca": [
+   "director de producció de gas i petroli",
+   "directora de producció de gas i petroli"
+  ]
+ },
+ "b156960c-8508-4067-908d-f167847c55b1": {
+  "en": "quarry manager",
+  "es": "director de cantera/directora de cantera",
+  "ca": "director o directora de pedrera",
+  "cerca": [
+   "director de pedrera",
+   "directora de pedrera"
+  ]
+ },
+ "ba3bacd4-73e9-4861-a9c0-f89f1f28055a": {
+  "en": "construction general contractor",
+  "es": "contratista principal de obras de construcción",
+  "ca": "contractista principal d'obres de construcció",
+  "cerca": [
+   "contractista d'obres"
+  ]
+ },
+ "faed05c0-c1d1-4e34-b575-0dea96459e56": {
+  "en": "construction manager",
+  "es": "director de obra/directora de obra",
+  "ca": "director o directora d'obra",
+  "cerca": [
+   "director d'obra",
+   "directora d'obra",
+   "cap d'obra"
+  ]
+ },
+ "b9711647-463f-4991-a858-d5de66ff2f83": {
+  "en": "property developer",
+  "es": "promotor inmobiliario/promotora inmobiliaria",
+  "ca": "promotor immobiliari o promotora immobiliària",
+  "cerca": [
+   "promotor immobiliari",
+   "promotora immobiliària"
+  ]
+ },
+ "e04bca7b-c0c7-454d-9d15-dfb64a30dc0a": {
+  "en": "agricultural machinery and equipment distribution manager",
+  "es": "director de distribución de equipos y maquinaria agrícolas/directora de distribución de equipos y maquinaria agrícolas",
+  "ca": "director o directora de distribució de maquinària i equips agrícoles",
+  "cerca": [
+   "director de distribució de maquinària i equips agrícoles",
+   "directora de distribució de maquinària i equips agrícoles"
+  ]
+ },
+ "449f6aef-a8e6-4edc-aea4-802a7b773e00": {
+  "en": "agricultural raw materials, seeds and animal feeds distribution manager",
+  "es": "director de distribución de materias primas agrícolas, semillas y piensos/directora de distribución de materias primas agrícolas, semillas y piensos",
+  "ca": "director o directora de distribució de matèries primeres agrícoles, llavors i pinsos",
+  "cerca": [
+   "director de distribució de matèries primeres agrícoles, llavors i pinsos",
+   "directora de distribució de matèries primeres agrícoles, llavors i pinsos"
+  ]
+ },
+ "0d442b70-5413-4820-bebf-36dd5ce437ac": {
+  "en": "air traffic manager",
+  "es": "gestor de tráfico aéreo/gestora de tráfico aéreo",
+  "ca": "gestor o gestora del trànsit aeri",
+  "cerca": [
+   "gestor del trànsit aeri",
+   "gestora del trànsit aeri"
+  ]
+ },
+ "fc35b7ca-ecec-40d7-91b5-5065f662d955": {
+  "en": "airport director",
+  "es": "director de aeropuerto/directora de aeropuerto",
+  "ca": "director o directora d'aeroport",
+  "cerca": [
+   "director d'aeroport",
+   "directora d'aeroport"
+  ]
+ },
+ "e0433bbb-8a93-4ab4-ac7a-84ccc1a04637": {
+  "en": "beverages distribution manager",
+  "es": "director de distribución de bebidas/directora de distribución de bebidas",
+  "ca": "director o directora de distribució de begudes",
+  "cerca": [
+   "director de distribució de begudes",
+   "directora de distribució de begudes"
+  ]
+ },
+ "87426cf2-9e36-46a4-aa4f-6a8d20dd93d6": {
+  "en": "chemical products distribution manager",
+  "es": "director de distribución de productos químicos/directora de distribución de productos químicos",
+  "ca": "director o directora de distribució de productes químics",
+  "cerca": [
+   "director de distribució de productes químics",
+   "directora de distribució de productes químics"
+  ]
+ },
+ "37f92bd9-b14c-4ab5-82fb-545ba7ba3b8b": {
+  "en": "china and glassware distribution manager",
+  "es": "director de distribución de manufacturas de porcelana y vidrio/directora de distribución de manufacturas de porcelana y vidrio",
+  "ca": "director o directora de distribució d'articles de porcellana i vidre",
+  "cerca": [
+   "director de distribució d'articles de porcellana i vidre",
+   "directora de distribució d'articles de porcellana i vidre"
+  ]
+ },
+ "625d316c-2b93-4a9c-ada2-b19efa7c611b": {
+  "en": "clothing and footwear distribution manager",
+  "es": "director de distribución de prendas de vestir y calzado/director de distribución de prendas de vestir y calzado",
+  "ca": "director o directora de distribució de peces de vestir i calçat",
+  "cerca": [
+   "director de distribució de peces de vestir i calçat",
+   "directora de distribució de peces de vestir i calçat"
+  ]
+ },
+ "f8d7d59d-242d-4903-9e0d-d2d23a0ef4c3": {
+  "en": "coffee, tea, cocoa and spices distribution manager",
+  "es": "director de distribución de café, té, cacao y especias/directora de distribución de café, té, cacao y especias",
+  "ca": "director o directora de distribució de cafè, te, cacau i espècies",
+  "cerca": [
+   "director de distribució de cafè, te, cacau i espècies",
+   "directora de distribució de cafè, te, cacau i espècies"
+  ]
+ },
+ "243f3b7e-cd7a-419a-94c0-d4f2040f09af": {
+  "en": "computers, computer peripheral equipment and software distribution manager",
+  "es": "director de distribución de ordenadores, periféricos y software/directora de distribución de ordenadores, periféricos y software",
+  "ca": "director o directora de distribució d'ordinadors, perifèrics i programari",
+  "cerca": [
+   "director de distribució d'ordinadors, perifèrics i programari",
+   "directora de distribució d'ordinadors, perifèrics i programari"
+  ]
+ },
+ "c1ee52e0-f30a-4f8d-a7f5-b07f5f06f88f": {
+  "en": "dairy products and edible oils distribution manager",
+  "es": "director de distribución de productos lácteos y aceites comestibles/directora de distribución de productos lácteos y aceites comestibles",
+  "ca": "director o directora de distribució de productes lactis i olis comestibles",
+  "cerca": [
+   "director de distribució de productes lactis i olis comestibles",
+   "directora de distribució de productes lactis i olis comestibles"
+  ]
+ },
+ "632e61c8-4e4b-44c7-b213-6dd5a174b143": {
+  "en": "distribution manager",
+  "es": "director de distribución/directora de distribución",
+  "ca": "director o directora de distribució",
+  "cerca": [
+   "director de distribució",
+   "directora de distribució",
+   "cap de distribució"
+  ]
+ },
+ "de0084a5-7e00-43cc-bc51-3cb70a031295": {
+  "en": "electrical household appliances distribution manager",
+  "es": "director de distribución de electrodomésticos/directora de distribución de electrodomésticos",
+  "ca": "director o directora de distribució d'electrodomèstics",
+  "cerca": [
+   "director de distribució d'electrodomèstics",
+   "directora de distribució d'electrodomèstics"
+  ]
+ },
+ "032d4115-03ec-49c9-853d-678f8a41969b": {
+  "en": "electronic and telecommunications equipment and parts distribution manager",
+  "es": "director de distribución de equipos y piezas electrónicos y de telecomunicaciones/directora de distribución de equipos electrónicos y de telecomunicaciones",
+  "ca": "director o directora de distribució d'equips i components electrònics i de telecomunicacions",
+  "cerca": [
+   "director de distribució d'equips i components electrònics i de telecomunicacions",
+   "directora de distribució d'equips i components electrònics i de telecomunicacions"
+  ]
+ },
+ "784c98c2-96bd-4610-8da3-87d80f136285": {
+  "en": "finished leather warehouse manager",
+  "es": "jefe de almacén de cueros acabados/jefa de almacén de cueros acabados",
+  "ca": "cap de magatzem de cuir acabat"
+ },
+ "2ad52381-6adb-4262-b17c-ea7fcb3b6696": {
+  "en": "fish, crustaceans and molluscs distribution manager",
+  "es": "director de distribución de pescado y marisco/directora de distribución de pescado y marisco",
+  "ca": "director o directora de distribució de peix i marisc",
+  "cerca": [
+   "director de distribució de peix i marisc",
+   "directora de distribució de peix i marisc"
+  ]
+ },
+ "23a9e478-d465-4b61-b6d9-97b7e90af17a": {
+  "en": "flowers and plants distribution manager",
+  "es": "director de distribución de flores y plantas/directora de distribución de flores y plantas",
+  "ca": "director o directora de distribució de flors i plantes",
+  "cerca": [
+   "director de distribució de flors i plantes",
+   "directora de distribució de flors i plantes"
+  ]
+ },
+ "aeb7c6bd-22c9-43c2-8551-a1cc2560584f": {
+  "en": "forecast manager",
+  "es": "director de previsión/directora de previsión",
+  "ca": "director o directora de previsió",
+  "cerca": [
+   "director de previsió",
+   "directora de previsió",
+   "responsable de previsió de la demanda"
+  ]
+ },
+ "73bdadf0-2175-4097-8f4d-b6dabeb0a030": {
+  "en": "fruit and vegetables distribution manager",
+  "es": "director de distribución de frutas y verduras/directora de distribución de frutas y verduras",
+  "ca": "director o directora de distribució de fruita i verdura",
+  "cerca": [
+   "director de distribució de fruita i verdura",
+   "directora de distribució de fruita i verdura"
+  ]
+ },
+ "bd7c070b-333f-4b9d-a70a-25f135ff931e": {
+  "en": "furniture carpets and lighting equipment distribution manager",
+  "es": "director de distribución de muebles, alfombras y equipos de iluminación/directora de distribución de muebles, alfombras y equipos de iluminación",
+  "ca": "director o directora de distribució de mobles, catifes i equips d'il·luminació",
+  "cerca": [
+   "director de distribució de mobles, catifes i equips d'il·luminació",
+   "directora de distribució de mobles, catifes i equips d'il·luminació"
+  ]
+ },
+ "d46a0f9d-4474-46f8-b59d-7970da915b94": {
+  "en": "hardware, plumbing and heating equipment and supplies distribution manager",
+  "es": "director de distribución de equipos y artículos de ferretería, fontanería y calefacción/directora de distribución de equipos y artículos de ferretería, fontanería y calefacción",
+  "ca": "director o directora de distribució d'equips i articles de ferreteria, lampisteria i calefacció",
+  "cerca": [
+   "director de distribució d'equips i articles de ferreteria, lampisteria i calefacció",
+   "directora de distribució d'equips i articles de ferreteria, lampisteria i calefacció"
+  ]
+ },
+ "7ff7ab7d-12a6-4d87-ac91-8a8f3540b1c0": {
+  "en": "hides, skins and leather products distribution manager",
+  "es": "director de distribución de artículos de cuero y piel/directora de distribución de artículos de cuero y piel",
+  "ca": "director o directora de distribució de pells i articles de cuir",
+  "cerca": [
+   "director de distribució de pells i articles de cuir",
+   "directora de distribució de pells i articles de cuir"
+  ]
+ },
+ "a49e1479-90c4-41d2-871b-ac58ebc4894b": {
+  "en": "household goods distribution manager",
+  "es": "director de distribución de artículos para el hogar/directora de distribución de artículos para el hogar",
+  "ca": "director o directora de distribució d'articles per a la llar",
+  "cerca": [
+   "director de distribució d'articles per a la llar",
+   "directora de distribució d'articles per a la llar"
+  ]
+ },
+ "b87a7a27-ee74-4e5e-b274-84a3cab27bf4": {
+  "en": "import export manager",
+  "es": "director de importación y exportación/directora de importación y exportación",
+  "ca": "director o directora d'importació i exportació",
+  "cerca": [
+   "director d'importació i exportació",
+   "directora d'importació i exportació",
+   "director de comerç exterior",
+   "directora de comerç exterior"
+  ]
+ },
+ "0cbfa809-2d71-44e5-b736-c4da3c8fe09d": {
+  "en": "import export manager in agricultural machinery and equipment",
+  "es": "director de importación y exportación de maquinaria y equipos agrícolas",
+  "ca": "director o directora d'importació i exportació de maquinària i equips agrícoles",
+  "cerca": [
+   "director d'importació i exportació de maquinària i equips agrícoles",
+   "directora d'importació i exportació de maquinària i equips agrícoles"
+  ]
+ },
+ "dc2a924c-653a-4922-9226-f6909dd64580": {
+  "en": "import export manager in agricultural raw materials, seeds and animal feeds",
+  "es": "director de importación y exportación de materias primas agrícolas, semillas y piensos/directora de importación y exportación de materias primas agrícolas, semillas y piensos",
+  "ca": "director o directora d'importació i exportació de matèries primeres agrícoles, llavors i pinsos",
+  "cerca": [
+   "director d'importació i exportació de matèries primeres agrícoles, llavors i pinsos",
+   "directora d'importació i exportació de matèries primeres agrícoles, llavors i pinsos"
+  ]
+ },
+ "9faaae26-804d-48f3-97b0-84f7e1aceae8": {
+  "en": "import export manager in beverages",
+  "es": "director de importación y exportación de bebidas/directora de importación y exportación de bebidas",
+  "ca": "director o directora d'importació i exportació de begudes",
+  "cerca": [
+   "director d'importació i exportació de begudes",
+   "directora d'importació i exportació de begudes"
+  ]
+ },
+ "fd00e4bb-dcee-41d7-81d3-2cdebad8fe70": {
+  "en": "import export manager in chemical products",
+  "es": "director de importación y exportación de productos químicos/directora de importación y exportación de productos químicos",
+  "ca": "director o directora d'importació i exportació de productes químics",
+  "cerca": [
+   "director d'importació i exportació de productes químics",
+   "directora d'importació i exportació de productes químics"
+  ]
+ },
+ "95d8f19e-f62b-443f-ac53-324ea8f98cf5": {
+  "en": "import export manager in china and other glassware",
+  "es": "director de importación y exportación de manufacturas de porcelana y vidrio/directora de importación y exportación de manufacturas de porcelana y vidrio",
+  "ca": "director o directora d'importació i exportació d'articles de porcellana i vidre",
+  "cerca": [
+   "director d'importació i exportació d'articles de porcellana i vidre",
+   "directora d'importació i exportació d'articles de porcellana i vidre"
+  ]
+ },
+ "ccbb7213-79f7-489e-9dad-f90091e550d0": {
+  "en": "import export manager in clothing and footwear",
+  "es": "director de importación y exportación de calzado y prendas de vestir/directora de importación y exportación de calzado y prendas de vestir",
+  "ca": "director o directora d'importació i exportació de peces de vestir i calçat",
+  "cerca": [
+   "director d'importació i exportació de peces de vestir i calçat",
+   "directora d'importació i exportació de peces de vestir i calçat"
+  ]
+ },
+ "4311b9e0-064e-41bc-b120-5eb21f337780": {
+  "en": "import export manager in coffee, tea, cocoa and spices",
+  "es": "director de importación y exportación de café, té, cacao y especias/directora de importación y exportación de café, té, cacao y especias",
+  "ca": "director o directora d'importació i exportació de cafè, te, cacau i espècies",
+  "cerca": [
+   "director d'importació i exportació de cafè, te, cacau i espècies",
+   "directora d'importació i exportació de cafè, te, cacau i espècies"
+  ]
+ },
+ "7d9c060a-f280-441d-baf9-7d4a6b520a2a": {
+  "en": "import export manager in computers, computer peripheral equipment and software",
+  "es": "director de importación y exportación de ordenadores, periféricos y software/directora de importación y exportación de ordenadores, periféricos y software",
+  "ca": "director o directora d'importació i exportació d'ordinadors, perifèrics i programari",
+  "cerca": [
+   "director d'importació i exportació d'ordinadors, perifèrics i programari",
+   "directora d'importació i exportació d'ordinadors, perifèrics i programari"
+  ]
+ },
+ "65beb253-61b0-4f8f-9c3c-49419913fd18": {
+  "en": "import export manager in dairy products and edible oils",
+  "es": "director de importación y exportación de productos lácteos y aceites comestibles/directora de importación y exportación de productos lácteos y aceites comestibles",
+  "ca": "director o directora d'importació i exportació de productes lactis i olis comestibles",
+  "cerca": [
+   "director d'importació i exportació de productes lactis i olis comestibles",
+   "directora d'importació i exportació de productes lactis i olis comestibles"
+  ]
+ },
+ "e997358a-f6ed-4b5d-bebe-2a33b01ea3d2": {
+  "en": "import export manager in electrical household appliances",
+  "es": "director de importación y exportación de electrodomésticos/directora de importación y exportación de electrodomésticos",
+  "ca": "director o directora d'importació i exportació d'electrodomèstics",
+  "cerca": [
+   "director d'importació i exportació d'electrodomèstics",
+   "directora d'importació i exportació d'electrodomèstics"
+  ]
+ },
+ "8914badc-df5e-4671-908e-de5bc795658b": {
+  "en": "import export manager in electronic and telecommunications equipment and parts",
+  "es": "director de importación y exportación de equipos y piezas electrónicos y de telecomunicaciones/ directora de importación y exportación de equipos y piezas electrónicos y de telecomunicaciones",
+  "ca": "director o directora d'importació i exportació d'equips i components electrònics i de telecomunicacions",
+  "cerca": [
+   "director d'importació i exportació d'equips i components electrònics i de telecomunicacions",
+   "directora d'importació i exportació d'equips i components electrònics i de telecomunicacions"
+  ]
+ },
+ "b2826761-6fc4-4344-9d36-d8455cb6b185": {
+  "en": "import export manager in fish, crustaceans and molluscs",
+  "es": "director de importación y exportación de pescado y marisco/directora de importación y exportación de pescado y marisco",
+  "ca": "director o directora d'importació i exportació de peix i marisc",
+  "cerca": [
+   "director d'importació i exportació de peix i marisc",
+   "directora d'importació i exportació de peix i marisc"
+  ]
+ },
+ "1ee8dfca-19b0-4e1a-88ed-68548f80951b": {
+  "en": "import export manager in flowers and plants",
+  "es": "director de importación y exportación de flores y plantas/directora de importación y exportación de flores y plantas",
+  "ca": "director o directora d'importació i exportació de flors i plantes",
+  "cerca": [
+   "director d'importació i exportació de flors i plantes",
+   "directora d'importació i exportació de flors i plantes"
+  ]
+ },
+ "dc29cd23-d6ba-46b0-bc2f-424e20270099": {
+  "en": "import export manager in fruit and vegetables",
+  "es": "director de importación y exportación de frutas y verduras/directora de importación y exportación de frutas y verduras",
+  "ca": "director o directora d'importació i exportació de fruita i verdura",
+  "cerca": [
+   "director d'importació i exportació de fruita i verdura",
+   "directora d'importació i exportació de fruita i verdura"
+  ]
+ },
+ "a70315e3-ae41-44a9-9fe5-7fe668469ee0": {
+  "en": "import export manager in furniture, carpets and lighting equipment",
+  "es": "director de importación y exportación de muebles, alfombras y equipos de iluminación/directora de importación y exportación de muebles, alfombras y equipos de iluminación",
+  "ca": "director o directora d'importació i exportació de mobles, catifes i equips d'il·luminació",
+  "cerca": [
+   "director d'importació i exportació de mobles, catifes i equips d'il·luminació",
+   "directora d'importació i exportació de mobles, catifes i equips d'il·luminació"
+  ]
+ },
+ "173a882d-0a14-4919-ac1b-23e8ee8273de": {
+  "en": "import export manager in hardware, plumbing and heating equipment and supplies",
+  "es": "director de importación y exportación de equipos y artículos de ferretería, fontanería y calefacción/directora de importación y exportación de equipos y artículos de ferretería, fontanería y calefacción",
+  "ca": "director o directora d'importació i exportació d'equips i articles de ferreteria, lampisteria i calefacció",
+  "cerca": [
+   "director d'importació i exportació d'equips i articles de ferreteria, lampisteria i calefacció",
+   "directora d'importació i exportació d'equips i articles de ferreteria, lampisteria i calefacció"
+  ]
+ },
+ "d7a12ff0-7e25-4dab-98c5-1f5a781da8ad": {
+  "en": "import export manager in hides, skins and leather products",
+  "es": "director de importación y exportación de artículos de cuero y piel/directora de importación y exportación de artículos de cuero y piel",
+  "ca": "director o directora d'importació i exportació de pells i articles de cuir",
+  "cerca": [
+   "director d'importació i exportació de pells i articles de cuir",
+   "directora d'importació i exportació de pells i articles de cuir"
+  ]
+ },
+ "b148e7a3-e5b0-4edc-b770-85ab81f36ac9": {
+  "en": "import export manager in household goods",
+  "es": "director de importación y exportación de artículos para el hogar/directora de importación y exportación de artículos para el hogar",
+  "ca": "director o directora d'importació i exportació d'articles per a la llar",
+  "cerca": [
+   "director d'importació i exportació d'articles per a la llar",
+   "directora d'importació i exportació d'articles per a la llar"
+  ]
+ },
+ "b49f95f8-c1c8-428f-9f1f-5f5abae55e51": {
+  "en": "import export manager in live animals",
+  "es": "director de importación y exportación de animales vivos/directora de importación y exportación de animales vivos",
+  "ca": "director o directora d'importació i exportació d'animals vius",
+  "cerca": [
+   "director d'importació i exportació d'animals vius",
+   "directora d'importació i exportació d'animals vius"
+  ]
+ },
+ "bbba890e-ecae-43ba-9c5b-a65baa318f15": {
+  "en": "import export manager in machine tools",
+  "es": "director de importación y exportación de máquinas herramienta/directora de importación y exportación de máquinas herramienta",
+  "ca": "director o directora d'importació i exportació de màquines eina",
+  "cerca": [
+   "director d'importació i exportació de màquines eina",
+   "directora d'importació i exportació de màquines eina"
+  ]
+ },
+ "12142c2c-9b6f-4e4f-8153-f1a51554e4e0": {
+  "en": "import export manager in machinery, industrial equipment, ships and aircraft",
+  "es": "director de importación y exportación de maquinaria, equipos industriales, buques y aeronaves/directora de importación y exportación de maquinaria, equipos industriales, buques y aeronaves",
+  "ca": "director o directora d'importació i exportació de maquinària, equips industrials, vaixells i aeronaus",
+  "cerca": [
+   "director d'importació i exportació de maquinària, equips industrials, vaixells i aeronaus",
+   "directora d'importació i exportació de maquinària, equips industrials, vaixells i aeronaus"
+  ]
+ },
+ "00fdad73-4551-4e43-b256-1d4a3759db1e": {
+  "en": "import export manager in meat and meat products",
+  "es": "director de importación y exportación de carne y productos cárnicos/directora de importación y exportación de carne y productos cárnicos",
+  "ca": "director o directora d'importació i exportació de carn i productes carnis",
+  "cerca": [
+   "director d'importació i exportació de carn i productes carnis",
+   "directora d'importació i exportació de carn i productes carnis"
+  ]
+ },
+ "5cc6d160-3864-43b0-b3eb-77d1208a51b4": {
+  "en": "import export manager in metals and metal ores",
+  "es": "director de importación y exportación de metales y minerales metálicos/directora de importación y exportación de metales y minerales metálicos",
+  "ca": "director o directora d'importació i exportació de metalls i minerals metàl·lics",
+  "cerca": [
+   "director d'importació i exportació de metalls i minerals metàl·lics",
+   "directora d'importació i exportació de metalls i minerals metàl·lics"
+  ]
+ },
+ "84e4c780-ee17-44dd-af6f-d1c06a3e353d": {
+  "en": "import export manager in mining, construction and civil engineering machinery",
+  "es": "director de importación y exportación de maquinaria de minería, construcción y obras públicas/directora de importación y exportación de maquinaria de minería, construcción y obras públicas",
+  "ca": "director o directora d'importació i exportació de maquinària per a mineria, construcció i obra pública",
+  "cerca": [
+   "director d'importació i exportació de maquinària per a mineria, construcció i obra pública",
+   "directora d'importació i exportació de maquinària per a mineria, construcció i obra pública"
+  ]
+ },
+ "4c313f2a-704e-4d3c-a7c2-98e1b93c9e94": {
+  "en": "import export manager in office furniture",
+  "es": "director de importación y exportación de mobiliario de oficina",
+  "ca": "director o directora d'importació i exportació de mobiliari d'oficina",
+  "cerca": [
+   "director d'importació i exportació de mobiliari d'oficina",
+   "directora d'importació i exportació de mobiliari d'oficina"
+  ]
+ },
+ "8c0cc417-6b09-4082-8062-2f0f7123a573": {
+  "en": "import export manager in office machinery and equipment",
+  "es": "director de importación y exportación de maquinaria y equipos de oficina/directora de importación y exportación de maquinaria y equipos de oficina",
+  "ca": "director o directora d'importació i exportació de maquinària i equips d'oficina",
+  "cerca": [
+   "director d'importació i exportació de maquinària i equips d'oficina",
+   "directora d'importació i exportació de maquinària i equips d'oficina"
+  ]
+ },
+ "42abcbcb-721b-4da6-9c06-f6951969d056": {
+  "en": "import export manager in perfume and cosmetics",
+  "es": "director de importación y exportación de artículos de perfumería y cosmética/directora de importación y exportación de artículos de perfumería y cosmética",
+  "ca": "director o directora d'importació i exportació de perfumeria i cosmètica",
+  "cerca": [
+   "director d'importació i exportació de perfumeria i cosmètica",
+   "directora d'importació i exportació de perfumeria i cosmètica"
+  ]
+ },
+ "d9632b0a-3c95-4a8a-a15c-c5413beda52e": {
+  "en": "import export manager in pharmaceutical goods",
+  "es": "director de importación y exportación de productos farmacéuticos/directora de importación y exportación de productos farmacéuticos",
+  "ca": "director o directora d'importació i exportació de productes farmacèutics",
+  "cerca": [
+   "director d'importació i exportació de productes farmacèutics",
+   "directora d'importació i exportació de productes farmacèutics"
+  ]
+ },
+ "afcf9d03-6e51-4548-8cec-cfa50972929d": {
+  "en": "import export manager in sugar, chocolate and sugar confectionery",
+  "es": "director de importación y exportación de azúcar, chocolate y productos de confitería/directora de importación y exportación de azúcar, chocolate y productos de confitería",
+  "ca": "director o directora d'importació i exportació de sucre, xocolata i productes de confiteria",
+  "cerca": [
+   "director d'importació i exportació de sucre, xocolata i productes de confiteria",
+   "directora d'importació i exportació de sucre, xocolata i productes de confiteria"
+  ]
+ },
+ "972ef593-89c3-468b-aad5-81bc575feb58": {
+  "en": "import export manager in textile industry machinery",
+  "es": "director de importación y exportación de maquinaria para la industria textil/directora de importación y exportación de maquinaria para la industria textil",
+  "ca": "director o directora d'importació i exportació de maquinària per a la indústria tèxtil",
+  "cerca": [
+   "director d'importació i exportació de maquinària per a la indústria tèxtil",
+   "directora d'importació i exportació de maquinària per a la indústria tèxtil"
+  ]
+ },
+ "6e873bb0-ff0d-4800-a898-362b9a2e1c47": {
+  "en": "import export manager in textiles and textile semi-finished and raw materials",
+  "es": "director de importación y exportación de textiles, productos textiles semielaborados y materias primas textiles/directora de importación y exportación de textiles, productos textiles semielaborados y materias primas textiles",
+  "ca": "director o directora d'importació i exportació de tèxtils, productes tèxtils semielaborats i matèries primeres tèxtils",
+  "cerca": [
+   "director d'importació i exportació de tèxtils, productes tèxtils semielaborats i matèries primeres tèxtils",
+   "directora d'importació i exportació de tèxtils, productes tèxtils semielaborats i matèries primeres tèxtils"
+  ]
+ },
+ "c430500d-0b8b-4ef5-8f91-3e98cff32356": {
+  "en": "import export manager in tobacco products",
+  "es": "director de importación y exportación de productos del tabaco/directora de importación y exportación de productos del tabaco",
+  "ca": "director o directora d'importació i exportació de productes del tabac",
+  "cerca": [
+   "director d'importació i exportació de productes del tabac",
+   "directora d'importació i exportació de productes del tabac"
+  ]
+ },
+ "c71ee6a5-ce48-4afd-aa1e-eaabf17ccbc0": {
+  "en": "import export manager in waste and scrap",
+  "es": "director de importación y exportación de residuos y chatarra/directora de importación y exportación de residuos y chatarra",
+  "ca": "director o directora d'importació i exportació de residus i ferralla",
+  "cerca": [
+   "director d'importació i exportació de residus i ferralla",
+   "directora d'importació i exportació de residus i ferralla"
+  ]
+ },
+ "63c92723-ee86-42cb-89bf-d93b65398bef": {
+  "en": "import export manager in watches and jewellery",
+  "es": "director de importación y exportación de relojería y joyería/directora de importación y exportación de relojería y joyería",
+  "ca": "director o directora d'importació i exportació de rellotgeria i joieria",
+  "cerca": [
+   "director d'importació i exportació de rellotgeria i joieria",
+   "directora d'importació i exportació de rellotgeria i joieria"
+  ]
+ },
+ "5b912733-abc8-43f7-825c-00ae21043685": {
+  "en": "import export manager in wood and construction materials",
+  "es": "director de importación y exportación de madera y materiales de construcción/directora de importación y exportación de madera y materiales de construcción",
+  "ca": "director o directora d'importació i exportació de fusta i materials de construcció",
+  "cerca": [
+   "director d'importació i exportació de fusta i materials de construcció",
+   "directora d'importació i exportació de fusta i materials de construcció"
+  ]
+ },
+ "73d3ce3c-296c-4f85-9381-2eed6f3ae5fa": {
+  "en": "inland water transport general manager",
+  "es": "director general de transporte por vías navegables interiores/directora general de transporte por vías navegables interiores",
+  "ca": "director o directora general de transport per vies navegables interiors",
+  "cerca": [
+   "director general de transport per vies navegables interiors",
+   "directora general de transport per vies navegables interiors"
+  ]
+ },
+ "a2ff6cc3-15fa-4f02-a457-8fd5df7aa29e": {
+  "en": "intermodal logistics manager",
+  "es": "director de logística intermodal/directora de logística intermodal",
+  "ca": "director o directora de logística intermodal",
+  "cerca": [
+   "director de logística intermodal",
+   "directora de logística intermodal"
+  ]
+ },
+ "80db1e93-6dad-49aa-b465-d64a4a73141b": {
+  "en": "leather raw materials purchasing manager",
+  "es": "director de compras de cuero en bruto/directora de compras de cuero en bruto",
+  "ca": "director o directora de compres de cuir en brut",
+  "cerca": [
+   "director de compres de cuir en brut",
+   "directora de compres de cuir en brut"
+  ]
+ },
+ "29a95106-3680-427b-bd1c-3f13d6999241": {
+  "en": "live animals distribution manager",
+  "es": "director de distribución de animales vivos/directora de distribución de animales vivos",
+  "ca": "director o directora de distribució d'animals vius",
+  "cerca": [
+   "director de distribució d'animals vius",
+   "directora de distribució d'animals vius"
+  ]
+ },
+ "823db06f-25e1-4658-b063-d6ef956b41f5": {
+  "en": "logistics and distribution manager",
+  "es": "director de distribución y logística/directora de distribución y logística",
+  "ca": "director o directora de logística i distribució",
+  "cerca": [
+   "director de logística i distribució",
+   "directora de logística i distribució",
+   "cap de logística"
+  ]
+ },
+ "96c870c0-f93a-43c3-9ce4-1fe9e737fece": {
+  "en": "machinery, industrial equipment, ships and aircraft distribution manager",
+  "es": "director de distribución de maquinaria, equipos industriales, buques y aeronaves/directora de distribución de maquinaria, equipos industriales, buques y aeronaves",
+  "ca": "director o directora de distribució de maquinària, equips industrials, vaixells i aeronaus",
+  "cerca": [
+   "director de distribució de maquinària, equips industrials, vaixells i aeronaus",
+   "directora de distribució de maquinària, equips industrials, vaixells i aeronaus"
+  ]
+ },
+ "baae6dd1-4a59-480d-83b1-a0708a5a1736": {
+  "en": "maritime water transport general manager",
+  "es": "director general de transporte marítimo/directora general de transporte marítimo",
+  "ca": "director o directora general de transport marítim",
+  "cerca": [
+   "director general de transport marítim",
+   "directora general de transport marítim"
+  ]
+ },
+ "ee5f8b2f-4b40-4426-8290-a6926ae4898b": {
+  "en": "meat and meat products distribution manager",
+  "es": "director de distribución de carne y productos cárnicos/directora de distribución de carne y productos cárnicos",
+  "ca": "director o directora de distribució de carn i productes carnis",
+  "cerca": [
+   "director de distribució de carn i productes carnis",
+   "directora de distribució de carn i productes carnis"
+  ]
+ },
+ "52d303a7-630b-4e3f-9f62-becd9b2fcb46": {
+  "en": "metals and metal ores distribution manager",
+  "es": "director de distribución de metales y minerales metálicos/directora de distribución de metales y minerales metálicos",
+  "ca": "director o directora de distribució de metalls i minerals metàl·lics",
+  "cerca": [
+   "director de distribució de metalls i minerals metàl·lics",
+   "directora de distribució de metalls i minerals metàl·lics"
+  ]
+ },
+ "ad404c6b-291f-439e-9ad4-c93ddabd3c13": {
+  "en": "mining, construction and civil engineering machinery distribution manager",
+  "es": "director de distribución de maquinaria para minería, construcción y obras públicas/directora de distribución de maquinaria para minería, construcción y obras públicas",
+  "ca": "director o directora de distribució de maquinària per a mineria, construcció i obra pública",
+  "cerca": [
+   "director de distribució de maquinària per a mineria, construcció i obra pública",
+   "directora de distribució de maquinària per a mineria, construcció i obra pública"
+  ]
+ },
+ "8f928d49-da89-4d07-9123-2151a4d276d4": {
+  "en": "move manager",
+  "es": "responsable de mudanzas",
+  "ca": "responsable de mudances"
+ },
+ "3530b443-d2bf-4741-b771-12c77e7c6232": {
+  "en": "movie distributor",
+  "es": "distribuidor cinematográfico/distribuidora cinematográfica",
+  "ca": "distribuïdor cinematogràfic o distribuïdora cinematogràfica",
+  "cerca": [
+   "distribuïdor cinematogràfic",
+   "distribuïdora cinematogràfica"
+  ]
+ },
+ "b7474960-a03e-46c3-88ce-81575cb8f657": {
+  "en": "perfume and cosmetics distribution manager",
+  "es": "director de distribución de perfumería y cosmética/directora de distribución de perfumería y cosmética",
+  "ca": "director o directora de distribució de perfumeria i cosmètica",
+  "cerca": [
+   "director de distribució de perfumeria i cosmètica",
+   "directora de distribució de perfumeria i cosmètica"
+  ]
+ },
+ "24af7ff6-bd84-43a6-8cba-e60776f956f5": {
+  "en": "pharmaceutical goods distribution manager",
+  "es": "director de distribución de productos farmacéuticos/directora de distribución de productos farmacéuticos",
+  "ca": "director o directora de distribució de productes farmacèutics",
+  "cerca": [
+   "director de distribució de productes farmacèutics",
+   "directora de distribució de productes farmacèutics"
+  ]
+ },
+ "788a9895-a39a-4a83-be90-e006e2f8dce5": {
+  "en": "pipeline superintendent",
+  "es": "director de oleoducto o gasoducto/directora de oleoducto o gasoducto",
+  "ca": "director o directora d'oleoductes i gasoductes",
+  "cerca": [
+   "director d'oleoductes i gasoductes",
+   "directora d'oleoductes i gasoductes"
+  ]
+ },
+ "377865f0-c327-4599-8c7e-d428c6588edf": {
+  "en": "purchasing manager",
+  "es": "director de compras/directora de compras",
+  "ca": "director o directora de compres",
+  "cerca": [
+   "director de compres",
+   "directora de compres",
+   "cap de compres"
+  ]
+ },
+ "98ad0008-13d9-4e9b-94bf-4f4a5faae764": {
+  "en": "rail operations manager",
+  "es": "director de operaciones ferroviarias/directora de operaciones ferroviarias",
+  "ca": "director o directora d'operacions ferroviàries",
+  "cerca": [
+   "director d'operacions ferroviàries",
+   "directora d'operacions ferroviàries"
+  ]
+ },
+ "b39a74a2-37fe-4fdc-ba8e-5bbbbdce2d89": {
+  "en": "railway station manager",
+  "es": "jefe de estación/jefa de estación",
+  "ca": "cap d'estació",
+  "cerca": [
+   "cap d'estació de ferrocarril"
+  ]
+ },
+ "9f12704c-5e6c-47b0-a866-3b92663e6a4b": {
+  "en": "resource manager",
+  "es": "director de recursos/directora de recursos",
+  "ca": "director o directora de recursos",
+  "cerca": [
+   "director de recursos",
+   "directora de recursos"
+  ]
+ },
+ "4ea620f2-5c75-49ee-85a0-b2fb6bbf3624": {
+  "en": "road operations manager",
+  "es": "director de operaciones en el sector del transporte por carretera/directora de operaciones en el sector del transporte por carretera",
+  "ca": "director o directora d'operacions de transport per carretera",
+  "cerca": [
+   "director d'operacions de transport per carretera",
+   "directora d'operacions de transport per carretera"
+  ]
+ },
+ "f56e33a3-01bb-46ba-98f4-d47aa242b983": {
+  "en": "road transport division manager",
+  "es": "director de división de transporte por carretera/directora de división de transporte por carretera",
+  "ca": "director o directora de divisió de transport per carretera",
+  "cerca": [
+   "director de divisió de transport per carretera",
+   "directora de divisió de transport per carretera"
+  ]
+ },
+ "72d1e9ca-294c-4349-90ed-f99541d447d0": {
+  "en": "specialised goods distribution manager",
+  "es": "director de distribución de mercancías especializadas/directora de distribución de mercancías especializadas",
+  "ca": "director o directora de distribució de mercaderies especialitzades",
+  "cerca": [
+   "director de distribució de mercaderies especialitzades",
+   "directora de distribució de mercaderies especialitzades"
+  ]
+ },
+ "e83bf81f-c1d0-48e1-8533-7d65be8007c5": {
+  "en": "sugar, chocolate and sugar confectionery distribution manager",
+  "es": "director de distribución de azúcar, chocolate y productos de confitería/directora de distribución de azúcar, chocolate y productos de confitería",
+  "ca": "director o directora de distribució de sucre, xocolata i productes de confiteria",
+  "cerca": [
+   "director de distribució de sucre, xocolata i productes de confiteria",
+   "directora de distribució de sucre, xocolata i productes de confiteria"
+  ]
+ },
+ "aacc3918-b5d3-484b-9480-5d29aa550d74": {
+  "en": "supply chain manager",
+  "es": "director de la cadena de suministro/directora de la cadena de suministro",
+  "ca": "director o directora de la cadena de subministrament",
+  "cerca": [
+   "director de la cadena de subministrament",
+   "directora de la cadena de subministrament"
+  ]
+ },
+ "13b12b2d-e223-46f5-a6c0-cb77fe37f03a": {
+  "en": "textile industry machinery distribution manager",
+  "es": "director de distribución de maquinaria para la industria textil/directora de distribución de maquinaria para la industria textil",
+  "ca": "director o directora de distribució de maquinària per a la indústria tèxtil",
+  "cerca": [
+   "director de distribució de maquinària per a la indústria tèxtil",
+   "directora de distribució de maquinària per a la indústria tèxtil"
+  ]
+ },
+ "53e61b71-60a3-4873-bc14-d6e28693818c": {
+  "en": "textiles, textile semi-finished and raw materials distribution manager",
+  "es": "director de distribución de textiles, productos textiles semielaborados y materias primas textiles/directora de distribución de textiles, productos textiles semielaborados y materias primas textiles",
+  "ca": "director o directora de distribució de tèxtils, productes tèxtils semielaborats i matèries primeres tèxtils",
+  "cerca": [
+   "director de distribució de tèxtils, productes tèxtils semielaborats i matèries primeres tèxtils",
+   "directora de distribució de tèxtils, productes tèxtils semielaborats i matèries primeres tèxtils"
+  ]
+ },
+ "61a61a3b-6fcd-4525-9f5c-0a1415a9a51f": {
+  "en": "tobacco products distribution manager",
+  "es": "director de distribución de productos del tabaco/directora de distribución de productos del tabaco",
+  "ca": "director o directora de distribució de productes del tabac",
+  "cerca": [
+   "director de distribució de productes del tabac",
+   "directora de distribució de productes del tabac"
+  ]
+ },
+ "2f5de1ab-eddf-4715-8193-e994912c22ea": {
+  "en": "warehouse manager",
+  "es": "jefe de almacén/jefa de almacén",
+  "ca": "cap de magatzem",
+  "cerca": [
+   "encarregat de magatzem",
+   "encarregada de magatzem"
+  ]
+ },
+ "9fcce643-276b-435f-aa94-4516c2414686": {
+  "en": "waste and scrap distribution manager",
+  "es": "director de distribución de residuos y chatarra/directora de distribución de residuos y chatarra",
+  "ca": "director o directora de distribució de residus i ferralla",
+  "cerca": [
+   "director de distribució de residus i ferralla",
+   "directora de distribució de residus i ferralla"
+  ]
+ },
+ "67aee472-533b-4569-a7a5-e7bc34b2cdce": {
+  "en": "watches and jewellery distribution manager",
+  "es": "director de distribución de joyería y relojería/directora de distribución de joyería y relojería",
+  "ca": "director o directora de distribució de joieria i rellotgeria",
+  "cerca": [
+   "director de distribució de joieria i rellotgeria",
+   "directora de distribució de joieria i rellotgeria"
+  ]
+ },
+ "49607371-2712-4b0a-8d7c-1b4bc22d9581": {
+  "en": "wood and construction materials distribution manager",
+  "es": "director de distribución de madera y materiales de construcción/directora de distribución de madera y materiales de construcción",
+  "ca": "director o directora de distribució de fusta i materials de construcció",
+  "cerca": [
+   "director de distribució de fusta i materials de construcció",
+   "directora de distribució de fusta i materials de construcció"
+  ]
+ },
+ "5fd2980e-22c4-4ace-a394-190c76f4f539": {
+  "en": "ICT documentation manager",
+  "es": "gestor de documentación de las TIC/gestora de documentación de las TIC",
+  "ca": "gestor o gestora de documentació de TIC",
+  "cerca": [
+   "gestor de documentació de TIC",
+   "gestora de documentació de TIC"
+  ]
+ },
+ "c90e5009-37f2-4dcd-aea2-362fc817bc98": {
+  "en": "ICT environmental manager",
+  "es": "gestor de proyectos de TIC medioambientales/gestora de proyectos de TIC medioambientales",
+  "ca": "gestor o gestora ambiental de TIC",
+  "cerca": [
+   "gestor ambiental de TIC",
+   "gestora ambiental de TIC"
+  ]
+ },
+ "810e5e67-acd5-499a-b307-cf5bea330859": {
+  "en": "ICT information and knowledge manager",
+  "es": "gestor de conocimientos e información sobre las TIC/gestora de conocimientos e información sobre las TIC",
+  "ca": "gestor o gestora d'informació i coneixement de TIC",
+  "cerca": [
+   "gestor d'informació i coneixement de TIC",
+   "gestora d'informació i coneixement de TIC"
+  ]
+ },
+ "f0ca39a8-1e30-487c-95f9-ef2d5e734adc": {
+  "en": "ICT operations manager",
+  "es": "gestor de operaciones de TIC/gestora de operaciones de TIC",
+  "ca": "gestor o gestora d'operacions de TIC",
+  "cerca": [
+   "gestor d'operacions de TIC",
+   "gestora d'operacions de TIC"
+  ]
+ },
+ "a79170ad-0b7b-4697-864f-1748359aa10a": {
+  "en": "ICT product manager",
+  "es": "jefe de producto de las TIC/jefa de producto de las TIC",
+  "ca": "cap de producte de TIC"
+ },
+ "8b6388a4-4904-471b-9331-d3b1211f5525": {
+  "en": "ICT project manager",
+  "es": "gestor de proyectos de TIC/gestora de proyectos de TIC",
+  "ca": "gestor o gestora de projectes de TIC",
+  "cerca": [
+   "gestor de projectes de TIC",
+   "gestora de projectes de TIC",
+   "cap de projectes informàtics"
+  ]
+ },
+ "e8bbc7fd-cfa2-406f-a664-57e5024cfbc5": {
+  "en": "ICT vendor relationship manager",
+  "es": "gestor de relaciones con los proveedores de TIC/gestora de relaciones con los proveedores de TIC",
+  "ca": "gestor o gestora de relacions amb proveïdors de TIC",
+  "cerca": [
+   "gestor de relacions amb proveïdors de TIC",
+   "gestora de relacions amb proveïdors de TIC"
+  ]
+ },
+ "e297ec12-4712-40a4-ad98-ba004cacb205": {
+  "en": "chief data officer",
+  "es": "director de datos/directora de datos",
+  "ca": "director o directora de dades",
+  "cerca": [
+   "director de dades",
+   "directora de dades"
+  ]
+ },
+ "82f90e87-de92-4678-adae-61d3e5f7e1e4": {
+  "en": "chief information officer",
+  "es": "director de sistemas de información/directora de sistemas de información",
+  "ca": "director o directora de sistemes d'informació",
+  "cerca": [
+   "director de sistemes d'informació",
+   "directora de sistemes d'informació",
+   "director d'informàtica",
+   "directora d'informàtica"
+  ]
+ },
+ "7b1b5da8-573a-49bb-a38e-68725a949f4f": {
+  "en": "chief technology officer",
+  "es": "director de tecnología/directora de tecnología",
+  "ca": "director o directora de tecnologia",
+  "cerca": [
+   "director de tecnologia",
+   "directora de tecnologia"
+  ]
+ },
+ "719f101d-1866-49d3-8d5c-2256f606a8b9": {
+  "en": "digital transformation manager",
+  "es": "gestor de la transformación digital/gestora de la transformación digital",
+  "ca": "gestor o gestora de la transformació digital",
+  "cerca": [
+   "gestor de la transformació digital",
+   "gestora de la transformació digital"
+  ]
+ },
+ "f31f487b-4ce2-40f3-90e8-7d0011b4ef1d": {
+  "en": "software manager",
+  "es": "gestor de software/gestora de software",
+  "ca": "gestor o gestora de programari",
+  "cerca": [
+   "gestor de programari",
+   "gestora de programari"
+  ]
+ },
+ "3ce4691e-ecea-4278-939e-b89ab01087b8": {
+  "en": "telecommunications manager",
+  "es": "gestor de telecomunicaciones/gestora de telecomunicaciones",
+  "ca": "gestor o gestora de telecomunicacions",
+  "cerca": [
+   "gestor de telecomunicacions",
+   "gestora de telecomunicacions"
+  ]
+ },
+ "526ba8e1-fc71-4657-8d27-52f03e8ca81d": {
+  "en": "child care coordinator",
+  "es": "coordinador de guardería/coordinadora de guardería",
+  "ca": "coordinador o coordinadora de llar d'infants",
+  "cerca": [
+   "coordinador de llar d'infants",
+   "coordinadora de llar d'infants",
+   "coordinador de guarderia",
+   "coordinadora de guarderia"
+  ]
+ },
+ "fa6bd9e9-9631-4abe-b2f8-fad7bf8a819d": {
+  "en": "child day care centre manager",
+  "es": "director de guardería/directora de guardería",
+  "ca": "director o directora de llar d'infants",
+  "cerca": [
+   "director de llar d'infants",
+   "directora de llar d'infants",
+   "director de guarderia",
+   "directora de guarderia"
+  ]
+ },
+ "c269387f-a652-4880-860a-e91ef105bfb7": {
+  "en": "nursery school head teacher",
+  "es": "director de centro de educación preescolar/directora de centro de educación preescolar",
+  "ca": "director o directora de centre d'educació infantil",
+  "cerca": [
+   "director de centre d'educació infantil",
+   "directora de centre d'educació infantil",
+   "director d'escola bressol",
+   "directora d'escola bressol"
+  ]
+ },
+ "ef909843-97c6-4c48-8038-2e7aefdfcad5": {
+  "en": "clinical informatics manager",
+  "es": "responsable de servicios informáticos en centros de salud",
+  "ca": "responsable de serveis informàtics en centres de salut"
+ },
+ "4a29eab1-5f02-4723-a863-e2d5a0614dfa": {
+  "en": "healthcare institution manager",
+  "es": "director gerente de centros sanitarios/directora gerente de centros sanitarios",
+  "ca": "director o directora gerent de centres sanitaris",
+  "cerca": [
+   "director gerent de centres sanitaris",
+   "directora gerent de centres sanitaris",
+   "gerent d'hospital"
+  ]
+ },
+ "eea2b5c6-48d1-4612-957e-585783b3c7bb": {
+  "en": "elderly home manager",
+  "es": "director de residencia de personas mayores/directora de residencia de personas mayores",
+  "ca": "director o directora de residència de gent gran",
+  "cerca": [
+   "director de residència de gent gran",
+   "directora de residència de gent gran"
+  ]
+ },
+ "5cff1eee-9027-4064-8a26-35b1877e4eb3": {
+  "en": "public housing manager",
+  "es": "director de servicios sociales de vivienda/directora de servicios sociales de vivienda",
+  "ca": "director o directora de serveis socials d'habitatge",
+  "cerca": [
+   "director de serveis socials d'habitatge",
+   "directora de serveis socials d'habitatge"
+  ]
+ },
+ "c18fddf5-cfc4-4f9c-94d6-86608faaa1dd": {
+  "en": "social services manager",
+  "es": "director de servicios sociales/directora de servicios sociales",
+  "ca": "director o directora de serveis socials",
+  "cerca": [
+   "director de serveis socials",
+   "directora de serveis socials"
+  ]
+ },
+ "f5576c5b-8d03-4a3d-9cb7-b8c4ac07a7ef": {
+  "en": "youth centre manager",
+  "es": "director de centros y residencias infantiles y juveniles/directora de centros y residencias infantiles y juveniles",
+  "ca": "director o directora de centres i residències per a infants i joves",
+  "cerca": [
+   "director de centres i residències per a infants i joves",
+   "directora de centres i residències per a infants i joves",
+   "director de casal de joves",
+   "directora de casal de joves"
+  ]
+ },
+ "a79e7622-2307-44e2-94cc-d1ff1caf655a": {
+  "en": "youth programme director",
+  "es": "director de programas y políticas de atención a la juventud/directora de programas y políticas de atención a la juventud",
+  "ca": "director o directora de programes i polítiques de joventut",
+  "cerca": [
+   "director de programes i polítiques de joventut",
+   "directora de programes i polítiques de joventut"
+  ]
+ },
+ "e4ad2547-9188-4fbd-897a-c91b3c097779": {
+  "en": "dean of faculty",
+  "es": "decano de facultad/decana de facultad",
+  "ca": "degà o degana de facultat",
+  "cerca": [
+   "degà de facultat",
+   "degana de facultat"
+  ]
+ },
+ "2b7d34db-11b6-4c10-b227-3917752e28ac": {
+  "en": "deputy head teacher",
+  "es": "subdirector de centro educativo/subdirectora de centro educativo",
+  "ca": "sotsdirector o sotsdirectora de centre educatiu",
+  "cerca": [
+   "sotsdirector de centre educatiu",
+   "sotsdirectora de centre educatiu"
+  ]
+ },
+ "d23f4d59-2bea-4bd8-bcdb-5e23b1c50552": {
+  "en": "education programme coordinator",
+  "es": "coordinador de programación educativa/coordinadora de programación educativa",
+  "ca": "coordinador o coordinadora de programació educativa",
+  "cerca": [
+   "coordinador de programació educativa",
+   "coordinadora de programació educativa"
+  ]
+ },
+ "2c1ed9dd-9799-4882-8bfa-40b841f7d4a1": {
+  "en": "further education principal",
+  "es": "director de centro de enseñanza posobligatoria/directora de centro de enseñanza posobligatoria",
+  "ca": "director o directora de centre d'ensenyament postobligatori",
+  "cerca": [
+   "director de centre d'ensenyament postobligatori",
+   "directora de centre d'ensenyament postobligatori"
+  ]
+ },
+ "01649ae9-22ee-4dba-83a8-3a2c51fbbe95": {
+  "en": "head of higher education institutions",
+  "es": "director de instituciones de enseñanza superior/directora de instituciones de enseñanza superior",
+  "ca": "director o directora d'institució d'ensenyament superior",
+  "cerca": [
+   "director d'institució d'ensenyament superior",
+   "directora d'institució d'ensenyament superior",
+   "rector",
+   "rectora"
+  ]
+ },
+ "e1587bbb-2d4e-4726-839a-7f4895c440e7": {
+  "en": "headteacher",
+  "es": "director de centro educativo/directora de centro educativo",
+  "ca": "director o directora de centre educatiu",
+  "cerca": [
+   "director de centre educatiu",
+   "directora de centre educatiu",
+   "director d'escola",
+   "directora d'escola"
+  ]
+ },
+ "c9d89e09-d57f-4980-9164-880e60711e97": {
+  "en": "primary school head teacher",
+  "es": "director de escuela primaria/directora de escuela primaria",
+  "ca": "director o directora d'escola de primària",
+  "cerca": [
+   "director d'escola de primària",
+   "directora d'escola de primària"
+  ]
+ },
+ "d37cc820-15f5-4a81-88db-af48b0ee6a32": {
+  "en": "secondary school department head",
+  "es": "jefe de departamento de centro de enseñanza secundaria/jefa de departamento de centro de enseñanza secundaria",
+  "ca": "cap de departament de centre d'ensenyament secundari",
+  "cerca": [
+   "cap de departament d'institut"
+  ]
+ },
+ "53db8c0d-7aed-47aa-a339-eb9d485d25dc": {
+  "en": "secondary school head teacher",
+  "es": "director de centro de enseñanza secundaria/directora de centro de enseñanza secundaria",
+  "ca": "director o directora de centre d'ensenyament secundari",
+  "cerca": [
+   "director de centre d'ensenyament secundari",
+   "directora de centre d'ensenyament secundari",
+   "director d'institut",
+   "directora d'institut"
+  ]
+ },
+ "13e30c08-8834-4e4f-b6f9-89fffed4e310": {
+  "en": "special educational needs head teacher",
+  "es": "director de centro de educación especial/directora de centro de educación especial",
+  "ca": "director o directora de centre d'educació especial",
+  "cerca": [
+   "director de centre d'educació especial",
+   "directora de centre d'educació especial"
+  ]
+ },
+ "34852729-a2f6-4063-aa90-18b3d16754f7": {
+  "en": "university department head",
+  "es": "jefe de departamento universitario/jefa de departamento universitario",
+  "ca": "cap de departament universitari"
+ },
+ "754ce08f-b4d9-4b9c-b9d2-06f15258a3ce": {
+  "en": "bank manager",
+  "es": "director de entidad bancaria/directora de entidad bancaria",
+  "ca": "director o directora d'entitat bancària",
+  "cerca": [
+   "director d'entitat bancària",
+   "directora d'entitat bancària",
+   "director de banc",
+   "directora de banc"
+  ]
+ },
+ "d0e85fe6-78e3-4218-b21a-99b75438b775": {
+  "en": "brokerage firm director",
+  "es": "director de correduría de bolsa/directora de correduría de bolsa",
+  "ca": "director o directora d'agència de valors",
+  "cerca": [
+   "director d'agència de valors",
+   "directora d'agència de valors"
+  ]
+ },
+ "45a28fe1-30a4-4175-af19-e451ada60858": {
+  "en": "credit union manager",
+  "es": "director de cooperativa de crédito/directora de cooperativa de crédito",
+  "ca": "director o directora de cooperativa de crèdit",
+  "cerca": [
+   "director de cooperativa de crèdit",
+   "directora de cooperativa de crèdit"
+  ]
+ },
+ "594170bc-5663-40b0-97ef-c9f1ad51b2a0": {
+  "en": "insurance agency manager",
+  "es": "director de agencia de seguros/directora de agencia de seguros",
+  "ca": "director o directora d'agència d'assegurances",
+  "cerca": [
+   "director d'agència d'assegurances",
+   "directora d'agència d'assegurances"
+  ]
+ },
+ "942211c1-b534-4a14-ae85-38ea44c2d14b": {
+  "en": "insurance claims manager",
+  "es": "gerente de reclamaciones de seguros",
+  "ca": "gerent de sinistres d'assegurances",
+  "cerca": [
+   "cap de sinistres"
+  ]
+ },
+ "ceda53cd-3f1f-425b-bd1b-c4fa17254680": {
+  "en": "pension scheme manager",
+  "es": "gestor de planes de pensiones/gestora de planes de pensiones",
+  "ca": "gestor o gestora de plans de pensions",
+  "cerca": [
+   "gestor de plans de pensions",
+   "gestora de plans de pensions"
+  ]
+ },
+ "44ec4c04-c2d4-4b92-bb27-e56f5b096d97": {
+  "en": "airside safety manager",
+  "es": "director de seguridad en la zona de operaciones aéreas/directora de seguridad en la zona de operaciones aéreas",
+  "ca": "director o directora de seguretat a la zona d'operacions aèries",
+  "cerca": [
+   "director de seguretat a la zona d'operacions aèries",
+   "directora de seguretat a la zona d'operacions aèries"
+  ]
+ },
+ "cfda19c9-c7e1-497d-a18b-66e29c773745": {
+  "en": "airspace manager",
+  "es": "gestor del espacio aéreo/gestora del espacio aéreo",
+  "ca": "gestor o gestora de l'espai aeri",
+  "cerca": [
+   "gestor de l'espai aeri",
+   "gestora de l'espai aeri"
+  ]
+ },
+ "db4f28ff-c208-4830-ab8b-4b07776db134": {
+  "en": "artistic director",
+  "es": "director de programación artística o cultural/directora de programación artística o cultural",
+  "ca": "director artístic o directora artística",
+  "cerca": [
+   "director artístic",
+   "directora artística",
+   "director de programació cultural",
+   "directora de programació cultural"
+  ]
+ },
+ "2f8acdc5-76f5-498b-9818-df075e324eaa": {
+  "en": "aviation communications and frequency coordination manager",
+  "es": "director de coordinación de frecuencias y comunicaciones aeronáuticas/directora de coordinación de frecuencias y comunicaciones aeronáuticas",
+  "ca": "director o directora de coordinació de freqüències i comunicacions aeronàutiques",
+  "cerca": [
+   "director de coordinació de freqüències i comunicacions aeronàutiques",
+   "directora de coordinació de freqüències i comunicacions aeronàutiques"
+  ]
+ },
+ "8c8ec7a2-adbb-4d1a-9a56-a7048d66c00b": {
+  "en": "aviation surveillance and code coordination manager",
+  "es": "director de vigilancia de aeronavegabilidad y coordinación de códigos/directora de vigilancia de aeronavegabilidad y coordinación de códigos",
+  "ca": "director o directora de vigilància aeronàutica i coordinació de codis",
+  "cerca": [
+   "director de vigilància aeronàutica i coordinació de codis",
+   "directora de vigilància aeronàutica i coordinació de codis"
+  ]
+ },
+ "e2ad6d3e-1736-466b-a2bf-9823f683c8ab": {
+  "en": "book publisher",
+  "es": "editor jefe/editora jefa",
+  "ca": "editor o editora de llibres",
+  "cerca": [
+   "editor de llibres",
+   "editora de llibres",
+   "editor",
+   "editora"
+  ]
+ },
+ "a05d0a6d-7b60-445a-8dcb-282c7d5a6852": {
+  "en": "chief fire officer",
+  "es": "Jefe del cuerpo de bomberos/jefa del cuerpo de bomberos",
+  "ca": "cap del cos de bombers",
+  "cerca": [
+   "cap de bombers"
+  ]
+ },
+ "2c8a4b72-21f4-4ab1-9dbd-1cae779211b7": {
+  "en": "commercial art gallery manager",
+  "es": "director de galería de arte/directora de galería de arte",
+  "ca": "director o directora de galeria d'art",
+  "cerca": [
+   "director de galeria d'art",
+   "directora de galeria d'art",
+   "galerista"
+  ]
+ },
+ "6db9eeae-aef5-4f56-913d-4650e4c720c6": {
+  "en": "correctional services manager",
+  "es": "director de servicios penitenciarios/directora de servicios penitenciarios",
+  "ca": "director o directora de serveis penitenciaris",
+  "cerca": [
+   "director de serveis penitenciaris",
+   "directora de serveis penitenciaris",
+   "director de presó",
+   "directora de presó"
+  ]
+ },
+ "3f6fc9db-18c1-45e8-819e-baf7b6cfe372": {
+  "en": "court administrator",
+  "es": "letrado de la Administración de Justicia/letrada de la Administración de Justicia",
+  "ca": "lletrat o lletrada de l'Administració de justícia",
+  "cerca": [
+   "lletrat de l'Administració de justícia",
+   "lletrada de l'Administració de justícia",
+   "secretari judicial",
+   "secretària judicial"
+  ]
+ },
+ "ef5b17a5-3ca8-4965-bd3d-61c4aca490d1": {
+  "en": "document management officer",
+  "es": "encargado de la gestión de documentos/encargada de la gestión de documentos",
+  "ca": "encarregat o encarregada de la gestió de documents",
+  "cerca": [
+   "encarregat de la gestió de documents",
+   "encarregada de la gestió de documents",
+   "gestor documental",
+   "gestora documental"
+  ]
+ },
+ "a005f8a2-2d8a-433e-8d89-13575f822fd4": {
+  "en": "energy manager",
+  "es": "director de eficiencia energética/directora de eficiencia energética",
+  "ca": "director o directora d'eficiència energètica",
+  "cerca": [
+   "director d'eficiència energètica",
+   "directora d'eficiència energètica",
+   "gestor energètic",
+   "gestora energètica"
+  ]
+ },
+ "4b214899-ed00-4156-b269-a23df0fb1093": {
+  "en": "environmental protection manager",
+  "es": "director de protección del medio ambiente/directora de protección del medioambiente",
+  "ca": "director o directora de protecció del medi ambient",
+  "cerca": [
+   "director de protecció del medi ambient",
+   "directora de protecció del medi ambient"
+  ]
+ },
+ "db4057de-0c5a-4f68-8f81-2c0765978afb": {
+  "en": "front of house manager",
+  "es": "responsable de recepción y acogida del público",
+  "ca": "responsable de recepció i acollida del públic",
+  "cerca": [
+   "cap de sala"
+  ]
+ },
+ "7d7ea936-a1c6-499d-9aa7-054e943b019b": {
+  "en": "interpretation agency manager",
+  "es": "director de agencia de interpretación/directora de agencia de interpretación",
+  "ca": "director o directora d'agència d'interpretació",
+  "cerca": [
+   "director d'agència d'interpretació",
+   "directora d'agència d'interpretació"
+  ]
+ },
+ "d2ff134e-b41a-4fa3-aceb-1b9f5f5cf015": {
+  "en": "legal service manager",
+  "es": "director del servicio jurídico/directora del servicio jurídico",
+  "ca": "director o directora del servei jurídic",
+  "cerca": [
+   "director del servei jurídic",
+   "directora del servei jurídic",
+   "director d'assessoria jurídica",
+   "directora d'assessoria jurídica"
+  ]
+ },
+ "24d39e12-e104-49d3-8224-8b7a5f9b99d1": {
+  "en": "library manager",
+  "es": "director de biblioteca/directora de biblioteca",
+  "ca": "director o directora de biblioteca",
+  "cerca": [
+   "director de biblioteca",
+   "directora de biblioteca"
+  ]
+ },
+ "f4de7e28-ca67-46cd-b760-30e02b3aa83b": {
+  "en": "medical laboratory manager",
+  "es": "director del departamento de laboratorio médico/directora del departamento de laboratorio médico",
+  "ca": "director o directora del departament de laboratori clínic",
+  "cerca": [
+   "director del departament de laboratori clínic",
+   "directora del departament de laboratori clínic"
+  ]
+ },
+ "cc937d5f-4072-4fe7-bc23-2c9a465b8754": {
+  "en": "museum director",
+  "es": "director de museo/directora de museo",
+  "ca": "director o directora de museu",
+  "cerca": [
+   "director de museu",
+   "directora de museu"
+  ]
+ },
+ "aab8009a-5759-4f52-8865-6cc657b1f099": {
+  "en": "publications coordinator",
+  "es": "coordinador de publicaciones/coordinadora de publicaciones",
+  "ca": "coordinador o coordinadora de publicacions",
+  "cerca": [
+   "coordinador de publicacions",
+   "coordinadora de publicacions"
+  ]
+ },
+ "64b136da-aedf-48a2-96a0-72eb850bfcd0": {
+  "en": "rescue centre manager",
+  "es": "director de centro de salvamento/directora de centro de salvamento",
+  "ca": "director o directora de centre de salvament",
+  "cerca": [
+   "director de centre de salvament",
+   "directora de centre de salvament"
+  ]
+ },
+ "bcc2c1db-f969-4355-bebf-4878ff6c2a94": {
+  "en": "service manager",
+  "es": "director de servicios para los clientes/directora de servicios para los clientes",
+  "ca": "director o directora de serveis a la clientela",
+  "cerca": [
+   "director de serveis a la clientela",
+   "directora de serveis a la clientela",
+   "director d'atenció al client",
+   "directora d'atenció al client"
+  ]
+ },
+ "20e39113-05f5-4184-94e2-f5e8e8c8d2ea": {
+  "en": "sport administrator",
+  "es": "gestor de actividades deportivas/gestora de actividades deportivas",
+  "ca": "gestor o gestora d'activitats esportives",
+  "cerca": [
+   "gestor d'activitats esportives",
+   "gestora d'activitats esportives",
+   "gestor esportiu",
+   "gestora esportiva"
+  ]
+ },
+ "83588a0e-b63d-4483-a884-06f1e3a1a4be": {
+  "en": "translation agency manager",
+  "es": "director de agencia de traducción/directora de agencia de traducción",
+  "ca": "director o directora d'agència de traducció",
+  "cerca": [
+   "director d'agència de traducció",
+   "directora d'agència de traducció"
+  ]
+ },
+ "53cdd34e-22f2-41bd-b3c7-de22bf9bbcae": {
+  "en": "accommodation manager",
+  "es": "director de establecimiento de hostelería/directora de establecimiento de hostelería",
+  "ca": "director o directora d'establiment d'allotjament",
+  "cerca": [
+   "director d'establiment d'allotjament",
+   "directora d'establiment d'allotjament",
+   "director d'hotel",
+   "directora d'hotel"
+  ]
+ },
+ "4887c8a5-35d3-44c3-be69-346027e485f0": {
+  "en": "hospitality entertainment manager",
+  "es": "director de animación turística/directora de animación turística",
+  "ca": "director o directora d'animació turística",
+  "cerca": [
+   "director d'animació turística",
+   "directora d'animació turística"
+  ]
+ },
+ "02e19186-458f-40eb-9e78-31c656d12ac7": {
+  "en": "rooms division manager",
+  "es": "director del área de alojamiento/directora del área de alojamiento",
+  "ca": "director o directora de l'àrea d'allotjament",
+  "cerca": [
+   "director de l'àrea d'allotjament",
+   "directora de l'àrea d'allotjament"
+  ]
+ },
+ "d5eb6150-bbff-4a9c-9d0c-21eab4dbe2b6": {
+  "en": "restaurant manager",
+  "es": "director de restaurante/directora de restaurante",
+  "ca": "director o directora de restaurant",
+  "cerca": [
+   "director de restaurant",
+   "directora de restaurant",
+   "gerent de restaurant",
+   "encarregat de restaurant",
+   "encarregada de restaurant"
+  ]
+ },
+ "87fd9791-0922-4da0-a984-f518aadf85ec": {
+  "en": "ammunition shop manager",
+  "es": "gerente de armería",
+  "ca": "gerent d'armeria"
+ },
+ "60528794-1a68-4440-a141-2df011be98be": {
+  "en": "antique shop manager",
+  "es": "gerente de tienda de antigüedades",
+  "ca": "gerent de botiga d'antiguitats"
+ },
+ "463a687a-c7e9-469a-bb38-dcdfe1e7e35f": {
+  "en": "audio and video equipment shop manager",
+  "es": "gerente de tienda de equipos de audio y vídeo",
+  "ca": "gerent de botiga d'equips d'àudio i vídeo"
+ },
+ "03b55cb5-9735-4582-8e20-2b1cb76635cb": {
+  "en": "audiology equipment shop manager",
+  "es": "gerente de tienda de equipos de audiología",
+  "ca": "gerent de botiga d'equips d'audiologia",
+  "cerca": [
+   "gerent de centre auditiu"
+  ]
+ },
+ "2afdf635-3cdb-4914-ab61-5dd7d7d46792": {
+  "en": "bakery shop manager",
+  "es": "gerente de panadería",
+  "ca": "gerent de fleca",
+  "cerca": [
+   "gerent de forn de pa"
+  ]
+ },
+ "f2f4ed8f-c9d3-47e4-8f72-a30739bcea2b": {
+  "en": "beverages shop manager",
+  "es": "gerente de tienda de bebidas",
+  "ca": "gerent de botiga de begudes",
+  "cerca": [
+   "gerent de celler"
+  ]
+ },
+ "eda6cb5e-c27a-4661-b536-eadeb387dee3": {
+  "en": "bicycle shop manager",
+  "es": "gerente de tienda de bicicletas",
+  "ca": "gerent de botiga de bicicletes"
+ },
+ "97467934-a220-41ca-96df-36fc85258c47": {
+  "en": "bookshop manager",
+  "es": "gerente de librería",
+  "ca": "gerent de llibreria"
+ },
+ "3a8ac6cd-b59a-4b93-b071-0324e895b8e4": {
+  "en": "building materials shop manager",
+  "es": "gerente de tienda de materiales de construcción",
+  "ca": "gerent de botiga de materials de construcció"
+ },
+ "980c52f3-0054-45b1-a6f1-20ee8a1e8b9e": {
+  "en": "clothing shop manager",
+  "es": "gerente de tienda de ropa",
+  "ca": "gerent de botiga de roba"
+ },
+ "d8e5410b-5199-403f-8cbd-d32efb17a296": {
+  "en": "computer shop manager",
+  "es": "gerente de tienda de ordenadores",
+  "ca": "gerent de botiga d'ordinadors",
+  "cerca": [
+   "gerent de botiga d'informàtica"
+  ]
+ },
+ "691c86d9-d88f-440f-b885-7ed9726f782c": {
+  "en": "computer software and multimedia shop manager",
+  "es": "gerente de tienda de software y multimedia",
+  "ca": "gerent de botiga de programari i multimèdia"
+ },
+ "e1c9b304-2784-48e7-b7e8-089867743bbf": {
+  "en": "confectionery shop manager",
+  "es": "Gerente de tienda de confitería y golosinas",
+  "ca": "gerent de botiga de confiteria i llaminadures",
+  "cerca": [
+   "gerent de botiga de llaminadures"
+  ]
+ },
+ "d4dd502d-9407-456c-a54a-b733fc9cf68b": {
+  "en": "cosmetics and perfume shop manager",
+  "es": "Gerente de tienda de cosmética y perfumería",
+  "ca": "gerent de botiga de cosmètica i perfumeria",
+  "cerca": [
+   "gerent de perfumeria"
+  ]
+ },
+ "b66eb697-e65d-4bbb-b51c-d847f6875f1a": {
+  "en": "craft shop manager",
+  "es": "Gerente de tienda de artesanía",
+  "ca": "gerent de botiga d'artesania"
+ },
+ "acf28133-525f-4838-9248-d852e28b8f98": {
+  "en": "delicatessen shop manager",
+  "es": "gerente de tienda de delicatesen",
+  "ca": "gerent de botiga de productes selectes",
+  "cerca": [
+   "gerent de botiga gurmet"
+  ]
+ },
+ "7dec82e0-3bfc-4c48-812d-c2095bfe05bb": {
+  "en": "department store manager",
+  "es": "director de grandes almacenes/directora de grandes almacenes",
+  "ca": "director o directora de grans magatzems",
+  "cerca": [
+   "director de grans magatzems",
+   "directora de grans magatzems"
+  ]
+ },
+ "19c2acbf-766c-4728-b960-b91252a95fd1": {
+  "en": "domestic appliances shop manager",
+  "es": "gerente de tienda de electrodomésticos",
+  "ca": "gerent de botiga d'electrodomèstics"
+ },
+ "d871af8b-f6d7-4377-b609-d422afe3b5de": {
+  "en": "drugstore manager",
+  "es": "gerente de tienda de conveniencia",
+  "ca": "gerent de drogueria",
+  "cerca": [
+   "gerent de botiga de conveniència"
+  ]
+ },
+ "f88fb9dd-5a46-4086-a284-b1992174e55c": {
+  "en": "eyewear and optical equipment shop manager",
+  "es": "gerente de óptica",
+  "ca": "gerent d'òptica"
+ },
+ "3c1041c1-7a20-41fd-8cb2-529d7f671226": {
+  "en": "fish and seafood shop manager",
+  "es": "gerente de pescadería",
+  "ca": "gerent de peixateria"
+ },
+ "664f7498-8e4b-48f8-9fe2-436a692f1204": {
+  "en": "floor and wall coverings shop manager",
+  "es": "gerente de tienda de revestimientos de suelos y paredes",
+  "ca": "gerent de botiga de paviments i revestiments"
+ },
+ "e7f6e98a-cef5-41be-b65c-70cf1feed11d": {
+  "en": "flower and garden shop manager",
+  "es": "gerente de floristería y tienda de jardinería",
+  "ca": "gerent de floristeria i centre de jardineria",
+  "cerca": [
+   "gerent de floristeria",
+   "gerent de centre de jardineria"
+  ]
+ },
+ "79874366-6ec2-4601-aceb-9dbb8e68d015": {
+  "en": "fruit and vegetables shop manager",
+  "es": "gerente de tienda de frutas y verduras",
+  "ca": "gerent de fruiteria",
+  "cerca": [
+   "gerent de botiga de fruita i verdura"
+  ]
+ },
+ "f07aab15-c7e8-49a4-a8dd-221d9cf3a925": {
+  "en": "fuel station manager",
+  "es": "gerente de gasolinera",
+  "ca": "gerent de gasolinera",
+  "cerca": [
+   "gerent d'estació de servei"
+  ]
+ },
+ "75fb7771-0403-4116-9c01-9c5717bec600": {
+  "en": "furniture shop manager",
+  "es": "gerente de tienda de muebles",
+  "ca": "gerent de botiga de mobles"
+ },
+ "574f46e2-e48d-4cde-a7b1-877004ea4c52": {
+  "en": "hardware and paint shop manager",
+  "es": "gerente de tienda de ferretería y pintura",
+  "ca": "gerent de ferreteria i botiga de pintures",
+  "cerca": [
+   "gerent de ferreteria"
+  ]
+ },
+ "47b747bb-5bbf-40d5-aa3e-8d4a79238502": {
+  "en": "jewellery and watches shop manager",
+  "es": "gerente de joyería y relojería",
+  "ca": "gerent de joieria i rellotgeria"
+ },
+ "814205e9-8bd1-4653-bdbc-fd2f9e9a8225": {
+  "en": "kitchen and bathroom shop manager",
+  "es": "gerente de tienda de cocinas y baños",
+  "ca": "gerent de botiga de cuines i banys"
+ },
+ "5779aa3b-b32f-42f7-9581-ef5ce2092621": {
+  "en": "meat and meat products shop manager",
+  "es": "gerente de carnicería y tienda de productos cárnicos",
+  "ca": "gerent de carnisseria",
+  "cerca": [
+   "gerent de xarcuteria"
+  ]
+ },
+ "1b3e150f-8ec1-47e2-a2ef-d02632efe0d5": {
+  "en": "medical goods shop manager",
+  "es": "gerente de farmacia y tienda de productos médicos",
+  "ca": "gerent de botiga de productes mèdics",
+  "cerca": [
+   "gerent de parafarmàcia"
+  ]
+ },
+ "b21b5952-1658-44f8-b719-e5be7fb39866": {
+  "en": "motor vehicle shop manager",
+  "es": "gerente de concesionario de vehículos de motor",
+  "ca": "gerent de concessionari de vehicles de motor",
+  "cerca": [
+   "gerent de concessionari"
+  ]
+ },
+ "7f0b46be-8b7a-4675-987d-89a8a7193730": {
+  "en": "music and video shop manager",
+  "es": "gerente de tienda de música y vídeo",
+  "ca": "gerent de botiga de música i vídeo"
+ },
+ "8bbac392-3d62-4c46-a56e-3f244fdda216": {
+  "en": "orthopaedic supply shop manager",
+  "es": "gerente de tienda de productos ortopédicos",
+  "ca": "gerent de botiga de productes ortopèdics",
+  "cerca": [
+   "gerent d'ortopèdia"
+  ]
+ },
+ "5f770d3d-5c42-4c22-bc06-23bebd182a37": {
+  "en": "pet and pet food shop manager",
+  "es": "gerente de tienda de mascotas y de alimentos para mascotas",
+  "ca": "gerent de botiga d'animals i de menjar per a animals",
+  "cerca": [
+   "gerent de botiga de mascotes"
+  ]
+ },
+ "6e8917c8-d883-4475-954c-ec241215ca18": {
+  "en": "photography shop manager",
+  "es": "gerente de tienda de fotografía",
+  "ca": "gerent de botiga de fotografia"
+ },
+ "98f9909b-016d-4c62-90ae-893b0cbabbca": {
+  "en": "press and stationery shop manager",
+  "es": "gerente de tienda de prensa y papelería",
+  "ca": "gerent de botiga de premsa i papereria",
+  "cerca": [
+   "gerent de papereria"
+  ]
+ },
+ "a79d9e58-36be-4e67-a4db-ea6c8ff445fc": {
+  "en": "retail department manager",
+  "es": "responsable de sección de un comercio",
+  "ca": "responsable de secció d'un comerç",
+  "cerca": [
+   "cap de secció"
+  ]
+ },
+ "2eac08c2-a81a-46fc-8d75-eb0e0f3e0f6d": {
+  "en": "sales account manager",
+  "es": "director de ventas y de cuentas de clientes/directora de ventas y de cuentas de clientes",
+  "ca": "director o directora de vendes i comptes de clients",
+  "cerca": [
+   "director de vendes i comptes de clients",
+   "directora de vendes i comptes de clients",
+   "gestor de comptes",
+   "gestora de comptes"
+  ]
+ },
+ "f70e5875-df7e-40be-a315-3ac1c9d36d64": {
+  "en": "second-hand shop manager",
+  "es": "gerente de tienda de artículos de segunda mano",
+  "ca": "gerent de botiga de segona mà"
+ },
+ "0249b723-1d20-4ff9-8623-d20b98d0b4a4": {
+  "en": "shoe and leather accessories shop manager",
+  "es": "gerente de tienda de calzado y accesorios de piel",
+  "ca": "gerent de botiga de calçat i complements de pell",
+  "cerca": [
+   "gerent de sabateria"
+  ]
+ },
+ "9e81adde-9983-44fa-b74b-c548d0dbfbdd": {
+  "en": "shop manager",
+  "es": "gerente de tienda",
+  "ca": "gerent de botiga",
+  "cerca": [
+   "encarregat de botiga",
+   "encarregada de botiga"
+  ]
+ },
+ "9703fe09-51fd-4d00-a2a1-99ba809521ac": {
+  "en": "sporting and outdoor accessories shop manager",
+  "es": "gerente de tienda de artículos deportivos y para actividades al aire libre",
+  "ca": "gerent de botiga d'articles esportius i d'activitats a l'aire lliure"
+ },
+ "b7744a45-a4ce-4037-b679-3d2377e17f31": {
+  "en": "supermarket manager",
+  "es": "gerente de supermercado",
+  "ca": "gerent de supermercat",
+  "cerca": [
+   "encarregat de supermercat",
+   "encarregada de supermercat"
+  ]
+ },
+ "0c849f7b-fa3b-4faf-8501-0e50cd200ba1": {
+  "en": "telecommunication equipment shop manager",
+  "es": "gerente de tienda de telefonía y comunicaciones",
+  "ca": "gerent de botiga de telefonia i comunicacions"
+ },
+ "9beeb1f0-5aca-4bde-bae9-c74ddb94fac3": {
+  "en": "textile shop manager",
+  "es": "gerente de tienda de tejidos",
+  "ca": "gerent de botiga de teixits"
+ },
+ "00913533-5237-4870-9003-d1cb806603c9": {
+  "en": "tobacco shop manager",
+  "es": "gerente de tienda de tabaco",
+  "ca": "gerent de botiga de tabac",
+  "cerca": [
+   "gerent d'estanc",
+   "estanquer",
+   "estanquera"
+  ]
+ },
+ "2ce45b9f-ebfb-4105-8e12-690ba2bf00aa": {
+  "en": "toys and games shop manager",
+  "es": "gerente de tienda de juegos y juguetes",
+  "ca": "gerent de botiga de jocs i joguines",
+  "cerca": [
+   "gerent de jogueteria"
+  ]
+ },
+ "3a4c4e33-ee34-4abe-ba5c-26f9037d292f": {
+  "en": "trade regional manager",
+  "es": "director comercial regional/directora comercial regional",
+  "ca": "director o directora comercial regional",
+  "cerca": [
+   "director comercial regional",
+   "directora comercial regional"
+  ]
+ },
+ "33e3a746-f209-4a1a-96df-301505531cb2": {
+  "en": "beauty salon manager",
+  "es": "director de salón de belleza/directora de salón de belleza",
+  "ca": "director o directora de saló de bellesa",
+  "cerca": [
+   "director de saló de bellesa",
+   "directora de saló de bellesa",
+   "director de centre d'estètica",
+   "directora de centre d'estètica"
+  ]
+ },
+ "87e40e79-16fb-4391-9dcb-c15f40e026c1": {
+  "en": "betting manager",
+  "es": "gerente de establecimiento de apuestas",
+  "ca": "gerent d'establiment d'apostes"
+ },
+ "ce6230b8-154f-4e0b-ac03-dca3a269a19c": {
+  "en": "cultural centre director",
+  "es": "director de centro cultural/directora de centro cultural",
+  "ca": "director o directora de centre cultural",
+  "cerca": [
+   "director de centre cultural",
+   "directora de centre cultural"
+  ]
+ },
+ "6066ed14-ace3-4352-b656-2b621fd7bc88": {
+  "en": "cultural facilities manager",
+  "es": "gerente de instalaciones culturales",
+  "ca": "gerent d'instal·lacions culturals"
+ },
+ "146f2c99-3f8b-4856-95ba-3ecfea681809": {
+  "en": "gambling manager",
+  "es": "gerente de salón de juegos",
+  "ca": "gerent de sala de jocs",
+  "cerca": [
+   "gerent de casino"
+  ]
+ },
+ "49ca9fe4-4513-4657-b27f-eaad11e6158a": {
+  "en": "lottery manager",
+  "es": "gerente de administración de lotería",
+  "ca": "gerent d'administració de loteria",
+  "cerca": [
+   "loter",
+   "lotera"
+  ]
+ },
+ "03632d98-0ae3-4dd2-941c-3b48de9a0219": {
+  "en": "performance production manager",
+  "es": "director de producción de espectáculos/directora de producción de espectáculos",
+  "ca": "director o directora de producció d'espectacles",
+  "cerca": [
+   "director de producció d'espectacles",
+   "directora de producció d'espectacles",
+   "cap de producció"
+  ]
+ },
+ "771955d9-e988-47f3-b60f-207adb2cd571": {
+  "en": "recreational facilities manager",
+  "es": "gerente de instalaciones recreativas",
+  "ca": "gerent d'instal·lacions recreatives"
+ },
+ "080fc550-b7ca-4576-aaf5-06fffbede994": {
+  "en": "spa manager",
+  "es": "gerente de centro termal",
+  "ca": "gerent de balneari",
+  "cerca": [
+   "gerent d'spa"
+  ]
+ },
+ "825ab049-2f0c-4acf-b402-9c6bb51acca2": {
+  "en": "sport facility manager",
+  "es": "gerente de instalación deportiva",
+  "ca": "gerent d'instal·lació esportiva",
+  "cerca": [
+   "gerent de poliesportiu",
+   "gerent de gimnàs"
+  ]
+ },
+ "1c948509-4015-40b0-b380-105fc85782a5": {
+  "en": "zoo curator",
+  "es": "director de parque zoológico/directora de parque zoológico",
+  "ca": "director o directora de parc zoològic",
+  "cerca": [
+   "director de parc zoològic",
+   "directora de parc zoològic",
+   "director de zoo",
+   "directora de zoo"
+  ]
+ }
+}
